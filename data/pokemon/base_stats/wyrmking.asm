@@ -1,6 +1,6 @@
 	db WYRMKING ; 244
 
-	db 136, 148, 105,  89, 111, 111
+	db 120, 145, 100,  88,  92,  90
 	;   hp  atk  def  spd  sat  sdf
 
 	db DRAGON, FLYING ; type

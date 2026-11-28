@@ -1,6 +1,6 @@
 	db TYPHONEUS ; 245
 
-	db 143, 182, 119,  66,  82, 108
+	db 125, 160, 115,  66,  80,  89
 	;   hp  atk  def  spd  sat  sdf
 
 	db ROCK, DARK ; type
