@@ -2,17 +2,15 @@
 
 Goal: every fourth stage is competitively viable. There are no abilities in Crystal, so viability here means stats, a strong STAB attack in the category of the better attacking stat, three or more coverage types in that category, and recovery or setup. Moves counted: every level-up move plus the TM/HM list. Charge, recharge and self-KO moves do not count as attacks.
 
-38 of 62 forms have at least one flag.
+37 of 62 forms have at least one flag.
 
 | Species | Types | BST | Spe | Bulk | Attacks as | Best STAB (power x acc) | Coverage types | Recovery / setup | Flags |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BEEHEMOTH* | BUG/POISON | 577 | 103 | 20 | physical | MEGAHORN 102 | 0 | REST, AGILITY, CURSE | BST 577; coverage 0 type(s) |
 | HEADSMAN* | BUG/STEEL | 589 | 65 | 19 | physical | MEGAHORN 102 | 1 | REST, AGILITY, CURSE, SWORDS_DANCE | BST 589; coverage 1 type(s) |
 | DANDELION* | GRASS/FAIRY | 600 | 178 | 20 | physical | - 0 | 2 | REST, CURSE | best physical STAB only 0 (-); coverage 2 type(s) |
 | WEBWEAVER* | BUG/DARK | 600 | 56 | 25 | physical | MEGAHORN 102 | 1 | REST, AGILITY, CURSE | coverage 1 type(s); slow and frail |
 | CARCINIZE* | WATER/STEEL | 600 | 52 | 25 | physical | AQUA_TAIL 81 | 2 | REST, CURSE | coverage 2 type(s); slow and frail |
 | HOSPICE* | FAIRY/GHOST | 570 | 18 | 57 | special | MOONBLAST 95 | 4 | REST, CURSE | BST 570 |
-| CINDERWING* | BUG/FIRE | 577 | 96 | 21 | special | FIRE_BLAST 102 | 3 | REST, CURSE | BST 577 |
 | ALGORITHM* | PSYCHIC_TYPE/STEEL | 577 | 62 | 23 | special | PSYCHIC_M 90 | 3 | RECOVER, REST, CURSE | BST 577 |
 | SKYSCRAPER* | STEEL/DRAGON | 583 | 14 | 39 | physical | OUTRAGE 90 | 3 | REST, CURSE, HARDEN | BST 583 |
 | ELDERWOOD* | GRASS/GHOST | 600 | 57 | 32 | special | ENERGY_BALL 90 | 0 | REST, SYNTHESIS, CURSE | coverage 0 type(s) |
@@ -22,10 +20,11 @@ Goal: every fourth stage is competitively viable. There are no abilities in Crys
 | EMERITUS* | FLYING/PSYCHIC_TYPE | 600 | 85 | 27 | special | PSYCHIC_M 90 | 1 | REST, CURSE | coverage 1 type(s) |
 | RATKING* | DARK | 600 | 167 | 15 | physical | CRUNCH 80 | 2 | REST, CURSE | coverage 2 type(s) |
 | RAVENOUS* | FLYING/DARK | 600 | 144 | 19 | physical | BRAVE_BIRD 120 | 1 | REST, AGILITY, CURSE | coverage 1 type(s) |
+| BEEHEMOTH* | BUG/POISON | 600 | 107 | 22 | physical | MEGAHORN 102 | 0 | REST, AGILITY, CURSE | coverage 0 type(s) |
 | DOOMTALON* | FLYING/DARK | 600 | 162 | 15 | physical | BRAVE_BIRD 120 | 1 | REST, AGILITY, CURSE | coverage 1 type(s) |
 | MEGAWATT* | ELECTRIC | 600 | 154 | 14 | physical | WILD_CHARGE 90 | 1 | REST, CURSE | coverage 1 type(s) |
 | NOSFERATU* | DARK/FLYING | 600 | 177 | 17 | physical | BRAVE_BIRD 120 | 1 | REST, CURSE | coverage 1 type(s) |
-| BELLADONNA* | GRASS/POISON | 600 | 58 | 26 | special | ENERGY_BALL 90 | 0 | REST, CURSE | coverage 0 type(s) |
+| BELLADONNA* | GRASS/POISON | 600 | 58 | 26 | special | SLUDGE_BOMB 90 | 0 | REST, CURSE | coverage 0 type(s) |
 | MAWBLOOM* | GRASS/DARK | 600 | 81 | 19 | physical | WOOD_HAMMER 120 | 0 | REST, CURSE | coverage 0 type(s) |
 | SPOREKING* | BUG/GHOST | 600 | 27 | 31 | physical | MEGAHORN 102 | 2 | REST, CURSE, GROWTH | coverage 2 type(s) |
 | KINGPIN* | NORMAL/DARK | 600 | 234 | 11 | physical | BODY_SLAM 85 | 0 | REST, CURSE | coverage 0 type(s) |
@@ -37,24 +36,25 @@ Goal: every fourth stage is competitively viable. There are no abilities in Crys
 | DREADSTEED* | FIRE/FAIRY | 600 | 151 | 15 | physical | FLARE_BLITZ 120 | 1 | REST, AGILITY, CURSE | coverage 1 type(s) |
 | BLACKSHEEP* | ELECTRIC/DARK | 600 | 61 | 24 | special | THUNDERBOLT 95 | 1 | REST, CURSE | coverage 1 type(s) |
 | SOLENOID* | ELECTRIC/STEEL | 600 | 78 | 16 | special | THUNDERBOLT 95 | 1 | REST, CURSE | coverage 1 type(s) |
-| FROSTSIREN* | ICE/FAIRY | 600 | 55 | 36 | special | MOONBLAST 95 | 1 | REST, CURSE | coverage 1 type(s) |
+| FROSTSIREN* | ICE/FAIRY | 600 | 55 | 36 | special | ICE_BEAM 95 | 1 | REST, CURSE | coverage 1 type(s) |
 | ABYSSHELL* | ICE/DARK | 600 | 30 | 29 | special | ICE_BEAM 95 | 2 | REST, CURSE | coverage 2 type(s) |
 | MAELDRA* | WATER/DRAGON | 600 | 88 | 22 | special | HYDRO_PUMP 96 | 2 | REST, AGILITY, CURSE | coverage 2 type(s) |
-| BEACHBALL* | WATER/FAIRY | 600 | 45 | 45 | physical | PLAY_ROUGH 81 | 2 | REST, CURSE | coverage 2 type(s) |
+| BEACHBALL* | WATER/FAIRY | 600 | 45 | 45 | physical | AQUA_TAIL 81 | 2 | REST, CURSE | coverage 2 type(s) |
 | SANDMAN* | PSYCHIC_TYPE/DARK | 600 | 76 | 28 | special | PSYCHIC_M 90 | 1 | REST, CURSE | coverage 1 type(s) |
 | ICEAGE* | ICE/GROUND | 600 | 40 | 33 | physical | EARTHQUAKE 100 | 1 | REST, AMNESIA, CURSE | coverage 1 type(s) |
-| RIMEQUEEN* | ICE/FAIRY | 600 | 107 | 16 | special | MOONBLAST 95 | 2 | REST, CURSE | coverage 2 type(s) |
+| RIMEQUEEN* | ICE/FAIRY | 600 | 107 | 16 | special | ICE_BEAM 95 | 2 | REST, CURSE | coverage 2 type(s) |
 | DEATHROLL* | WATER/DARK | 600 | 82 | 24 | physical | AQUA_TAIL 81 | 3 | REST, CURSE | ok |
 | EMBERWYRM* | FIRE/DRAGON | 600 | 106 | 20 | physical | FLARE_BLITZ 120 | 4 | REST, CURSE | ok |
 | PANOPTICON* | NORMAL/DARK | 600 | 104 | 29 | physical | BODY_SLAM 85 | 4 | REST, AMNESIA, CURSE | ok |
+| CINDERWING* | BUG/FIRE | 600 | 100 | 22 | special | FIRE_BLAST 102 | 3 | REST, CURSE | ok |
 | BASILISK* | POISON/DRAGON | 600 | 103 | 21 | physical | GUNK_SHOT 96 | 3 | REST, CURSE | ok |
 | MOONQUEEN* | FAIRY/PSYCHIC_TYPE | 600 | 70 | 28 | special | PSYCHIC_M 90 | 4 | REST, CURSE | ok |
-| SOPORIFIC* | FAIRY/NORMAL | 600 | 39 | 34 | special | TRI_ATTACK 80 | 5 | REST, CURSE | ok |
+| SOPORIFIC* | FAIRY/NORMAL | 600 | 39 | 34 | special | DAZZLE_GLEAM 80 | 5 | REST, CURSE | ok |
 | MATRIARCH* | GROUND/FAIRY | 600 | 58 | 33 | physical | EARTHQUAKE 100 | 4 | REST, CURSE | ok |
 | TYRANT* | GROUND/DARK | 600 | 96 | 22 | physical | EARTHQUAKE 100 | 4 | REST, CURSE | ok |
 | PYREMOTH* | BUG/FIRE | 600 | 107 | 19 | special | FIRE_BLAST 102 | 4 | REST, CURSE | ok |
 | ANEURYSM* | PSYCHIC_TYPE | 600 | 92 | 21 | special | PSYCHIC_M 90 | 3 | REST, CURSE | ok |
-| ANGERILLA* | FIGHTING/DARK | 600 | 109 | 16 | physical | CROSS_CHOP 80 | 5 | REST, CURSE | ok |
+| ANGERILLA* | FIGHTING/DARK | 600 | 109 | 16 | physical | CRUNCH 80 | 5 | REST, CURSE | ok |
 | PERDITION* | DARK/FIRE | 600 | 101 | 16 | special | FIRE_BLAST 102 | 3 | REST, CURSE | ok |
 | APPARITION* | GHOST/DARK | 600 | 120 | 15 | special | SHADOW_BALL 80 | 3 | REST, CURSE | ok |
 | OSSUARY* | GROUND/GHOST | 600 | 56 | 26 | physical | EARTHQUAKE 100 | 3 | REST, CURSE | ok |
@@ -66,5 +66,5 @@ Goal: every fourth stage is competitively viable. There are no abilities in Crys
 | OBLIVION* | PSYCHIC_TYPE/DARK | 600 | 22 | 36 | special | PSYCHIC_M 90 | 5 | REST, AMNESIA, CURSE | ok |
 | SUPERNOVA* | PSYCHIC_TYPE/FIRE | 600 | 118 | 17 | special | FIRE_BLAST 102 | 4 | REST, CURSE | ok |
 | WORLDEATER* | WATER/DRAGON | 600 | 78 | 22 | physical | OUTRAGE 90 | 3 | REST, CURSE | ok |
-| WYRMKING* | DRAGON/FLYING | 700 | 89 | 29 | physical | BRAVE_BIRD 120 | 6 | REST, AGILITY, CURSE | ok |
-| TYPHONEUS* | ROCK/DARK | 700 | 66 | 32 | physical | CRUNCH 80 | 3 | REST, CURSE | ok |
+| WYRMKING* | DRAGON/FLYING | 635 | 88 | 23 | physical | BRAVE_BIRD 120 | 6 | REST, AGILITY, CURSE | ok |
+| TYPHONEUS* | ROCK/DARK | 635 | 66 | 26 | physical | STONE_EDGE 80 | 3 | REST, CURSE | ok |

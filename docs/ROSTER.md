@@ -289,7 +289,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 147 | DRATINI (stage 1) | DRAGON | 41 | 64 | 45 | 50 | 50 | 50 | 300 |
 | 148 | DRAGONAIR (stage 2) | DRAGON | 61 | 84 | 65 | 70 | 70 | 70 | 420 |
 | 149 | DRAGONITE (stage 3) | DRAGON/FLYING | 91 | 134 | 95 | 80 | 100 | 100 | 600 |
-| 244 | WYRMKING* (stage 4) | DRAGON/FLYING | 136 | 148 | 105 | 89 | 111 | 111 | 700 |
+| 244 | WYRMKING* (stage 4) | DRAGON/FLYING | 120 | 145 | 100 | 88 | 92 | 90 | 635 |
 | | **MAREEP line** | | | | | | | | |
 | 179 | MAREEP (stage 1) | ELECTRIC | 59 | 43 | 43 | 37 | 70 | 48 | 300 |
 | 180 | FLAAFFY (stage 2) | ELECTRIC | 76 | 59 | 59 | 49 | 87 | 65 | 395 |
@@ -314,4 +314,4 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 246 | LARVITAR (stage 1) | ROCK/GROUND | 50 | 64 | 50 | 41 | 45 | 50 | 300 |
 | 247 | PUPITAR (stage 2) | ROCK/GROUND | 72 | 86 | 72 | 52 | 66 | 72 | 420 |
 | 248 | TYRANITAR (stage 3) | ROCK/DARK | 100 | 134 | 110 | 61 | 95 | 100 | 600 |
-| 245 | TYPHONEUS* (stage 4) | ROCK/DARK | 143 | 182 | 119 | 66 | 82 | 108 | 700 |
+| 245 | TYPHONEUS* (stage 4) | ROCK/DARK | 125 | 160 | 115 | 66 | 80 | 89 | 635 |

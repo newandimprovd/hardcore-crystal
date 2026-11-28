@@ -65,6 +65,14 @@ step b_hut $TB hut1 TEST_MAP=$HC TEST_X=$HX TEST_Y=$HY TEST_MON=CTHULUDON TEST_L
 step hut python3 tools/hardcore/test_hut.py /home/claude/scratch/hut1.gbc
 step b_endA $TB endA TEST_MAP=JUDECCA_CENTRE TEST_X=4 TEST_Y=17 TEST_MON=DEATHROLL TEST_LEVEL=100 TEST_REVEALED=1 TEST_STORY=2 TEST_FULLDEX=1 TEST_NAME=CHRIS
 step fulldex python3 tools/hardcore/test_fulldex.py /home/claude/scratch/endA.gbc
+step b_cw $TB cw TEST_MAP=TITHE_PLAZA4 TEST_X=17 TEST_Y=24 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step named_crowley python3 tools/hardcore/test_named.py /home/claude/scratch/cw.gbc crowley
+step b_am $TB am TEST_MAP=GROVE_AMPHITHEATER TEST_X=8 TEST_Y=17 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step named_amph python3 tools/hardcore/test_named.py /home/claude/scratch/am.gbc amph
+step b_d6 $TB d6 TEST_MAP=TITHE_PLAZA1 TEST_X=3 TEST_Y=16 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1
+step door_6x6 python3 tools/hardcore/test_door.py /home/claude/scratch/d6.gbc 6 6
+step b_d4 $TB d4 TEST_MAP=TITHE_PLAZA3 TEST_X=17 TEST_Y=8 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1
+step door_4x4 python3 tools/hardcore/test_door.py /home/claude/scratch/d4.gbc 4 4
 step continuity python3 tools/hardcore/check_continuity.py
 step variety python3 tools/hardcore/check_variety.py --quiet
 echo "done" >> $V/summary.txt
