@@ -97,7 +97,13 @@ elif kind == "crowley":
     plaza = "TithePlaza4"
     check("start at the entry of the plaza", wk.state()[0] == plaza, f"{wk.state()}")
     k0, n0 = kills(), len(wk.fights)
-    for _ in range(3):  # the first press only turns the player, the next two walk onto the trigger row (y 22)
+    src = open(os.path.join(ROOT, f"maps/gen/{plaza}.asm")).read()
+    trig = sorted((int(a), int(b)) for a, b in re.findall(r"coord_event\s+(\d+),\s*(\d+),\s*-1,\s*\w+CrowleyBearerScriptTrigger", src))
+    check("the plaza has Crowley trigger cells", len(trig) >= 4, f"{trig}")
+    tx, ty = trig[0]
+    # stand below the trigger row (the street mouth moves with the plaza layout), then step onto it
+    check("walk to the cell below the trigger row", wk.go_state(lambda s: s == (plaza, tx, ty + 1), f"{plaza} below the trigger row"))
+    for _ in range(2):  # the first press only turns the player, the second steps onto the trigger row
         t.pb.button("up", 9)
         t.tick(30)
     for i in range(10):  # the flight: a storyboard of it
