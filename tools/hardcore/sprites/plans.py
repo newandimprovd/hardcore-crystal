@@ -185,13 +185,16 @@ def quad(M, pose, p):
     # legs: front pair straight under the shoulders, hind pair digitigrade
     fx = ch * 0.75 * d["front_wide"]
     M.part()
-    sh = V(fx, h + 0.2, zc - 0.05)
-    el = V(fx * 1.08, h * 0.5, zc - 0.15)
-    pw = V(fx * 1.1, 0.12, zc + 0.02)
-    M.cone(sh, el, d["leg_r"] * 1.25, d["leg_r"], BODY, 0.06, True, tex=tex)
-    M.cone(el, pw, d["leg_r"], d["leg_r"] * 0.85, BODY, 0.04, True, tex=tex)
-    M.part()
-    parts.foot(M, pw + V(0, 0, -0.05), d["foot"], d["foot_size"], True)
+    lift = _pose(pose, "lift")  # alpha 3.4: the creature's left forepaw (+x) rises and reaches out, as Meowth's does in its idle
+    for sd in (1, -1):
+        up = lift if sd > 0 else 0.0
+        sh = V(sd * fx, h + 0.2, zc - 0.05)
+        el = V(sd * fx * 1.08, h * 0.5 + 0.28 * up, zc - 0.15 + 0.3 * up)
+        pw = V(sd * fx * 1.1, 0.12 + 0.62 * up, zc + 0.02 + 0.42 * up)
+        M.cone(sh, el, d["leg_r"] * 1.25, d["leg_r"], BODY, 0.06, False, tex=tex)
+        M.cone(el, pw, d["leg_r"], d["leg_r"] * 0.85, BODY, 0.04, False, tex=tex)
+        M.part()
+        parts.foot(M, pw + V(0, 0, -0.05), d["foot"], d["foot_size"], False)
     hx = hp * 0.8 * d["hind_wide"]
     M.part()
     hip = V(hx, h + 0.1, zh + 0.05)

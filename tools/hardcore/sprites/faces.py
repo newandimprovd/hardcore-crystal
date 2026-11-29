@@ -30,9 +30,10 @@ SCAR = {"KINGPIN", "BERSERKER", "HEADSMAN", "TYRANT", "RATKING", "BASILISK", "CA
 BIG_EYES = {"PLAGUERAT", "CINDERWING", "MEGAWATT", "ANEURYSM", "UNICORN", "DREADSTEED", "PANDEMIC", "CRYOCLAM", "SUPERNOVA", "MIGRAINE", "ALLEYCAT",
             "DANDELION", "PLACEBO", "AMNESIAC", "TIDEBELLY", "BEACHBALL", "SENTINEL"}
 
-# the share of the canvas the silhouette fills, by stage: the stage 3 form of a line is a size down from its stage 4 form, and a stage 4 form is the
-# biggest thing in its line, so a growing creature visibly grows (the vanilla forms before them are smaller still)
-FILL_BY_STAGE = {3: 0.76, 4: 0.97}
+# the share of the canvas the silhouette fills, by stage.  The stage fills of 3.3 (0.76 and 0.97) made the new stage 3 forms smaller than the vanilla stage 2
+# forms before them.  Vanilla pictures cover about 45 percent of their canvas (sprites/measure.py), so both new stages now stand at or near the full canvas
+# and the size ladder (ladder.py) shrinks the pictures that are too big for the stage after them instead, from sizes.json.
+FILL_BY_STAGE = {3: 0.94, 4: 0.99}
 
 _stage = None
 
@@ -52,7 +53,7 @@ def fill_for(fill, name):
     """The canvas share of `name`: the recipe's own fill scaled by the stage of the species."""
     if not name:
         return fill
-    return fill * FILL_BY_STAGE.get(stage_of(name), 0.97) / 0.97
+    return fill * FILL_BY_STAGE.get(stage_of(name), 0.99) / 0.97
 
 
 def apply(M, name):
