@@ -1,0 +1,483 @@
+{
+ "ABYSSHELL": {
+  "area": 1020,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "ADAMANTIX": {
+  "area": 1312,
+  "bulk": 1.3,
+  "scale": 0.738
+ },
+ "ALGORITHM": {
+  "area": 1067,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "ALLEYCAT": {
+  "area": 1296,
+  "bulk": 1.3,
+  "scale": 1.0
+ },
+ "AMNESIAC": {
+  "area": 1479,
+  "bulk": 1.0,
+  "scale": 1.0
+ },
+ "ANEURYSM": {
+  "area": 1691,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "ANGERILLA": {
+  "area": 1453,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "APPARITION": {
+  "area": 1153,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "BASILISK": {
+  "area": 1251,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "BEACHBALL": {
+  "area": 1733,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "BEEHEMOTH": {
+  "area": 1649,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "BEHEMOTH": {
+  "area": 1722,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "BELLADONNA": {
+  "area": 1329,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "BERSERKER": {
+  "area": 1490,
+  "bulk": 1.0,
+  "scale": 0.943
+ },
+ "BLACKSHEEP": {
+  "area": 1861,
+  "bulk": 1.353,
+  "scale": 1.0
+ },
+ "BONEKEEPER": {
+  "area": 1202,
+  "bulk": 1.3,
+  "scale": 1.0
+ },
+ "CALDERA": {
+  "area": 1345,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "CANDLEMOTH": {
+  "area": 1200,
+  "bulk": 1.3,
+  "scale": 1.0
+ },
+ "CARAPACE": {
+  "area": 573,
+  "bulk": 1.3,
+  "scale": 0.72
+ },
+ "CARCINIZE": {
+  "area": 720,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "CINDERWING": {
+  "area": 1162,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "CLEAVER": {
+  "area": 920,
+  "bulk": 1.3,
+  "scale": 0.891
+ },
+ "CORDYCEPS": {
+  "area": 593,
+  "bulk": 1.3,
+  "scale": 0.72
+ },
+ "CRYOCLAM": {
+  "area": 1740,
+  "bulk": 1.0,
+  "scale": 0.72
+ },
+ "CTHULUDON": {
+  "area": 1996.0,
+  "scale": 1.0
+ },
+ "CTHUSPAWN": {
+  "area": 1608.0,
+  "scale": 1.0
+ },
+ "DANDELION": {
+  "area": 1210,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "DEATHROLL": {
+  "area": 1054,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "DOOMTALON": {
+  "area": 830,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "DREADBEAK": {
+  "area": 937,
+  "bulk": 1.3,
+  "scale": 0.828
+ },
+ "DREADSTEED": {
+  "area": 1511,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "ELDERWOOD": {
+  "area": 1329,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "EMBERWYRM": {
+  "area": 1285,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "EMERITUS": {
+  "area": 1010,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "FOXFIRE": {
+  "area": 1345,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "FROSTBITE": {
+  "area": 1435,
+  "bulk": 1.3,
+  "scale": 1.0
+ },
+ "FROSTSIREN": {
+  "area": 1293,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "GATEHOUND": {
+  "area": 1330,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "HEADSMAN": {
+  "area": 1342,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "HELLBOUND": {
+  "area": 1290,
+  "bulk": 1.3,
+  "scale": 1.0
+ },
+ "HELLHOUND": {
+  "area": 1576.0,
+  "scale": 0.857
+ },
+ "HOSPICE": {
+  "area": 1395,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "ICEAGE": {
+  "area": 1217,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "IRONCLAD": {
+  "area": 1641,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "KINGCOBRA": {
+  "area": 1267,
+  "bulk": 1.3,
+  "scale": 0.752
+ },
+ "KINGPIN": {
+  "area": 1456,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "KITSUNE": {
+  "area": 1115,
+  "bulk": 1.3,
+  "scale": 0.805
+ },
+ "MAELDRA": {
+  "area": 1209,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "MAGNETRON": {
+  "area": 957,
+  "bulk": 1.3,
+  "scale": 0.884
+ },
+ "MAINFRAME": {
+  "area": 1514,
+  "bulk": 1.0,
+  "scale": 1.0
+ },
+ "MAMMOTH": {
+  "area": 1093,
+  "bulk": 1.3,
+  "scale": 0.882
+ },
+ "MATRIARCH": {
+  "area": 1906,
+  "bulk": 1.11,
+  "scale": 1.0
+ },
+ "MAWBLOOM": {
+  "area": 1475,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "MEGAWATT": {
+  "area": 1137,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "MIASMA": {
+  "area": 1588,
+  "bulk": 1.0,
+  "scale": 1.0
+ },
+ "MIGRAINE": {
+  "area": 1567,
+  "bulk": 1.0,
+  "scale": 0.974
+ },
+ "MONOLITH": {
+  "area": 1437,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "MOONQUEEN": {
+  "area": 1221,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "NARCOLEPT": {
+  "area": 1849,
+  "bulk": 1.0,
+  "scale": 1.0
+ },
+ "NEBULON": {
+  "area": 1170,
+  "bulk": 1.3,
+  "scale": 0.952
+ },
+ "NOSFERATU": {
+  "area": 1106,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "OBLIVION": {
+  "area": 1721,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "OMNISCIENT": {
+  "area": 1344,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "OSSUARY": {
+  "area": 1715,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "OVERGROWN": {
+  "area": 1707,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "PANDEMIC": {
+  "area": 1762,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "PANOPTICON": {
+  "area": 1317,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "PERDITION": {
+  "area": 1595,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "PLACEBO": {
+  "area": 749,
+  "bulk": 1.3,
+  "scale": 0.919
+ },
+ "PLAGUERAT": {
+  "area": 1338,
+  "bulk": 1.3,
+  "scale": 0.902
+ },
+ "POLIWRAITH": {
+  "area": 1840,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "PROFESSOWL": {
+  "area": 1024,
+  "bulk": 1.3,
+  "scale": 0.886
+ },
+ "PYREMOTH": {
+  "area": 1367,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "RAGECARP": {
+  "area": 1377,
+  "bulk": 1.3,
+  "scale": 0.955
+ },
+ "RATKING": {
+  "area": 1168,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "RAVENOUS": {
+  "area": 995,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "RIMEQUEEN": {
+  "area": 1083,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "SANDMAN": {
+  "area": 1847,
+  "bulk": 1.391,
+  "scale": 1.0
+ },
+ "SENTINEL": {
+  "area": 1303,
+  "bulk": 1.3,
+  "scale": 0.97
+ },
+ "SILKFANG": {
+  "area": 1142,
+  "bulk": 1.3,
+  "scale": 1.0
+ },
+ "SKYSCRAPER": {
+  "area": 996,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "SLUDGELORD": {
+  "area": 926,
+  "bulk": 1.3,
+  "scale": 0.776
+ },
+ "SOLENOID": {
+  "area": 926,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "SOPORIFIC": {
+  "area": 1490,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "SPOREKING": {
+  "area": 678,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "SUPERFUND": {
+  "area": 1287,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "SUPERNOVA": {
+  "area": 1295,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "TIDEBELLY": {
+  "area": 1694,
+  "bulk": 1.0,
+  "scale": 1.0
+ },
+ "TITANFIST": {
+  "area": 1177,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "TUSKDRIFT": {
+  "area": 1015,
+  "bulk": 1.3,
+  "scale": 0.967
+ },
+ "TYPHONEUS": {
+  "area": 1657.0,
+  "scale": 1.0
+ },
+ "TYRANT": {
+  "area": 1457,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "UNICORN": {
+  "area": 1109,
+  "bulk": 1.3,
+  "scale": 0.932
+ },
+ "WARHORN": {
+  "area": 896,
+  "bulk": 1.3,
+  "scale": 0.905
+ },
+ "WEBWEAVER": {
+  "area": 1433,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "WORLDEATER": {
+  "area": 1665,
+  "bulk": 1.4,
+  "scale": 1.0
+ },
+ "WYRMKING": {
+  "area": 1266,
+  "bulk": 1.4,
+  "scale": 1.0
+ }
+}
