@@ -1,6 +1,8 @@
-	frame 2, 20
-	setrepeat 7
-	frame 2, 03
-	frame 3, 03
-	dorepeat 2
+	setrepeat 2
+	frame 0, 10
+	frame 8, 10
+	dorepeat 1
+	frame 1, 24
+	frame 2, 24
+	frame 3, 24
 	endanim
