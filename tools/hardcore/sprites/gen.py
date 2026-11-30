@@ -232,7 +232,7 @@ def render_hand(name):
 
 
 def render(name):
-    if handart.is_hand(name):
+    if handart.is_hand(name) and not RECIPES[name].get("import_front"):
         return render_hand(name)
     par = derived_parent(name)
     if par:
