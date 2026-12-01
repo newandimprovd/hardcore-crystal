@@ -1,6 +1,6 @@
 	db DANDELION ; 114
 
-	db 116,  66,  72, 178,  66, 102
+	db 116,  56,  72, 150, 132,  74
 	;   hp  atk  def  spd  sat  sdf
 
 	db GRASS, FAIRY ; type

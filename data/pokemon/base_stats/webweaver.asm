@@ -1,6 +1,6 @@
 	db WEBWEAVER ; 141
 
-	db 134, 159,  99,  56,  68,  84
+	db 134, 159,  99,  66,  58,  84
 	;   hp  atk  def  spd  sat  sdf
 
 	db BUG, DARK ; type
