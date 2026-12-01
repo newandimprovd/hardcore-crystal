@@ -1,6 +1,6 @@
 	db TITANFIST ; 151
 
-	db 132, 175,  86,  59,  56,  92
+	db 132, 175,  86,  66,  49,  92
 	;   hp  atk  def  spd  sat  sdf
 
 	db FIGHTING, STEEL ; type
