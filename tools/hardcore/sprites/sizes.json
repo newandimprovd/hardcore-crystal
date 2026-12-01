@@ -82,7 +82,7 @@
  },
  "CANDLEMOTH": {
   "bulk": 1.3,
-  "scale": 0.891
+  "scale": 0.879
  },
  "CARAPACE": {
   "area": 573,
@@ -100,7 +100,6 @@
   "scale": 1.0
  },
  "CLEAVER": {
-  "area": 920,
   "bulk": 1.3,
   "scale": 1.0
  },
@@ -179,13 +178,12 @@
   "scale": 1.0
  },
  "HEADSMAN": {
-  "area": 1342,
   "bulk": 1.4,
   "scale": 1.0
  },
  "HELLBOUND": {
   "bulk": 1.3,
-  "scale": 0.852
+  "scale": 0.823
  },
  "HELLHOUND": {
   "area": 1576.0,
@@ -207,7 +205,7 @@
  },
  "KINGCOBRA": {
   "bulk": 1.3,
-  "scale": 0.952
+  "scale": 0.96
  },
  "KINGPIN": {
   "area": 1456,
@@ -226,11 +224,11 @@
  },
  "MAGNETRON": {
   "bulk": 1.3,
-  "scale": 0.843
+  "scale": 0.849
  },
  "MAINFRAME": {
   "bulk": 1.0,
-  "scale": 0.725
+  "scale": 0.727
  },
  "MAMMOTH": {
   "area": 1093,
@@ -259,7 +257,7 @@
  },
  "MIGRAINE": {
   "bulk": 1.0,
-  "scale": 0.892
+  "scale": 0.922
  },
  "MONOLITH": {
   "area": 1437,
@@ -273,7 +271,7 @@
  },
  "NARCOLEPT": {
   "bulk": 1.0,
-  "scale": 0.969
+  "scale": 0.987
  },
  "NEBULON": {
   "area": 1170,
@@ -333,16 +331,15 @@
  },
  "PROFESSOWL": {
   "bulk": 1.3,
-  "scale": 0.75
+  "scale": 0.746
  },
  "PYREMOTH": {
   "bulk": 1.4,
   "scale": 1.0
  },
  "RAGECARP": {
-  "area": 1377,
   "bulk": 1.3,
-  "scale": 1.0
+  "scale": 0.885
  },
  "RATKING": {
   "area": 1168,
@@ -380,7 +377,7 @@
  },
  "SLUDGELORD": {
   "bulk": 1.3,
-  "scale": 0.814
+  "scale": 0.836
  },
  "SOLENOID": {
   "bulk": 1.4,
@@ -445,7 +442,6 @@
   "scale": 1.0
  },
  "WORLDEATER": {
-  "area": 1665,
   "bulk": 1.4,
   "scale": 1.0
  },
