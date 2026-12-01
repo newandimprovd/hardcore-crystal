@@ -244,16 +244,17 @@ def render(name):
     r = make_rig(rec, name) if need_rig else None
     if rec.get("import_front"):
         # a finished sprite supplied by the author is the front picture
-        base, mask = importer.convert(os.path.join(HERE, rec["import_front"]), pal8)
+        kw = rec.get("import_kw") or {}
+        base, mask = importer.convert(os.path.join(HERE, rec["import_front"]), pal8, **kw)
         frames = [base] + importer.bob_frames(base, mask, **rec.get("bob", {}))
     else:
         base = r.render("front")
         frames = [base] + [r.render("front", dict(p)) for p in (rec["poses"] or POSES)]
     frames, used = enforce_budget(frames)
     if rec.get("import_back"):
-        back, _ = importer.convert(os.path.join(HERE, rec["import_back"]), pal8, size=48)
+        back, _ = importer.convert(os.path.join(HERE, rec["import_back"]), pal8, size=48, **(rec.get("import_kw") or {}))
     elif rec.get("back_mirror") and rec.get("import_front"):
-        back = importer.convert_mirror(os.path.join(HERE, rec["import_front"]), pal8, 48, drop_c2=rec["back_mirror"] == "drop")
+        back = importer.convert_mirror(os.path.join(HERE, rec["import_front"]), pal8, 48, drop_c2=rec["back_mirror"] == "drop", **(rec.get("import_kw") or {}))
     else:
         back = r.render("back")
     sc = load_sizes().get(name, {}).get("scale", 1.0)

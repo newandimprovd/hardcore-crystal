@@ -141,14 +141,14 @@ def bob_frames(base, mask, bands=((0.0, 0.33),), dx=(1, 0, -1), dy=(0, -1, 0)):
     return out
 
 
-def convert_mirror(path, pal8, size=48, drop_c2=False):
+def convert_mirror(path, pal8, size=48, drop_c2=False, **kw):
     """A stand-in back picture made from the front sprite: mirrored, smaller, and with colour 2 folded into colour 1 when it only marks
     front-only details such as a belly patch (drop_c2).  Used until the author supplies a real back sprite."""
     nat, _ = load_native(path)
     nat = nat[:, ::-1]
     fg = foreground(nat)
     cls = classify(nat, pal8)
-    idx, mask = fit(cls, fg, size)
+    idx, mask = fit(cls, fg, size, **kw)
     if drop_c2:
         idx = np.where(idx == 2, 1, idx)
     return clean(idx, mask)
