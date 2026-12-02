@@ -29,7 +29,7 @@ ProtectChance:
 	bit SUBSTATUS_SUBSTITUTE, a
 	jr nz, .failed
 
-; Halve the chance of a successful Protect for each consecutive use.
+; HC-ENGINE: the chance of a successful Protect is divided by three for each consecutive use (Gen 8).
 
 	ld b, $ff
 	ld a, [de]
@@ -40,8 +40,18 @@ ProtectChance:
 	jr z, .done
 	dec c
 
-	srl b
+	push bc
 	ld a, b
+	ld b, 0
+.div3
+	sub 3
+	jr c, .div3_done
+	inc b
+	jr .div3
+.div3_done
+	ld a, b
+	pop bc
+	ld b, a
 	and a
 	jr nz, .loop
 	jr .failed
