@@ -54,10 +54,8 @@ HiddenPowerDamage:
 	and %0011
 	add b
 
-; Divide by 2 and add 30 + 1
-	srl a
-	add 30
-	inc a
+; HC-ENGINE: fixed power 60 (Gen 6 and later)
+	ld a, 60
 
 	ld d, a
 

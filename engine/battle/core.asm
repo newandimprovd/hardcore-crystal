@@ -827,13 +827,17 @@ CompareMovePriority:
 	ret
 
 GetMovePriority:
-; Return the priority (0-3) of move a.
+; Return the priority (0-7) of move a. HC-ENGINE: Roar and Whirlwind 0, Counter and Mirror Coat 1, Vital Throw 2, normal moves 3,
+; priority moves 4, Extreme Speed 5, Protect and Endure 7 (Gen 8: -6, -5, -1, 0, +1, +2, +4).
 
 	ld b, a
 
-	; Vital Throw goes last.
 	cp VITAL_THROW
-	ld a, 0
+	ld a, 2
+	ret z
+	ld a, b
+	cp EXTREMESPEED ; Extreme Speed is +2
+	ld a, 5
 	ret z
 
 	call GetMoveEffect

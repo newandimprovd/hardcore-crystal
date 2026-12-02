@@ -143,6 +143,58 @@ def items():
     print("type boosting items +20 percent:", n)
 
 
+def rules1b():
+    """Second batch: Rock types in a sandstorm, Gen 8 priority order, fixed Hidden Power, Waterfall flinch."""
+    p = "engine/battle/effect_commands.asm"
+    s = rd(p)
+    if "HC_SandstormSpDefBoostEnemy" not in s:
+        tail = "\tld a, [hli]\n\tld b, a\n\tld c, [hl]\n"
+        s = sub(s, ".special\n\tld hl, wEnemyMonSpclDef\n" + tail + "\n\tld a, [wEnemyScreens]\n",
+                ".special\n\tld hl, wEnemyMonSpclDef\n" + tail + "\tcall HC_SandstormSpDefBoostEnemy ; HC-ENGINE\n\n\tld a, [wEnemyScreens]\n")
+        s = sub(s, ".ps_crit_def\n" + tail, ".ps_crit_def\n" + tail + "\tcall HC_SandstormSpDefBoostEnemy ; HC-ENGINE\n")
+        s = sub(s, ".special\n\tld hl, wBattleMonSpclDef\n" + tail + "\n\tld a, [wPlayerScreens]\n",
+                ".special\n\tld hl, wBattleMonSpclDef\n" + tail + "\tcall HC_SandstormSpDefBoostPlayer ; HC-ENGINE\n\n\tld a, [wPlayerScreens]\n")
+        s = sub(s, ".es_crit_def\n" + tail, ".es_crit_def\n" + tail + "\tcall HC_SandstormSpDefBoostPlayer ; HC-ENGINE\n")
+        helpers = (
+            "; HC-ENGINE: in a sandstorm the Special Defense of Rock types is x1.5 (Gen 4 and later). bc = special defence, hl is kept.\n"
+            "HC_SandstormSpDefBoostEnemy:\n\tld a, [wBattleWeather]\n\tcp WEATHER_SANDSTORM\n\tret nz\n\tld a, [wEnemyMonType1]\n\tcp ROCK\n\tjr z, HC_BoostBC\n"
+            "\tld a, [wEnemyMonType2]\n\tcp ROCK\n\tret nz\n\tjr HC_BoostBC\n\n"
+            "HC_SandstormSpDefBoostPlayer:\n\tld a, [wBattleWeather]\n\tcp WEATHER_SANDSTORM\n\tret nz\n\tld a, [wBattleMonType1]\n\tcp ROCK\n\tjr z, HC_BoostBC\n"
+            "\tld a, [wBattleMonType2]\n\tcp ROCK\n\tret nz\n\nHC_BoostBC:\n\tpush hl\n\tld h, b\n\tld l, c\n\tsrl b\n\trr c\n\tadd hl, bc\n\tld b, h\n\tld c, l\n\tpop hl\n\tret\n\n")
+        s = sub(s, "TruncateHL_BC:\n", helpers + "TruncateHL_BC:\n")
+        wr(p, s)
+    # priorities: Roar and Whirlwind -6, Counter and Mirror Coat -5, Vital Throw -1, normal 0, priority moves +1, Extreme Speed +2, Protect and Endure +4
+    p = "engine/battle/core.asm"
+    s = rd(p)
+    if "Extreme Speed" not in s:
+        s = sub(s, "; Return the priority (0-3) of move a.\n\n\tld b, a\n\n\t; Vital Throw goes last.\n\tcp VITAL_THROW\n\tld a, 0\n\tret z\n",
+                f"; Return the priority (0-7) of move a. {MARK}: Roar and Whirlwind 0, Counter and Mirror Coat 1, Vital Throw 2, normal moves 3,\n; priority moves 4, Extreme Speed 5, Protect and Endure 7 (Gen 8: -6, -5, -1, 0, +1, +2, +4).\n\n\tld b, a\n\n"
+                "\tcp VITAL_THROW\n\tld a, 2\n\tret z\n\tld a, b\n\tcp EXTREMESPEED ; Extreme Speed is +2\n\tld a, 5\n\tret z\n")
+        wr(p, s)
+    p = "constants/battle_constants.asm"
+    s = rd(p)
+    if "DEF BASE_PRIORITY EQU 1" in s:
+        wr(p, s.replace("DEF BASE_PRIORITY EQU 1", "DEF BASE_PRIORITY EQU 3 ; HC-ENGINE: see GetMovePriority"))
+    p = "data/moves/effects_priorities.asm"
+    s = rd(p)
+    if MARK not in s:
+        wr(p, "MoveEffectPriorities: ; HC-ENGINE: Gen 8 order, see GetMovePriority\n\tdb EFFECT_PROTECT,      7\n\tdb EFFECT_ENDURE,       7\n\tdb EFFECT_PRIORITY_HIT, 4\n"
+               "\tdb EFFECT_FORCE_SWITCH, 0\n\tdb EFFECT_COUNTER,      1\n\tdb EFFECT_MIRROR_COAT,  1\n\tdb -1\n")
+    # Hidden Power: fixed power 60 (Gen 6 and later), the type still comes from the DVs
+    p = "engine/battle/hidden_power.asm"
+    s = rd(p)
+    if MARK not in s:
+        s = sub(s, "; Divide by 2 and add 30 + 1\n\tsrl a\n\tadd 30\n\tinc a\n", f"; {MARK}: fixed power 60 (Gen 6 and later)\n\tld a, 60\n")
+        wr(p, s)
+    # Waterfall: 20 percent flinch
+    p = "data/moves/moves.asm"
+    s = rd(p)
+    m = re.search(r"^\tmove WATERFALL,\s*EFFECT_NORMAL_HIT,\s*80, WATER,\s*100, 15,\s*0$", s, re.M)
+    if m:
+        s = s.replace(m[0], re.sub(r"EFFECT_NORMAL_HIT,   ?", "EFFECT_FLINCH_HIT,    ", m[0])[:-1] + "20")
+        wr(p, s)
+
+
 def main():
     if MARK not in rd("engine/battle/effect_commands.asm"):
         p, s = effect_commands()
@@ -151,6 +203,7 @@ def main():
     core()
     protect()
     items()
+    rules1b()
 
 
 if __name__ == "__main__":
