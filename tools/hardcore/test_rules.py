@@ -161,6 +161,42 @@ for name, crit, a, d, rf_, want in cases:
     got = stats(crit, a, d, rf_)
     check(name, got == want, f"(attack, defence) {got} expected {want}")
 
+# ---------------------------------------------------------------- sandstorm: Rock types get x1.5 Special Defence
+s.poke("wPlayerMoveStructAnimation", MV["FLAMETHROWER"])
+s.poke("wPlayerMoveStructPower", 90)
+
+
+def spdef(weather, t1, t2, crit=False):
+    s.poke16("wBattleMonSpclAtk", 100)
+    s.poke16("wPlayerSpAtk", 100)
+    s.poke16("wEnemyMonSpclDef", 100)
+    s.poke16("wEnemySpDef", 100)
+    s.poke("wPlayerSAtkLevel", 7)
+    s.poke("wEnemySDefLevel", 7)
+    s.poke("wEnemyScreens", 0)
+    s.poke("wBattleWeather", weather)
+    s.poke("wEnemyMonType1", t1)
+    s.poke("wEnemyMonType2", t2)
+    s.poke("wCriticalHit", 1 if crit else 0)
+    s.poke("hBattleTurn", 0)
+    rf = s.call("PlayerAttackDamage")
+    return rf.C
+
+
+ROCKT, NORMALT, FIREt = 5, 0, 20
+check("sandstorm: a Rock type has 150 Special Defence", spdef(SANDSTORM, ROCKT, NORMALT) == 150, f"got {spdef(SANDSTORM, ROCKT, NORMALT)}")
+check("sandstorm: the second type counts too", spdef(SANDSTORM, NORMALT, ROCKT) == 150)
+check("sandstorm: other types are unchanged", spdef(SANDSTORM, NORMALT, NORMALT) == 100)
+check("no sandstorm: a Rock type is unchanged", spdef(0, ROCKT, ROCKT) == 100)
+check("sandstorm applies on a critical hit too", spdef(SANDSTORM, ROCKT, ROCKT, crit=True) == 150)
+s.poke("wBattleWeather", 0)
+
+# ---------------------------------------------------------------- priority order (Gen 8: -6, -5, -1, 0, +1, +2, +4)
+want = (("ROAR", 0), ("WHIRLWIND", 0), ("COUNTER", 1), ("MIRROR_COAT", 1), ("VITAL_THROW", 2), ("TACKLE", 3), ("QUICK_ATTACK", 4), ("MACH_PUNCH", 4),
+        ("EXTREMESPEED", 5), ("PROTECT", 7), ("ENDURE", 7))
+got = [(m, s.call("GetMovePriority", a=MV[m]).A) for m, _ in want]
+check("move priorities are in the Gen 8 order", got == list(want), str(got))
+
 # ---------------------------------------------------------------- Protect: 1, 1/3, 1/9, 1/27
 s.stub("CheckOpponentWentFirst")
 s._rom("CheckOpponentWentFirst", [0xAF, 0xC9])  # xor a; ret -> z
