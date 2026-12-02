@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Parses Pokemon Showdown's data/moves.ts (plus the data/mods/gen8/moves.ts overrides) into engine/showdown_moves.json for moves 1..251.
+"""Parses Pokemon Showdown's data/moves.ts (plus the data/mods/gen8/moves.ts overrides) into engine/showdown_moves.json for every move.
 
 The two source files are fetched from raw.githubusercontent.com/smogon/pokemon-showdown/master by `showdown_moves.py --fetch`
-(cached in /home/claude/scratch/showdown).  The json holds only numbers: accuracy (0 = never misses), power, pp (the base pp the game shows, not the
+(cached in /home/claude/scratch/showdown).  The json is keyed by Showdown id (our move names map by lower-casing and removing underscores, because the 39 replaced moves reuse the slot numbers of
+vanilla moves).  It holds only numbers: accuracy (0 = never misses), power, pp (the base pp the game shows, not the
 8/5 rounded maximum), priority, type, category, the secondary effect chance (0 if none) and the Showdown id.  Showdown's data is MIT licensed.
 
 usage: showdown_moves.py [--fetch]
@@ -79,14 +80,13 @@ def build():
         for k, v in gen8.get(mid, {}).items():
             b[k] = v
         num = val(b.get("num"))
-        if not isinstance(num, int) or not 1 <= num <= 251:
+        if not isinstance(num, int) or num < 1 or b.get("name") is None:
             continue
         chance = b.get("chance", 0)
         if b.get("secondary") in ("null", None):
             chance = 0
-        out[num] = dict(id=mid, name=val(b["name"]), acc=val(b["accuracy"]), power=val(b["basePower"]), pp=val(b["pp"]),
+        out[mid] = dict(num=num, id=mid, name=val(b["name"]), acc=val(b["accuracy"]), power=val(b["basePower"]), pp=val(b["pp"]),
                         prio=val(b["priority"]), type=val(b["type"]), cat=val(b["category"]), chance=chance)
-    assert len(out) == 251, len(out)
     return out
 
 
@@ -94,5 +94,5 @@ if __name__ == "__main__":
     if "--fetch" in sys.argv or not os.path.exists(f"{CACHE}/base_moves.ts"):
         fetch()
     d = build()
-    json.dump({str(k): d[k] for k in sorted(d)}, open(os.path.join(HERE, "showdown_moves.json"), "w"), indent=1)
-    print("wrote", len(d), "moves; gen8 overrides applied to", sum(1 for v in d.values() if v["id"] in blocks(open(f"{CACHE}/gen8_moves.ts").read())))
+    json.dump({k: d[k] for k in sorted(d)}, open(os.path.join(HERE, "showdown_moves.json"), "w"), separators=(",", ":"))
+    print("wrote", len(d), "moves")
