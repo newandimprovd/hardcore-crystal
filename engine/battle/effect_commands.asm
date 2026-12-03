@@ -2590,6 +2590,7 @@ PlayerAttackDamage:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostEnemy ; HC-ENGINE
 
 	ld a, [wEnemyScreens]
 	bit SCREENS_LIGHT_SCREEN, a
@@ -2613,6 +2614,7 @@ PlayerAttackDamage:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostEnemy ; HC-ENGINE
 	ld a, [wPlayerSAtkLevel]
 	cp BASE_STAT_LEVEL
 	ld hl, wBattleMonSpclAtk
@@ -2638,6 +2640,42 @@ PlayerAttackDamage:
 
 	ld a, 1
 	and a
+	ret
+
+; HC-ENGINE: in a sandstorm the Special Defense of Rock types is x1.5 (Gen 4 and later). bc = special defence, hl is kept.
+HC_SandstormSpDefBoostEnemy:
+	ld a, [wBattleWeather]
+	cp WEATHER_SANDSTORM
+	ret nz
+	ld a, [wEnemyMonType1]
+	cp ROCK
+	jr z, HC_BoostBC
+	ld a, [wEnemyMonType2]
+	cp ROCK
+	ret nz
+	jr HC_BoostBC
+
+HC_SandstormSpDefBoostPlayer:
+	ld a, [wBattleWeather]
+	cp WEATHER_SANDSTORM
+	ret nz
+	ld a, [wBattleMonType1]
+	cp ROCK
+	jr z, HC_BoostBC
+	ld a, [wBattleMonType2]
+	cp ROCK
+	ret nz
+
+HC_BoostBC:
+	push hl
+	ld h, b
+	ld l, c
+	srl b
+	rr c
+	add hl, bc
+	ld b, h
+	ld c, l
+	pop hl
 	ret
 
 TruncateHL_BC:
@@ -2856,6 +2894,7 @@ EnemyAttackDamage:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostPlayer ; HC-ENGINE
 
 	ld a, [wPlayerScreens]
 	bit SCREENS_LIGHT_SCREEN, a
@@ -2879,6 +2918,7 @@ EnemyAttackDamage:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostPlayer ; HC-ENGINE
 	ld a, [wEnemySAtkLevel]
 	cp BASE_STAT_LEVEL
 	ld hl, wEnemyMonSpclAtk

@@ -116,6 +116,15 @@ What this means for the plan. This is inference from section 1 and has not been 
 - The AI follows options 2 to 4 of section 5 with the fair play rule and a 12 frame budget. A one ply lookahead is only affordable inside 12 frames if the damage estimator reaches its target cost, which is still an assumption.
 - Space is less of a worry than I wrote earlier, because nothing new has to be stored per Pokemon.
 
+## 6b. Build status (3 December 2026)
+
+Pass 1 (commit 924c538), pass 1b (cfa8849) and pass 2 (62956f9) implement the section 6 decisions, each with routine level tests in the emulator (`tools/hardcore/test_rules.py`, `test_moves_gen8.py`, `test_ai_fair.py`) and Showdown as the oracle for move data.
+- Moves. Power, accuracy and PP of 251 moves match Showdown Gen 8 (51 changed). Exceptions kept on purpose: Beat Up and Hidden Power power, Curse type. Priorities follow the Gen 8 order, Hidden Power has a fixed power of 60 and Waterfall flinches 20 percent.
+- Rules. Critical hits are 1/24, 1/8, 1/2, then always, with the 1.5 multiplier, and ignore the attacker's drops and the target's boosts and screens. Burn and sandstorm do 1/16, paralysis halves Speed, sleep lasts 1 to 3 turns, confusion hits itself a third of the time, a frozen Pokemon thaws 20 percent of the time, Protect decays by thirds, Rock types get 1.5 times Special Defence in a sandstorm, 100 percent secondary effects never fail, and the 18 type boosting items give 20 percent.
+- AI fair play. The enemy AI never reads the player's PP, real Speed, Defence, Special Defence or exact HP. It estimates them as (2 x base + 48) x level / 100 + 5 with the visible stat stage, halves Speed for visible paralysis, and reads HP from the 48 pixel bar. Fractions of HP (quarter, half) still come from the real values, which match what the bar shows to within a pixel. The AI also still reads the player's types, status, screens, last move and party, which are public.
+- Known deviations from Showdown. Damage uses the cartridge's 8 bit stats after scaling (up to about 2 percent off when stats pass 255), the order of the random factor, STAB and type rounding differs, Spikes has one layer, trapping moves still repeat the attack, Rapid Spin gives no Speed boost, Flare Blitz has no burn chance and the Fangs have no flinch chance.
+- Not done. A one ply lookahead and the flag based scorer from section 5.
+
 ## 7. What this study did not cover
 
 - Grandia's battle system. I never reached a fight in Grandia (see `docs/REFERENCE_STUDY.md`).
