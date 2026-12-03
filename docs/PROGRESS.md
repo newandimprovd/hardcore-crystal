@@ -281,3 +281,8 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 - Sprites: stage based sizes on a shared ground line, nine eye moods, scars, mood driven posture, per species camera angles, cleaned outlines, new Chris (`art/player.py`). Rules in `docs/SPRITE_RULES.md`, notes in `docs/ALPHA3_3_NOTES.md`.
 - Verification: 54 steps (two failures fixed), walks of Areas 1 to 5 pass, all 340 generated maps reachable.
 - Not done: forks and loops in the road, narthex, Commune gate hall art, hand drawn creature art, Kris.
+
+## Engine passes and sprites (late November to 3 December 2026)
+- Battle engine passes 1, 1b and 2: Gen 8 move data, crit, status, weather and priority rules, and a fair play enemy AI. Details and known deviations in `docs/BATTLE_ENGINE_STUDY.md` section 6b. Tests: `test_moves_gen8.py`, `test_rules.py`, `test_ai_fair.py`, all in `verify_all.sh`.
+- Sprites from the author's pictures: 42 forms of the main list (including the Mankey, Koffing, Staryu and Slowpoke lines), seven optional fourth stages of the starter and Dragonite lines, and Cthuspawn, Cthuludon, Typhoneus and Hellhound earlier. 13 lines (26 forms) still have no picture; the list is in `docs/GEMINI_SPRITE_LIST.md`.
+
