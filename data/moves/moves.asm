@@ -140,7 +140,7 @@ Moves:
 	move SLUDGE,       EFFECT_POISON_HIT,         65, POISON,       100, 20,  30
 	move ICE_FANG,        EFFECT_FREEZE_HIT,              65, ICE,           95, 15,  10
 	move FIRE_BLAST,   EFFECT_BURN_HIT,          110, FIRE,           85,   5,  10
-	move WATERFALL,    EFFECT_NORMAL_HIT,         80, WATER,        100, 15,   0
+	move WATERFALL,    EFFECT_FLINCH_HIT,          80, WATER,        100, 15,   20
 	move CLAMP,        EFFECT_TRAP_TARGET,         35, WATER,          85, 15,   0
 	move SWIFT,        EFFECT_ALWAYS_HIT,         60, NORMAL,       100, 20,   0
 	move SKULL_BASH,   EFFECT_SKULL_BASH,        130, NORMAL,       100, 10,   0

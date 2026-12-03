@@ -104,12 +104,11 @@ class Sim:
         if addr >= 0x4000:
             # ld a, bank; ldh [hROMBank], a (farcalls restore the bank from it); ld [$2000], a
             code += [0x3E, bank, 0xE0, self.t.sym["hROMBank"][1] & 0xFF, 0xEA, 0x00, 0x20]
-        code += [0xCD, addr & 0xFF, addr >> 8, 0x18, 0xFE]
+        code += [0x3E, a & 0xFF, 0xCD, addr & 0xFF, addr >> 8, 0x18, 0xFE]  # ld a, <a>; call fn; jr $
         for i, b in enumerate(code):
             self.pb.memory[CODE + i] = b
         end = CODE + len(code) - 2  # the `jr $`
         rf = self.pb.register_file
-        rf.A = a
         rf.B, rf.C = bc >> 8, bc & 0xFF
         rf.D, rf.E = de >> 8, de & 0xFF
         rf.HL = hl
