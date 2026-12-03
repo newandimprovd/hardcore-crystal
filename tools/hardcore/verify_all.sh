@@ -17,6 +17,9 @@ step check_wild python3 tools/hardcore/check_wild.py
 step battle_budget python3 tools/hardcore/battle_budget.py --quiet
 step roster python3 tools/hardcore/test_roster.py pokecrystal11.gbc
 step category python3 tools/hardcore/test_category.py pokecrystal11.gbc
+step moves_gen8 python3 tools/hardcore/test_moves_gen8.py
+step rules python3 tools/hardcore/test_rules.py pokecrystal11.gbc
+step ai_fair python3 tools/hardcore/test_ai_fair.py pokecrystal11.gbc
 step intro python3 tools/hardcore/test_intro.py pokecrystal11.gbc
 step charms python3 tools/hardcore/test_charms.py pokecrystal11.gbc
 step b_cr $TB cr

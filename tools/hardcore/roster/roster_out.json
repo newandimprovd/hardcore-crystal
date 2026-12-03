@@ -1537,6 +1537,18 @@
     "SOLARBEAM"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
+    72,
+    "AURA_SPHERE"
+   ],
+   [
     75,
     "SHADOW_SNEAK"
    ],
@@ -1595,6 +1607,14 @@
    [
     60,
     "FLAMETHROWER"
+   ],
+   [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
    ],
    [
     75,
@@ -2811,6 +2831,18 @@
    [
     65,
     "SOLARBEAM"
+   ],
+   [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
+    72,
+    "AURA_SPHERE"
    ],
    [
     75,
@@ -4673,6 +4705,14 @@
     "HYDRO_PUMP"
    ],
    [
+    70,
+    "EARTH_POWER"
+   ],
+   [
+    71,
+    "AURA_SPHERE"
+   ],
+   [
     75,
     "METAL_CLAW"
    ],
@@ -5733,6 +5773,14 @@
     "PSYCHO_CUT"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
     75,
     "HURRICANE"
    ],
@@ -5843,6 +5891,10 @@
    [
     65,
     "CRUNCH"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
    ],
    [
     75,
@@ -6021,6 +6073,14 @@
     "MIRROR_MOVE"
    ],
    [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
     75,
     "FAINT_ATTACK"
    ],
@@ -6147,6 +6207,18 @@
    [
     40,
     "AGILITY"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
+    72,
+    "HI_JUMP_KICK"
    ],
    [
     75,
@@ -6479,11 +6551,11 @@
   ],
   "stats": [
    116,
-   66,
+   56,
    72,
-   178,
-   66,
-   102
+   150,
+   132,
+   74
   ],
   "new": true,
   "gfx": "JUMPLUFF",
@@ -6503,6 +6575,18 @@
    [
     50,
     "WING_ATTACK"
+   ],
+   [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
+    72,
+    "AURA_SPHERE"
    ],
    [
     75,
@@ -6735,6 +6819,14 @@
    [
     65,
     "CRUNCH"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
    ],
    [
     75,
@@ -7161,6 +7253,14 @@
   "gfx": "RAICHU",
   "learnset": [
    [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
     75,
     "THUNDER_FANG"
    ],
@@ -7521,6 +7621,14 @@
     "HAZE"
    ],
    [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
     75,
     "FAINT_ATTACK"
    ],
@@ -7569,6 +7677,18 @@
     "SOLARBEAM"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
+    72,
+    "AURA_SPHERE"
+   ],
+   [
     75,
     "SLUDGE_BOMB"
    ],
@@ -7612,6 +7732,18 @@
   "new": true,
   "gfx": "VICTREEBEL",
   "learnset": [
+   [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
+    72,
+    "HI_JUMP_KICK"
+   ],
    [
     75,
     "RAZOR_LEAF"
@@ -7763,6 +7895,10 @@
    [
     65,
     "SHADOW_BALL"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
    ],
    [
     75,
@@ -8069,8 +8205,8 @@
    134,
    159,
    99,
-   56,
-   68,
+   66,
+   58,
    84
   ],
   "new": true,
@@ -8111,6 +8247,14 @@
    [
     65,
     "NIGHT_SLASH"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "HI_JUMP_KICK"
    ],
    [
     75,
@@ -8227,6 +8371,18 @@
    [
     60,
     "DARK_PULSE"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
+    72,
+    "HI_JUMP_KICK"
    ],
    [
     75,
@@ -8705,8 +8861,8 @@
    132,
    175,
    86,
-   59,
-   56,
+   66,
+   49,
    92
   ],
   "new": true,
@@ -9565,6 +9721,14 @@
     "REFLECT"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
     75,
     "ZEN_HEADBUTT"
    ],
@@ -9619,6 +9783,10 @@
    [
     48,
     "EXPLOSION"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
    ],
    [
     75,
@@ -9911,7 +10079,7 @@
   ],
   "stats": [
    115,
-   62,
+   79,
    255,
    14,
    50,
@@ -10269,6 +10437,10 @@
     "NIGHT_SLASH"
    ],
    [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
     75,
     "FIRE_BLAST"
    ],
@@ -10379,6 +10551,14 @@
    [
     65,
     "DAZZLE_GLEAM"
+   ],
+   [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
    ],
    [
     75,
@@ -10849,6 +11029,14 @@
     "DAZZLE_GLEAM"
    ],
    [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
+   ],
+   [
     75,
     "FLARE_BLITZ"
    ],
@@ -11221,6 +11409,14 @@
     "THUNDER"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
     75,
     "FAINT_ATTACK"
    ],
@@ -11369,6 +11565,14 @@
     "IRON_HEAD"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
     75,
     "THUNDER"
    ],
@@ -11461,8 +11665,8 @@
    123,
    66,
    93,
-   62,
-   135,
+   72,
+   148,
    98
   ],
   "new": true,
@@ -12233,9 +12437,9 @@
    105,
    204,
    100,
-   65,
+   71,
    35,
-   80
+   85
   ],
   "new": true,
   "gfx": "SCIZOR",
@@ -12279,6 +12483,14 @@
    [
     65,
     "IRON_HEAD"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
+   ],
+   [
+    71,
+    "EARTHQUAKE"
    ],
    [
     75,
@@ -12893,6 +13105,14 @@
     "ICE_SHARD"
    ],
    [
+    70,
+    "EARTH_POWER"
+   ],
+   [
+    71,
+    "AURA_SPHERE"
+   ],
+   [
     75,
     "FAIRY_WIND"
    ],
@@ -13027,6 +13247,10 @@
    [
     65,
     "ICE_BEAM"
+   ],
+   [
+    70,
+    "EARTH_POWER"
    ],
    [
     75,
@@ -13237,8 +13461,8 @@
    99,
    152,
    174,
-   52,
-   47,
+   60,
+   39,
    76
   ],
   "new": true,
@@ -13279,6 +13503,10 @@
    [
     65,
     "POWER_GEM"
+   ],
+   [
+    70,
+    "ICE_PUNCH"
    ],
    [
     75,
@@ -13459,6 +13687,10 @@
    [
     51,
     "HYDRO_PUMP"
+   ],
+   [
+    70,
+    "EARTH_POWER"
    ],
    [
     75,
@@ -13901,6 +14133,10 @@
     "PLAY_ROUGH"
    ],
    [
+    70,
+    "EARTHQUAKE"
+   ],
+   [
     75,
     "HYDRO_PUMP"
    ],
@@ -14101,6 +14337,14 @@
     "PSYCHO_CUT"
    ],
    [
+    70,
+    "ICE_BEAM"
+   ],
+   [
+    71,
+    "EARTH_POWER"
+   ],
+   [
     75,
     "FAINT_ATTACK"
    ],
@@ -14196,7 +14440,7 @@
   "stats": [
    255,
    6,
-   15,
+   45,
    18,
    68,
    208
@@ -14445,6 +14689,14 @@
     "AMNESIA"
    ],
    [
+    70,
+    "HI_JUMP_KICK"
+   ],
+   [
+    71,
+    "SACRED_FIRE"
+   ],
+   [
     75,
     "ICE_BEAM"
    ],
@@ -14659,6 +14911,10 @@
    [
     65,
     "PSYCHO_CUT"
+   ],
+   [
+    70,
+    "EARTH_POWER"
    ],
    [
     75,

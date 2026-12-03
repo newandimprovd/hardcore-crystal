@@ -1,6 +1,6 @@
 	db SKYSCRAPER ; 171
 
-	db 115,  62, 255,  14,  50,  87
+	db 115,  79, 255,  14,  50,  87
 	;   hp  atk  def  spd  sat  sdf
 
 	db STEEL, DRAGON ; type

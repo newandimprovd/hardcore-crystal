@@ -96,14 +96,33 @@ def _register_imports():
         if ext != ".png" or stem.endswith("_back"):
             continue
         name = stem.upper()
-        if name in RECIPES:
-            continue
         pal8 = importer.suggest_palette(os.path.join(d, fn))
         pal = tuple(tuple(v * 31 // 255 for v in c) for c in pal8)
         shiny = tuple((c[2], c[0], c[1]) for c in pal)
         back = f"imports/{stem}_back.png"
         has_back = os.path.exists(os.path.join(d, f"{stem}_back.png"))
+        side = os.path.join(d, stem + ".json")
+        opts = {}
+        if os.path.exists(side):
+            # imports/<name>.json: {"pal": [[r, g, b], [r, g, b]], "black_w": 1.0, "lw": 1.5} tunes the conversion of a detailed picture
+            import json
+            opts = json.load(open(side))
+            if "pal" in opts:
+                pal8 = [tuple(c) for c in opts["pal"]]
+                pal = tuple(tuple(v * 31 // 255 for v in c) for c in pal8)
+                shiny = tuple((c[2], c[0], c[1]) for c in pal)
+        kw = {k: opts[k] for k in ("black_w", "margin") if k in opts}
+        if name in RECIPES:
+            # a supplied picture replaces the drawn or rendered one of a species that already has a recipe (its colours come from the picture)
+            if not RECIPES[name].get("import_front"):
+                RECIPES[name].update(import_front=f"imports/{fn}", import_back=back if has_back else None, back_mirror=None if has_back else "keep", pal=pal, shiny=shiny, import_kw=kw)
+                if "bob" in opts:
+                    RECIPES[name]["bob"] = opts["bob"]
+            continue
         R(name, None, {}, pal, shiny, import_front=f"imports/{fn}", import_back=back if has_back else None, back_mirror=None if has_back else "keep")
+        if "bob" in opts:
+            # imports/<name>.json: {"bob": {"limbs": [{"box": [...], "dx": [...], "dy": [...]}]}} animates a limb (see importer.bob_frames)
+            RECIPES[name]["bob"] = opts["bob"]
 
 
 _register_imports()

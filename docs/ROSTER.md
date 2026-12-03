@@ -21,27 +21,27 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 9 | BLASTOISE (stage 3) | WATER | 72 | 76 | 92 | 71 | 78 | 96 | 485 |
 | 83 | IRONCLAD* (stage 4) | WATER/STEEL | 131 | 84 | 122 | 55 | 86 | 122 | 600 |
 | | **CATERPIE line** | | | | | | | | |
-| 10 | CATERPIE (stage 1) | BUG | 53 | 35 | 41 | 53 | 24 | 24 | 230 |
-| 11 | METAPOD (stage 2) | BUG | 92 | 37 | 102 | 56 | 46 | 46 | 379 |
-| 12 | BUTTERFREE (stage 3) | BUG/FLYING | 73 | 54 | 60 | 85 | 97 | 97 | 466 |
-| 107 | CINDERWING* (stage 4) | BUG/FIRE | 117 | 49 | 68 | 96 | 137 | 110 | 577 |
+| 10 | CATERPIE (stage 1) | BUG | 69 | 46 | 54 | 69 | 31 | 31 | 300 |
+| 11 | METAPOD (stage 2) | BUG | 83 | 51 | 88 | 61 | 56 | 56 | 395 |
+| 12 | BUTTERFREE (stage 3) | BUG/FLYING | 76 | 56 | 62 | 89 | 101 | 101 | 485 |
+| 107 | CINDERWING* (stage 4) | BUG/FIRE | 120 | 51 | 71 | 100 | 143 | 115 | 600 |
 | | **WEEDLE line** | | | | | | | | |
-| 13 | WEEDLE (stage 1) | BUG/POISON | 47 | 41 | 35 | 59 | 24 | 24 | 230 |
-| 14 | KAKUNA (stage 2) | BUG/POISON | 83 | 46 | 93 | 65 | 46 | 46 | 379 |
-| 15 | BEEDRILL (stage 3) | BUG/POISON | 79 | 97 | 48 | 91 | 54 | 97 | 466 |
-| 108 | BEEHEMOTH* (stage 4) | BUG/POISON | 124 | 137 | 55 | 103 | 49 | 109 | 577 |
+| 13 | WEEDLE (stage 1) | BUG/POISON | 61 | 54 | 46 | 77 | 31 | 31 | 300 |
+| 14 | KAKUNA (stage 2) | BUG/POISON | 77 | 56 | 83 | 67 | 56 | 56 | 395 |
+| 15 | BEEDRILL (stage 3) | BUG/POISON | 82 | 101 | 50 | 95 | 56 | 101 | 485 |
+| 108 | BEEHEMOTH* (stage 4) | BUG/POISON | 128 | 143 | 57 | 107 | 51 | 114 | 600 |
 | | **PIDGEY line** | | | | | | | | |
-| 16 | PIDGEY (stage 1) | NORMAL/FLYING | 43 | 48 | 43 | 60 | 38 | 38 | 270 |
+| 16 | PIDGEY (stage 1) | NORMAL/FLYING | 48 | 53 | 48 | 67 | 42 | 42 | 300 |
 | 17 | PIDGEOTTO (stage 2) | NORMAL/FLYING | 71 | 68 | 62 | 80 | 57 | 57 | 395 |
 | 18 | PIDGEOT (stage 3) | NORMAL/FLYING | 86 | 83 | 78 | 94 | 72 | 72 | 485 |
 | 106 | RAVENOUS* (stage 4) | FLYING/DARK | 123 | 94 | 75 | 144 | 82 | 82 | 600 |
 | | **RATTATA line** | | | | | | | | |
-| 19 | RATTATA (stage 1) | NORMAL | 31 | 57 | 36 | 74 | 26 | 36 | 260 |
+| 19 | RATTATA (stage 1) | NORMAL | 36 | 66 | 42 | 85 | 30 | 41 | 300 |
 | 20 | RATICATE (stage 2) | NORMAL/DARK | 53 | 77 | 57 | 93 | 48 | 67 | 395 |
 | 102 | PLAGUERAT* (stage 3) | NORMAL/DARK | 56 | 91 | 57 | 147 | 56 | 78 | 485 |
 | 103 | RATKING* (stage 4) | DARK | 98 | 129 | 65 | 167 | 51 | 90 | 600 |
 | | **SPEAROW line** | | | | | | | | |
-| 21 | SPEAROW (stage 1) | NORMAL/FLYING | 41 | 61 | 30 | 71 | 31 | 31 | 265 |
+| 21 | SPEAROW (stage 1) | NORMAL/FLYING | 47 | 69 | 34 | 80 | 35 | 35 | 300 |
 | 22 | FEAROW (stage 2) | FLYING/DARK | 58 | 80 | 58 | 89 | 55 | 55 | 395 |
 | 115 | DREADBEAK* (stage 3) | FLYING/DARK | 62 | 95 | 58 | 142 | 64 | 64 | 485 |
 | 118 | DOOMTALON* (stage 4) | FLYING/DARK | 105 | 135 | 66 | 162 | 59 | 73 | 600 |
@@ -51,7 +51,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 119 | KINGCOBRA* (stage 3) | POISON/DARK | 65 | 115 | 75 | 87 | 57 | 86 | 485 |
 | 122 | BASILISK* (stage 4) | POISON/DRAGON | 112 | 110 | 89 | 103 | 84 | 102 | 600 |
 | | **PICHU line** | | | | | | | | |
-| 172 | PICHU (stage 1) | ELECTRIC | 24 | 49 | 18 | 73 | 43 | 43 | 250 |
+| 172 | PICHU (stage 1) | ELECTRIC | 29 | 59 | 22 | 88 | 51 | 51 | 300 |
 | 25 | PIKACHU (stage 2) | ELECTRIC | 46 | 72 | 40 | 118 | 66 | 53 | 395 |
 | 26 | RAICHU (stage 3) | ELECTRIC | 61 | 92 | 56 | 102 | 92 | 82 | 485 |
 | 125 | MEGAWATT* (stage 4) | ELECTRIC | 96 | 103 | 53 | 154 | 103 | 91 | 600 |
@@ -76,7 +76,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 34 | NIDOKING (stage 3) | POISON/GROUND | 79 | 90 | 76 | 83 | 83 | 74 | 485 |
 | 131 | TYRANT* (stage 4) | GROUND/DARK | 126 | 130 | 87 | 96 | 77 | 84 | 600 |
 | | **CLEFFA line** | | | | | | | | |
-| 173 | CLEFFA (stage 1) | FAIRY | 57 | 29 | 32 | 17 | 52 | 63 | 250 |
+| 173 | CLEFFA (stage 1) | FAIRY | 69 | 35 | 38 | 20 | 62 | 76 | 300 |
 | 35 | CLEFAIRY (stage 2) | FAIRY | 86 | 55 | 59 | 43 | 73 | 79 | 395 |
 | 36 | CLEFABLE (stage 3) | FAIRY | 97 | 72 | 75 | 62 | 87 | 92 | 485 |
 | 126 | MOONQUEEN* (stage 4) | FAIRY/PSYCHIC_TYPE | 147 | 66 | 86 | 70 | 125 | 106 | 600 |
@@ -86,12 +86,12 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 177 | KITSUNE* (stage 3) | FIRE/FAIRY | 70 | 58 | 71 | 95 | 96 | 95 | 485 |
 | 178 | FOXFIRE* (stage 4) | FIRE/FAIRY | 114 | 52 | 81 | 108 | 137 | 108 | 600 |
 | | **IGGLYBUFF line** | | | | | | | | |
-| 174 | IGGLYBUFF (stage 1) | NORMAL/FAIRY | 107 | 36 | 18 | 18 | 47 | 24 | 250 |
+| 174 | IGGLYBUFF (stage 1) | NORMAL/FAIRY | 128 | 43 | 22 | 22 | 56 | 29 | 300 |
 | 39 | JIGGLYPUFF (stage 2) | NORMAL/FAIRY | 168 | 66 | 29 | 29 | 66 | 37 | 395 |
 | 40 | WIGGLYTUFF (stage 3) | NORMAL/FAIRY | 160 | 80 | 51 | 51 | 86 | 57 | 485 |
 | 127 | SOPORIFIC* (stage 4) | FAIRY/NORMAL | 243 | 87 | 67 | 39 | 93 | 71 | 600 |
 | | **ZUBAT line** | | | | | | | | |
-| 41 | ZUBAT (stage 1) | POISON/FLYING | 43 | 48 | 37 | 58 | 32 | 42 | 260 |
+| 41 | ZUBAT (stage 1) | POISON/FLYING | 50 | 55 | 43 | 67 | 37 | 48 | 300 |
 | 42 | GOLBAT (stage 2) | POISON/FLYING | 65 | 70 | 61 | 78 | 56 | 65 | 395 |
 | 169 | CROBAT (stage 3) | DARK/FLYING | 77 | 82 | 73 | 118 | 63 | 72 | 485 |
 | 132 | NOSFERATU* (stage 4) | DARK/FLYING | 112 | 91 | 68 | 177 | 71 | 81 | 600 |
@@ -149,7 +149,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 66 | MACHOP (stage 1) | FIGHTING | 69 | 79 | 49 | 35 | 34 | 34 | 300 |
 | 67 | MACHOKE (stage 2) | FIGHTING | 78 | 98 | 68 | 44 | 49 | 58 | 395 |
 | 68 | MACHAMP (stage 3) | FIGHTING | 86 | 125 | 77 | 53 | 62 | 82 | 485 |
-| 151 | TITANFIST* (stage 4) | FIGHTING/STEEL | 132 | 175 | 86 | 59 | 56 | 92 | 600 |
+| 151 | TITANFIST* (stage 4) | FIGHTING/STEEL | 132 | 175 | 86 | 66 | 49 | 92 | 600 |
 | | **BELLSPROUT line** | | | | | | | | |
 | 69 | BELLSPROUT (stage 1) | GRASS | 50 | 75 | 35 | 40 | 70 | 30 | 300 |
 | 70 | WEEPINBELL (stage 2) | GRASS | 66 | 91 | 51 | 56 | 86 | 45 | 395 |
@@ -181,7 +181,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 193 | MAGNETRON* (stage 3) | ELECTRIC/STEEL | 50 | 48 | 96 | 70 | 151 | 70 | 485 |
 | 194 | SOLENOID* (stage 4) | ELECTRIC/STEEL | 90 | 43 | 105 | 78 | 207 | 77 | 600 |
 | | **SENTRET line** | | | | | | | | |
-| 161 | SENTRET (stage 1) | NORMAL | 41 | 53 | 40 | 23 | 41 | 52 | 250 |
+| 161 | SENTRET (stage 1) | NORMAL | 49 | 64 | 48 | 28 | 49 | 62 | 300 |
 | 162 | FURRET (stage 2) | NORMAL | 81 | 72 | 61 | 86 | 43 | 52 | 395 |
 | 84 | SENTINEL* (stage 3) | NORMAL | 87 | 86 | 62 | 137 | 51 | 62 | 485 |
 | 85 | PANOPTICON* (stage 4) | NORMAL/DARK | 144 | 86 | 100 | 104 | 64 | 102 | 600 |
@@ -209,7 +209,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 95 | ONIX (stage 1) | ROCK/GROUND | 26 | 34 | 121 | 53 | 23 | 34 | 291 |
 | 208 | STEELIX (stage 2) | STEEL/GROUND | 56 | 64 | 150 | 23 | 41 | 49 | 383 |
 | 170 | ADAMANTIX* (stage 3) | STEEL/GROUND | 63 | 57 | 218 | 15 | 46 | 71 | 470 |
-| 171 | SKYSCRAPER* (stage 4) | STEEL/DRAGON | 115 | 62 | 255 | 14 | 50 | 87 | 583 |
+| 171 | SKYSCRAPER* (stage 4) | STEEL/DRAGON | 115 | 79 | 255 | 14 | 50 | 87 | 600 |
 | | **DROWZEE line** | | | | | | | | |
 | 96 | DROWZEE (stage 1) | PSYCHIC_TYPE | 55 | 44 | 41 | 39 | 39 | 82 | 300 |
 | 97 | HYPNO (stage 2) | PSYCHIC_TYPE | 69 | 60 | 57 | 55 | 60 | 94 | 395 |
@@ -219,9 +219,9 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 98 | KRABBY (stage 1) | WATER | 28 | 97 | 83 | 46 | 23 | 23 | 300 |
 | 99 | KINGLER (stage 2) | WATER | 46 | 108 | 96 | 62 | 42 | 41 | 395 |
 | 219 | CARAPACE* (stage 3) | WATER/ROCK | 57 | 108 | 155 | 46 | 52 | 67 | 485 |
-| 222 | CARCINIZE* (stage 4) | WATER/STEEL | 99 | 152 | 174 | 52 | 47 | 76 | 600 |
+| 222 | CARCINIZE* (stage 4) | WATER/STEEL | 99 | 152 | 174 | 60 | 39 | 76 | 600 |
 | | **HOOTHOOT line** | | | | | | | | |
-| 163 | HOOTHOOT (stage 1) | NORMAL/FLYING | 59 | 30 | 30 | 50 | 36 | 55 | 260 |
+| 163 | HOOTHOOT (stage 1) | NORMAL/FLYING | 68 | 35 | 35 | 58 | 41 | 63 | 300 |
 | 164 | NOCTOWL (stage 2) | NORMAL/FLYING | 89 | 45 | 45 | 62 | 68 | 86 | 395 |
 | 100 | PROFESSOWL* (stage 3) | FLYING/PSYCHIC_TYPE | 108 | 43 | 54 | 75 | 102 | 103 | 485 |
 | 101 | EMERITUS* (stage 4) | FLYING/PSYCHIC_TYPE | 156 | 39 | 60 | 85 | 144 | 116 | 600 |
@@ -244,12 +244,12 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 113 | CHANSEY (stage 1) | FAIRY | 160 | 5 | 5 | 32 | 22 | 67 | 291 |
 | 242 | BLISSEY (stage 2) | FAIRY | 181 | 7 | 7 | 39 | 53 | 96 | 383 |
 | 236 | PLACEBO* (stage 3) | FAIRY | 214 | 7 | 11 | 28 | 63 | 147 | 470 |
-| 237 | HOSPICE* (stage 4) | FAIRY/GHOST | 255 | 6 | 15 | 18 | 68 | 208 | 570 |
+| 237 | HOSPICE* (stage 4) | FAIRY/GHOST | 255 | 6 | 45 | 18 | 68 | 208 | 600 |
 | | **HOPPIP line** | | | | | | | | |
-| 187 | HOPPIP (stage 1) | GRASS/FLYING | 37 | 36 | 42 | 52 | 36 | 57 | 260 |
+| 187 | HOPPIP (stage 1) | GRASS/FLYING | 43 | 42 | 48 | 60 | 41 | 66 | 300 |
 | 188 | SKIPLOOM (stage 2) | GRASS/FLYING | 64 | 52 | 58 | 93 | 52 | 76 | 395 |
 | 189 | JUMPLUFF (stage 3) | GRASS/FLYING | 81 | 59 | 75 | 119 | 59 | 92 | 485 |
-| 114 | DANDELION* (stage 4) | GRASS/FAIRY | 116 | 66 | 72 | 178 | 66 | 102 | 600 |
+| 114 | DANDELION* (stage 4) | GRASS/FAIRY | 116 | 56 | 72 | 150 | 132 | 74 | 600 |
 | | **HORSEA line** | | | | | | | | |
 | 116 | HORSEA (stage 1) | WATER | 31 | 41 | 71 | 61 | 71 | 25 | 300 |
 | 117 | SEADRA (stage 2) | WATER | 50 | 58 | 85 | 76 | 85 | 41 | 395 |
@@ -264,7 +264,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 123 | SCYTHER (stage 1) | BUG/FLYING | 41 | 65 | 47 | 62 | 32 | 47 | 294 |
 | 212 | SCIZOR (stage 2) | BUG/STEEL | 54 | 101 | 77 | 50 | 43 | 62 | 387 |
 | 206 | CLEAVER* (stage 3) | BUG/STEEL | 64 | 148 | 91 | 59 | 40 | 73 | 475 |
-| 207 | HEADSMAN* (stage 4) | BUG/STEEL | 105 | 204 | 100 | 65 | 35 | 80 | 589 |
+| 207 | HEADSMAN* (stage 4) | BUG/STEEL | 105 | 204 | 100 | 71 | 35 | 85 | 600 |
 | | **SMOOCHUM line** | | | | | | | | |
 | 238 | SMOOCHUM (stage 1) | ICE/PSYCHIC_TYPE | 44 | 29 | 15 | 64 | 84 | 64 | 300 |
 | 124 | JYNX (stage 2) | ICE/PSYCHIC_TYPE | 56 | 43 | 30 | 83 | 100 | 83 | 395 |
@@ -279,12 +279,12 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 137 | PORYGON (stage 1) | NORMAL | 47 | 44 | 51 | 29 | 62 | 55 | 288 |
 | 233 | PORYGON2 (stage 2) | NORMAL | 63 | 59 | 66 | 44 | 77 | 70 | 379 |
 | 195 | MAINFRAME* (stage 3) | NORMAL/STEEL | 77 | 72 | 82 | 54 | 95 | 86 | 466 |
-| 196 | ALGORITHM* (stage 4) | PSYCHIC_TYPE/STEEL | 123 | 66 | 93 | 62 | 135 | 98 | 577 |
+| 196 | ALGORITHM* (stage 4) | PSYCHIC_TYPE/STEEL | 123 | 66 | 93 | 72 | 148 | 98 | 600 |
 | | **SPINARAK line** | | | | | | | | |
-| 167 | SPINARAK (stage 1) | BUG/POISON | 43 | 65 | 43 | 33 | 43 | 43 | 270 |
+| 167 | SPINARAK (stage 1) | BUG/POISON | 48 | 72 | 48 | 36 | 48 | 48 | 300 |
 | 168 | ARIADOS (stage 2) | BUG/POISON | 71 | 91 | 71 | 40 | 61 | 61 | 395 |
 | 140 | SILKFANG* (stage 3) | BUG/DARK | 85 | 136 | 85 | 48 | 58 | 73 | 485 |
-| 141 | WEBWEAVER* (stage 4) | BUG/DARK | 134 | 159 | 99 | 56 | 68 | 84 | 600 |
+| 141 | WEBWEAVER* (stage 4) | BUG/DARK | 134 | 159 | 99 | 66 | 58 | 84 | 600 |
 | | **DRATINI line** | | | | | | | | |
 | 147 | DRATINI (stage 1) | DRAGON | 41 | 64 | 45 | 50 | 50 | 50 | 300 |
 | 148 | DRAGONAIR (stage 2) | DRAGON | 61 | 84 | 65 | 70 | 70 | 70 | 420 |
@@ -296,7 +296,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 181 | AMPHAROS (stage 3) | ELECTRIC | 87 | 73 | 73 | 53 | 112 | 87 | 485 |
 | 192 | BLACKSHEEP* (stage 4) | ELECTRIC/DARK | 134 | 66 | 82 | 61 | 158 | 99 | 600 |
 | | **MARILL line** | | | | | | | | |
-| 183 | MARILL (stage 1) | WATER/FAIRY | 74 | 21 | 53 | 43 | 21 | 53 | 265 |
+| 183 | MARILL (stage 1) | WATER/FAIRY | 84 | 24 | 60 | 48 | 24 | 60 | 300 |
 | 184 | AZUMARILL (stage 2) | WATER/FAIRY | 97 | 48 | 77 | 48 | 48 | 77 | 395 |
 | 231 | TIDEBELLY* (stage 3) | WATER/FAIRY | 118 | 59 | 95 | 59 | 59 | 95 | 485 |
 | 232 | BEACHBALL* (stage 4) | WATER/FAIRY | 188 | 64 | 122 | 45 | 64 | 117 | 600 |
@@ -306,7 +306,7 @@ No branching, no single-stage species, no legendaries. Dratini and Larvitar line
 | 190 | HELLBOUND* (stage 3) | DARK/FIRE | 71 | 69 | 48 | 90 | 131 | 76 | 485 |
 | 191 | PERDITION* (stage 4) | DARK/FIRE | 115 | 62 | 53 | 101 | 184 | 85 | 600 |
 | | **SWINUB line** | | | | | | | | |
-| 220 | SWINUB (stage 1) | ICE/GROUND | 54 | 54 | 43 | 54 | 33 | 32 | 270 |
+| 220 | SWINUB (stage 1) | ICE/GROUND | 60 | 60 | 48 | 60 | 37 | 35 | 300 |
 | 221 | PILOSWINE (stage 2) | ICE/GROUND | 88 | 88 | 70 | 44 | 53 | 52 | 395 |
 | 239 | MAMMOTH* (stage 3) | ICE/GROUND | 105 | 131 | 84 | 52 | 50 | 63 | 485 |
 | 240 | ICEAGE* (stage 4) | ICE/GROUND | 173 | 143 | 110 | 40 | 55 | 79 | 600 |
