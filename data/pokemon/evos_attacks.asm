@@ -369,6 +369,9 @@ ElderwoodEvosAttacks:
 	db 41, LIGHT_SCREEN
 	db 51, SAFEGUARD
 	db 61, SOLARBEAM
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
+	db 72, AURA_SPHERE
 	db 75, SHADOW_SNEAK
 	db 75, GIGA_DRAIN
 	db 80, SHADOW_BALL
@@ -382,6 +385,8 @@ CalderaEvosAttacks:
 	db 31, FLAME_WHEEL
 	db 45, SWIFT
 	db 60, FLAMETHROWER
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, FAINT_ATTACK
 	db 75, FLARE_BLITZ
 	db 80, NIGHT_SLASH
@@ -662,6 +667,9 @@ OvergrownEvosAttacks:
 	db 41, GROWTH
 	db 53, SYNTHESIS
 	db 65, SOLARBEAM
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
+	db 72, AURA_SPHERE
 	db 75, FAINT_ATTACK
 	db 75, GIGA_DRAIN
 	db 80, NIGHT_SLASH
@@ -1092,6 +1100,8 @@ IroncladEvosAttacks:
 	db 42, RAIN_DANCE
 	db 55, SKULL_BASH
 	db 68, HYDRO_PUMP
+	db 70, EARTH_POWER
+	db 71, AURA_SPHERE
 	db 75, METAL_CLAW
 	db 75, WATERFALL
 	db 80, IRON_HEAD
@@ -1337,6 +1347,8 @@ EmeritusEvosAttacks:
 	db 57, DREAM_EATER
 	db 60, BRAVE_BIRD
 	db 65, PSYCHO_CUT
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, HURRICANE
 	db 80, PSYCHIC_M
 	db 0 ; no more level-up moves
@@ -1362,6 +1374,7 @@ RatkingEvosAttacks:
 	db 55, FAINT_ATTACK
 	db 60, TRI_ATTACK
 	db 65, CRUNCH
+	db 70, ICE_PUNCH
 	db 75, DARK_PULSE
 	db 80, NIGHT_SLASH
 	db 0 ; no more level-up moves
@@ -1402,6 +1415,8 @@ RavenousEvosAttacks:
 	db 33, WING_ATTACK
 	db 46, AGILITY
 	db 61, MIRROR_MOVE
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
 	db 75, FAINT_ATTACK
 	db 75, BRAVE_BIRD
 	db 80, NIGHT_SLASH
@@ -1430,6 +1445,9 @@ BeehemothEvosAttacks:
 	db 30, PURSUIT
 	db 35, POISON_STING
 	db 40, AGILITY
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
+	db 72, HI_JUMP_KICK
 	db 75, BUG_BUZZ
 	db 80, POISON_JAB
 	db 85, MEGAHORN
@@ -1512,6 +1530,9 @@ DandelionEvosAttacks:
 	db 33, STRING_SHOT
 	db 44, MEGA_DRAIN
 	db 50, WING_ATTACK
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
+	db 72, AURA_SPHERE
 	db 75, FAIRY_WIND
 	db 75, DRAIN_KISS
 	db 75, GIGA_DRAIN
@@ -1565,6 +1586,8 @@ DoomtalonEvosAttacks:
 	db 55, FAINT_ATTACK
 	db 60, BRAVE_BIRD
 	db 65, CRUNCH
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
 	db 75, HURRICANE
 	db 80, DARK_PULSE
 	db 85, NIGHT_SLASH
@@ -1662,6 +1685,8 @@ JynxEvosAttacks:
 
 MegawattEvosAttacks:
 	db 0 ; no more evolutions
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
 	db 75, THUNDER_FANG
 	db 75, WILD_CHARGE
 	db 80, THUNDER
@@ -1740,6 +1765,8 @@ NosferatuEvosAttacks:
 	db 30, WING_ATTACK
 	db 42, MEAN_LOOK
 	db 55, HAZE
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
 	db 75, FAINT_ATTACK
 	db 75, NIGHT_SLASH
 	db 80, BRAVE_BIRD
@@ -1750,6 +1777,9 @@ NosferatuEvosAttacks:
 BelladonnaEvosAttacks:
 	db 0 ; no more evolutions
 	db 55, SOLARBEAM
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
+	db 72, AURA_SPHERE
 	db 75, SLUDGE_BOMB
 	db 75, GIGA_DRAIN
 	db 80, GUNK_SHOT
@@ -1759,6 +1789,9 @@ BelladonnaEvosAttacks:
 
 MawbloomEvosAttacks:
 	db 0 ; no more evolutions
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
+	db 72, HI_JUMP_KICK
 	db 75, RAZOR_LEAF
 	db 75, FAINT_ATTACK
 	db 75, ENERGY_BALL
@@ -1794,6 +1827,7 @@ SporekingEvosAttacks:
 	db 55, SHADOW_CLAW
 	db 60, BUG_BUZZ
 	db 65, SHADOW_BALL
+	db 70, ICE_PUNCH
 	db 75, MEGAHORN
 	db 80, NIGHT_SHADE
 	db 0 ; no more level-up moves
@@ -1874,6 +1908,8 @@ WebweaverEvosAttacks:
 	db 60, X_SCISSOR
 	db 63, PSYCHIC_M
 	db 65, NIGHT_SLASH
+	db 70, ICE_PUNCH
+	db 71, HI_JUMP_KICK
 	db 75, MEGAHORN
 	db 80, DARK_PULSE
 	db 85, BUG_BUZZ
@@ -1900,6 +1936,9 @@ KingpinEvosAttacks:
 	db 53, SLASH
 	db 55, NIGHT_SLASH
 	db 60, DARK_PULSE
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
+	db 72, HI_JUMP_KICK
 	db 75, TRI_ATTACK
 	db 80, HYPER_BEAM
 	db 85, BODY_SLAM
@@ -2208,6 +2247,8 @@ OmniscientEvosAttacks:
 	db 31, FUTURE_SIGHT
 	db 38, PSYCHIC_M
 	db 45, REFLECT
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, ZEN_HEADBUTT
 	db 80, PSYCHO_CUT
 	db 85, CONFUSION
@@ -2220,6 +2261,7 @@ MonolithEvosAttacks:
 	db 34, ROLLOUT
 	db 41, EARTHQUAKE
 	db 48, EXPLOSION
+	db 70, ICE_PUNCH
 	db 75, ANCIENTPOWER
 	db 80, EARTH_POWER
 	db 85, POWER_GEM
@@ -2370,6 +2412,7 @@ GatehoundEvosAttacks:
 	db 55, CRUNCH
 	db 60, FLARE_BLITZ
 	db 65, NIGHT_SLASH
+	db 70, ICE_PUNCH
 	db 75, FIRE_BLAST
 	db 80, DARK_PULSE
 	db 0 ; no more level-up moves
@@ -2395,6 +2438,8 @@ FoxfireEvosAttacks:
 	db 55, PLAY_ROUGH
 	db 60, FLAMETHROWER
 	db 65, DAZZLE_GLEAM
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, FIRE_BLAST
 	db 80, MOONBLAST
 	db 85, FLARE_BLITZ
@@ -2503,6 +2548,8 @@ DreadsteedEvosAttacks:
 	db 60, FLAMETHROWER
 	db 61, FIRE_BLAST
 	db 65, DAZZLE_GLEAM
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
 	db 75, FLARE_BLITZ
 	db 80, MOONBLAST
 	db 0 ; no more level-up moves
@@ -2588,6 +2635,8 @@ BlacksheepEvosAttacks:
 	db 30, THUNDERPUNCH
 	db 42, LIGHT_SCREEN
 	db 57, THUNDER
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, FAINT_ATTACK
 	db 75, THUNDERBOLT
 	db 80, NIGHT_SLASH
@@ -2622,6 +2671,8 @@ SolenoidEvosAttacks:
 	db 55, BULLET_PUNCH
 	db 60, THUNDERBOLT
 	db 65, IRON_HEAD
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, THUNDER
 	db 80, FLASH_CANNON
 	db 85, WILD_CHARGE
@@ -2830,6 +2881,8 @@ HeadsmanEvosAttacks:
 	db 55, BULLET_PUNCH
 	db 60, BUG_BUZZ
 	db 65, IRON_HEAD
+	db 70, ICE_PUNCH
+	db 71, EARTHQUAKE
 	db 75, MEGAHORN
 	db 80, FLASH_CANNON
 	db 0 ; no more level-up moves
@@ -2970,6 +3023,8 @@ FrostsirenEvosAttacks:
 	db 60, SAFEGUARD
 	db 60, AQUA_TAIL
 	db 65, ICE_SHARD
+	db 70, EARTH_POWER
+	db 71, AURA_SPHERE
 	db 75, FAIRY_WIND
 	db 75, DRAIN_KISS
 	db 75, BLIZZARD
@@ -3001,6 +3056,7 @@ AbysshellEvosAttacks:
 	db 55, ICE_SHARD
 	db 60, AQUA_TAIL
 	db 65, ICE_BEAM
+	db 70, EARTH_POWER
 	db 75, FAINT_ATTACK
 	db 75, BLIZZARD
 	db 80, NIGHT_SLASH
@@ -3059,6 +3115,7 @@ CarcinizeEvosAttacks:
 	db 55, ANCIENTPOWER
 	db 60, WATERFALL
 	db 65, POWER_GEM
+	db 70, ICE_PUNCH
 	db 75, METAL_CLAW
 	db 75, HYDRO_PUMP
 	db 80, IRON_HEAD
@@ -3099,6 +3156,7 @@ MaeldraEvosAttacks:
 	db 29, TWISTER
 	db 40, AGILITY
 	db 51, HYDRO_PUMP
+	db 70, EARTH_POWER
 	db 75, WATERFALL
 	db 80, DRAGON_CLAW
 	db 85, AQUA_TAIL
@@ -3200,6 +3258,7 @@ BeachballEvosAttacks:
 	db 55, DRAIN_KISS
 	db 60, WATERFALL
 	db 65, PLAY_ROUGH
+	db 70, EARTHQUAKE
 	db 75, HYDRO_PUMP
 	db 80, MOONBLAST
 	db 85, AQUA_TAIL
@@ -3246,6 +3305,8 @@ SandmanEvosAttacks:
 	db 55, ZEN_HEADBUTT
 	db 60, FUTURE_SIGHT
 	db 60, PSYCHO_CUT
+	db 70, ICE_BEAM
+	db 71, EARTH_POWER
 	db 75, FAINT_ATTACK
 	db 75, NIGHT_SLASH
 	db 80, DARK_PULSE
@@ -3325,6 +3386,8 @@ IceageEvosAttacks:
 	db 60, ICE_SHARD
 	db 65, EARTH_POWER
 	db 70, AMNESIA
+	db 70, HI_JUMP_KICK
+	db 71, SACRED_FIRE
 	db 75, ICE_BEAM
 	db 80, MAGNITUDE
 	db 0 ; no more level-up moves
@@ -3375,6 +3438,7 @@ RimequeenEvosAttacks:
 	db 57, BLIZZARD
 	db 60, ICE_SHARD
 	db 65, PSYCHO_CUT
+	db 70, EARTH_POWER
 	db 75, FAIRY_WIND
 	db 75, DRAIN_KISS
 	db 75, ICE_BEAM

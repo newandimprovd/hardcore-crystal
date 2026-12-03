@@ -1,6 +1,6 @@
 	db ALGORITHM ; 196
 
-	db 123,  66,  93,  62, 135,  98
+	db 123,  66,  93,  72, 148,  98
 	;   hp  atk  def  spd  sat  sdf
 
 	db PSYCHIC_TYPE, STEEL ; type

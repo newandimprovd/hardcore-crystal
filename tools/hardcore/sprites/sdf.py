@@ -68,6 +68,7 @@ class Model:
         self.grp = 0
         self.ramps = {}
         self.faces = []
+        self.bulk = 1.0  # alpha 3.4: radius multiplier of every body, accent and dark ellipsoid and tube (lengths stay), so the stage's area target can be met by plumpness
 
     # ---- frames
     def frame(self, origin=(0, 0, 0), rot=None):
@@ -113,10 +114,14 @@ class Model:
     def ell(self, c, r, mat=BODY, k=0.12, mirror=False, rot=None, name="", tex=None):
         """Ellipsoid centred at c with radii r (scalar or 3)."""
         r = np.broadcast_to(np.asarray(r, float), (3,)).copy()
+        if mat in (BODY, ACCENT, DARK):
+            r = r * self.bulk
         return self._add("ell", c, None, r, mat, k, mirror, rot, name=name, tex=tex)
 
     def cone(self, a, b, ra, rb, mat=BODY, k=0.1, mirror=False, name="", tex=None):
         """Round cone (capsule with two radii) from a to b."""
+        if mat in (BODY, ACCENT, DARK):
+            ra, rb = ra * self.bulk, rb * self.bulk
         return self._add("cone", a, b, (float(ra), float(rb)), mat, k, mirror, name=name, tex=tex)
 
     def box(self, c, half, rnd=0.02, mat=BODY, k=0.05, mirror=False, rot=None, name="", tex=None):

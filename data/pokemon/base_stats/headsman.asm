@@ -1,6 +1,6 @@
 	db HEADSMAN ; 207
 
-	db 105, 204, 100,  65,  35,  80
+	db 105, 204, 100,  71,  35,  85
 	;   hp  atk  def  spd  sat  sdf
 
 	db BUG, STEEL ; type

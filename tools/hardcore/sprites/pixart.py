@@ -80,15 +80,18 @@ class Canvas:
         return b
 
     def dot(self, x, y, c):
+        x, y = int(round(x)), int(round(y))
         if 0 <= x < self.n and 0 <= y < self.n:
             self.px[y][x] = c
 
     def rect(self, x0, y0, x1, y1, c):
+        x0, y0, x1, y1 = (int(round(v)) for v in (x0, y0, x1, y1))
         for y in range(y0, y1 + 1):
             for x in range(x0, x1 + 1):
                 self.dot(x, y, c)
 
     def line(self, x0, y0, x1, y1, c):
+        x0, y0, x1, y1 = (int(round(v)) for v in (x0, y0, x1, y1))
         n = max(abs(x1 - x0), abs(y1 - y0), 1)
         for i in range(n + 1):
             self.dot(round(x0 + (x1 - x0) * i / n), round(y0 + (y1 - y0) * i / n), c)

@@ -18,6 +18,7 @@ import npcs  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 SHADES = {0: 255, 1: 170, 2: 85, 3: 0}
 CHRIS = npcs.recipe(hair="bushy", hairc="D", torso="coat", torsoc="C", legsc="D", face="tired", extra=("bag", "belt"))
+KRIS = npcs.recipe(hair="long", hairc="D", torso="coat", torsoc="C", legsc="D", face="tired", extra=("bag", "belt"))
 
 
 def save(px, path):
@@ -27,16 +28,16 @@ def save(px, path):
     im.save(path)
 
 
-def front():
-    return bigfig.draw(CHRIS, hold="ball")
+def front(who="chris"):
+    return bigfig.draw(KRIS if who == "kris" else CHRIS, hold="ball")
 
 
-def card():
+def card(who="chris"):
     """The trainer card shows the front picture without the margins: columns 5..44 of the 56 wide figure."""
-    return front()[:, 5:45]
+    return front(who)[:, 5:45]
 
 
-def back():
+def back(who="chris"):
     """48x48 from behind.  Drawn on the 56x56 canvas of the figure painter with an offset of (4, 8), then cut out."""
     p = bigfig.Painter(1.0)
     ox, oy = 4, 8
@@ -83,6 +84,16 @@ def back():
     # neck and ears
     p.paint(ell(22, 27, 3.8, 3.2), 1, flat=True)
     p.paint(ell(11, 19, 2.4, 3.0) | ell(33, 19, 2.4, 3.0), 1, hi=0.0, sd=0.0, flat=True)
+    if who == "kris":
+        # long hair: the skull, then a heavy fall of hair over the collar and down the shoulder blades, with a loose strand or two
+        hair = ell(22, 16, 10.8, 11.8) | poly([(11, 18), (9, 32), (12, 40), (20, 43), (24, 43), (32, 40), (35, 32), (33, 18)])
+        hair = hair | p.spike(X(14), Y(9), X(11), Y(4), 6) | p.spike(X(30), Y(9), X(34), Y(4), 6)
+        p.paint(hair, 3, hi=0.9, R=4.0, lit=2)
+        p.line(X(22), Y(7), X(22), Y(40), 2)
+        p.line(X(16), Y(14), X(14), Y(36), 2)
+        p.line(X(28), Y(14), X(30), Y(36), 2)
+        p.line(X(10), Y(34), X(8), Y(41), 3)
+        return p.px[oy:oy + 48, ox:ox + 48].copy()
     # the head of messy hair, with a few short tufts
     hair = ell(22, 16, 10.5, 11.5)
     for (bu, bv, tu, tv, w) in ((15, 8, 12, 3, 7), (22, 5, 23, 1, 7), (29, 8, 33, 3, 7)):
@@ -95,8 +106,8 @@ def back():
     return p.px[oy:oy + 48, ox:ox + 48].copy()
 
 
-def overworld():
-    return npcs.sheet_rows(CHRIS)
+def overworld(who="chris"):
+    return npcs.sheet_rows(KRIS if who == "kris" else CHRIS)
 
 
 def write_all():
@@ -104,6 +115,10 @@ def write_all():
     save(front(), os.path.join(ROOT, "gfx/player/chris.png"))
     save(card(), os.path.join(ROOT, "gfx/trainer_card/chris_card.png"))
     save(back(), os.path.join(ROOT, "gfx/player/chris_back.png"))
+    save(overworld("kris"), os.path.join(ROOT, "gfx/sprites/kris.png"))
+    save(front("kris"), os.path.join(ROOT, "gfx/player/kris.png"))
+    save(card("kris"), os.path.join(ROOT, "gfx/trainer_card/kris_card.png"))
+    save(back("kris"), os.path.join(ROOT, "gfx/player/kris_back.png"))
 
 
 def preview(path, pal=((255, 255, 255), (240, 190, 150), (200, 40, 40), (0, 0, 0)), scale=6):

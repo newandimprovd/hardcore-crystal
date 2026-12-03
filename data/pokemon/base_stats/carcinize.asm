@@ -1,6 +1,6 @@
 	db CARCINIZE ; 222
 
-	db  99, 152, 174,  52,  47,  76
+	db  99, 152, 174,  60,  39,  76
 	;   hp  atk  def  spd  sat  sdf
 
 	db WATER, STEEL ; type

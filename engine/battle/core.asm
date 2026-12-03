@@ -827,13 +827,17 @@ CompareMovePriority:
 	ret
 
 GetMovePriority:
-; Return the priority (0-3) of move a.
+; Return the priority (0-7) of move a. HC-ENGINE: Roar and Whirlwind 0, Counter and Mirror Coat 1, Vital Throw 2, normal moves 3,
+; priority moves 4, Extreme Speed 5, Protect and Endure 7 (Gen 8: -6, -5, -1, 0, +1, +2, +4).
 
 	ld b, a
 
-	; Vital Throw goes last.
 	cp VITAL_THROW
-	ld a, 0
+	ld a, 2
+	ret z
+	ld a, b
+	cp EXTREMESPEED ; Extreme Speed is +2
+	ld a, 5
 	ret z
 
 	call GetMoveEffect
@@ -1030,7 +1034,15 @@ ResidualDamage:
 	xor a
 	ld [wBattleAfterAnim], a
 	call Call_PlayBattleAnim_OnlyIfVisible
+	ld a, BATTLE_VARS_STATUS ; HC-ENGINE: burn takes 1/16, poison 1/8
+	call GetBattleVar
+	bit BRN, a
+	jr z, .eighth_hp
+	call GetSixteenthMaxHP
+	jr .got_hp_fraction
+.eighth_hp
 	call GetEighthMaxHP
+.got_hp_fraction
 	ld de, wPlayerToxicCount
 	ldh a, [hBattleTurn]
 	and a
@@ -1522,6 +1534,8 @@ HandleFutureSight:
 	jp UpdateEnemyMonInParty
 
 HandleDefrost:
+	ret ; HC-ENGINE: thawing is rolled at the start of the frozen Pokemon's own turn (effect_commands.asm)
+
 	ldh a, [hSerialConnectionStatus]
 	cp USING_EXTERNAL_CLOCK
 	jr z, .enemy_first
@@ -1747,7 +1761,7 @@ HandleWeather:
 	ld de, ANIM_IN_SANDSTORM
 	call Call_PlayBattleAnim
 	call SwitchTurnCore
-	call GetEighthMaxHP
+	call GetSixteenthMaxHP ; HC-ENGINE: sandstorm takes 1/16
 	call SubtractHPFromUser
 
 	ld hl, SandstormHitsText
@@ -6489,9 +6503,7 @@ ApplyPrzEffectOnSpeed:
 	ld a, [hld]
 	ld b, a
 	ld a, [hl]
-	srl a
-	rr b
-	srl a
+	srl a ; HC-ENGINE: paralysis halves speed (Gen 7 and later)
 	rr b
 	ld [hli], a
 	or b
@@ -6510,9 +6522,7 @@ ApplyPrzEffectOnSpeed:
 	ld a, [hld]
 	ld b, a
 	ld a, [hl]
-	srl a
-	rr b
-	srl a
+	srl a ; HC-ENGINE: paralysis halves speed (Gen 7 and later)
 	rr b
 	ld [hli], a
 	or b

@@ -190,6 +190,13 @@ BattleCommand_CheckTurn:
 	cp SACRED_FIRE
 	jr z, .not_frozen
 
+	; HC-ENGINE: 20% chance to thaw at the start of the turn, and the thawed Pokemon acts
+	call Random
+	cp 20 percent
+	jr nc, .p_still_frozen
+	call BattleCommand_Defrost
+	jr .not_frozen
+.p_still_frozen
 	ld hl, FrozenSolidText
 	call StdBattleTextbox
 
@@ -249,9 +256,9 @@ BattleCommand_CheckTurn:
 	ld de, ANIM_CONFUSED
 	call FarPlayBattleAnimation
 
-	; 50% chance of hitting itself
+	; 33% chance of hitting itself (HC-ENGINE, Gen 7 and later)
 	call Random
-	cp 50 percent + 1
+	cp 33 percent + 1
 	jr nc, .not_confused
 
 	; clear confusion-dependent substatus
@@ -417,6 +424,13 @@ CheckEnemyTurn:
 	cp SACRED_FIRE
 	jr z, .not_frozen
 
+	; HC-ENGINE: 20% chance to thaw at the start of the turn, and the thawed Pokemon acts
+	call Random
+	cp 20 percent
+	jr nc, .e_still_frozen
+	call BattleCommand_Defrost
+	jr .not_frozen
+.e_still_frozen
 	ld hl, FrozenSolidText
 	call StdBattleTextbox
 	call CantMove
@@ -478,9 +492,9 @@ CheckEnemyTurn:
 	ld de, ANIM_CONFUSED
 	call FarPlayBattleAnimation
 
-	; 50% chance of hitting itself
+	; 33% chance of hitting itself (HC-ENGINE, Gen 7 and later)
 	call Random
-	cp 50 percent + 1
+	cp 33 percent + 1
 	jr nc, .not_confused
 
 	; clear confusion-dependent substatus
@@ -1147,7 +1161,8 @@ BattleCommand_Critical:
 	bit SUBSTATUS_FOCUS_ENERGY, a
 	jr z, .CheckCritical
 
-; +1 critical level
+; +2 critical level (Gen 8 Focus Energy) ; HC-ENGINE
+	inc c
 	inc c
 
 .CheckCritical:
@@ -1160,8 +1175,7 @@ BattleCommand_Critical:
 	pop bc
 	jr nc, .ScopeLens
 
-; +2 critical level
-	inc c
+; +1 critical level (Gen 8 high critical ratio moves) ; HC-ENGINE
 	inc c
 
 .ScopeLens:
@@ -1179,9 +1193,13 @@ BattleCommand_Critical:
 	ld hl, CriticalHitChances
 	ld b, 0
 	add hl, bc
+	ld a, [hl] ; HC-ENGINE: stage 3 and up always crits (255 is never rolled against)
+	inc a
+	jr z, .always_crit
 	call Random
 	cp [hl]
 	ret nc
+.always_crit
 	ld a, 1
 	ld [wCriticalHit], a
 	ret
@@ -1842,7 +1860,13 @@ BattleCommand_EffectChance:
 	jr z, .got_move_chance
 	ld hl, wEnemyMoveStruct + MOVE_CHANCE
 .got_move_chance
-; BUG: Moves with a 100% secondary effect chance will not trigger it in 1/256 uses (see docs/bugs_and_glitches.md)
+	ld a, [hl] ; HC-ENGINE: a 100 percent chance never fails (fixes the 1 in 256 cartridge bug)
+	inc a
+	jr nz, .roll_chance
+	pop hl
+	scf
+	ret
+.roll_chance
 	call Random
 	cp [hl]
 	pop hl
@@ -2540,13 +2564,24 @@ PlayerAttackDamage:
 
 .physicalcrit
 	ld hl, wBattleMonAttack
-	call CheckDamageStatsCritical
-	jr c, .thickclub
+	ld a, [wCriticalHit]
+	and a
+	jr z, .thickclub
 
+	; HC-ENGINE: Gen 8 critical hit. Ignore the defender's boosts and the screen, ignore the attacker's drops, each side on its own.
+	ld hl, wEnemyMonDefense
+	ld a, [wEnemyDefLevel]
+	cp BASE_STAT_LEVEL + 1
+	jr c, .pp_crit_def
 	ld hl, wEnemyDefense
+.pp_crit_def
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	ld a, [wPlayerAtkLevel]
+	cp BASE_STAT_LEVEL
+	ld hl, wBattleMonAttack
+	jr nc, .thickclub
 	ld hl, wPlayerAttack
 	jr .thickclub
 
@@ -2555,6 +2590,7 @@ PlayerAttackDamage:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostEnemy ; HC-ENGINE
 
 	ld a, [wEnemyScreens]
 	bit SCREENS_LIGHT_SCREEN, a
@@ -2564,14 +2600,27 @@ PlayerAttackDamage:
 
 .specialcrit
 	ld hl, wBattleMonSpclAtk
-	call CheckDamageStatsCritical
-	jr c, .lightball
+	ld a, [wCriticalHit]
+	and a
+	jr z, .lightball
 
+	; HC-ENGINE: Gen 8 critical hit. Ignore the defender's boosts and the screen, ignore the attacker's drops, each side on its own.
+	ld hl, wEnemyMonSpclDef
+	ld a, [wEnemySDefLevel]
+	cp BASE_STAT_LEVEL + 1
+	jr c, .ps_crit_def
 	ld hl, wEnemySpDef
+.ps_crit_def
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostEnemy ; HC-ENGINE
+	ld a, [wPlayerSAtkLevel]
+	cp BASE_STAT_LEVEL
+	ld hl, wBattleMonSpclAtk
+	jr nc, .lightball
 	ld hl, wPlayerSpAtk
+	jr .lightball
 
 .lightball
 ; Note: Returns player special attack at hl in hl.
@@ -2591,6 +2640,42 @@ PlayerAttackDamage:
 
 	ld a, 1
 	and a
+	ret
+
+; HC-ENGINE: in a sandstorm the Special Defense of Rock types is x1.5 (Gen 4 and later). bc = special defence, hl is kept.
+HC_SandstormSpDefBoostEnemy:
+	ld a, [wBattleWeather]
+	cp WEATHER_SANDSTORM
+	ret nz
+	ld a, [wEnemyMonType1]
+	cp ROCK
+	jr z, HC_BoostBC
+	ld a, [wEnemyMonType2]
+	cp ROCK
+	ret nz
+	jr HC_BoostBC
+
+HC_SandstormSpDefBoostPlayer:
+	ld a, [wBattleWeather]
+	cp WEATHER_SANDSTORM
+	ret nz
+	ld a, [wBattleMonType1]
+	cp ROCK
+	jr z, HC_BoostBC
+	ld a, [wBattleMonType2]
+	cp ROCK
+	ret nz
+
+HC_BoostBC:
+	push hl
+	ld h, b
+	ld l, c
+	srl b
+	rr c
+	add hl, bc
+	ld b, h
+	ld c, l
+	pop hl
 	ret
 
 TruncateHL_BC:
@@ -2783,13 +2868,24 @@ EnemyAttackDamage:
 
 .physicalcrit
 	ld hl, wEnemyMonAttack
-	call CheckDamageStatsCritical
-	jr c, .thickclub
+	ld a, [wCriticalHit]
+	and a
+	jr z, .thickclub
 
+	; HC-ENGINE: Gen 8 critical hit. Ignore the defender's boosts and the screen, ignore the attacker's drops, each side on its own.
+	ld hl, wBattleMonDefense
+	ld a, [wPlayerDefLevel]
+	cp BASE_STAT_LEVEL + 1
+	jr c, .ep_crit_def
 	ld hl, wPlayerDefense
+.ep_crit_def
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	ld a, [wEnemyAtkLevel]
+	cp BASE_STAT_LEVEL
+	ld hl, wEnemyMonAttack
+	jr nc, .thickclub
 	ld hl, wEnemyAttack
 	jr .thickclub
 
@@ -2798,6 +2894,7 @@ EnemyAttackDamage:
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostPlayer ; HC-ENGINE
 
 	ld a, [wPlayerScreens]
 	bit SCREENS_LIGHT_SCREEN, a
@@ -2807,13 +2904,27 @@ EnemyAttackDamage:
 
 .specialcrit
 	ld hl, wEnemyMonSpclAtk
-	call CheckDamageStatsCritical
-	jr c, .lightball
+	ld a, [wCriticalHit]
+	and a
+	jr z, .lightball
+
+	; HC-ENGINE: Gen 8 critical hit. Ignore the defender's boosts and the screen, ignore the attacker's drops, each side on its own.
+	ld hl, wBattleMonSpclDef
+	ld a, [wPlayerSDefLevel]
+	cp BASE_STAT_LEVEL + 1
+	jr c, .es_crit_def
 	ld hl, wPlayerSpDef
+.es_crit_def
 	ld a, [hli]
 	ld b, a
 	ld c, [hl]
+	call HC_SandstormSpDefBoostPlayer ; HC-ENGINE
+	ld a, [wEnemySAtkLevel]
+	cp BASE_STAT_LEVEL
+	ld hl, wEnemyMonSpclAtk
+	jr nc, .lightball
 	ld hl, wEnemySpAtk
+	jr .lightball
 
 .lightball
 	call LightBallBoost
@@ -3000,8 +3111,7 @@ BattleCommand_DamageCalc:
 	call Divide
 
 .DoneItem:
-; Critical hits
-	call .CriticalMultiplier
+; Critical hits are applied after the +2 below ; HC-ENGINE
 
 ; Update wCurDamage. Max 999 (capped at 997, then add 2).
 DEF MAX_DAMAGE EQU 999
@@ -3081,32 +3191,38 @@ DEF DAMAGE_CAP EQU MAX_DAMAGE - MIN_DAMAGE
 	inc [hl]
 .dont_floor
 
+; Critical hit: x1.5 (rounded down) of base damage + 2 ; HC-ENGINE
+	ld a, [wCriticalHit]
+	and a
+	jr z, .done_crit
+	ld hl, wCurDamage
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	ld h, b
+	ld l, c
+	srl b
+	rr c
+	add hl, bc
+	ld a, h
+	cp HIGH(MAX_DAMAGE + 1)
+	jr c, .store_crit
+	jr nz, .cap_crit
+	ld a, l
+	cp LOW(MAX_DAMAGE + 1)
+	jr c, .store_crit
+.cap_crit
+	ld hl, MAX_DAMAGE
+.store_crit
+	ld a, h
+	ld [wCurDamage], a
+	ld a, l
+	ld [wCurDamage + 1], a
+.done_crit
+
 ; Returns nz and nc.
 	ld a, 1
 	and a
-	ret
-
-.CriticalMultiplier:
-	ld a, [wCriticalHit]
-	and a
-	ret z
-
-; x2
-	ldh a, [hQuotient + 3]
-	add a
-	ldh [hQuotient + 3], a
-
-	ldh a, [hQuotient + 2]
-	rl a
-	ldh [hQuotient + 2], a
-
-; Cap at $ffff.
-	ret nc
-
-	ld a, $ff
-	ldh [hQuotient + 2], a
-	ldh [hQuotient + 3], a
-
 	ret
 
 INCLUDE "data/types/type_boost_items.asm"
@@ -3586,14 +3702,13 @@ BattleCommand_SleepTarget:
 	jr nz, .fail
 
 	call AnimateCurrentMove
-	ld b, SLP_MASK
+	; HC-ENGINE: Gen 8 sleep, 1 to 3 lost turns (the counter is the lost turns plus one)
 .random_loop
 	call Random
-	and b
-	jr z, .random_loop
-	cp SLP_MASK
-	jr z, .random_loop
-	inc a
+	and %11
+	cp 3
+	jr nc, .random_loop
+	add 2
 	ld [de], a
 	call UpdateOpponentInParty
 	call RefreshBattleHuds

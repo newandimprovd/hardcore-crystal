@@ -1,6 +1,6 @@
 	db HOSPICE ; 237
 
-	db 255,   6,  15,  18,  68, 208
+	db 255,   6,  45,  18,  68, 208
 	;   hp  atk  def  spd  sat  sdf
 
 	db FAIRY, GHOST ; type
