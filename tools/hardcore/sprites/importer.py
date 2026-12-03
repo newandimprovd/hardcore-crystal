@@ -122,20 +122,36 @@ def convert(path, pal8, size=56, **kw):
     return clean(idx, mask), mask
 
 
-def bob_frames(base, mask, bands=((0.0, 0.33),), dx=(1, 0, -1), dy=(0, -1, 0)):
+def bob_frames(base, mask, bands=((0.0, 0.33),), dx=(1, 0, -1), dy=(0, -1, 0), limbs=()):
     """Three animation frames: the top part of the picture (rows between the given fractions of its height) shifted a pixel, the rest left alone
-    (so only a few tiles change)."""
+    (so only a few tiles change).  `limbs` lifts parts of the body as well: a list of {"box": [x0, y0, x1, y1] as fractions of the picture's
+    bounding box, "dx": three shifts, "dy": three shifts}.  The pixels inside the box move (a raised leg or arm) and the vacated pixels are cleared."""
     ys = np.where(mask.any(1))[0]
+    xs = np.where(mask.any(0))[0]
     top, bot = ys.min(), ys.max() + 1
+    left, right = xs.min(), xs.max() + 1
     out = []
     for k in range(3):
         fr = base.copy()
+        for lm in limbs:
+            fx0, fy0, fx1, fy1 = lm["box"]
+            c0, c1 = int(left + (right - left) * fx0), int(left + (right - left) * fx1)
+            r0, r1 = int(top + (bot - top) * fy0), int(top + (bot - top) * fy1)
+            patch = base[r0:r1, c0:c1]
+            fr[r0:r1, c0:c1] = 0
+            for y, x in zip(*np.nonzero(patch)):
+                yy, xx = r0 + y + lm["dy"][k], c0 + x + lm["dx"][k]
+                if 0 <= yy < fr.shape[0] and 0 <= xx < fr.shape[1]:
+                    fr[yy, xx] = patch[y, x]
         for f0, f1 in bands:
             r0, r1 = int(top + (bot - top) * f0), int(top + (bot - top) * f1)
             band = base[r0:r1].copy()
             band = np.roll(band, dx[k], axis=1)
-            if dy[k]:
-                band = np.roll(band, dy[k], axis=0)
+            if dy[k] < 0:
+                # up: the top rows leave the band and the last row stays as it was, so no white seam crosses the body
+                band = np.vstack([band[-dy[k]:], base[r1 + dy[k]:r1]])
+            elif dy[k] > 0:
+                band = np.vstack([base[r0:r0 + dy[k]], band[:-dy[k]]])
             fr[r0:r1] = band
         out.append(fr)
     return out

@@ -7,64 +7,64 @@ Goal: every fourth stage is competitively viable. There are no abilities in Crys
 | Species | Types | BST | Spe | Bulk | Attacks as | Best STAB (power x acc) | Coverage types | Recovery / setup | Flags |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ELDERWOOD* | GRASS/GHOST | 600 | 57 | 32 | special | ENERGY_BALL 90 | 3 | REST, SYNTHESIS, CURSE | ok |
-| CALDERA* | FIRE/DARK | 600 | 104 | 20 | special | FIRE_BLAST 102 | 3 | REST, CURSE | ok |
+| CALDERA* | FIRE/DARK | 600 | 104 | 20 | special | FIRE_BLAST 94 | 3 | REST, CURSE | ok |
 | DEATHROLL* | WATER/DARK | 600 | 82 | 24 | physical | AQUA_TAIL 81 | 3 | REST, CURSE | ok |
 | OVERGROWN* | GRASS/DARK | 600 | 58 | 30 | special | ENERGY_BALL 90 | 3 | REST, SYNTHESIS, CURSE, GROWTH | ok |
-| EMBERWYRM* | FIRE/DRAGON | 600 | 106 | 20 | physical | FLARE_BLITZ 120 | 4 | REST, CURSE | ok |
-| IRONCLAD* | WATER/STEEL | 600 | 55 | 32 | special | HYDRO_PUMP 96 | 3 | REST, CURSE | ok |
+| EMBERWYRM* | FIRE/DRAGON | 600 | 106 | 20 | physical | OUTRAGE 120 | 4 | REST, CURSE | ok |
+| IRONCLAD* | WATER/STEEL | 600 | 55 | 32 | special | SURF 90 | 3 | REST, CURSE | ok |
 | PANOPTICON* | NORMAL/DARK | 600 | 104 | 29 | physical | BODY_SLAM 85 | 4 | REST, AMNESIA, CURSE | ok |
 | EMERITUS* | FLYING/PSYCHIC_TYPE | 600 | 85 | 27 | special | PSYCHIC_M 90 | 3 | REST, CURSE | ok |
 | RATKING* | DARK | 600 | 167 | 15 | physical | CRUNCH 80 | 3 | REST, CURSE | ok |
 | RAVENOUS* | FLYING/DARK | 600 | 144 | 19 | physical | BRAVE_BIRD 120 | 3 | REST, AGILITY, CURSE | ok |
-| CINDERWING* | BUG/FIRE | 600 | 100 | 22 | special | FIRE_BLAST 102 | 3 | REST, CURSE | ok |
+| CINDERWING* | BUG/FIRE | 600 | 100 | 22 | special | FIRE_BLAST 94 | 3 | REST, CURSE | ok |
 | BEEHEMOTH* | BUG/POISON | 600 | 107 | 22 | physical | MEGAHORN 102 | 3 | REST, AGILITY, CURSE | ok |
 | DANDELION* | GRASS/FAIRY | 600 | 150 | 17 | special | MOONBLAST 95 | 3 | REST, CURSE | ok |
 | DOOMTALON* | FLYING/DARK | 600 | 162 | 15 | physical | BRAVE_BIRD 120 | 3 | REST, AGILITY, CURSE | ok |
-| BASILISK* | POISON/DRAGON | 600 | 103 | 21 | physical | GUNK_SHOT 96 | 3 | REST, CURSE | ok |
-| MEGAWATT* | ELECTRIC | 600 | 154 | 14 | physical | WILD_CHARGE 90 | 3 | REST, CURSE | ok |
+| BASILISK* | POISON/DRAGON | 600 | 103 | 21 | physical | OUTRAGE 120 | 3 | REST, CURSE | ok |
+| MEGAWATT* | ELECTRIC | 600 | 154 | 14 | physical | WILD_CHARGE 90 | 4 | REST, CURSE | ok |
 | MOONQUEEN* | FAIRY/PSYCHIC_TYPE | 600 | 70 | 28 | special | PSYCHIC_M 90 | 4 | REST, CURSE | ok |
 | SOPORIFIC* | FAIRY/NORMAL | 600 | 39 | 34 | special | TRI_ATTACK 80 | 5 | REST, CURSE | ok |
-| MATRIARCH* | GROUND/FAIRY | 600 | 58 | 33 | physical | EARTHQUAKE 100 | 4 | REST, CURSE | ok |
+| MATRIARCH* | GROUND/FAIRY | 600 | 58 | 33 | physical | EARTHQUAKE 100 | 5 | REST, CURSE | ok |
 | TYRANT* | GROUND/DARK | 600 | 96 | 22 | physical | EARTHQUAKE 100 | 4 | REST, CURSE | ok |
 | NOSFERATU* | DARK/FLYING | 600 | 177 | 17 | physical | BRAVE_BIRD 120 | 3 | REST, CURSE | ok |
 | BELLADONNA* | GRASS/POISON | 600 | 58 | 26 | special | ENERGY_BALL 90 | 3 | REST, CURSE | ok |
 | MAWBLOOM* | GRASS/DARK | 600 | 81 | 19 | physical | WOOD_HAMMER 120 | 3 | REST, CURSE | ok |
-| SPOREKING* | BUG/GHOST | 600 | 27 | 31 | physical | MEGAHORN 102 | 3 | REST, CURSE, GROWTH | ok |
-| PYREMOTH* | BUG/FIRE | 600 | 107 | 19 | special | FIRE_BLAST 102 | 4 | REST, CURSE | ok |
+| SPOREKING* | BUG/GHOST | 600 | 27 | 31 | physical | MEGAHORN 102 | 4 | REST, CURSE, GROWTH | ok |
+| PYREMOTH* | BUG/FIRE | 600 | 107 | 19 | special | FIRE_BLAST 94 | 4 | REST, CURSE | ok |
 | WEBWEAVER* | BUG/DARK | 600 | 66 | 25 | physical | MEGAHORN 102 | 3 | REST, AGILITY, CURSE | ok |
 | KINGPIN* | NORMAL/DARK | 600 | 234 | 11 | physical | BODY_SLAM 85 | 3 | REST, CURSE | ok |
 | ANEURYSM* | PSYCHIC_TYPE | 600 | 92 | 21 | special | PSYCHIC_M 90 | 3 | REST, CURSE | ok |
 | ANGERILLA* | FIGHTING/DARK | 600 | 109 | 16 | physical | CRUNCH 80 | 5 | REST, CURSE | ok |
-| TITANFIST* | FIGHTING/STEEL | 600 | 66 | 23 | physical | CROSS_CHOP 80 | 5 | REST, CURSE | ok |
-| OMNISCIENT* | PSYCHIC_TYPE | 600 | 132 | 14 | special | PSYCHIC_M 90 | 3 | RECOVER, REST, CURSE | ok |
+| TITANFIST* | FIGHTING/STEEL | 600 | 66 | 23 | physical | IRON_HEAD 80 | 6 | REST, CURSE | ok |
+| OMNISCIENT* | PSYCHIC_TYPE | 600 | 132 | 14 | special | FUTURE_SIGHT 120 | 3 | RECOVER, REST, CURSE | ok |
 | MONOLITH* | ROCK/GROUND | 600 | 30 | 36 | physical | EARTHQUAKE 100 | 3 | REST, CURSE, HARDEN | ok |
-| SKYSCRAPER* | STEEL/DRAGON | 600 | 14 | 39 | physical | OUTRAGE 90 | 3 | REST, CURSE, HARDEN | ok |
+| SKYSCRAPER* | STEEL/DRAGON | 600 | 14 | 39 | physical | OUTRAGE 120 | 3 | REST, CURSE, HARDEN | ok |
 | GATEHOUND* | FIRE/DARK | 600 | 92 | 19 | physical | FLARE_BLITZ 120 | 3 | REST, CURSE | ok |
-| FOXFIRE* | FIRE/FAIRY | 600 | 108 | 22 | special | FIRE_BLAST 102 | 3 | REST, CURSE | ok |
+| FOXFIRE* | FIRE/FAIRY | 600 | 108 | 22 | special | MOONBLAST 95 | 3 | REST, CURSE | ok |
 | DREADSTEED* | FIRE/FAIRY | 600 | 151 | 15 | physical | FLARE_BLITZ 120 | 3 | REST, AGILITY, CURSE | ok |
-| PERDITION* | DARK/FIRE | 600 | 101 | 16 | special | FIRE_BLAST 102 | 3 | REST, CURSE | ok |
-| BLACKSHEEP* | ELECTRIC/DARK | 600 | 61 | 24 | special | THUNDERBOLT 95 | 3 | REST, CURSE | ok |
-| SOLENOID* | ELECTRIC/STEEL | 600 | 78 | 16 | special | THUNDERBOLT 95 | 3 | REST, CURSE | ok |
+| PERDITION* | DARK/FIRE | 600 | 101 | 16 | special | FIRE_BLAST 94 | 3 | REST, CURSE | ok |
+| BLACKSHEEP* | ELECTRIC/DARK | 600 | 61 | 24 | special | THUNDERBOLT 90 | 3 | REST, CURSE | ok |
+| SOLENOID* | ELECTRIC/STEEL | 600 | 78 | 16 | special | THUNDERBOLT 90 | 3 | REST, CURSE | ok |
 | ALGORITHM* | PSYCHIC_TYPE/STEEL | 600 | 72 | 23 | special | PSYCHIC_M 90 | 3 | RECOVER, REST, CURSE | ok |
 | APPARITION* | GHOST/DARK | 600 | 120 | 15 | special | DARK_PULSE 80 | 3 | REST, CURSE | ok |
-| OSSUARY* | GROUND/GHOST | 600 | 56 | 26 | physical | EARTHQUAKE 100 | 3 | REST, CURSE | ok |
+| OSSUARY* | GROUND/GHOST | 600 | 56 | 26 | physical | EARTHQUAKE 100 | 4 | REST, CURSE | ok |
 | SUPERFUND* | POISON | 600 | 24 | 42 | physical | GUNK_SHOT 96 | 4 | REST, ACID_ARMOR, CURSE | ok |
 | PANDEMIC* | POISON/DARK | 600 | 67 | 23 | special | SLUDGE_BOMB 90 | 3 | REST, CURSE | ok |
 | BEHEMOTH* | GROUND/STEEL | 600 | 29 | 33 | physical | EARTHQUAKE 100 | 4 | REST, CURSE | ok |
-| HEADSMAN* | BUG/STEEL | 600 | 71 | 19 | physical | MEGAHORN 102 | 3 | REST, AGILITY, CURSE, SWORDS_DANCE | ok |
+| HEADSMAN* | BUG/STEEL | 600 | 71 | 19 | physical | MEGAHORN 102 | 4 | REST, AGILITY, CURSE, SWORDS_DANCE | ok |
 | CTHULUDON* | DARK/POISON | 600 | 106 | 23 | special | SLUDGE_BOMB 90 | 3 | REST, BARRIER, CURSE | ok |
-| POLIWRAITH* | WATER/GHOST | 600 | 78 | 28 | physical | AQUA_TAIL 81 | 3 | REST, CURSE | ok |
+| POLIWRAITH* | WATER/GHOST | 600 | 78 | 28 | physical | AQUA_TAIL 81 | 4 | REST, CURSE | ok |
 | OBLIVION* | PSYCHIC_TYPE/DARK | 600 | 22 | 36 | special | PSYCHIC_M 90 | 5 | REST, AMNESIA, CURSE | ok |
-| FROSTSIREN* | ICE/FAIRY | 600 | 55 | 36 | special | ICE_BEAM 95 | 3 | REST, CURSE | ok |
-| ABYSSHELL* | ICE/DARK | 600 | 30 | 29 | special | ICE_BEAM 95 | 3 | REST, CURSE | ok |
-| CARCINIZE* | WATER/STEEL | 600 | 60 | 25 | physical | AQUA_TAIL 81 | 3 | REST, CURSE | ok |
-| SUPERNOVA* | PSYCHIC_TYPE/FIRE | 600 | 118 | 17 | special | FIRE_BLAST 102 | 4 | REST, CURSE | ok |
-| MAELDRA* | WATER/DRAGON | 600 | 88 | 22 | special | HYDRO_PUMP 96 | 3 | REST, AGILITY, CURSE | ok |
-| WORLDEATER* | WATER/DRAGON | 600 | 78 | 22 | physical | OUTRAGE 90 | 3 | REST, CURSE | ok |
-| BEACHBALL* | WATER/FAIRY | 600 | 45 | 45 | physical | PLAY_ROUGH 81 | 3 | REST, CURSE | ok |
-| SANDMAN* | PSYCHIC_TYPE/DARK | 600 | 76 | 28 | special | PSYCHIC_M 90 | 3 | REST, CURSE | ok |
+| FROSTSIREN* | ICE/FAIRY | 600 | 55 | 36 | special | MOONBLAST 95 | 3 | REST, CURSE | ok |
+| ABYSSHELL* | ICE/DARK | 600 | 30 | 29 | special | ICE_BEAM 90 | 3 | REST, CURSE | ok |
+| CARCINIZE* | WATER/STEEL | 600 | 60 | 25 | physical | CRABHAMMER 90 | 4 | REST, CURSE | ok |
+| SUPERNOVA* | PSYCHIC_TYPE/FIRE | 600 | 118 | 17 | special | FIRE_BLAST 94 | 4 | REST, CURSE | ok |
+| MAELDRA* | WATER/DRAGON | 600 | 88 | 22 | special | SURF 90 | 3 | REST, AGILITY, CURSE | ok |
+| WORLDEATER* | WATER/DRAGON | 600 | 78 | 22 | physical | OUTRAGE 120 | 3 | REST, CURSE | ok |
+| BEACHBALL* | WATER/FAIRY | 600 | 45 | 45 | physical | AQUA_TAIL 81 | 3 | REST, CURSE | ok |
+| SANDMAN* | PSYCHIC_TYPE/DARK | 600 | 76 | 28 | special | FUTURE_SIGHT 120 | 3 | REST, CURSE | ok |
 | HOSPICE* | FAIRY/GHOST | 600 | 18 | 65 | special | MOONBLAST 95 | 4 | REST, CURSE | ok |
 | ICEAGE* | ICE/GROUND | 600 | 40 | 33 | physical | EARTHQUAKE 100 | 3 | REST, AMNESIA, CURSE | ok |
-| RIMEQUEEN* | ICE/FAIRY | 600 | 107 | 16 | special | ICE_BEAM 95 | 3 | REST, CURSE | ok |
-| WYRMKING* | DRAGON/FLYING | 635 | 88 | 23 | physical | BRAVE_BIRD 120 | 6 | REST, AGILITY, CURSE | ok |
+| RIMEQUEEN* | ICE/FAIRY | 600 | 107 | 16 | special | MOONBLAST 95 | 3 | REST, CURSE | ok |
+| WYRMKING* | DRAGON/FLYING | 635 | 88 | 23 | physical | OUTRAGE 120 | 6 | REST, AGILITY, CURSE | ok |
 | TYPHONEUS* | ROCK/DARK | 635 | 66 | 26 | physical | STONE_EDGE 80 | 3 | REST, CURSE | ok |

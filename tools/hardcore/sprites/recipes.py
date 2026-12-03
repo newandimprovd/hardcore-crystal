@@ -116,8 +116,13 @@ def _register_imports():
             # a supplied picture replaces the drawn or rendered one of a species that already has a recipe (its colours come from the picture)
             if not RECIPES[name].get("import_front"):
                 RECIPES[name].update(import_front=f"imports/{fn}", import_back=back if has_back else None, back_mirror=None if has_back else "keep", pal=pal, shiny=shiny, import_kw=kw)
+                if "bob" in opts:
+                    RECIPES[name]["bob"] = opts["bob"]
             continue
         R(name, None, {}, pal, shiny, import_front=f"imports/{fn}", import_back=back if has_back else None, back_mirror=None if has_back else "keep")
+        if "bob" in opts:
+            # imports/<name>.json: {"bob": {"limbs": [{"box": [...], "dx": [...], "dy": [...]}]}} animates a limb (see importer.bob_frames)
+            RECIPES[name]["bob"] = opts["bob"]
 
 
 _register_imports()

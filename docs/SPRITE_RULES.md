@@ -24,4 +24,8 @@ Posture is shaped by the body plan and the recipe parameters and not by the mood
 
 ## The player
 
-Chris is drawn by `tools/hardcore/art/player.py` from the same figure code as the trainers. It writes the overworld sheet, the 56 by 56 front picture, the trainer card picture and the 48 by 48 battle back picture, so all four agree. He is a scruffy man with tired eyes in a jacket, with a duffel over one shoulder and a ball in his hand. Kris, the female player option, still has the vanilla art.
+Chris is drawn by `tools/hardcore/art/player.py` from the same figure code as the trainers. It writes the overworld sheet, the 56 by 56 front picture, the trainer card picture and the 48 by 48 battle back picture, so all four agree. He is a scruffy man with tired eyes in a jacket, with a duffel over one shoulder and a ball in his hand. Kris, the female player option, is drawn from the same code with long hair (`KRIS` in the same file), and the four pictures were written on 3 December 2026.
+
+## Imported pictures: animation (3 December 2026)
+Every imported picture gets three animation frames from `importer.bob_frames`: the top third of the picture bobs by a pixel. A seam bug is fixed: the shifted band used to wrap its top row to the bottom, which drew a white line across the body in frame 3 of every import. An import can also lift a limb by listing it in `imports/<name>.json`, for example Alleycat's back paw: `{"bob": {"limbs": [{"box": [0.55, 0.70, 0.75, 0.89], "dx": [0, 1, 0], "dy": [-3, -6, -3]}]}}`, where the box is given as fractions of the picture's bounding box.
+
