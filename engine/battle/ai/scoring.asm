@@ -1480,10 +1480,12 @@ AI_Smart_PainSplit:
 	ld c, [hl]
 	sla c
 	rl b
-	ld hl, wBattleMonHP + 1
-	ld a, [hld]
+	push bc
+	call AIEstimatePlayerHP
+	pop bc
+	ld a, e
 	cp c
-	ld a, [hl]
+	ld a, d
 	sbc b
 	pop hl
 	ret nc
@@ -1537,46 +1539,10 @@ AI_Smart_Spite:
 	ret
 
 .usedmove
-	push hl
-	ld b, a
-	ld c, NUM_MOVES
-	ld hl, wBattleMonMoves
-	ld de, wBattleMonPP
-
-.moveloop
-	ld a, [hli]
-	cp b
-	jr z, .foundmove
-
-	inc de
-	dec c
-	jr nz, .moveloop
-
-	pop hl
-	ret
-
-.foundmove
-	pop hl
-	ld a, [de]
-	cp 6
-	jr c, .encourage
-	cp 15
-	jr nc, .discourage
-
-	call Random
-	cp 39 percent + 1
-	ret nc
-
-.discourage
-	inc [hl]
-	ret
-
-.encourage
-	call Random
-	cp 39 percent + 1
+; The AI cannot see the opponent's PP, so it has no reason to prefer or avoid Spite here.
+	call AI_50_50
 	ret c
-	dec [hl]
-	dec [hl]
+	inc [hl]
 	ret
 
 .dismiss ; unreferenced
@@ -1662,17 +1628,16 @@ AI_Smart_PriorityHit:
 	ld a, 1
 	ldh [hBattleTurn], a
 	push hl
-	callfar EnemyAttackDamage
-	callfar BattleCommand_DamageCalc
-	callfar BattleCommand_Stab
+	call AIDamageCalc
+	call AIEstimatePlayerHP
 	pop hl
 	ld a, [wCurDamage + 1]
 	ld c, a
 	ld a, [wCurDamage]
 	ld b, a
-	ld a, [wBattleMonHP + 1]
+	ld a, e
 	cp c
-	ld a, [wBattleMonHP]
+	ld a, d
 	sbc b
 	ret nc
 	dec [hl]
@@ -2703,16 +2668,32 @@ AI_Smart_Thunder:
 
 AICompareSpeed:
 ; Return carry if enemy is faster than player.
+; The player's Speed is an estimate from what a player could see: species, level,
+; visible stat stage and paralysis. The real value is never read.
 
 	push bc
+	push de
+	push hl
+	ld b, BASE_SPD
+	ld a, [wPlayerSpdLevel]
+	ld c, a
+	call AIEstimatePlayerStat
+	ld a, [wBattleMonStatus]
+	and 1 << PAR
+	jr z, .not_paralyzed
+	srl d
+	rr e
+.not_paralyzed
 	ld a, [wEnemyMonSpeed + 1]
 	ld b, a
-	ld a, [wBattleMonSpeed + 1]
+	ld a, e
 	cp b
 	ld a, [wEnemyMonSpeed]
 	ld b, a
-	ld a, [wBattleMonSpeed]
+	ld a, d
 	sbc b
+	pop hl
+	pop de
 	pop bc
 	ret
 
@@ -3062,6 +3043,33 @@ AI_Aggressive:
 INCLUDE "data/battle/ai/reckless_moves.asm"
 
 AIDamageCalc:
+; Damage as the AI can know it: the player's Defence and Special Defence are
+; estimates from species, level and visible stat stages, never the real stats.
+	ld hl, wBattleMonDefense
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	push bc
+	ld hl, wBattleMonSpclDef
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	push bc
+	call AIEstimateDefences
+	call AIDamageCalcOnEstimates
+	pop bc
+	ld hl, wBattleMonSpclDef
+	ld a, b
+	ld [hli], a
+	ld [hl], c
+	pop bc
+	ld hl, wBattleMonDefense
+	ld a, b
+	ld [hli], a
+	ld [hl], c
+	ret
+
+AIDamageCalcOnEstimates:
 	ld a, 1
 	ldh [hBattleTurn], a
 	ld a, [wEnemyMoveStruct + MOVE_EFFECT]
@@ -3228,15 +3236,16 @@ AI_Risky:
 
 .checkko
 	call AIDamageCalc
+	call AIEstimatePlayerHP
 
 	ld a, [wCurDamage + 1]
-	ld e, a
+	ld c, a
 	ld a, [wCurDamage]
-	ld d, a
-	ld a, [wBattleMonHP + 1]
-	cp e
-	ld a, [wBattleMonHP]
-	sbc d
+	ld b, a
+	ld a, e
+	cp c
+	ld a, d
+	sbc b
 	jr nc, .nextmove
 
 	pop hl
@@ -3292,3 +3301,185 @@ AI_50_50:
 	call Random
 	cp 50 percent + 1
 	ret
+
+
+; Fair play: the AI judges the player's Pokemon from what a player could see
+; (species, level, stat stages, status and the HP bar), not from its real stats.
+
+AIEstimateRawStat:
+; In: b = BASE_* offset.
+; Out: hl = (2 * base + 48) * level / 100, which is the stat of a typical trained
+; Pokemon (average DVs, middling stat experience) before the +5 or the HP bonus.
+; Clobbers a, bc, de.
+	ld a, [wBattleMonSpecies]
+	dec a
+	ld l, a
+	ld h, 0
+rept 5
+	add hl, hl
+endr
+	assert BASE_DATA_SIZE == 32
+	ld de, BaseData
+	add hl, de
+	ld c, b
+	ld b, 0
+	add hl, bc
+	ld a, BANK(BaseData)
+	call GetFarByte
+	ld l, a
+	ld h, 0
+	add hl, hl
+	ld de, 48
+	add hl, de
+	xor a
+	ldh [hMultiplicand + 0], a
+	ld a, h
+	ldh [hMultiplicand + 1], a
+	ld a, l
+	ldh [hMultiplicand + 2], a
+	ld a, [wBattleMonLevel]
+	ldh [hMultiplier], a
+	call Multiply
+	ld a, 100
+	ldh [hDivisor], a
+	ld b, 4
+	call Divide
+	ldh a, [hQuotient + 2]
+	ld h, a
+	ldh a, [hQuotient + 3]
+	ld l, a
+	ret
+
+AIEstimatePlayerStat:
+; In: b = BASE_* offset, c = the player's stat stage for it (1 to 13, 7 is no change).
+; Out: de = estimated stat with the visible stat stage applied (at most 999).
+; Clobbers a, bc, hl.
+	push bc
+	call AIEstimateRawStat
+	ld de, 5
+	add hl, de
+	pop bc
+	ld a, c
+	dec a
+	add a
+	ld e, a
+	ld d, 0
+	push hl
+	ld hl, AIStatStageMultipliers
+	add hl, de
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	pop hl
+	xor a
+	ldh [hMultiplicand + 0], a
+	ld a, h
+	ldh [hMultiplicand + 1], a
+	ld a, l
+	ldh [hMultiplicand + 2], a
+	ld a, b
+	ldh [hMultiplier], a
+	call Multiply
+	ld a, c
+	ldh [hDivisor], a
+	ld b, 4
+	call Divide
+	ldh a, [hQuotient + 2]
+	ld d, a
+	ldh a, [hQuotient + 3]
+	ld e, a
+	ld a, e
+	sub LOW(MAX_STAT_VALUE)
+	ld a, d
+	sbc HIGH(MAX_STAT_VALUE)
+	ret c
+	ld de, MAX_STAT_VALUE
+	ret
+
+AIEstimatePlayerHP:
+; Out: de = estimated current HP of the player's Pokemon: the estimated maximum HP
+; times the length of the HP bar (48 pixels), which is all a player can see.
+; Clobbers a, bc, hl.
+	ld hl, wBattleMonHP
+	ld a, [hli]
+	ld b, a
+	ld c, [hl]
+	ld hl, wBattleMonMaxHP
+	ld a, [hli]
+	ld d, a
+	ld e, [hl]
+	predef ComputeHPBarPixels
+	ld a, e
+	push af
+	ld b, BASE_HP
+	call AIEstimateRawStat
+	ld a, [wBattleMonLevel]
+	ld e, a
+	ld d, 0
+	add hl, de
+	ld de, 10
+	add hl, de
+	pop af
+	cp HP_BAR_LENGTH_PX
+	jr nc, .got_hp
+	ldh [hMultiplier], a
+	xor a
+	ldh [hMultiplicand + 0], a
+	ld a, h
+	ldh [hMultiplicand + 1], a
+	ld a, l
+	ldh [hMultiplicand + 2], a
+	call Multiply
+	ld a, HP_BAR_LENGTH_PX
+	ldh [hDivisor], a
+	ld b, 4
+	call Divide
+	ldh a, [hQuotient + 2]
+	ld h, a
+	ldh a, [hQuotient + 3]
+	ld l, a
+.got_hp
+	ld a, h
+	or l
+	jr nz, .done
+	inc l
+.done
+	ld d, h
+	ld e, l
+	ret
+
+AIEstimateDefences:
+; Overwrite the player's Defence and Special Defence with the estimates.
+	ld b, BASE_DEF
+	ld a, [wPlayerDefLevel]
+	ld c, a
+	call AIEstimatePlayerStat
+	ld hl, wBattleMonDefense
+	ld a, d
+	ld [hli], a
+	ld [hl], e
+	ld b, BASE_SDF
+	ld a, [wPlayerSDefLevel]
+	ld c, a
+	call AIEstimatePlayerStat
+	ld hl, wBattleMonSpclDef
+	ld a, d
+	ld [hli], a
+	ld [hl], e
+	ret
+
+AIStatStageMultipliers:
+; numerator, denominator for stat stages -6 to +6 (the same ratios as the battle uses)
+	db  25, 100
+	db  28, 100
+	db  33, 100
+	db  40, 100
+	db  50, 100
+	db  66, 100
+	db   1,   1
+	db  15,  10
+	db   2,   1
+	db  25,  10
+	db   3,   1
+	db  35,  10
+	db   4,   1
