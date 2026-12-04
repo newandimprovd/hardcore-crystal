@@ -58,7 +58,7 @@
  },
  "BERSERKER": {
   "bulk": 1.0,
-  "scale": 0.962
+  "scale": 0.966
  },
  "BLACKSHEEP": {
   "area": 1861,
@@ -75,11 +75,11 @@
  },
  "CANDLEMOTH": {
   "bulk": 1.3,
-  "scale": 0.914
+  "scale": 0.908
  },
  "CARAPACE": {
   "bulk": 1.3,
-  "scale": 0.87
+  "scale": 0.862
  },
  "CARCINIZE": {
   "bulk": 1.4,
@@ -101,7 +101,7 @@
  },
  "CRYOCLAM": {
   "bulk": 1.0,
-  "scale": 0.908
+  "scale": 0.913
  },
  "CTHULUDON": {
   "area": 1996.0,
@@ -190,7 +190,7 @@
  },
  "KINGCOBRA": {
   "bulk": 1.3,
-  "scale": 0.947
+  "scale": 0.936
  },
  "KINGPIN": {
   "bulk": 1.4,
@@ -208,7 +208,7 @@
  },
  "MAGNETRON": {
   "bulk": 1.3,
-  "scale": 0.828
+  "scale": 0.836
  },
  "MAINFRAME": {
   "bulk": 1.0,
@@ -236,11 +236,11 @@
  },
  "MIASMA": {
   "bulk": 1.0,
-  "scale": 0.908
+  "scale": 0.92
  },
  "MIGRAINE": {
   "bulk": 1.0,
-  "scale": 0.921
+  "scale": 0.898
  },
  "MONOLITH": {
   "area": 1437,
@@ -254,11 +254,11 @@
  },
  "NARCOLEPT": {
   "bulk": 1.0,
-  "scale": 0.957
+  "scale": 0.944
  },
  "NEBULON": {
   "bulk": 1.3,
-  "scale": 0.848
+  "scale": 0.851
  },
  "NOSFERATU": {
   "bulk": 1.4,
@@ -310,7 +310,7 @@
  },
  "PROFESSOWL": {
   "bulk": 1.3,
-  "scale": 0.747
+  "scale": 0.753
  },
  "PYREMOTH": {
   "bulk": 1.4,
@@ -318,7 +318,7 @@
  },
  "RAGECARP": {
   "bulk": 1.3,
-  "scale": 0.877
+  "scale": 0.892
  },
  "RATKING": {
   "area": 1168,
@@ -356,7 +356,7 @@
  },
  "SLUDGELORD": {
   "bulk": 1.3,
-  "scale": 0.775
+  "scale": 0.786
  },
  "SOLENOID": {
   "bulk": 1.4,
@@ -381,9 +381,8 @@
   "scale": 1.0
  },
  "TIDEBELLY": {
-  "area": 1694,
   "bulk": 1.0,
-  "scale": 0.943
+  "scale": 1.0
  },
  "TITANFIST": {
   "area": 1177,
@@ -406,11 +405,11 @@
  },
  "UNICORN": {
   "bulk": 1.3,
-  "scale": 0.837
+  "scale": 0.829
  },
  "WARHORN": {
   "bulk": 1.3,
-  "scale": 0.918
+  "scale": 0.894
  },
  "WEBWEAVER": {
   "area": 1433,
