@@ -4,9 +4,8 @@
   "scale": 1.0
  },
  "ADAMANTIX": {
-  "area": 1312,
   "bulk": 1.3,
-  "scale": 0.812
+  "scale": 1.0
  },
  "ALGORITHM": {
   "bulk": 1.4,
@@ -38,7 +37,6 @@
   "scale": 1.0
  },
  "BEACHBALL": {
-  "area": 1733,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -58,7 +56,7 @@
  },
  "BERSERKER": {
   "bulk": 1.0,
-  "scale": 0.966
+  "scale": 0.976
  },
  "BLACKSHEEP": {
   "area": 1861,
@@ -75,11 +73,11 @@
  },
  "CANDLEMOTH": {
   "bulk": 1.3,
-  "scale": 0.908
+  "scale": 0.896
  },
  "CARAPACE": {
   "bulk": 1.3,
-  "scale": 0.862
+  "scale": 0.846
  },
  "CARCINIZE": {
   "bulk": 1.4,
@@ -101,7 +99,7 @@
  },
  "CRYOCLAM": {
   "bulk": 1.0,
-  "scale": 0.913
+  "scale": 0.923
  },
  "CTHULUDON": {
   "area": 1996.0,
@@ -190,7 +188,7 @@
  },
  "KINGCOBRA": {
   "bulk": 1.3,
-  "scale": 0.936
+  "scale": 0.915
  },
  "KINGPIN": {
   "bulk": 1.4,
@@ -208,7 +206,7 @@
  },
  "MAGNETRON": {
   "bulk": 1.3,
-  "scale": 0.836
+  "scale": 0.852
  },
  "MAINFRAME": {
   "bulk": 1.0,
@@ -236,11 +234,11 @@
  },
  "MIASMA": {
   "bulk": 1.0,
-  "scale": 0.92
+  "scale": 0.944
  },
  "MIGRAINE": {
   "bulk": 1.0,
-  "scale": 0.898
+  "scale": 0.853
  },
  "MONOLITH": {
   "area": 1437,
@@ -254,11 +252,11 @@
  },
  "NARCOLEPT": {
   "bulk": 1.0,
-  "scale": 0.944
+  "scale": 0.918
  },
  "NEBULON": {
   "bulk": 1.3,
-  "scale": 0.851
+  "scale": 0.857
  },
  "NOSFERATU": {
   "bulk": 1.4,
@@ -286,7 +284,6 @@
   "scale": 1.0
  },
  "PANOPTICON": {
-  "area": 1317,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -310,7 +307,7 @@
  },
  "PROFESSOWL": {
   "bulk": 1.3,
-  "scale": 0.753
+  "scale": 0.765
  },
  "PYREMOTH": {
   "bulk": 1.4,
@@ -318,7 +315,7 @@
  },
  "RAGECARP": {
   "bulk": 1.3,
-  "scale": 0.892
+  "scale": 0.924
  },
  "RATKING": {
   "area": 1168,
@@ -340,9 +337,8 @@
   "scale": 1.0
  },
  "SENTINEL": {
-  "area": 1303,
   "bulk": 1.3,
-  "scale": 0.938
+  "scale": 0.84
  },
  "SILKFANG": {
   "area": 1142,
@@ -350,13 +346,12 @@
   "scale": 1.0
  },
  "SKYSCRAPER": {
-  "area": 996,
   "bulk": 1.4,
   "scale": 1.0
  },
  "SLUDGELORD": {
   "bulk": 1.3,
-  "scale": 0.786
+  "scale": 0.809
  },
  "SOLENOID": {
   "bulk": 1.4,
@@ -382,7 +377,7 @@
  },
  "TIDEBELLY": {
   "bulk": 1.0,
-  "scale": 1.0
+  "scale": 0.797
  },
  "TITANFIST": {
   "area": 1177,
@@ -405,11 +400,11 @@
  },
  "UNICORN": {
   "bulk": 1.3,
-  "scale": 0.829
+  "scale": 0.813
  },
  "WARHORN": {
   "bulk": 1.3,
-  "scale": 0.894
+  "scale": 0.848
  },
  "WEBWEAVER": {
   "area": 1433,
