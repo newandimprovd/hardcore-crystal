@@ -1,5 +1,5 @@
 {
- "_doc": "Where the face (and front-only belly patch) of each picture sits, as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture. importer.back_view wipes the details inside these boxes and mirrors the figure so the back picture shows it seen from behind, facing the enemy. face: eyes, mouth, teeth, nose and inner lines go (the outline and the silhouette stay). belly: the pale or accent colour of the front of the body becomes the body colour. Optional per picture: flat (fill the whole face ellipse with one colour, for a face disc or a hood) and fill (1 or 2, the colour class to fill with when the dominant one is wrong). arms (BACK picture orientation, fractions of its bounding box): {erase, pivot, len, w, hang, item} replaces the arm in the erase box with a plain limb hanging from the shoulder (pivot), see importer.draw_arms. hands: boxes (back orientation) wiped flat, for fists and claws held in front of the body. torso: [{box}] (BACK orientation): interior black lines and highlights inside the ellipse go and a dashed black spine runs down its middle, for bulky figures whose arms and chest cannot be separated, see importer.back_view.",
+ "_doc": "Where the face (and front-only belly patch) of each picture sits, as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture. importer.back_view wipes the details inside these boxes and mirrors the figure so the back picture shows it seen from behind, facing the enemy. face: eyes, mouth, teeth, nose and inner lines go (the outline and the silhouette stay). belly: the pale or accent colour of the front of the body becomes the body colour. Optional per picture: flat (fill the whole face ellipse with one colour, for a face disc or a hood) and fill (1 or 2, the colour class to fill with when the dominant one is wrong). arms (BACK picture orientation, fractions of its bounding box): {erase, pivot, len, w, hang, item} replaces the arm in the erase box with a plain limb hanging from the shoulder (pivot), see importer.draw_arms. hands: boxes (back orientation) wiped flat, for fists and claws held in front of the body. torso: [{box}] (BACK orientation): interior black lines and highlights inside the ellipse go and a dashed black spine runs down its middle, for bulky figures whose arms and chest cannot be separated, see importer.back_view. auto: true switches on the automatic arm pass (importer.auto_arms) for a picture. It is only set for figures with upright arms (Ossuary, Plaguerat, Dreadsteed, Frostbite, Rimequeen, Narcolept): on quadrupeds, insects, stars and wings it mistook legs, tails and spikes for arms.",
  "TYPHONEUS": {
   "face": [
    [
@@ -104,7 +104,8 @@
     0.6,
     0.28
    ]
-  ]
+  ],
+  "auto": true
  },
  "ELDERWOOD": {
   "face": [
@@ -284,7 +285,8 @@
     1.0,
     0.55
    ]
-  ]
+  ],
+  "auto": true
  },
  "RATKING": {
   "face": [
@@ -765,7 +767,8 @@
     0.7,
     0.38
    ]
-  ]
+  ],
+  "auto": true
  },
  "SLUDGELORD": {
   "face": [
@@ -1067,7 +1070,8 @@
     0.95,
     0.5
    ]
-  ]
+  ],
+  "auto": true
  },
  "SANDMAN": {
   "face": [
@@ -1129,7 +1133,8 @@
     0.4
    ]
   ],
-  "flat": true
+  "flat": true,
+  "auto": true
  },
  "RIMEQUEEN": {
   "face": [
@@ -1139,6 +1144,7 @@
     0.55,
     0.32
    ]
-  ]
+  ],
+  "auto": true
  }
 }
