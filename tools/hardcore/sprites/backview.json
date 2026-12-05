@@ -1,5 +1,5 @@
 {
- "_doc": "Where the face (and front-only belly patch) of each picture sits, as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture. importer.back_view wipes the details inside these boxes and mirrors the figure so the back picture shows it seen from behind, facing the enemy. face: eyes, mouth, teeth, nose and inner lines go (the outline and the silhouette stay). belly: the pale or accent colour of the front of the body becomes the body colour. Optional per picture: flat (fill the whole face ellipse with one colour, for a face disc or a hood) and fill (1 or 2, the colour class to fill with when the dominant one is wrong). arms (BACK picture orientation, fractions of its bounding box): {erase, pivot, len, w, hang, item} replaces the arm in the erase box with a plain limb hanging from the shoulder (pivot), see importer.draw_arms. hands: boxes (back orientation) wiped flat, for fists and claws held in front of the body.",
+ "_doc": "Where the face (and front-only belly patch) of each picture sits, as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture. importer.back_view wipes the details inside these boxes and mirrors the figure so the back picture shows it seen from behind, facing the enemy. face: eyes, mouth, teeth, nose and inner lines go (the outline and the silhouette stay). belly: the pale or accent colour of the front of the body becomes the body colour. Optional per picture: flat (fill the whole face ellipse with one colour, for a face disc or a hood) and fill (1 or 2, the colour class to fill with when the dominant one is wrong). arms (BACK picture orientation, fractions of its bounding box): {erase, pivot, len, w, hang, item} replaces the arm in the erase box with a plain limb hanging from the shoulder (pivot), see importer.draw_arms. hands: boxes (back orientation) wiped flat, for fists and claws held in front of the body. torso: [{box}] (BACK orientation): interior black lines and highlights inside the ellipse go and a dashed black spine runs down its middle, for bulky figures whose arms and chest cannot be separated, see importer.back_view.",
  "TYPHONEUS": {
   "face": [
    [
@@ -114,6 +114,16 @@
     0.5,
     0.32
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.25,
+     0.35,
+     0.7,
+     0.8
+    ]
+   }
   ]
  },
  "CALDERA": {
@@ -142,6 +152,16 @@
     0.7,
     0.85
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.25,
+     0.3,
+     0.7,
+     0.7
+    ]
+   }
   ]
  },
  "OVERGROWN": {
@@ -162,6 +182,16 @@
     0.6,
     0.5
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.3,
+     0.8,
+     0.8
+    ]
+   }
   ]
  },
  "SENTINEL": {
@@ -172,6 +202,16 @@
     0.7,
     0.35
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.25,
+     0.3,
+     0.8,
+     0.8
+    ]
+   }
   ]
  },
  "PANOPTICON": {
@@ -348,6 +388,16 @@
     0.75,
     0.85
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.3,
+     0.8,
+     0.85
+    ]
+   }
   ]
  },
  "HOSPICE": {
@@ -366,6 +416,16 @@
     0.65,
     0.78
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.25,
+     0.35,
+     0.75,
+     0.8
+    ]
+   }
   ]
  },
  "NOSFERATU": {
@@ -436,6 +496,16 @@
     0.75,
     0.4
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.35,
+     0.8,
+     0.85
+    ]
+   }
   ]
  },
  "MIGRAINE": {
@@ -528,6 +598,16 @@
     0.7,
     0.42
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.25,
+     0.8,
+     0.7
+    ]
+   }
   ]
  },
  "ADAMANTIX": {
@@ -741,6 +821,16 @@
     0.75,
     0.38
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.25,
+     0.3,
+     0.75,
+     0.8
+    ]
+   }
   ]
  },
  "BEHEMOTH": {
@@ -751,6 +841,16 @@
     0.75,
     0.38
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.25,
+     0.8,
+     0.75
+    ]
+   }
   ]
  },
  "CLEAVER": {
@@ -789,6 +889,16 @@
     0.62,
     0.88
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.3,
+     0.8,
+     0.8
+    ]
+   }
   ]
  },
  "OBLIVION": {
@@ -799,6 +909,16 @@
     0.8,
     0.5
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.3,
+     0.8,
+     0.85
+    ]
+   }
   ]
  },
  "TUSKDRIFT": {
@@ -889,6 +1009,16 @@
     0.55,
     0.42
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.3,
+     0.25,
+     0.85,
+     0.75
+    ]
+   }
   ]
  },
  "TIDEBELLY": {
@@ -907,6 +1037,16 @@
     0.75,
     0.85
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.35,
+     0.3,
+     0.7,
+     0.8
+    ]
+   }
   ]
  },
  "BEACHBALL": {
@@ -937,6 +1077,16 @@
     0.7,
     0.5
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.3,
+     0.8,
+     0.8
+    ]
+   }
   ]
  },
  "MAMMOTH": {
@@ -958,6 +1108,16 @@
     0.65,
     0.4
    ]
+  ],
+  "torso": [
+   {
+    "box": [
+     0.2,
+     0.3,
+     0.8,
+     0.8
+    ]
+   }
   ]
  },
  "FROSTBITE": {

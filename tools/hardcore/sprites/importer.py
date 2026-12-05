@@ -170,7 +170,7 @@ def _rect(mask, box, mirror=True):
             int(round(left + (right - left) * x0)), int(round(left + (right - left) * x1)))
 
 
-def back_view(idx, mask, face=(), belly=(), flat=False, fill=None, arms=(), hands=(), mirror_boxes=True):
+def back_view(idx, mask, face=(), belly=(), flat=False, fill=None, arms=(), hands=(), mirror_boxes=True, torso=()):
     """Turns a mirrored front picture into a view from behind.  Each `face` box (fractions of the front picture's bounding box) is an ellipse in which
     the eyes, mouth, teeth, nose and inner lines are wiped: interior white and black pixels and small patches of the other colour take the colour that
     dominates the ellipse, so the head reads as the back of a head.  Large patches of colour (a mane, armour, a hood) and the outline pixels on the
@@ -221,6 +221,19 @@ def back_view(idx, mask, face=(), belly=(), flat=False, fill=None, arms=(), hand
                 k = body
                 hit = reg & (idx != 3) & (idx != body)
             out = np.where(hit, k, out)
+    for tb in torso:
+        # the chest and the front of the arms become a back: interior black lines and highlights go, then a dashed black spine runs down the middle
+        r0, r1, c0, c1 = _rect(mask, tb["box"], mirror=False)
+        cy, cx = (r0 + r1 - 1) / 2, (c0 + c1 - 1) / 2
+        sel = ((yy - cy) / max((r1 - r0) / 2, 0.5)) ** 2 + ((xx - cx) / max((c1 - c0) / 2, 0.5)) ** 2 <= 1.0
+        reg = sel & interior
+        k = 1 if ((out == 1) & reg).sum() >= ((out == 2) & reg).sum() else 2
+        out = np.where(reg & ((out == 0) | (out == 3)), k, out)
+        if tb.get("spine", True):
+            col = int(round(cx))
+            for y in range(r0, r1):
+                if 0 <= y < n and 0 <= col < n and reg[y, col] and (y - r0) % 3 != 2:
+                    out[y, col] = 3
     if hands:
         # hands, fists and claws held in front of the body: wiped like a face (boxes are in the BACK picture's orientation)
         out = back_view(out, mask, face=[h for h in hands], flat=True, mirror_boxes=False)
@@ -313,5 +326,5 @@ def convert_mirror(path, pal8, size=48, drop_c2=False, back=None, **kw):
         idx = np.where(idx == 2, 1, idx)
     idx = clean(idx, mask)
     if back:
-        idx = back_view(idx, mask, back.get("face", ()), back.get("belly", ()), back.get("flat", False), back.get("fill"), back.get("arms", ()), back.get("hands", ()))
+        idx = back_view(idx, mask, back.get("face", ()), back.get("belly", ()), back.get("flat", False), back.get("fill"), back.get("arms", ()), back.get("hands", ()), True, back.get("torso", ()))
     return idx
