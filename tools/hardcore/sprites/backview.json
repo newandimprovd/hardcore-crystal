@@ -1,5 +1,5 @@
 {
- "_doc": "Where the face (and front-only belly patch) of each picture sits, as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture. importer.back_view wipes the details inside these boxes and mirrors the figure so the back picture shows it seen from behind, facing the enemy. face: eyes, mouth, teeth, nose and inner lines go (the outline and the silhouette stay). belly: the pale or accent colour of the front of the body becomes the body colour. Optional per picture: flat (fill the whole face ellipse with one colour, for a face disc or a hood) and fill (1 or 2, the colour class to fill with when the dominant one is wrong).",
+ "_doc": "Where the face (and front-only belly patch) of each picture sits, as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture. importer.back_view wipes the details inside these boxes and mirrors the figure so the back picture shows it seen from behind, facing the enemy. face: eyes, mouth, teeth, nose and inner lines go (the outline and the silhouette stay). belly: the pale or accent colour of the front of the body becomes the body colour. Optional per picture: flat (fill the whole face ellipse with one colour, for a face disc or a hood) and fill (1 or 2, the colour class to fill with when the dominant one is wrong). arms (BACK picture orientation, fractions of its bounding box): {erase, pivot, len, w, hang, item} replaces the arm in the erase box with a plain limb hanging from the shoulder (pivot), see importer.draw_arms. hands: boxes (back orientation) wiped flat, for fists and claws held in front of the body.",
  "TYPHONEUS": {
   "face": [
    [
@@ -7,6 +7,14 @@
     0.0,
     0.45,
     0.35
+   ]
+  ],
+  "hands": [
+   [
+    0.0,
+    0.35,
+    0.22,
+    0.62
    ]
   ]
  },
@@ -228,6 +236,14 @@
     0.62,
     0.85
    ]
+  ],
+  "hands": [
+   [
+    0.8,
+    0.3,
+    1.0,
+    0.55
+   ]
   ]
  },
  "RATKING": {
@@ -440,6 +456,44 @@
     0.75,
     0.55
    ]
+  ],
+  "arms": [
+   {
+    "erase": [
+     0.0,
+     0.66,
+     0.34,
+     0.9
+    ],
+    "pivot": [
+     0.34,
+     0.7
+    ],
+    "len": 9,
+    "w": [
+     3,
+     3
+    ],
+    "hang": 25
+   },
+   {
+    "erase": [
+     0.66,
+     0.66,
+     1.0,
+     0.9
+    ],
+    "pivot": [
+     0.66,
+     0.7
+    ],
+    "len": 9,
+    "w": [
+     3,
+     3
+    ],
+    "hang": 25
+   }
   ]
  },
  "BERSERKER": {
@@ -449,6 +503,20 @@
     0.08,
     0.7,
     0.42
+   ]
+  ],
+  "hands": [
+   [
+    0.0,
+    0.62,
+    0.28,
+    0.92
+   ],
+   [
+    0.72,
+    0.62,
+    1.0,
+    0.92
    ]
   ]
  },
@@ -561,6 +629,52 @@
     0.7,
     0.42
    ]
+  ],
+  "arms": [
+   {
+    "erase": [
+     0.0,
+     0.0,
+     0.3,
+     0.62
+    ],
+    "pivot": [
+     0.22,
+     0.4
+    ],
+    "len": 13,
+    "w": [
+     5,
+     4
+    ],
+    "hang": 22,
+    "item": {
+     "len": 10,
+     "cls": 0
+    }
+   },
+   {
+    "erase": [
+     0.74,
+     0.12,
+     1.0,
+     0.6
+    ],
+    "pivot": [
+     0.78,
+     0.4
+    ],
+    "len": 13,
+    "w": [
+     5,
+     4
+    ],
+    "hang": 22,
+    "item": {
+     "len": 10,
+     "cls": 0
+    }
+   }
   ]
  },
  "OSSUARY": {
