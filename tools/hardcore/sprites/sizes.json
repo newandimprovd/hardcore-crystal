@@ -93,9 +93,8 @@
   "scale": 1.0
  },
  "CORDYCEPS": {
-  "area": 593,
   "bulk": 1.3,
-  "scale": 0.997
+  "scale": 1.0
  },
  "CRYOCLAM": {
   "bulk": 1.0,
@@ -292,9 +291,8 @@
   "scale": 0.943
  },
  "PLAGUERAT": {
-  "area": 1338,
   "bulk": 1.3,
-  "scale": 0.871
+  "scale": 1.0
  },
  "POLIWRAITH": {
   "area": 1840,
@@ -314,7 +312,6 @@
   "scale": 0.99
  },
  "RATKING": {
-  "area": 1168,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -357,7 +354,6 @@
   "scale": 1.0
  },
  "SPOREKING": {
-  "area": 678,
   "bulk": 1.4,
   "scale": 1.0
  },
