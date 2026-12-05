@@ -157,9 +157,74 @@ def bob_frames(base, mask, bands=((0.0, 0.33),), dx=(1, 0, -1), dy=(0, -1, 0), l
     return out
 
 
-def convert_mirror(path, pal8, size=48, drop_c2=False, **kw):
+def _rect(mask, box):
+    """Pixel rectangle (r0, r1, c0, c1) of a box given as fractions [x0, y0, x1, y1] of the picture's bounding box in the FRONT picture, for the
+    mirrored picture `mask` belongs to (so the x fractions are flipped)."""
+    ys = np.where(mask.any(1))[0]
+    xs = np.where(mask.any(0))[0]
+    top, bot, left, right = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    x0, y0, x1, y1 = box
+    x0, x1 = 1 - x1, 1 - x0
+    return (int(round(top + (bot - top) * y0)), int(round(top + (bot - top) * y1)),
+            int(round(left + (right - left) * x0)), int(round(left + (right - left) * x1)))
+
+
+def back_view(idx, mask, face=(), belly=(), flat=False, fill=None):
+    """Turns a mirrored front picture into a view from behind.  Each `face` box (fractions of the front picture's bounding box) is an ellipse in which
+    the eyes, mouth, teeth, nose and inner lines are wiped: interior white and black pixels and small patches of the other colour take the colour that
+    dominates the ellipse, so the head reads as the back of a head.  Large patches of colour (a mane, armour, a hood) and the outline pixels on the
+    silhouette stay, so ears, horns and the head's shape remain.  `flat` fills the whole ellipse with the dominant colour instead (a face disc, a hood), `fill` (0 to 2) names that colour when the dominant one is the wrong one.  Inside
+    each `belly` box the pale or accent colour of the front of the body becomes the body colour, because a belly cannot be seen from behind; black
+    lines stay there."""
+    from scipy import ndimage
+    out = idx.copy()
+    n = out.shape[0]
+    pm = np.pad(mask, 1, constant_values=False)
+    interior = mask & pm[:-2, 1:-1] & pm[2:, 1:-1] & pm[1:-1, :-2] & pm[1:-1, 2:]
+    yy, xx = np.mgrid[0:n, 0:n]
+
+    def ellipse(r0, r1, c0, c1):
+        cy, cx = (r0 + r1 - 1) / 2, (c0 + c1 - 1) / 2
+        ry, rx = max((r1 - r0) / 2, 0.5), max((c1 - c0) / 2, 0.5)
+        return ((yy - cy) / ry) ** 2 + ((xx - cx) / rx) ** 2 <= 1.0
+
+    for boxes, is_face in ((face, True), (belly, False)):
+        for box in boxes:
+            r0, r1, c0, c1 = _rect(mask, box)
+            sel = ellipse(r0, r1, c0, c1) if is_face else np.zeros(mask.shape, bool)
+            if not is_face:
+                sel[max(0, r0):r1, max(0, c0):c1] = True
+            reg = sel & interior
+            if not reg.any():
+                continue
+            counts = [int(((idx == c) & reg).sum()) for c in (0, 1, 2)] if is_face else [0, int(((idx == 1) & reg).sum()), int(((idx == 2) & reg).sum())]
+            k = int(np.argmax(counts))
+            if is_face and fill is not None:
+                k = int(fill)
+            hit = np.zeros(mask.shape, bool)
+            if is_face:
+                if flat:
+                    hit = reg & (idx != k)
+                else:
+                    hit = reg & ((idx == 0) | (idx == 3)) & (idx != k)
+                    other = reg & (idx != 3) & (idx != k) & (idx != 0)
+                    lab, cnt = ndimage.label(other)
+                    for c in range(1, cnt + 1):
+                        if (lab == c).sum() <= 10:
+                            hit |= lab == c
+            else:
+                # the belly takes the body colour: pale or accent pixels inside the box, black lines stay
+                body = 1 if counts[1] >= counts[2] else 2
+                k = body
+                hit = reg & (idx != 3) & (idx != body)
+            out = np.where(hit, k, out)
+    return out.astype(np.int8)
+
+
+def convert_mirror(path, pal8, size=48, drop_c2=False, back=None, **kw):
     """A stand-in back picture made from the front sprite: mirrored, smaller, and with colour 2 folded into colour 1 when it only marks
-    front-only details such as a belly patch (drop_c2).  Used until the author supplies a real back sprite."""
+    front-only details such as a belly patch (drop_c2).  `back` ({"face": [...], "belly": [...]}, see back_view and backview.json) then wipes the
+    face and the belly so the figure is seen from behind.  Used until the author supplies a real back sprite."""
     nat, _ = load_native(path)
     nat = nat[:, ::-1]
     fg = foreground(nat)
@@ -167,4 +232,7 @@ def convert_mirror(path, pal8, size=48, drop_c2=False, **kw):
     idx, mask = fit(cls, fg, size, **kw)
     if drop_c2:
         idx = np.where(idx == 2, 1, idx)
-    return clean(idx, mask)
+    idx = clean(idx, mask)
+    if back:
+        idx = back_view(idx, mask, back.get("face", ()), back.get("belly", ()), back.get("flat", False), back.get("fill"))
+    return idx
