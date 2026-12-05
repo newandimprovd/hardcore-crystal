@@ -284,5 +284,5 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 
 ## Engine passes and sprites (late November to 3 December 2026)
 - Battle engine passes 1, 1b and 2: Gen 8 move data, crit, status, weather and priority rules, and a fair play enemy AI. Details and known deviations in `docs/BATTLE_ENGINE_STUDY.md` section 6b. Tests: `test_moves_gen8.py`, `test_rules.py`, `test_ai_fair.py`, all in `verify_all.sh`.
-- Sprites from the author's pictures: 54 forms of the main list (including the Mankey, Koffing, Staryu, Slowpoke, Meowth, Shellder and Krabby lines), seven optional fourth stages of the starter and Dragonite lines, and Cthuspawn, Cthuludon, Typhoneus and Hellhound earlier. 7 lines (14 forms) still have no picture; the list is in `docs/GEMINI_SPRITE_LIST.md`.
+- Sprites from the author's pictures: 58 forms of the main list (including the Mankey, Koffing, Staryu, Slowpoke, Meowth, Shellder and Krabby lines), seven optional fourth stages of the starter and Dragonite lines, and Cthuspawn, Cthuludon, Typhoneus and Hellhound earlier. 5 lines (10 forms) still have no picture; the list is in `docs/GEMINI_SPRITE_LIST.md`.
 
