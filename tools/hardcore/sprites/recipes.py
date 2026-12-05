@@ -126,3 +126,17 @@ def _register_imports():
 
 
 _register_imports()
+
+
+def _register_backviews():
+    """backview.json: where the face and belly of every imported picture are, so that its back picture can show it from behind (importer.back_view)."""
+    import json
+    import os
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "backview.json")
+    if os.path.exists(p):
+        for k, v in json.load(open(p)).items():
+            if k in RECIPES and v and RECIPES[k].get("back_mirror"):
+                RECIPES[k]["back_view"] = v
+
+
+_register_backviews()

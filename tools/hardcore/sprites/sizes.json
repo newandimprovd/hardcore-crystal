@@ -56,7 +56,7 @@
  },
  "BERSERKER": {
   "bulk": 1.0,
-  "scale": 0.996
+  "scale": 0.962
  },
  "BLACKSHEEP": {
   "area": 1861,
@@ -73,11 +73,11 @@
  },
  "CANDLEMOTH": {
   "bulk": 1.3,
-  "scale": 0.872
+  "scale": 0.914
  },
  "CARAPACE": {
   "bulk": 1.3,
-  "scale": 0.817
+  "scale": 0.87
  },
  "CARCINIZE": {
   "bulk": 1.4,
@@ -98,7 +98,7 @@
  },
  "CRYOCLAM": {
   "bulk": 1.0,
-  "scale": 0.943
+  "scale": 0.908
  },
  "CTHULUDON": {
   "area": 1996.0,
@@ -183,7 +183,7 @@
  },
  "KINGCOBRA": {
   "bulk": 1.3,
-  "scale": 0.875
+  "scale": 0.947
  },
  "KINGPIN": {
   "bulk": 1.4,
@@ -200,7 +200,7 @@
  },
  "MAGNETRON": {
   "bulk": 1.3,
-  "scale": 0.887
+  "scale": 0.828
  },
  "MAINFRAME": {
   "bulk": 1.0,
@@ -227,11 +227,11 @@
  },
  "MIASMA": {
   "bulk": 1.0,
-  "scale": 0.996
+  "scale": 0.908
  },
  "MIGRAINE": {
   "bulk": 1.0,
-  "scale": 0.771
+  "scale": 0.921
  },
  "MONOLITH": {
   "area": 1437,
@@ -245,11 +245,11 @@
  },
  "NARCOLEPT": {
   "bulk": 1.0,
-  "scale": 0.868
+  "scale": 0.957
  },
  "NEBULON": {
   "bulk": 1.3,
-  "scale": 0.869
+  "scale": 0.848
  },
  "NOSFERATU": {
   "bulk": 1.4,
@@ -299,7 +299,7 @@
  },
  "PROFESSOWL": {
   "bulk": 1.3,
-  "scale": 0.793
+  "scale": 0.747
  },
  "PYREMOTH": {
   "bulk": 1.4,
@@ -307,7 +307,7 @@
  },
  "RAGECARP": {
   "bulk": 1.3,
-  "scale": 0.99
+  "scale": 0.877
  },
  "RATKING": {
   "bulk": 1.4,
@@ -328,7 +328,7 @@
  },
  "SENTINEL": {
   "bulk": 1.3,
-  "scale": 0.82
+  "scale": 0.84
  },
  "SILKFANG": {
   "bulk": 1.3,
@@ -340,7 +340,7 @@
  },
  "SLUDGELORD": {
   "bulk": 1.3,
-  "scale": 0.857
+  "scale": 0.775
  },
  "SOLENOID": {
   "bulk": 1.4,
@@ -365,7 +365,7 @@
  },
  "TIDEBELLY": {
   "bulk": 1.0,
-  "scale": 0.763
+  "scale": 0.797
  },
  "TITANFIST": {
   "area": 1177,
@@ -374,7 +374,7 @@
  },
  "TUSKDRIFT": {
   "bulk": 1.3,
-  "scale": 0.948
+  "scale": 0.973
  },
  "TYPHONEUS": {
   "area": 1657.0,
@@ -387,11 +387,11 @@
  },
  "UNICORN": {
   "bulk": 1.3,
-  "scale": 0.785
+  "scale": 0.837
  },
  "WARHORN": {
   "bulk": 1.3,
-  "scale": 0.764
+  "scale": 0.918
  },
  "WEBWEAVER": {
   "bulk": 1.4,
