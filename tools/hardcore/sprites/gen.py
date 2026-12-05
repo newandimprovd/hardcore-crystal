@@ -254,7 +254,7 @@ def render(name):
     if rec.get("import_back"):
         back, _ = importer.convert(os.path.join(HERE, rec["import_back"]), pal8, size=48, **(rec.get("import_kw") or {}))
     elif rec.get("back_mirror") and rec.get("import_front"):
-        back = importer.convert_mirror(os.path.join(HERE, rec["import_front"]), pal8, 48, drop_c2=rec["back_mirror"] == "drop", **(rec.get("import_kw") or {}))
+        back = importer.convert_mirror(os.path.join(HERE, rec["import_front"]), pal8, 48, drop_c2=rec["back_mirror"] == "drop", back=rec.get("back_view"), **(rec.get("import_kw") or {}))
     else:
         back = r.render("back")
     sc = load_sizes().get(name, {}).get("scale", 1.0)
