@@ -1271,7 +1271,7 @@ HandleWrap:
 	call SwitchTurnCore
 
 .skip_anim
-	call GetSixteenthMaxHP
+	call GetEighthMaxHP ; HC-ENGINE: 1/8 like Showdown (was 1/16)
 	call SubtractHPFromUser
 	ld hl, BattleText_UsersHurtByStringBuffer1
 	jr .print_text
@@ -1853,6 +1853,29 @@ GetSixteenthMaxHP:
 	jr nz, .ok
 	inc c
 .ok
+	ret
+
+GetSixthMaxHP:
+; HC-ENGINE: output: bc = max HP / 6, at least 1 (assumes max HP under 1024)
+	call GetMaxHP
+	ld d, 0
+.loop
+	ld a, c
+	sub 6
+	ld c, a
+	ld a, b
+	sbc 0
+	ld b, a
+	jr c, .done
+	inc d
+	jr .loop
+.done
+	ld c, d
+	ld b, 0
+	ld a, c
+	and a
+	ret nz
+	inc c
 	ret
 
 GetEighthMaxHP:
@@ -4126,7 +4149,8 @@ SpikesDamage:
 	ld bc, UpdateEnemyHUD
 .ok
 
-	bit SCREENS_SPIKES, [hl]
+	ld a, [hl]
+	and SCREENS_SPIKES_MASK
 	ret z
 
 	; Flying-types aren't affected by Spikes.
@@ -4140,10 +4164,25 @@ SpikesDamage:
 
 	push bc
 
+	push hl
 	ld hl, BattleText_UserHurtBySpikes ; "hurt by SPIKES!"
 	call StdBattleTextbox
+	pop hl
 
+	; HC-ENGINE: 1/8, 1/6 and 1/4 of max HP for one, two and three layers.
+	ld a, [hl]
+	bit SCREENS_SPIKES_3, a
+	jr nz, .three_layers
+	bit SCREENS_SPIKES_2, a
+	jr nz, .two_layers
 	call GetEighthMaxHP
+	jr .spikes_hp
+.two_layers
+	call GetSixthMaxHP
+	jr .spikes_hp
+.three_layers
+	call GetQuarterMaxHP
+.spikes_hp
 	call SubtractHPFromTarget
 
 	pop hl

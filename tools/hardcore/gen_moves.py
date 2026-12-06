@@ -130,14 +130,8 @@ assert len(NEW) == 39, len(NEW)
 
 # Moves whose engine effect cannot match Showdown exactly.
 APPROX = {
+    # Flare Blitz, the Fangs, Rapid Spin, Spikes and the recoil fractions now follow Showdown (engine pass 3, test_rules2.py)
     "DRAIN_KISS": "Crystal's leech effect drains 50%, Showdown 75%",
-    "FLARE_BLITZ": "no burn chance; recoil is Crystal's 25%",
-    "BRAVE_BIRD": "recoil is Crystal's 25%",
-    "WOOD_HAMMER": "recoil is Crystal's 25%",
-    "WILD_CHARGE": "recoil is Crystal's 25%",
-    "THUNDER_FANG": "only the 10% paralysis, no flinch",
-    "FIRE_FANG": "only the 10% burn, no flinch",
-    "ICE_FANG": "only the 10% freeze, no flinch",
     "AURA_SPHERE": "always-hit effect",
     "BRICK_BREAK": "does not remove screens",
     "FOCUS_BLAST": "10% Special Defense drop kept",

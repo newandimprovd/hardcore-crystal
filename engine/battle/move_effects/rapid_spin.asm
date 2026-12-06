@@ -16,9 +16,12 @@ BattleCommand_ClearHazards:
 	ld hl, wEnemyScreens
 	ld de, wEnemyWrapCount
 .got_screens_wrap
-	bit SCREENS_SPIKES, [hl]
+	ld a, [hl]
+	and SCREENS_SPIKES_MASK
 	jr z, .no_spikes
-	res SCREENS_SPIKES, [hl]
+	ld a, [hl]
+	and $ff ^ SCREENS_SPIKES_MASK ; HC-ENGINE: clears every layer
+	ld [hl], a
 	ld hl, BlewSpikesText
 	push de
 	call StdBattleTextbox
