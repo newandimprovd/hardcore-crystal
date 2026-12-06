@@ -122,7 +122,7 @@ AI_Redundant:
 
 .Spikes:
 	ld a, [wPlayerScreens]
-	bit SCREENS_SPIKES, a
+	bit SCREENS_SPIKES_3, a ; HC-ENGINE: only the third layer is redundant
 	ret
 
 .Foresight:
