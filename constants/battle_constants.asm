@@ -219,11 +219,13 @@ DEF ALL_STATUS EQU (1 << PSN) | (1 << BRN) | (1 << FRZ) | (1 << PAR) | SLP_MASK
 ; wPlayerScreens or wEnemyScreens bit flags
 	const_def
 	const SCREENS_SPIKES
-	const_skip
+	const SCREENS_SPIKES_2 ; HC-ENGINE: second layer (was unused)
 	const SCREENS_SAFEGUARD
 	const SCREENS_LIGHT_SCREEN
 	const SCREENS_REFLECT
 	const SCREENS_UNUSED
+	const SCREENS_SPIKES_3 ; HC-ENGINE: third layer
+DEF SCREENS_SPIKES_MASK EQU (1 << SCREENS_SPIKES) | (1 << SCREENS_SPIKES_2) | (1 << SCREENS_SPIKES_3)
 
 ; values in wBattleWeather
 	const_def

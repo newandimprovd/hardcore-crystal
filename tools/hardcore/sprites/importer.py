@@ -170,7 +170,7 @@ def _rect(mask, box, mirror=True):
             int(round(left + (right - left) * x0)), int(round(left + (right - left) * x1)))
 
 
-def back_view(idx, mask, face=(), belly=(), flat=False, fill=None, arms=(), hands=(), mirror_boxes=True):
+def back_view(idx, mask, face=(), belly=(), flat=False, fill=None, arms=(), hands=(), mirror_boxes=True, torso=(), auto=False):
     """Turns a mirrored front picture into a view from behind.  Each `face` box (fractions of the front picture's bounding box) is an ellipse in which
     the eyes, mouth, teeth, nose and inner lines are wiped: interior white and black pixels and small patches of the other colour take the colour that
     dominates the ellipse, so the head reads as the back of a head.  Large patches of colour (a mane, armour, a hood) and the outline pixels on the
@@ -221,11 +221,26 @@ def back_view(idx, mask, face=(), belly=(), flat=False, fill=None, arms=(), hand
                 k = body
                 hit = reg & (idx != 3) & (idx != body)
             out = np.where(hit, k, out)
+    for tb in torso:
+        # the chest and the front of the arms become a back: interior black lines and highlights go, then a dashed black spine runs down the middle
+        r0, r1, c0, c1 = _rect(mask, tb["box"], mirror=False)
+        cy, cx = (r0 + r1 - 1) / 2, (c0 + c1 - 1) / 2
+        sel = ((yy - cy) / max((r1 - r0) / 2, 0.5)) ** 2 + ((xx - cx) / max((c1 - c0) / 2, 0.5)) ** 2 <= 1.0
+        reg = sel & interior
+        k = 1 if ((out == 1) & reg).sum() >= ((out == 2) & reg).sum() else 2
+        out = np.where(reg & ((out == 0) | (out == 3)), k, out)
+        if tb.get("spine", True):
+            col = int(round(cx))
+            for y in range(r0, r1):
+                if 0 <= y < n and 0 <= col < n and reg[y, col] and (y - r0) % 3 != 2:
+                    out[y, col] = 3
     if hands:
         # hands, fists and claws held in front of the body: wiped like a face (boxes are in the BACK picture's orientation)
         out = back_view(out, mask, face=[h for h in hands], flat=True, mirror_boxes=False)
     if arms:
         out, mask = draw_arms(out, mask, arms)
+    if auto:
+        out, mask = auto_arms(out, mask)
     return out.astype(np.int8)
 
 
@@ -300,6 +315,89 @@ def draw_arms(idx, mask, arms):
     return out.astype(np.int8), m
 
 
+def auto_arms(idx, mask, hang=12, min_angle=40):
+    """Finds arms without any hand placed boxes and swings them down to hang at the sides, as they do seen from behind.  The thick core of the
+    silhouette (head, torso, thighs: what survives a morphological opening) is taken away, and every thin piece that sticks out of it at shoulder
+    height (a limb, a held bone, a raised claw) is an arm if it points sideways or up (more than `min_angle` degrees from straight down).  Each arm is
+    rotated about the point where it joins the core until it points down and `hang` degrees away from the body; the pixels keep their colours, so a held
+    bone or club comes along; fists and claws (white at the far end) take the arm's colour; the arm gets a black contour against the body.  Tails,
+    horns, ears and wings (low or high attachment, or thick) stay where they are."""
+    from scipy import ndimage
+    n = idx.shape[0]
+    ys, xs = np.where(mask.any(1))[0], np.where(mask.any(0))[0]
+    top, bot, left, right = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    H, Wd = bot - top, right - left
+    centre = (left + right) / 2
+    r = max(2, int(round(0.085 * min(H, Wd))))
+    disk = ndimage.generate_binary_structure(2, 1)
+    disk = ndimage.iterate_structure(disk, r)
+    core = ndimage.binary_opening(mask, structure=disk)
+    lab, cnt = ndimage.label(mask & ~core, structure=np.ones((3, 3)))
+    out, m = idx.copy(), mask.copy()
+    yy, xx = np.mgrid[0:n, 0:n]
+    grown = ndimage.binary_dilation(core, structure=np.ones((3, 3)))
+    moved = np.zeros(mask.shape, bool)
+    new_px = []
+    for c in range(1, cnt + 1):
+        q = lab == c
+        area = int(q.sum())
+        if area < 6:
+            continue
+        att = ndimage.binary_dilation(q, structure=np.ones((3, 3))) & core
+        if not att.any():
+            continue
+        ay, ax = np.nonzero(att)
+        px, py = ax.mean(), ay.mean()
+        qy, qx = np.nonzero(q)
+        dist = np.hypot(qx - px, qy - py)
+        L = dist.max()
+        if L < 5 or area / L > 6.5:
+            continue                                        # too short, or thick like a wing
+        fy = (py - top) / H
+        if not (0.18 <= fy <= 0.64):
+            continue                                        # horns and ears up high, tails and feet down low
+        if abs(px - centre) < 0.12 * Wd:
+            continue
+        cx, cy = qx.mean(), qy.mean()
+        cur = np.degrees(np.arctan2(cx - px, cy - py))
+        side = 1 if px > centre else -1
+        if abs(cur) < min_angle and np.sign(cur) == side:
+            continue                                        # already hangs
+        if np.sign(cur) == -side and abs(cur) < min_angle:
+            continue
+        delta = np.radians(side * hang) - np.radians(cur)
+        # fists and claws: white pixels in the far part take the arm's colour
+        k = 1 if ((out == 1) & q).sum() >= ((out == 2) & q).sum() else 2
+        far = q & (np.hypot(xx - px, yy - py) > 0.6 * L)
+        arm_cols = np.where(far & (out == 0), k, out)
+        rel_x, rel_y = xx - px, yy - py
+        rr = np.hypot(rel_x, rel_y)
+        phi = np.arctan2(rel_x, rel_y) - delta
+        sx = np.rint(px + rr * np.sin(phi)).astype(int)
+        sy = np.rint(py + rr * np.cos(phi)).astype(int)
+        ok = (sx >= 0) & (sx < n) & (sy >= 0) & (sy < n)
+        dst = np.zeros(mask.shape, bool)
+        dst[ok] = q[sy[ok], sx[ok]]
+        col = np.zeros_like(out)
+        col[ok] = arm_cols[sy[ok], sx[ok]]
+        moved |= q
+        new_px.append((dst, col))
+    if not new_px:
+        return out, m
+    out = np.where(moved, 0, out)
+    m = m & ~moved
+    for dst, col in new_px:
+        out = np.where(dst, col, out)
+        m = m | dst
+        pd = np.pad(dst, 1, constant_values=False)
+        edge = dst & ~(pd[:-2, 1:-1] & pd[2:, 1:-1] & pd[1:-1, :-2] & pd[1:-1, 2:])
+        pm = np.pad(m & ~dst, 1, constant_values=False)
+        touch = pm[:-2, 1:-1] | pm[2:, 1:-1] | pm[1:-1, :-2] | pm[1:-1, 2:]
+        out = np.where(edge & touch, 3, out)
+    out = clean(np.where(m, out, 0).astype(np.int8), m)
+    return out.astype(np.int8), m
+
+
 def convert_mirror(path, pal8, size=48, drop_c2=False, back=None, **kw):
     """A stand-in back picture made from the front sprite: mirrored, smaller, and with colour 2 folded into colour 1 when it only marks
     front-only details such as a belly patch (drop_c2).  `back` ({"face": [...], "belly": [...]}, see back_view and backview.json) then wipes the
@@ -313,5 +411,5 @@ def convert_mirror(path, pal8, size=48, drop_c2=False, back=None, **kw):
         idx = np.where(idx == 2, 1, idx)
     idx = clean(idx, mask)
     if back:
-        idx = back_view(idx, mask, back.get("face", ()), back.get("belly", ()), back.get("flat", False), back.get("fill"), back.get("arms", ()), back.get("hands", ()))
+        idx = back_view(idx, mask, back.get("face", ()), back.get("belly", ()), back.get("flat", False), back.get("fill"), back.get("arms", ()), back.get("hands", ()), True, back.get("torso", ()), back.get("auto", False))
     return idx

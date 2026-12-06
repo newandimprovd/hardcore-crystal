@@ -5702,11 +5702,9 @@ BattleCommand_TrapTarget:
 	bit SUBSTATUS_SUBSTITUTE, a
 	ret nz
 	call Random
-	; trapped for 2-5 turns
-	and %11
-	inc a
-	inc a
-	inc a
+	; HC-ENGINE: 4 or 5 turns of damage like Showdown (the counter also holds the release turn)
+	and 1
+	add 5
 	ld [hl], a
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVar
@@ -5749,15 +5747,46 @@ BattleCommand_Recoil:
 	ld a, BATTLE_VARS_MOVE_ANIM
 	call GetBattleVar
 	ld d, a
-; get 1/4 damage or 1 HP, whichever is higher
+; HC-ENGINE: Showdown recoil, rounded to the nearest HP: 1/3 of the damage
+; for Double-Edge, Brave Bird, Wood Hammer and Flare Blitz, 1/4 for the rest.
+; At least 1 HP.
 	ld a, [wCurDamage]
 	ld b, a
 	ld a, [wCurDamage + 1]
 	ld c, a
+	ld a, d
+	cp DOUBLE_EDGE
+	jr z, .one_third
+	cp BRAVE_BIRD
+	jr z, .one_third
+	cp WOOD_HAMMER
+	jr z, .one_third
+	cp FLARE_BLITZ
+	jr z, .one_third
+	inc bc
+	inc bc
 	srl b
 	rr c
 	srl b
 	rr c
+	jr .got_recoil
+.one_third
+	inc bc
+	ld de, 0
+.divide_by_3
+	ld a, c
+	sub 3
+	ld c, a
+	ld a, b
+	sbc 0
+	ld b, a
+	jr c, .third_done
+	inc de
+	jr .divide_by_3
+.third_done
+	ld b, d
+	ld c, e
+.got_recoil
 	ld a, b
 	or c
 	jr nz, .min_damage

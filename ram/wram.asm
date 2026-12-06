@@ -463,12 +463,14 @@ wPlayerMinimized:: db
 
 wPlayerScreens::
 ; bit
-; 0 spikes
-; 1
+; 0 spikes, first layer
+; 1 spikes, second layer
 ; 2 safeguard
 ; 3 light screen
 ; 4 reflect
-; 5-7 unused
+; 5 unused
+; 6 spikes, third layer
+; 7 unused
 	db
 
 wEnemyScreens::
