@@ -157,4 +157,8 @@
 	const EFFECT_BEAT_UP
 	const EFFECT_FLY
 	const EFFECT_DEFENSE_CURL
+	const EFFECT_FIRE_FANG ; HC-ENGINE: status 10 percent and flinch 10 percent, rolled apart
+	const EFFECT_THUNDER_FANG
+	const EFFECT_ICE_FANG
+	const EFFECT_FLARE_BLITZ ; HC-ENGINE: recoil plus 10 percent burn
 DEF NUM_MOVE_EFFECTS EQU const_value

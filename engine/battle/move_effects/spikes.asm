@@ -6,14 +6,22 @@ BattleCommand_Spikes:
 	ld hl, wPlayerScreens
 .got_screens
 
-; Fails if spikes are already down!
+; HC-ENGINE: up to three layers like Showdown; fails at three.
 
 	bit SCREENS_SPIKES, [hl]
+	jr z, .layer_1
+	bit SCREENS_SPIKES_2, [hl]
+	jr z, .layer_2
+	bit SCREENS_SPIKES_3, [hl]
 	jr nz, .failed
-
-; Nothing else stops it from working.
-
+	set SCREENS_SPIKES_3, [hl]
+	jr .laid
+.layer_2
+	set SCREENS_SPIKES_2, [hl]
+	jr .laid
+.layer_1
 	set SCREENS_SPIKES, [hl]
+.laid
 
 	call AnimateCurrentMove
 

@@ -34,7 +34,7 @@ Moves:
 	move WHIRLWIND,    EFFECT_FORCE_SWITCH,        0, NORMAL,       100, 20,   0
 	move FLY,          EFFECT_FLY,                 90, FLYING,         95, 15,   0
 	move BIND,         EFFECT_TRAP_TARGET,         15, NORMAL,         85, 20,   0
-	move FIRE_FANG,       EFFECT_BURN_HIT,                65, FIRE,          95, 15,  10
+	move FIRE_FANG,       EFFECT_FIRE_FANG,               65, FIRE,          95, 15,  10
 	move AQUA_TAIL,       EFFECT_NORMAL_HIT,              90, WATER,         90, 10,   0
 	move IRON_HEAD,       EFFECT_FLINCH_HIT,              80, STEEL,        100, 15,  30
 	move DOUBLE_KICK,  EFFECT_DOUBLE_HIT,         30, FIGHTING,     100, 30,   0
@@ -135,10 +135,10 @@ Moves:
 	move MIRROR_MOVE,  EFFECT_MIRROR_MOVE,         0, FLYING,       100, 20,   0
 	move SELFDESTRUCT, EFFECT_SELFDESTRUCT,      200, NORMAL,       100,  5,   0
 	move ENERGY_BALL,     EFFECT_SP_DEF_DOWN_HIT,         90, GRASS,        100, 10,  10
-	move THUNDER_FANG,    EFFECT_PARALYZE_HIT,            65, ELECTRIC,      95, 15,  10
+	move THUNDER_FANG,    EFFECT_THUNDER_FANG,            65, ELECTRIC,      95, 15,  10
 	move AQUA_JET,        EFFECT_PRIORITY_HIT,            40, WATER,        100, 20,   0
 	move SLUDGE,       EFFECT_POISON_HIT,         65, POISON,       100, 20,  30
-	move ICE_FANG,        EFFECT_FREEZE_HIT,              65, ICE,           95, 15,  10
+	move ICE_FANG,        EFFECT_ICE_FANG,                65, ICE,           95, 15,  10
 	move FIRE_BLAST,   EFFECT_BURN_HIT,          110, FIRE,           85,   5,  10
 	move WATERFALL,    EFFECT_FLINCH_HIT,          80, WATER,        100, 15,   20
 	move CLAMP,        EFFECT_TRAP_TARGET,         35, WATER,          85, 15,   0
@@ -159,7 +159,7 @@ Moves:
 	move SKY_ATTACK,   EFFECT_SKY_ATTACK,        140, FLYING,        90,  5,   0
 	move TRANSFORM,    EFFECT_TRANSFORM,           0, NORMAL,       100, 10,   0
 	move STONE_EDGE,      EFFECT_NORMAL_HIT,             100, ROCK,          80,  5,   0
-	move FLARE_BLITZ,     EFFECT_RECOIL_HIT,             120, FIRE,         100, 15,   0
+	move FLARE_BLITZ,     EFFECT_FLARE_BLITZ,            120, FIRE,         100, 15,  10
 	move SPORE,        EFFECT_SLEEP,               0, GRASS,        100, 15,   0
 	move FLASH,        EFFECT_ACCURACY_DOWN,         0, NORMAL,        100, 20,   0
 	move AURA_SPHERE,     EFFECT_ALWAYS_HIT,              80, FIGHTING,     100, 20,   0
@@ -242,7 +242,7 @@ Moves:
 	move BATON_PASS,   EFFECT_BATON_PASS,          0, NORMAL,       100, 40,   0
 	move ENCORE,       EFFECT_ENCORE,              0, NORMAL,       100,  5,   0
 	move PURSUIT,      EFFECT_PURSUIT,            40, DARK,         100, 20,   0
-	move RAPID_SPIN,   EFFECT_RAPID_SPIN,          50, NORMAL,       100, 40,   0
+	move RAPID_SPIN,   EFFECT_RAPID_SPIN,          50, NORMAL,       100, 40, 100
 	move SWEET_SCENT,  EFFECT_EVASION_DOWN,        0, NORMAL,       100, 20,   0
 	move IRON_TAIL,    EFFECT_DEFENSE_DOWN_HIT,  100, STEEL,         75, 15,  30
 	move METAL_CLAW,   EFFECT_ATTACK_UP_HIT,      50, STEEL,         95, 35,  10
