@@ -16,11 +16,12 @@ DisStreet4Hermit:
 	jumptextfaceplayer DisStreet4HermitText
 
 DisStreet4HermitText:
-	text "I forgave my"
-	line "betrayer. Now we"
-	para "share a block of"
-	line "ice. It is a small"
-	para "block."
+	text "The wind comes"
+	line "from the wings of"
+	para "something large. I"
+	line "choose not to look"
+	para "up. I have good"
+	line "habits."
 	done
 
 DisStreet4AfterText:
@@ -168,16 +169,16 @@ DisStreet4_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 23, 21, BGEVENT_ITEM, DisStreet4Hidden
+	bg_event  6, 17, BGEVENT_ITEM, DisStreet4Hidden
 
 	def_object_events
-	object_event 24, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet4Pickup, EVENT_GEN_DIS_STREET4_PICKUP
-	object_event 20, 18, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet4Hermit, -1
+	object_event 35, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet4Pickup, EVENT_GEN_DIS_STREET4_PICKUP
+	object_event 35,  7, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet4Hermit, -1
 	object_event  5,  4, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer0, -1
-	object_event  9,  8, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer1, -1
-	object_event  9, 13, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer2, -1
-	object_event 13, 17, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer3, -1
-	object_event 17, 12, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer4, -1
-	object_event 21,  8, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer5, -1
-	object_event 21, 13, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer6, -1
+	object_event  5,  9, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer1, -1
+	object_event 11, 10, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer2, -1
+	object_event 17, 17, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer3, -1
+	object_event 23,  6, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer4, -1
+	object_event 23, 11, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer5, -1
+	object_event 29, 12, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer6, -1
 

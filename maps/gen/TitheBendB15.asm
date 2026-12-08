@@ -13,12 +13,10 @@ TitheBendB15Hermit:
 	jumptextfaceplayer TitheBendB15HermitText
 
 TitheBendB15HermitText:
-	text "Out here nobody"
-	line "asks for my"
-	para "papers. The"
-	line "squirrels ask for"
-	para "my nuts. It is a"
-	line "fair trade."
+	text "The Mayor promised"
+	line "me a house. I am"
+	para "living in his"
+	line "promise. It leaks."
 	done
 
 TitheBendB15_MapEvents:
@@ -29,8 +27,8 @@ TitheBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18,  4, BGEVENT_ITEM, TitheBendB15Hidden
+	bg_event 14, 15, BGEVENT_ITEM, TitheBendB15Hidden
 
 	def_object_events
-	object_event 18,  6, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
+	object_event 15, 21, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
 

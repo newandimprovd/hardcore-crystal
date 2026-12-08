@@ -15,11 +15,11 @@ GroveStreet11PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet11PokecenterNpc0Text
 
 GroveStreet11PokecenterNpc0Text:
-	text "I stopped wearing"
-	line "clothes. The cold"
-	para "has opinions. The"
-	line "bees have"
-	para "complaints."
+	text "The elders say all"
+	line "things are shared."
+	para "I asked for their"
+	line "stew. They said"
+	para "not that one."
 	done
 
 GroveStreet11Pokecenter_MapEvents:

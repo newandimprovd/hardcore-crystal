@@ -13,12 +13,12 @@ TitheBendB13Hermit:
 	jumptextfaceplayer TitheBendB13HermitText
 
 TitheBendB13HermitText:
-	text "The noise of the"
-	line "city followed me"
-	para "here and sat down."
-	line "We do not speak."
-	para "It is a mutual"
-	line "understanding."
+	text "Out here nobody"
+	line "asks for my"
+	para "papers. The"
+	line "squirrels ask for"
+	para "my nuts. It is a"
+	line "fair trade."
 	done
 
 TitheBendB13_MapEvents:
@@ -29,8 +29,8 @@ TitheBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 18, BGEVENT_ITEM, TitheBendB13Hidden
+	bg_event 12, 11, BGEVENT_ITEM, TitheBendB13Hidden
 
 	def_object_events
-	object_event 10, 19, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
+	object_event  6, 12, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
 

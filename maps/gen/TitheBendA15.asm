@@ -13,12 +13,9 @@ TitheBendA15Hermit:
 	jumptextfaceplayer TitheBendA15HermitText
 
 TitheBendA15HermitText:
-	text "I used to be a"
-	line "priest. Now I am a"
-	para "hermit. The pay is"
-	line "identical and the"
-	para "confessions are"
-	line "shorter."
+	text "Do not drink from"
+	line "the stream. It has"
+	para "been taxed."
 	done
 
 TitheBendA15_MapEvents:
@@ -29,8 +26,8 @@ TitheBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13, 19, BGEVENT_ITEM, TitheBendA15Hidden
+	bg_event  7, 19, BGEVENT_ITEM, TitheBendA15Hidden
 
 	def_object_events
-	object_event  2, 20, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
+	object_event  2, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
 

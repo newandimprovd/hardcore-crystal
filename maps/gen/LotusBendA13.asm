@@ -13,12 +13,12 @@ LotusBendA13Hermit:
 	jumptextfaceplayer LotusBendA13HermitText
 
 LotusBendA13HermitText:
-	text "A man in a white"
-	line "suit asked if I am"
-	para "happy. I said"
-	line "relaxed. He smiled"
-	para "and left. I have"
-	line "not slept since."
+	text "I have forgotten"
+	line "what day it is. It"
+	para "is wonderful."
+	line "Nobody has told"
+	para "me. I hope it"
+	line "stays that way."
 	done
 
 LotusBendA13_MapEvents:
@@ -29,8 +29,8 @@ LotusBendA13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 16, 22, BGEVENT_ITEM, LotusBendA13Hidden
+	bg_event 18, 22, BGEVENT_ITEM, LotusBendA13Hidden
 
 	def_object_events
-	object_event 18, 23, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
+	object_event 14, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
 

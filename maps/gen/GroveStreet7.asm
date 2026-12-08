@@ -9,6 +9,19 @@ GroveStreet7_MapScripts:
 GroveStreet7Pickup:
 	itemball TM_FIRE_PUNCH
 
+GroveStreet7Hidden:
+	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET7_HIDDEN
+
+GroveStreet7Hermit:
+	jumptextfaceplayer GroveStreet7HermitText
+
+GroveStreet7HermitText:
+	text "I quit the hunt."
+	line "Now I gather. The"
+	para "salad has so far"
+	line "not fought back."
+	done
+
 GroveStreet7AfterText:
 	text_far HC_AfterText_A2
 	text_end
@@ -151,14 +164,16 @@ GroveStreet7_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 18, 31, BGEVENT_ITEM, GroveStreet7Hidden
 
 	def_object_events
-	object_event  4, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet7Pickup, EVENT_GEN_GROVE_STREET7_PICKUP
-	object_event  8, 28, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer0, -1
-	object_event  4, 24, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer1, -1
-	object_event  9, 24, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer2, -1
-	object_event  7, 20, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer3, -1
-	object_event  6, 16, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer4, -1
-	object_event  2, 12, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer5, -1
-	object_event  7, 12, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer6, -1
+	object_event 18, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet7Pickup, EVENT_GEN_GROVE_STREET7_PICKUP
+	object_event 13, 34, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet7Hermit, -1
+	object_event  6, 38, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer0, -1
+	object_event 11, 38, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer1, -1
+	object_event  2, 32, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer2, -1
+	object_event 11, 26, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer3, -1
+	object_event  4, 20, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer4, -1
+	object_event 10, 14, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer5, -1
+	object_event 15, 14, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer6, -1
 

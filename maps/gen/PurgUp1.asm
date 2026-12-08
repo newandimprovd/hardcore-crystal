@@ -19,23 +19,6 @@ PurgUp1AfterScript:
 	end
 
 PurgUp1Trainer0SeenText:
-	text "Do you believe in"
-	line "reincarnation? I"
-	para "do. I also believe"
-	line "I was a mattress"
-	para "last time."
-	done
-
-PurgUp1Trainer0BeatenText:
-	text "I yield. Please"
-	line "spare me the"
-	para "sequel."
-	done
-
-PurgUp1Trainer0:
-	trainer U_SERFF, 137, EVENT_GEN_PURG_UP1_0, PurgUp1Trainer0SeenText, PurgUp1Trainer0BeatenText, 0, PurgUp1AfterScript
-
-PurgUp1Trainer1SeenText:
 	text "I'm only here for"
 	line "the philosophy."
 	para "You're here for"
@@ -44,7 +27,7 @@ PurgUp1Trainer1SeenText:
 	line "middle."
 	done
 
-PurgUp1Trainer1BeatenText:
+PurgUp1Trainer0BeatenText:
 	text "I thought dying"
 	line "would be the last"
 	para "indignity. I was"
@@ -53,10 +36,10 @@ PurgUp1Trainer1BeatenText:
 	line "wrong."
 	done
 
-PurgUp1Trainer1:
-	trainer T_NUN, 137, EVENT_GEN_PURG_UP1_1, PurgUp1Trainer1SeenText, PurgUp1Trainer1BeatenText, 0, PurgUp1AfterScript
+PurgUp1Trainer0:
+	trainer T_SUIT, 141, EVENT_GEN_PURG_UP1_0, PurgUp1Trainer0SeenText, PurgUp1Trainer0BeatenText, 0, PurgUp1AfterScript
 
-PurgUp1Trainer2SeenText:
+PurgUp1Trainer1SeenText:
 	text "I know the answer"
 	line "to everything."
 	para "I've just"
@@ -64,16 +47,16 @@ PurgUp1Trainer2SeenText:
 	para "question."
 	done
 
-PurgUp1Trainer2BeatenText:
+PurgUp1Trainer1BeatenText:
 	text "That hurt in a"
 	line "very metaphysical"
 	para "way."
 	done
 
-PurgUp1Trainer2:
-	trainer T_NUN, 138, EVENT_GEN_PURG_UP1_2, PurgUp1Trainer2SeenText, PurgUp1Trainer2BeatenText, 0, PurgUp1AfterScript
+PurgUp1Trainer1:
+	trainer T_NUN, 139, EVENT_GEN_PURG_UP1_1, PurgUp1Trainer1SeenText, PurgUp1Trainer1BeatenText, 0, PurgUp1AfterScript
 
-PurgUp1Trainer3SeenText:
+PurgUp1Trainer2SeenText:
 	text "What is the sound"
 	line "of one hand"
 	para "clapping? It's the"
@@ -81,47 +64,47 @@ PurgUp1Trainer3SeenText:
 	para "hitting you."
 	done
 
-PurgUp1Trainer3BeatenText:
+PurgUp1Trainer2BeatenText:
 	text "Fine. Go on. Be"
 	line "the protagonist."
 	done
 
-PurgUp1Trainer3:
-	trainer G_BARD, 131, EVENT_GEN_PURG_UP1_3, PurgUp1Trainer3SeenText, PurgUp1Trainer3BeatenText, 0, PurgUp1AfterScript
+PurgUp1Trainer2:
+	trainer U_SERF, 134, EVENT_GEN_PURG_UP1_2, PurgUp1Trainer2SeenText, PurgUp1Trainer2BeatenText, 0, PurgUp1AfterScript
 
-PurgUp1Trainer4SeenText:
+PurgUp1Trainer3SeenText:
 	text "Do you feel that"
 	line "draught? That's"
 	para "eternity. It's"
 	line "drafty, isn't it."
 	done
 
-PurgUp1Trainer4BeatenText:
+PurgUp1Trainer3BeatenText:
 	text "Don't mind me. I'm"
 	line "resting my"
 	para "argument."
 	done
 
-PurgUp1Trainer4:
-	trainer U_SERFF, 138, EVENT_GEN_PURG_UP1_4, PurgUp1Trainer4SeenText, PurgUp1Trainer4BeatenText, 0, PurgUp1AfterScript
+PurgUp1Trainer3:
+	trainer G_ELDER, 145, EVENT_GEN_PURG_UP1_3, PurgUp1Trainer3SeenText, PurgUp1Trainer3BeatenText, 0, PurgUp1AfterScript
 
-PurgUp1Trainer5SeenText:
+PurgUp1Trainer4SeenText:
 	text "I'm one of the"
 	line "unburied. Have you"
 	para "got a shovel? No?"
 	line "Then a Pokemon."
 	done
 
-PurgUp1Trainer5BeatenText:
+PurgUp1Trainer4BeatenText:
 	text "Good. Now I can"
 	line "nap. Or not nap."
 	para "It's all the same."
 	done
 
-PurgUp1Trainer5:
-	trainer G_ELDER, 142, EVENT_GEN_PURG_UP1_5, PurgUp1Trainer5SeenText, PurgUp1Trainer5BeatenText, 0, PurgUp1AfterScript
+PurgUp1Trainer4:
+	trainer G_ELDER, 146, EVENT_GEN_PURG_UP1_4, PurgUp1Trainer4SeenText, PurgUp1Trainer4BeatenText, 0, PurgUp1AfterScript
 
-PurgUp1Trainer6SeenText:
+PurgUp1Trainer5SeenText:
 	text "They told me I'd"
 	line "meet the people I"
 	para "loved. They didn't"
@@ -129,15 +112,49 @@ PurgUp1Trainer6SeenText:
 	para "line ahead of me."
 	done
 
-PurgUp1Trainer6BeatenText:
+PurgUp1Trainer5BeatenText:
 	text "I told the others"
 	line "you'd win. I'm the"
 	para "only one who lost"
 	line "money."
 	done
 
+PurgUp1Trainer5:
+	trainer T_NUN, 140, EVENT_GEN_PURG_UP1_5, PurgUp1Trainer5SeenText, PurgUp1Trainer5BeatenText, 0, PurgUp1AfterScript
+
+PurgUp1Trainer6SeenText:
+	text "I died of boredom."
+	line "This is the first"
+	para "interesting thing"
+	line "that has happened"
+	para "to me."
+	done
+
+PurgUp1Trainer6BeatenText:
+	text "I lost? How"
+	line "terribly"
+	para "philosophical of"
+	line "me."
+	done
+
 PurgUp1Trainer6:
-	trainer U_SERFF, 139, EVENT_GEN_PURG_UP1_6, PurgUp1Trainer6SeenText, PurgUp1Trainer6BeatenText, 0, PurgUp1AfterScript
+	trainer G_ELDER, 147, EVENT_GEN_PURG_UP1_6, PurgUp1Trainer6SeenText, PurgUp1Trainer6BeatenText, 0, PurgUp1AfterScript
+
+PurgUp1Trainer7SeenText:
+	text "I once had seven"
+	line "wives. Now I have"
+	para "a cave and no"
+	line "hobby. Let's"
+	para "battle."
+	done
+
+PurgUp1Trainer7BeatenText:
+	text "That was not in my"
+	line "notes."
+	done
+
+PurgUp1Trainer7:
+	trainer T_NUN, 141, EVENT_GEN_PURG_UP1_7, PurgUp1Trainer7SeenText, PurgUp1Trainer7BeatenText, 0, PurgUp1AfterScript
 
 PurgUp1Hermit0:
 	faceplayer
@@ -150,7 +167,7 @@ PurgUp1Hermit0:
 	waitbutton
 	closetext
 	winlosstext PurgUp1Hermit0BeatenText, 0
-	loadtrainer G_GRANNY, 139
+	loadtrainer G_GRANNY, 142
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_PURG_UP1_HERMIT0
@@ -226,7 +243,7 @@ PurgUp1Hermit1:
 	waitbutton
 	closetext
 	winlosstext PurgUp1Hermit1BeatenText, 0
-	loadtrainer G_SHAMAN, 140
+	loadtrainer G_SHAMAN, 144
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_PURG_UP1_HERMIT1
@@ -296,23 +313,24 @@ PurgUp1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 25,  7, PURG_THRESHOLD, 8
-	warp_event 13, 29, PURG_UP2, 1
+	warp_event 47,  9, PURG_THRESHOLD, 8
+	warp_event 31, 49, PURG_UP2, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event 20, 31, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, PurgUp1Trainer0, -1
-	object_event 23, 29, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer1, -1
-	object_event 25, 10, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, PurgUp1Trainer2, -1
-	object_event 22, 34, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer3, -1
-	object_event 25, 21, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer4, -1
-	object_event 16, 28, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, PurgUp1Trainer5, -1
-	object_event 27, 26, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer6, -1
-	object_event 30, 16, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PurgUp1Hermit0, -1
-	object_event 16, 12, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgUp1Hermit1, -1
-	object_event 23, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgUp1BALL0, EVENT_GEN_PURG_UP1_BALL0
-	object_event 22, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgUp1BALL1, EVENT_GEN_PURG_UP1_BALL1
+	object_event 13, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer0, -1
+	object_event 32, 23, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, PurgUp1Trainer1, -1
+	object_event 34, 40, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, PurgUp1Trainer2, -1
+	object_event 13, 28, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer3, -1
+	object_event 18, 15, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer4, -1
+	object_event 40, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer5, -1
+	object_event 14, 33, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgUp1Trainer6, -1
+	object_event 32, 44, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, PurgUp1Trainer7, -1
+	object_event 14, 38, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PurgUp1Hermit0, -1
+	object_event 20, 26, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgUp1Hermit1, -1
+	object_event 14, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgUp1BALL0, EVENT_GEN_PURG_UP1_BALL0
+	object_event 44, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgUp1BALL1, EVENT_GEN_PURG_UP1_BALL1
 

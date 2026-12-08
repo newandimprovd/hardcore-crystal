@@ -13,10 +13,11 @@ DisBendB7Hermit:
 	jumptextfaceplayer DisBendB7HermitText
 
 DisBendB7HermitText:
-	text "The only company"
-	line "here is regret. At"
-	para "least he is"
-	line "punctual."
+	text "Come back in a"
+	line "century. I will be"
+	para "less angry. Or the"
+	line "same. The numbers"
+	para "are close."
 	done
 
 DisBendB7_MapEvents:

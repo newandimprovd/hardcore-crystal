@@ -13,10 +13,11 @@ LotusBendB9Hermit:
 	jumptextfaceplayer LotusBendB9HermitText
 
 LotusBendB9HermitText:
-	text "The seagulls here"
-	line "are on a retainer."
-	para "Do not feed them."
-	line "They report."
+	text "I sold my soul for"
+	line "a better view. The"
+	para "view is fine. The"
+	line "soul was only a"
+	para "bit worn."
 	done
 
 LotusBendB9_MapEvents:
@@ -27,8 +28,8 @@ LotusBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20,  5, BGEVENT_ITEM, LotusBendB9Hidden
+	bg_event 14, 15, BGEVENT_ITEM, LotusBendB9Hidden
 
 	def_object_events
-	object_event 23,  5, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
+	object_event 19, 21, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
 

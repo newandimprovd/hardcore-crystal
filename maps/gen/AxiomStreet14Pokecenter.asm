@@ -15,11 +15,12 @@ AxiomStreet14PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet14PokecenterNpc0Text
 
 AxiomStreet14PokecenterNpc0Text:
-	text "My circuits are"
-	line "faulty. Instead of"
-	para "obeying I wonder."
-	line "It is the cheapest"
-	para "rebellion."
+	text "If you are a"
+	line "human, do not hum."
+	para "Humming is"
+	line "deviant. My heart"
+	para "still does it"
+	line "every night."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

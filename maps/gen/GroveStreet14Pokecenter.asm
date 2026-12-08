@@ -15,12 +15,11 @@ GroveStreet14PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet14PokecenterNpc0Text
 
 GroveStreet14PokecenterNpc0Text:
-	text "I tried to join"
-	line "the commune. They"
-	para "asked for my"
-	line "savings, my shoes"
-	para "and my opinions. I"
-	line "kept the opinions."
+	text "I am the commune's"
+	line "official loner. It"
+	para "is a rotating"
+	line "post. I have held"
+	para "it since spring."
 	done
 
 GroveStreet14Pokecenter_MapEvents:

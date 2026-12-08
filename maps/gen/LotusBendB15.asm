@@ -13,9 +13,11 @@ LotusBendB15Hermit:
 	jumptextfaceplayer LotusBendB15HermitText
 
 LotusBendB15HermitText:
-	text "I wanted to be"
-	line "loved. I settled"
-	para "for being tanned."
+	text "I lie so still the"
+	line "seagulls file me"
+	para "as furniture. I"
+	line "have been rated"
+	para "very comfortable."
 	done
 
 LotusBendB15_MapEvents:
@@ -26,8 +28,8 @@ LotusBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21,  2, BGEVENT_ITEM, LotusBendB15Hidden
+	bg_event 21,  6, BGEVENT_ITEM, LotusBendB15Hidden
 
 	def_object_events
-	object_event 15,  5, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
+	object_event 22,  5, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
 

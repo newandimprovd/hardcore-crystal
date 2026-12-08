@@ -32,7 +32,7 @@ DisFurnaceRoomTrainer0BeatenText:
 	done
 
 DisFurnaceRoomTrainer0:
-	trainer D_FIREEATER, 132, EVENT_GEN_DIS_FURNACE_ROOM_0, DisFurnaceRoomTrainer0SeenText, DisFurnaceRoomTrainer0BeatenText, 0, DisFurnaceRoomAfterScript
+	trainer D_JUDGE, 139, EVENT_GEN_DIS_FURNACE_ROOM_0, DisFurnaceRoomTrainer0SeenText, DisFurnaceRoomTrainer0BeatenText, 0, DisFurnaceRoomAfterScript
 
 DisFurnaceRoomTrainer1SeenText:
 	text "I am a clerk of"
@@ -48,7 +48,7 @@ DisFurnaceRoomTrainer1BeatenText:
 	done
 
 DisFurnaceRoomTrainer1:
-	trainer D_JUDGE, 139, EVENT_GEN_DIS_FURNACE_ROOM_1, DisFurnaceRoomTrainer1SeenText, DisFurnaceRoomTrainer1BeatenText, 0, DisFurnaceRoomAfterScript
+	trainer D_SHADE, 138, EVENT_GEN_DIS_FURNACE_ROOM_1, DisFurnaceRoomTrainer1SeenText, DisFurnaceRoomTrainer1BeatenText, 0, DisFurnaceRoomAfterScript
 
 DisFurnaceRoomTrainer2SeenText:
 	text "Sentence handed"
@@ -63,7 +63,7 @@ DisFurnaceRoomTrainer2BeatenText:
 	done
 
 DisFurnaceRoomTrainer2:
-	trainer D_FIREEATER, 133, EVENT_GEN_DIS_FURNACE_ROOM_2, DisFurnaceRoomTrainer2SeenText, DisFurnaceRoomTrainer2BeatenText, 0, DisFurnaceRoomAfterScript
+	trainer D_BRUTE, 138, EVENT_GEN_DIS_FURNACE_ROOM_2, DisFurnaceRoomTrainer2SeenText, DisFurnaceRoomTrainer2BeatenText, 0, DisFurnaceRoomAfterScript
 
 DisFurnaceRoomTrainer3SeenText:
 	text "Your name is on a"
@@ -78,7 +78,7 @@ DisFurnaceRoomTrainer3BeatenText:
 	done
 
 DisFurnaceRoomTrainer3:
-	trainer D_BRUTE, 138, EVENT_GEN_DIS_FURNACE_ROOM_3, DisFurnaceRoomTrainer3SeenText, DisFurnaceRoomTrainer3BeatenText, 0, DisFurnaceRoomAfterScript
+	trainer D_IMP, 141, EVENT_GEN_DIS_FURNACE_ROOM_3, DisFurnaceRoomTrainer3SeenText, DisFurnaceRoomTrainer3BeatenText, 0, DisFurnaceRoomAfterScript
 
 DisFurnaceRoomTrainer4SeenText:
 	text "Do not mind the"
@@ -93,7 +93,7 @@ DisFurnaceRoomTrainer4BeatenText:
 	done
 
 DisFurnaceRoomTrainer4:
-	trainer D_IMP, 139, EVENT_GEN_DIS_FURNACE_ROOM_4, DisFurnaceRoomTrainer4SeenText, DisFurnaceRoomTrainer4BeatenText, 0, DisFurnaceRoomAfterScript
+	trainer D_FIREEATER, 132, EVENT_GEN_DIS_FURNACE_ROOM_4, DisFurnaceRoomTrainer4SeenText, DisFurnaceRoomTrainer4BeatenText, 0, DisFurnaceRoomAfterScript
 
 DisFurnaceRoomHermit0:
 	faceplayer
@@ -106,7 +106,7 @@ DisFurnaceRoomHermit0:
 	waitbutton
 	closetext
 	winlosstext DisFurnaceRoomHermit0BeatenText, 0
-	loadtrainer G_GRANNY, 154
+	loadtrainer G_GRANNY, 155
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_DIS_FURNACE_ROOM_HERMIT0
@@ -180,7 +180,7 @@ DisFurnaceRoomHermit1:
 	waitbutton
 	closetext
 	winlosstext DisFurnaceRoomHermit1BeatenText, 0
-	loadtrainer G_SHAMAN, 158
+	loadtrainer G_SHAMAN, 156
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_DIS_FURNACE_ROOM_HERMIT1
@@ -280,22 +280,22 @@ DisFurnaceRoom_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 21, 11, DIS_STREET13, 1
+	warp_event 33, 11, DIS_STREET13, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 13, BGEVENT_READ, DisFurnaceRoomSign
-	bg_event 13, 29, BGEVENT_READ, DisFurnaceRoomPlaque
+	bg_event 33,  7, BGEVENT_READ, DisFurnaceRoomSign
+	bg_event 26, 48, BGEVENT_READ, DisFurnaceRoomPlaque
 
 	def_object_events
-	object_event 28, 13, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 3, DisFurnaceRoomTrainer0, -1
-	object_event 23, 25, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, DisFurnaceRoomTrainer1, -1
-	object_event 28, 24, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisFurnaceRoomTrainer2, -1
-	object_event 18, 15, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, DisFurnaceRoomTrainer3, -1
-	object_event 20, 28, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisFurnaceRoomTrainer4, -1
-	object_event 12, 22, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisFurnaceRoomHermit0, -1
-	object_event 14, 14, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisFurnaceRoomHermit1, -1
-	object_event 26, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFurnaceRoomBALL0, EVENT_GEN_DIS_FURNACE_ROOM_BALL0
-	object_event 24, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFurnaceRoomBALL1, EVENT_GEN_DIS_FURNACE_ROOM_BALL1
+	object_event 34, 18, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisFurnaceRoomTrainer0, -1
+	object_event 23, 30, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisFurnaceRoomTrainer1, -1
+	object_event 27, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisFurnaceRoomTrainer2, -1
+	object_event 27, 32, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, DisFurnaceRoomTrainer3, -1
+	object_event 45, 30, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 3, DisFurnaceRoomTrainer4, -1
+	object_event 44, 16, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisFurnaceRoomHermit0, -1
+	object_event  8,  8, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisFurnaceRoomHermit1, -1
+	object_event 32, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFurnaceRoomBALL0, EVENT_GEN_DIS_FURNACE_ROOM_BALL0
+	object_event 41, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFurnaceRoomBALL1, EVENT_GEN_DIS_FURNACE_ROOM_BALL1
 

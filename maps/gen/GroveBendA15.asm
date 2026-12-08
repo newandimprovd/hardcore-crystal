@@ -13,11 +13,11 @@ GroveBendA15Hermit:
 	jumptextfaceplayer GroveBendA15HermitText
 
 GroveBendA15HermitText:
-	text "They sent me out"
-	line "to find myself. I"
-	para "looked everywhere."
-	line "I am clearly not"
-	para "that interesting."
+	text "There is a"
+	line "mushroom here that"
+	para "agrees with"
+	line "everything. I call"
+	para "it my spouse."
 	done
 
 GroveBendA15_MapEvents:
@@ -28,8 +28,8 @@ GroveBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 22, BGEVENT_ITEM, GroveBendA15Hidden
+	bg_event  5, 23, BGEVENT_ITEM, GroveBendA15Hidden
 
 	def_object_events
-	object_event 17, 18, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
+	object_event  2, 18, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
 

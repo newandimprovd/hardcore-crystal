@@ -13,10 +13,13 @@ DisBendB10Hermit:
 	jumptextfaceplayer DisBendB10HermitText
 
 DisBendB10HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "I am told the"
+	line "Adversary weeps"
+	para "from three faces."
+	line "I have never"
+	para "checked. Weeping"
+	line "is not my"
+	para "department."
 	done
 
 DisBendB10_MapEvents:
@@ -27,8 +30,8 @@ DisBendB10_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 21, BGEVENT_ITEM, DisBendB10Hidden
+	bg_event  4,  8, BGEVENT_ITEM, DisBendB10Hidden
 
 	def_object_events
-	object_event  7, 21, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
+	object_event  5,  8, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
 
