@@ -16,12 +16,11 @@ TitheStreet15Hermit:
 	jumptextfaceplayer TitheStreet15HermitText
 
 TitheStreet15HermitText:
-	text "I used to be a"
-	line "priest. Now I am a"
-	para "hermit. The pay is"
-	line "identical and the"
-	para "confessions are"
-	line "shorter."
+	text "Everything in the"
+	line "city is for sale,"
+	para "including the"
+	line "sale. I came here"
+	para "to be unlisted."
 	done
 
 TitheStreet15AfterText:

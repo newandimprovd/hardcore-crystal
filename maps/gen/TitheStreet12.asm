@@ -16,11 +16,11 @@ TitheStreet12Hermit:
 	jumptextfaceplayer TitheStreet12HermitText
 
 TitheStreet12HermitText:
-	text "The bishop blessed"
-	line "this spot. Then he"
-	para "sold it. I am a"
-	line "tenant of a"
-	para "blessing."
+	text "I buried my"
+	line "savings here and"
+	para "forgot where. This"
+	line "is what I call a"
+	para "retirement plan."
 	done
 
 TitheStreet12AfterText:

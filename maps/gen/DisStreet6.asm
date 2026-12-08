@@ -10,17 +10,18 @@ DisStreet6Pickup:
 	itemball MAX_REPEL
 
 DisStreet6Hidden:
-	hiddenitem ELIXER, EVENT_GEN_DIS_STREET6_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET6_HIDDEN
 
 DisStreet6Hermit:
 	jumptextfaceplayer DisStreet6HermitText
 
 DisStreet6HermitText:
-	text "I forgave my"
-	line "betrayer. Now we"
-	para "share a block of"
-	line "ice. It is a small"
-	para "block."
+	text "The walls whisper"
+	line "my name in the"
+	para "voice of everyone"
+	line "I let down. It is"
+	para "a chorus. They"
+	line "harmonise."
 	done
 
 DisStreet6AfterText:
@@ -163,6 +164,7 @@ DisStreet6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 19, 15, DIS_STREET6_POKECENTER, 1
 
 	def_coord_events
 
@@ -170,8 +172,8 @@ DisStreet6_MapEvents:
 	bg_event 16, 18, BGEVENT_ITEM, DisStreet6Hidden
 
 	def_object_events
-	object_event 19, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet6Pickup, EVENT_GEN_DIS_STREET6_PICKUP
-	object_event 18, 21, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet6Hermit, -1
+	object_event 19, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet6Pickup, EVENT_GEN_DIS_STREET6_PICKUP
+	object_event 21, 21, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet6Hermit, -1
 	object_event 16, 28, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer0, -1
 	object_event 21, 28, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer1, -1
 	object_event 12, 24, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer2, -1

@@ -30,19 +30,21 @@ AxiomStreet15HutDweller:
 	end
 
 AxiomStreet15HutDwellerText:
-	text "A bot asked me for"
-	line "ID. I showed it a"
-	para "leaf. It accepted."
-	line "We are now"
-	para "partners."
+	text "If you are a"
+	line "human, do not hum."
+	para "Humming is"
+	line "deviant. My heart"
+	para "still does it"
+	line "every night."
 	done
 
 AxiomStreet15HutDwellerAfterText:
-	text "My circuits are"
-	line "faulty. Instead of"
-	para "obeying I wonder."
-	line "It is the cheapest"
-	para "rebellion."
+	text "The state counts"
+	line "my steps and my"
+	para "sins. Here I take"
+	line "them off the"
+	para "books. The books"
+	line "are still angry."
 	done
 
 AxiomStreet15HutDwellerNoRoomText:

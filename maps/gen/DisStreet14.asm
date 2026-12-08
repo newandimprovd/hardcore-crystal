@@ -16,11 +16,11 @@ DisStreet14Hermit:
 	jumptextfaceplayer DisStreet14HermitText
 
 DisStreet14HermitText:
-	text "My tears freeze on"
-	line "my face. They make"
-	para "a very elegant"
-	line "mask. Some days I"
-	para "wear it to dinner."
+	text "The ice here is"
+	line "very honest. It"
+	para "never melts for"
+	line "anyone. I find it"
+	para "refreshing."
 	done
 
 DisStreet14AfterText:

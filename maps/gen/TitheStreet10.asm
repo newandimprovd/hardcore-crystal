@@ -13,12 +13,11 @@ TitheStreet10Hermit:
 	jumptextfaceplayer TitheStreet10HermitText
 
 TitheStreet10HermitText:
-	text "My ex wife took"
-	line "the house and the"
-	para "dog. I kept the"
-	line "glade and the"
-	para "grudge. The grudge"
-	line "is growing better."
+	text "If you meet the"
+	line "Mayor, tell him"
+	para "the hole in my"
+	line "roof is his fault."
+	para "And the roof."
 	done
 
 TitheStreet10PurgFlagScript:
