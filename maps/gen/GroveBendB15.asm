@@ -13,11 +13,11 @@ GroveBendB15Hermit:
 	jumptextfaceplayer GroveBendB15HermitText
 
 GroveBendB15HermitText:
-	text "I left the commune"
-	line "because it was too"
-	para "loud. Now I live"
-	line "in a tree. The"
-	para "tree is also loud."
+	text "I am the commune's"
+	line "official loner. It"
+	para "is a rotating"
+	line "post. I have held"
+	para "it since spring."
 	done
 
 GroveBendB15_MapEvents:

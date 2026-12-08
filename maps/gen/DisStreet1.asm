@@ -9,18 +9,14 @@ DisStreet1_MapScripts:
 DisStreet1Pickup:
 	itemball TM_FRUSTRATION
 
-DisStreet1Hidden:
-	hiddenitem PP_UP, EVENT_GEN_DIS_STREET1_HIDDEN
-
 DisStreet1Hermit:
 	jumptextfaceplayer DisStreet1HermitText
 
 DisStreet1HermitText:
-	text "The flames are"
-	line "warm. I stopped"
-	para "complaining. The"
-	line "complaint box is"
-	para "also on fire."
+	text "Time is a flat"
+	line "circle down here."
+	para "The circle is also"
+	line "frozen."
 	done
 
 DisStreet1AfterText:
@@ -160,15 +156,15 @@ DisStreet1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event  3, 25, DIS_STREET1_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  3, 29, BGEVENT_ITEM, DisStreet1Hidden
 
 	def_object_events
-	object_event 17,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet1Pickup, EVENT_GEN_DIS_STREET1_PICKUP
-	object_event 16,  9, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet1Hermit, -1
+	object_event  5, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet1Pickup, EVENT_GEN_DIS_STREET1_PICKUP
+	object_event 20, 10, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet1Hermit, -1
 	object_event 16, 28, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer0, -1
 	object_event 17, 24, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer1, -1
 	object_event  8, 20, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer2, -1

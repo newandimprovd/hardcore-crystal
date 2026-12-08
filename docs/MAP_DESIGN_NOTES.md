@@ -35,6 +35,40 @@ techniques the rework uses, where each one lives in the generator, and what is s
 - **The T junction outside Cherrygrove** (`areas/opening.py`): the stem comes up from Cherrygrove, the band runs west to Joyce and Tithe Road and east to the cave door of Purgatorio. The first rival fight is in the stem.
 - **Guarded exits.** The plazas with a key bearer (`areas/named.py`) have a trigger across the top of the street that sends the player back one step until the prize is in the bag.
 
+## Audit against Crystal, Emerald and HeartGold/SoulSilver (alpha 3.4)
+`tools/hardcore/map_metrics.py [ROOT] [--maps] [--json OUT]` measures any pokecrystal tree (ours, `pret_ref` for vanilla Crystal) and, with the sparse clones of
+pokeemerald and pokeheartgold kept under `/home/claude/refs`, the same questions were asked of Hoenn and of the HGSS maps (object events, warps, trainers per map).
+
+| per map, mean | routes ours | routes Crystal | towns ours | towns Crystal | dungeons ours | dungeons Crystal |
+|---|---|---|---|---|---|---|
+| trainers | 3.96 | 3.69 | 0.03 | 0.00 | 5.00 | 0.54 |
+| trainers per 100 blocks | 2.14 | 1.60 | 0.01 | 0.00 | 1.42 | 0.44 |
+| warps (doors, stairs, gates) | 0.3 | 2.1 | 4.7 | 8.3 | 2.3 | 3.8 |
+| objects | 5.6 | 6.2 | 10.0 | 6.7 | 10.8 | 3.5 |
+
+What the numbers say, and what a player feels from them:
+- **Fights between two heals.** Crystal has a median of 6 trainers between two towns (27 chains, mean 1.7 maps each); our streets run 14 between plazas (32 chains of
+  3.9 maps) and 16 when counted by the whole streets of a stretch.  The 500 mandatory kills cannot shrink, so the distance between heals has to.
+- **Streets are uniform.** Crystal routes have two doors on average (gate houses, houses, cave mouths, a berry house); our streets have 0.3 warps, so a street is a
+  corridor with trainers and a glade, never a place with buildings along it.  The generated ones are also 1.3 times as dense in trainers per block.
+- **Dungeons are not dungeons.** Crystal's dungeon maps carry 0.54 trainers on average (HeartGold and SoulSilver about the same, 0.5 to 0.6); ours carry 5 each.
+- **Towns are fine in size** (313 blocks against 287) but have 4.7 doors where Crystal's have 8.3, and nobody lives behind most of them.
+
+### Done in 3.4
+- **Waystations** (`areas/waystations.py`): the 15 streets of an area lie in six stretches between seven plazas (`STRETCHES`); the first street of each stretch whose glade
+  has room for a house and is not turned gets its hut as a Pokecenter (`<Area>Street<n>Pokecenter`, a nurse like every nurse outside Cherrygrove: 40 gold per level plus
+  200).  The door is a respawn point (`SPAWN_<AREA>_WAY<n>`, `data/maps/area_spawn_points.asm`), so a whiteout brings the player back to the road, not to the last town.
+  17 of the 30 stretches have one (the turned streets of `areas/turn.py` cannot take a house front, and some lanes are too narrow).  Heal to heal, the median of the forced
+  fights goes from 16.0 to 10.5, the mean from 16.4 to 10.5, the maximum stays 20 in the 13 stretches without one.  `check_waystations.py` and `nurse_waystation` test it.
+- The generator is deterministic now: `party.item_for` iterated a set of type names, so the held items of two-type Pokemon changed with the hash seed of every run.
+
+### Not done (in the order it would help)
+1. Waystations for the other 13 stretches (a front for the turned streets, or a gate house on the road itself instead of a glade).
+2. Doors on the streets: a berry house, a gate house at the end of a stretch, a fenced yard, so that a street has the 2 doors of a Crystal route without adding objects.
+3. Dungeon floors with 1 to 2 trainers and the rest items, ledges and a boss at the end; the displaced trainers go to the streets that are short.
+4. Street shape variety (width, one fork with an optional spur) as in Hoenn routes, 8 to 12 wide with ledges, not one cw 3 corridor with glades.
+5. More buildings you can enter in the plazas that nobody lives behind (towns have 4.7 doors against 8.3).
+
 ## Open
 - Townsfolk crowds (`builder.crowd`) exist but hermits are 18 of 30 lanes.
 - Area-theme songs and the HC sprites of the map pass.

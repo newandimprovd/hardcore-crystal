@@ -13,11 +13,12 @@ TitheBendB13Hermit:
 	jumptextfaceplayer TitheBendB13HermitText
 
 TitheBendB13HermitText:
-	text "I've lived here"
-	line "nine years. Nobody"
-	para "has come to arrest"
-	line "me. I find that"
-	para "deeply insulting."
+	text "The noise of the"
+	line "city followed me"
+	para "here and sat down."
+	line "We do not speak."
+	para "It is a mutual"
+	line "understanding."
 	done
 
 TitheBendB13_MapEvents:

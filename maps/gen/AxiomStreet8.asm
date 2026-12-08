@@ -10,7 +10,7 @@ AxiomStreet8Pickup:
 	itemball TM_CURSE
 
 AxiomStreet8Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET8_HIDDEN
+	hiddenitem REVIVE, EVENT_GEN_AXIOM_STREET8_HIDDEN
 
 AxiomStreet8Hermit:
 	jumptextfaceplayer AxiomStreet8HermitText

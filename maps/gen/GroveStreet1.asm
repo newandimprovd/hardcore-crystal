@@ -159,12 +159,12 @@ GroveStreet1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  3, 11, GROVE_STREET1_HUT, 1
+	warp_event  3, 13, GROVE_STREET1_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 11, BGEVENT_ITEM, GroveStreet1Hidden
+	bg_event 10, 10, BGEVENT_ITEM, GroveStreet1Hidden
 
 	def_object_events
 	object_event  2, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet1Pickup, EVENT_GEN_GROVE_STREET1_PICKUP

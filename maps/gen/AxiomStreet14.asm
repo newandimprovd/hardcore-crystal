@@ -10,17 +10,19 @@ AxiomStreet14Pickup:
 	itemball TM_ROAR
 
 AxiomStreet14Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET14_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_AXIOM_STREET14_HIDDEN
 
 AxiomStreet14Hermit:
 	jumptextfaceplayer AxiomStreet14HermitText
 
 AxiomStreet14HermitText:
-	text "This glade is not"
-	line "on the map. I am"
-	para "not on the map. We"
-	line "are a perfect"
-	para "couple."
+	text "I knit a flag from"
+	line "the trousers of"
+	para "fallen officers."
+	line "It is mostly"
+	para "pockets. It"
+	line "represents our"
+	para "dreams."
 	done
 
 AxiomStreet14AfterText:
@@ -161,15 +163,16 @@ AxiomStreet14_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event  3, 15, AXIOM_STREET14_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 12, BGEVENT_ITEM, AxiomStreet14Hidden
+	bg_event  6, 14, BGEVENT_ITEM, AxiomStreet14Hidden
 
 	def_object_events
-	object_event  8, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet14Pickup, EVENT_GEN_AXIOM_STREET14_PICKUP
-	object_event  5, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet14Hermit, -1
+	object_event  5, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet14Pickup, EVENT_GEN_AXIOM_STREET14_PICKUP
+	object_event  4, 21, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet14Hermit, -1
 	object_event 16, 28, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer0, -1
 	object_event 17, 24, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer1, -1
 	object_event 12, 20, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer2, -1

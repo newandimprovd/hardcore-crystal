@@ -13,12 +13,12 @@ TitheBendA15Hermit:
 	jumptextfaceplayer TitheBendA15HermitText
 
 TitheBendA15HermitText:
-	text "I swept the"
-	line "cathedral steps"
-	para "for twenty years."
-	line "They never once"
-	para "swept me. I take"
-	line "that personally."
+	text "I used to be a"
+	line "priest. Now I am a"
+	para "hermit. The pay is"
+	line "identical and the"
+	para "confessions are"
+	line "shorter."
 	done
 
 TitheBendA15_MapEvents:

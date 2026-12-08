@@ -13,12 +13,11 @@ TitheBendA13Hermit:
 	jumptextfaceplayer TitheBendA13HermitText
 
 TitheBendA13HermitText:
-	text "My landlord is the"
-	line "church and my"
-	para "church is the"
-	line "landlord. I pray"
-	para "rent and I pay"
-	line "prayers."
+	text "The bishop blessed"
+	line "this spot. Then he"
+	para "sold it. I am a"
+	line "tenant of a"
+	para "blessing."
 	done
 
 TitheBendA13_MapEvents:

@@ -13,12 +13,12 @@ TitheBendB5Hermit:
 	jumptextfaceplayer TitheBendB5HermitText
 
 TitheBendB5HermitText:
-	text "I came out here to"
-	line "avoid the census."
-	para "Now I count the"
-	line "trees. They do not"
-	para "respond but they"
-	line "do not charge."
+	text "The Church says"
+	line "the poor shall"
+	para "inherit the earth."
+	line "I am in line. The"
+	para "earth is behind a"
+	line "lot of paperwork."
 	done
 
 TitheBendB5_MapEvents:

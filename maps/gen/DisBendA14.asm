@@ -10,11 +10,12 @@ DisBendA14Hermit:
 	jumptextfaceplayer DisBendA14HermitText
 
 DisBendA14HermitText:
-	text "Everyone here"
-	line "betrayed someone."
-	para "We keep a polite"
-	line "silence. It is the"
-	para "only kind left."
+	text "I came to Judecca"
+	line "for the view."
+	para "There is no view."
+	line "Only a very still"
+	para "lake and a man who"
+	line "snores."
 	done
 
 DisBendA14_MapEvents:

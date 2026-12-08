@@ -16,12 +16,11 @@ AxiomStreet13Hermit:
 	jumptextfaceplayer AxiomStreet13HermitText
 
 AxiomStreet13HermitText:
-	text "We call the"
-	line "executions a clean"
-	para "exit. I wish"
-	line "someone would"
-	para "clean up after"
-	line "them."
+	text "This glade is not"
+	line "on the map. I am"
+	para "not on the map. We"
+	line "are a perfect"
+	para "couple."
 	done
 
 AxiomStreet13AfterText:

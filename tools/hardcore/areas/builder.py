@@ -133,8 +133,14 @@ def furnish_lane(w, g, m, reserve, total_lanes=75):
         tag_ = area_tag(m)
         item = R.choice(HIDDEN[min(2, ("Tithe", "Grove", "Axiom", "Lotus", "Dis").index(tag_) // 2)])
         pool = HERMIT[tag_] + persona.HERMIT_MORE[tag_] + HERMIT_NEW[tag_]
-        hut_interior(g, w, f"{m.name}Hut{hi_ or ''}", door, m.landmark, hub(g, "house", 0, R.choice(people_sprites(g)), R.choice(NPC_PALS)),
-                     fresh_line(w, tag_, "hermit", pool), fresh_line(w, tag_, "hermit", pool), item)
+        sprite_pal = hub(g, "house", 0, R.choice(people_sprites(g)), R.choice(NPC_PALS))
+        speech, after = fresh_line(w, tag_, "hermit", pool), fresh_line(w, tag_, "hermit", pool)
+        if hi_ == 0 and getattr(m, "way", False):  # alpha 3.4: a waystation, a Pokecenter in the glade (areas/waystations.py)
+            w.flag(f"EVENT_GEN_{m.const}_WAYGIFT")  # keeps the flag numbers of everything after it where they were
+            pokecenter_interior(g, f"{m.name}Pokecenter", door, m.landmark, [Text(speech)])
+            w.spawns.append((f"{tag_.upper()}_WAY{m.name[len(tag_) + 6:]}", m, door.x, door.y + 1))
+            continue
+        hut_interior(g, w, f"{m.name}Hut{hi_ or ''}", door, m.landmark, sprite_pal, speech, after, item)
     cells = [cl for gd in getattr(m, "glades", []) for cl in gd["cells"]]
     if not cells:
         return

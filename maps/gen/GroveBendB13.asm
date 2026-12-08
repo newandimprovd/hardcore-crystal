@@ -13,12 +13,11 @@ GroveBendB13Hermit:
 	jumptextfaceplayer GroveBendB13HermitText
 
 GroveBendB13HermitText:
-	text "A shaman told me"
-	line "the forest has a"
-	para "body and I am its"
-	line "appendix. I have"
-	para "felt inflamed"
-	line "since."
+	text "I left the commune"
+	line "because it was too"
+	para "loud. Now I live"
+	line "in a tree. The"
+	para "tree is also loud."
 	done
 
 GroveBendB13_MapEvents:

@@ -13,11 +13,10 @@ GroveBendA12Hermit:
 	jumptextfaceplayer GroveBendA12HermitText
 
 GroveBendA12HermitText:
-	text "The elders say all"
-	line "things are shared."
-	para "I asked for their"
-	line "stew. They said"
-	para "not that one."
+	text "I grow my own"
+	line "food. I also grow"
+	para "my own problems."
+	line "Both are organic."
 	done
 
 GroveBendA12_MapEvents:

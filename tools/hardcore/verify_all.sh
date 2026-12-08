@@ -36,6 +36,8 @@ step b_nf $TB nf TEST_MAP=CHERRYGROVE_POKECENTER_1F TEST_X=3 TEST_Y=3 TEST_MON=T
 step nurse_free python3 tools/hardcore/test_nurse.py /home/claude/scratch/nf.gbc free
 step b_np $TB np TEST_MAP=TITHE_POKECENTER1 TEST_X=3 TEST_Y=3 TEST_MON=TOTODILE TEST_LEVEL=12 TEST_REVEALED=1
 step nurse_paid python3 tools/hardcore/test_nurse.py /home/claude/scratch/np.gbc paid
+step b_wp $TB wp TEST_MAP=TITHE_STREET6_POKECENTER TEST_X=3 TEST_Y=3 TEST_MON=TOTODILE TEST_LEVEL=12 TEST_REVEALED=1
+step nurse_waystation python3 tools/hardcore/test_nurse.py /home/claude/scratch/wp.gbc paid
 step b_run $TB run1 TEST_MAP=TITHE_JUNCTION TEST_X=22 TEST_Y=8 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1
 step run python3 tools/hardcore/test_run.py /home/claude/scratch/run1.gbc
 step b_cg1 $TB cg1 TEST_MAP=CHERRYGROVE_CITY TEST_X=17 TEST_Y=8 TEST_MON=CTHULUDON TEST_LEVEL=60 TEST_REVEALED=1 TEST_ITEMS=1
@@ -79,4 +81,5 @@ step b_d4 $TB d4 TEST_MAP=TITHE_PLAZA3 TEST_X=17 TEST_Y=8 TEST_MON=CTHULUDON TES
 step door_4x4 python3 tools/hardcore/test_door.py /home/claude/scratch/d4.gbc 4 4
 step continuity python3 tools/hardcore/check_continuity.py
 step variety python3 tools/hardcore/check_variety.py --quiet
+step waystations python3 tools/hardcore/check_waystations.py
 echo "done" >> $V/summary.txt
