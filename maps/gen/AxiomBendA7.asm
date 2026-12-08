@@ -7,17 +7,18 @@ AxiomBendA7_MapScripts:
 	def_callbacks
 
 AxiomBendA7Hidden:
-	hiddenitem ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
 
 AxiomBendA7Hermit:
 	jumptextfaceplayer AxiomBendA7HermitText
 
 AxiomBendA7HermitText:
-	text "I broke a rule."
-	line "The punishment is"
-	para "to explain it to a"
-	line "form. The form has"
-	para "no field for it."
+	text "The patrol bots"
+	line "like dull people."
+	para "I became dull. It"
+	line "saved my life and"
+	para "ruined my"
+	line "personality."
 	done
 
 AxiomBendA7_MapEvents:
@@ -28,8 +29,8 @@ AxiomBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 16, BGEVENT_ITEM, AxiomBendA7Hidden
+	bg_event 19, 22, BGEVENT_ITEM, AxiomBendA7Hidden
 
 	def_object_events
-	object_event 21, 18, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
+	object_event 16, 16, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
 

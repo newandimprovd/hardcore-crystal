@@ -35,7 +35,7 @@ DisFilingPitTrainer0BeatenText:
 	done
 
 DisFilingPitTrainer0:
-	trainer D_JESTER, 137, EVENT_GEN_DIS_FILING_PIT_0, DisFilingPitTrainer0SeenText, DisFilingPitTrainer0BeatenText, 0, DisFilingPitAfterScript
+	trainer D_IMP, 138, EVENT_GEN_DIS_FILING_PIT_0, DisFilingPitTrainer0SeenText, DisFilingPitTrainer0BeatenText, 0, DisFilingPitAfterScript
 
 DisFilingPitTrainer1SeenText:
 	text "I judge you. It is"
@@ -51,7 +51,7 @@ DisFilingPitTrainer1BeatenText:
 	done
 
 DisFilingPitTrainer1:
-	trainer D_HAG, 135, EVENT_GEN_DIS_FILING_PIT_1, DisFilingPitTrainer1SeenText, DisFilingPitTrainer1BeatenText, 0, DisFilingPitAfterScript
+	trainer D_WARDEN, 136, EVENT_GEN_DIS_FILING_PIT_1, DisFilingPitTrainer1SeenText, DisFilingPitTrainer1BeatenText, 0, DisFilingPitAfterScript
 
 DisFilingPitTrainer2SeenText:
 	text "Order. Order! No."
@@ -65,7 +65,7 @@ DisFilingPitTrainer2BeatenText:
 	done
 
 DisFilingPitTrainer2:
-	trainer D_IMP, 138, EVENT_GEN_DIS_FILING_PIT_2, DisFilingPitTrainer2SeenText, DisFilingPitTrainer2BeatenText, 0, DisFilingPitAfterScript
+	trainer D_HAG, 135, EVENT_GEN_DIS_FILING_PIT_2, DisFilingPitTrainer2SeenText, DisFilingPitTrainer2BeatenText, 0, DisFilingPitAfterScript
 
 DisFilingPitTrainer3SeenText:
 	text "I have waited a"
@@ -81,7 +81,7 @@ DisFilingPitTrainer3BeatenText:
 	done
 
 DisFilingPitTrainer3:
-	trainer D_SHADE, 138, EVENT_GEN_DIS_FILING_PIT_3, DisFilingPitTrainer3SeenText, DisFilingPitTrainer3BeatenText, 0, DisFilingPitAfterScript
+	trainer D_IMP, 139, EVENT_GEN_DIS_FILING_PIT_3, DisFilingPitTrainer3SeenText, DisFilingPitTrainer3BeatenText, 0, DisFilingPitAfterScript
 
 DisFilingPitTrainer4SeenText:
 	text "Hell is other"
@@ -96,7 +96,7 @@ DisFilingPitTrainer4BeatenText:
 	done
 
 DisFilingPitTrainer4:
-	trainer D_JESTER, 138, EVENT_GEN_DIS_FILING_PIT_4, DisFilingPitTrainer4SeenText, DisFilingPitTrainer4BeatenText, 0, DisFilingPitAfterScript
+	trainer D_IMP, 140, EVENT_GEN_DIS_FILING_PIT_4, DisFilingPitTrainer4SeenText, DisFilingPitTrainer4BeatenText, 0, DisFilingPitAfterScript
 
 DisFilingPitHermit0:
 	faceplayer
@@ -109,7 +109,7 @@ DisFilingPitHermit0:
 	waitbutton
 	closetext
 	winlosstext DisFilingPitHermit0BeatenText, 0
-	loadtrainer G_SHAMAN, 157
+	loadtrainer G_SHAMAN, 155
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_DIS_FILING_PIT_HERMIT0
@@ -184,7 +184,7 @@ DisFilingPitHermit1:
 	waitbutton
 	closetext
 	winlosstext DisFilingPitHermit1BeatenText, 0
-	loadtrainer G_ELDER, 152
+	loadtrainer G_ELDER, 158
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_DIS_FILING_PIT_HERMIT1
@@ -282,22 +282,22 @@ DisFilingPit_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 21,  7, DIS_STREET3, 1
+	warp_event 33,  7, DIS_STREET3, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 17,  5, BGEVENT_READ, DisFilingPitSign
-	bg_event 27, 29, BGEVENT_READ, DisFilingPitPlaque
+	bg_event 30,  6, BGEVENT_READ, DisFilingPitSign
+	bg_event 37, 43, BGEVENT_READ, DisFilingPitPlaque
 
 	def_object_events
-	object_event 15,  7, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer0, -1
-	object_event 22, 29, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 4, DisFilingPitTrainer1, -1
-	object_event 12, 12, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer2, -1
-	object_event  9, 10, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, DisFilingPitTrainer3, -1
-	object_event  9, 23, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer4, -1
-	object_event 16, 28, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisFilingPitHermit0, -1
-	object_event 22, 14, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisFilingPitHermit1, -1
-	object_event 28,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFilingPitBALL0, EVENT_GEN_DIS_FILING_PIT_BALL0
-	object_event 24,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFilingPitBALL1, EVENT_GEN_DIS_FILING_PIT_BALL1
+	object_event 28, 24, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer0, -1
+	object_event 14, 23, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer1, -1
+	object_event 36, 24, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 4, DisFilingPitTrainer2, -1
+	object_event 31, 11, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer3, -1
+	object_event 16, 29, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisFilingPitTrainer4, -1
+	object_event 20, 44, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisFilingPitHermit0, -1
+	object_event 40, 32, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisFilingPitHermit1, -1
+	object_event 35, 37, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFilingPitBALL0, EVENT_GEN_DIS_FILING_PIT_BALL0
+	object_event 27, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFilingPitBALL1, EVENT_GEN_DIS_FILING_PIT_BALL1
 

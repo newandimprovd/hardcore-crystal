@@ -9,20 +9,6 @@ TitheStreet15_MapScripts:
 TitheStreet15Pickup:
 	itemball ETHER
 
-TitheStreet15Hidden:
-	hiddenitem ETHER, EVENT_GEN_TITHE_STREET15_HIDDEN
-
-TitheStreet15Hermit:
-	jumptextfaceplayer TitheStreet15HermitText
-
-TitheStreet15HermitText:
-	text "Everything in the"
-	line "city is for sale,"
-	para "including the"
-	line "sale. I came here"
-	para "to be unlisted."
-	done
-
 TitheStreet15AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -144,15 +130,13 @@ TitheStreet15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 24, 16, BGEVENT_ITEM, TitheStreet15Hidden
 
 	def_object_events
-	object_event 23, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet15Pickup, EVENT_GEN_TITHE_STREET15_PICKUP
-	object_event 22, 18, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet15Hermit, -1
-	object_event 24,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer0, -1
-	object_event 20, 13, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer1, -1
-	object_event 20,  8, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer2, -1
-	object_event 16, 17, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer3, -1
-	object_event 16, 12, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer4, -1
-	object_event 12, 16, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer5, -1
+	object_event 11,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet15Pickup, EVENT_GEN_TITHE_STREET15_PICKUP
+	object_event 32,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer0, -1
+	object_event 32,  4, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer1, -1
+	object_event 26,  9, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer2, -1
+	object_event 26,  4, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer3, -1
+	object_event 20,  7, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer4, -1
+	object_event 14,  6, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer5, -1
 

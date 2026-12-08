@@ -29,8 +29,8 @@ LotusBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 16, 18, BGEVENT_ITEM, LotusBendB3Hidden
+	bg_event 16,  2, BGEVENT_ITEM, LotusBendB3Hidden
 
 	def_object_events
-	object_event 12, 16, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB3Hermit, -1
+	object_event 14,  4, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB3Hermit, -1
 

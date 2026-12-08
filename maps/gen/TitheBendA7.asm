@@ -13,11 +13,12 @@ TitheBendA7Hermit:
 	jumptextfaceplayer TitheBendA7HermitText
 
 TitheBendA7HermitText:
-	text "I tried to repent."
-	line "The line was long"
-	para "and the priest"
-	line "kept checking his"
-	para "watch. I left."
+	text "My ex wife took"
+	line "the house and the"
+	para "dog. I kept the"
+	line "glade and the"
+	para "grudge. The grudge"
+	line "is growing better."
 	done
 
 TitheBendA7_MapEvents:
@@ -28,8 +29,8 @@ TitheBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 16, 20, BGEVENT_ITEM, TitheBendA7Hidden
+	bg_event  4, 21, BGEVENT_ITEM, TitheBendA7Hidden
 
 	def_object_events
-	object_event 20, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
+	object_event  4, 17, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
 

@@ -7,17 +7,17 @@ GroveBendB13_MapScripts:
 	def_callbacks
 
 GroveBendB13Hidden:
-	hiddenitem ELIXER, EVENT_GEN_GROVE_BEND_B13_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_B13_HIDDEN
 
 GroveBendB13Hermit:
 	jumptextfaceplayer GroveBendB13HermitText
 
 GroveBendB13HermitText:
-	text "I left the commune"
-	line "because it was too"
-	para "loud. Now I live"
-	line "in a tree. The"
-	para "tree is also loud."
+	text "They sent me out"
+	line "to find myself. I"
+	para "looked everywhere."
+	line "I am clearly not"
+	para "that interesting."
 	done
 
 GroveBendB13_MapEvents:
@@ -28,8 +28,8 @@ GroveBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14,  6, BGEVENT_ITEM, GroveBendB13Hidden
+	bg_event 23,  3, BGEVENT_ITEM, GroveBendB13Hidden
 
 	def_object_events
-	object_event 23,  7, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB13Hermit, -1
+	object_event 22,  4, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB13Hermit, -1
 

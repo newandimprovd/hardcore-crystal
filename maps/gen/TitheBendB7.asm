@@ -13,13 +13,11 @@ TitheBendB7Hermit:
 	jumptextfaceplayer TitheBendB7HermitText
 
 TitheBendB7HermitText:
-	text "I have a theory"
-	line "that the city is"
-	para "one large building"
-	line "with bad plumbing."
-	para "Nobody listens."
-	line "The plumbing"
-	para "agrees."
+	text "I lost a bet with"
+	line "the Mayor. The"
+	para "stake was my"
+	line "shadow. It is on a"
+	para "payroll."
 	done
 
 TitheBendB7_MapEvents:
@@ -30,8 +28,8 @@ TitheBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 12, BGEVENT_ITEM, TitheBendB7Hidden
+	bg_event  7,  5, BGEVENT_ITEM, TitheBendB7Hidden
 
 	def_object_events
-	object_event 12, 17, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
+	object_event  4,  7, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
 

@@ -7,16 +7,17 @@ GroveBendA12_MapScripts:
 	def_callbacks
 
 GroveBendA12Hidden:
-	hiddenitem ELIXER, EVENT_GEN_GROVE_BEND_A12_HIDDEN
+	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A12_HIDDEN
 
 GroveBendA12Hermit:
 	jumptextfaceplayer GroveBendA12HermitText
 
 GroveBendA12HermitText:
-	text "I grow my own"
-	line "food. I also grow"
-	para "my own problems."
-	line "Both are organic."
+	text "I left the commune"
+	line "because it was too"
+	para "loud. Now I live"
+	line "in a tree. The"
+	para "tree is also loud."
 	done
 
 GroveBendA12_MapEvents:
@@ -27,8 +28,8 @@ GroveBendA12_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 23, BGEVENT_ITEM, GroveBendA12Hidden
+	bg_event 17, 19, BGEVENT_ITEM, GroveBendA12Hidden
 
 	def_object_events
-	object_event 17, 18, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA12Hermit, -1
+	object_event 12, 19, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA12Hermit, -1
 

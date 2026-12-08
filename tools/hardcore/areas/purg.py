@@ -268,11 +268,14 @@ def free_spots(G, rng, avoid, count, minsep=6, rows=None):
     return out
 
 
+FLOOR_W, FLOOR_H, FLOOR_H2 = 28, 28, 30  # blocks; (w + 6) * (h + 6) stays under the 1300 of the block rule
+
+
 def build_floor(g, w, roster, rng, spec_table, idx, name, direction, lv, necks, balls, gifts, lm, music, tr_target=8,
                 extra_objs=0, last=False, spec_cls=None):
     for attempt in range(120):
         r = random.Random(f"{name}:{attempt}:{rng.random()}")
-        res = carve_floor(r, 20, 20 if len(necks) < 2 else 28, len(necks), 2)
+        res = carve_floor(r, FLOOR_W, FLOOR_H if len(necks) < 2 else FLOOR_H2, len(necks), 2)  # alpha 3.4: 20 x 20 floors held 8 trainers, Crystal caves 0 or 1
         if not res:
             continue
         G, info = res

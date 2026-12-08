@@ -30,21 +30,22 @@ AxiomStreet15HutDweller:
 	end
 
 AxiomStreet15HutDwellerText:
-	text "If you are a"
-	line "human, do not hum."
-	para "Humming is"
-	line "deviant. My heart"
-	para "still does it"
-	line "every night."
+	text "The mayor is a"
+	line "machine with a"
+	para "smile. Smile one"
+	line "is for parades,"
+	para "smile two is for"
+	line "executions. They"
+	para "look alike."
 	done
 
 AxiomStreet15HutDwellerAfterText:
-	text "The state counts"
-	line "my steps and my"
-	para "sins. Here I take"
-	line "them off the"
-	para "books. The books"
-	line "are still angry."
+	text "The sorting hall"
+	line "has a very kind"
+	para "guard. He weeps"
+	line "each day. He is a"
+	para "robot. Do not ask"
+	line "me how."
 	done
 
 AxiomStreet15HutDwellerNoRoomText:

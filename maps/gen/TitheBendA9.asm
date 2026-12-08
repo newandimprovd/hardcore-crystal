@@ -10,10 +10,11 @@ TitheBendA9Hermit:
 	jumptextfaceplayer TitheBendA9HermitText
 
 TitheBendA9HermitText:
-	text "The pigeons here"
-	line "are unionised. The"
-	para "strikes are mostly"
-	line "about breadcrumbs."
+	text "I buried my"
+	line "savings here and"
+	para "forgot where. This"
+	line "is what I call a"
+	para "retirement plan."
 	done
 
 TitheBendA9_MapEvents:
@@ -26,5 +27,5 @@ TitheBendA9_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 18, 18, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
+	object_event  4, 22, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
 

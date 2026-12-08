@@ -13,10 +13,10 @@ GroveBendB9Hermit:
 	jumptextfaceplayer GroveBendB9HermitText
 
 GroveBendB9HermitText:
-	text "I gather berries,"
-	line "nuts and grudges."
-	para "Only the berries"
-	line "ferment properly."
+	text "I sleep outside"
+	line "because the tent"
+	para "has too many"
+	line "opinions."
 	done
 
 GroveBendB9_MapEvents:
@@ -27,8 +27,8 @@ GroveBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 11,  5, BGEVENT_ITEM, GroveBendB9Hidden
+	bg_event 11,  2, BGEVENT_ITEM, GroveBendB9Hidden
 
 	def_object_events
-	object_event 11,  3, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
+	object_event 12,  6, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
 

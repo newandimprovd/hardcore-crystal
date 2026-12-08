@@ -13,12 +13,13 @@ TitheBendB5Hermit:
 	jumptextfaceplayer TitheBendB5HermitText
 
 TitheBendB5HermitText:
-	text "The Church says"
-	line "the poor shall"
-	para "inherit the earth."
-	line "I am in line. The"
-	para "earth is behind a"
-	line "lot of paperwork."
+	text "I have a theory"
+	line "that the city is"
+	para "one large building"
+	line "with bad plumbing."
+	para "Nobody listens."
+	line "The plumbing"
+	para "agrees."
 	done
 
 TitheBendB5_MapEvents:
@@ -29,8 +30,8 @@ TitheBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 16, BGEVENT_ITEM, TitheBendB5Hidden
+	bg_event 16,  8, BGEVENT_ITEM, TitheBendB5Hidden
 
 	def_object_events
-	object_event 19, 15, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
+	object_event 23,  4, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
 

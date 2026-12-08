@@ -13,11 +13,11 @@ TitheBendA13Hermit:
 	jumptextfaceplayer TitheBendA13HermitText
 
 TitheBendA13HermitText:
-	text "The bishop blessed"
-	line "this spot. Then he"
-	para "sold it. I am a"
-	line "tenant of a"
-	para "blessing."
+	text "Everything in the"
+	line "city is for sale,"
+	para "including the"
+	line "sale. I came here"
+	para "to be unlisted."
 	done
 
 TitheBendA13_MapEvents:
@@ -28,8 +28,8 @@ TitheBendA13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 18, BGEVENT_ITEM, TitheBendA13Hidden
+	bg_event 20, 20, BGEVENT_ITEM, TitheBendA13Hidden
 
 	def_object_events
-	object_event  6, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA13Hermit, -1
+	object_event 14, 16, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA13Hermit, -1
 

@@ -29,8 +29,8 @@ AxiomBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 21, BGEVENT_ITEM, AxiomBendB7Hidden
+	bg_event  4, 21, BGEVENT_ITEM, AxiomBendB7Hidden
 
 	def_object_events
-	object_event 15, 21, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
+	object_event 10, 20, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
 

@@ -15,11 +15,12 @@ LotusStreet11PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet11PokecenterNpc0Text
 
 LotusStreet11PokecenterNpc0Text:
-	text "I sold my soul for"
-	line "a better view. The"
-	para "view is fine. The"
-	line "soul was only a"
-	para "bit worn."
+	text "The boss has maids"
+	line "and a moat. I have"
+	para "a towel and a"
+	line "conscience. The"
+	para "towel is more"
+	line "useful."
 	done
 
 LotusStreet11Pokecenter_MapEvents:
