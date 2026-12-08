@@ -10,17 +10,18 @@ DisStreet9Pickup:
 	itemball ULTRA_BALL
 
 DisStreet9Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET9_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_DIS_STREET9_HIDDEN
 
 DisStreet9Hermit:
 	jumptextfaceplayer DisStreet9HermitText
 
 DisStreet9HermitText:
-	text "My tears freeze on"
-	line "my face. They make"
-	para "a very elegant"
-	line "mask. Some days I"
-	para "wear it to dinner."
+	text "I came to Judecca"
+	line "for the view."
+	para "There is no view."
+	line "Only a very still"
+	para "lake and a man who"
+	line "snores."
 	done
 
 DisStreet9AfterText:
@@ -164,16 +165,16 @@ DisStreet9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10,  3, BGEVENT_ITEM, DisStreet9Hidden
+	bg_event 15,  2, BGEVENT_ITEM, DisStreet9Hidden
 
 	def_object_events
-	object_event 10,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet9Pickup, EVENT_GEN_DIS_STREET9_PICKUP
-	object_event 10, 10, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet9Hermit, -1
+	object_event 14,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet9Pickup, EVENT_GEN_DIS_STREET9_PICKUP
+	object_event 34,  5, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet9Hermit, -1
 	object_event  5,  8, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer0, -1
-	object_event  9, 17, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer1, -1
-	object_event 13, 16, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer2, -1
-	object_event 13, 21, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer3, -1
-	object_event 17, 16, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer4, -1
-	object_event 17, 21, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer5, -1
-	object_event 21, 12, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer6, -1
+	object_event  5, 13, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer1, -1
+	object_event 11, 14, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer2, -1
+	object_event 17, 16, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer3, -1
+	object_event 17, 21, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer4, -1
+	object_event 23, 15, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer5, -1
+	object_event 29, 12, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer6, -1
 

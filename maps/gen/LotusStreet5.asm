@@ -9,6 +9,21 @@ LotusStreet5_MapScripts:
 LotusStreet5Pickup:
 	itemball TM_SHADOW_BALL
 
+LotusStreet5Hidden:
+	hiddenitem PP_UP, EVENT_GEN_LOTUS_STREET5_HIDDEN
+
+LotusStreet5Hermit:
+	jumptextfaceplayer LotusStreet5HermitText
+
+LotusStreet5HermitText:
+	text "Do not mention the"
+	line "mansion on the"
+	para "hill. The hill is"
+	line "listening. It is"
+	para "also paying the"
+	line "bills."
+	done
+
 LotusStreet5AfterText:
 	text_far HC_AfterText_A4
 	text_end
@@ -148,14 +163,16 @@ LotusStreet5_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 11, 19, BGEVENT_ITEM, LotusStreet5Hidden
 
 	def_object_events
-	object_event 24,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet5Pickup, EVENT_GEN_LOTUS_STREET5_PICKUP
+	object_event 13, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet5Pickup, EVENT_GEN_LOTUS_STREET5_PICKUP
+	object_event  7, 20, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet5Hermit, -1
 	object_event  5,  6, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer0, -1
-	object_event  5, 11, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer1, -1
-	object_event  9,  2, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer2, -1
-	object_event 13,  7, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer3, -1
-	object_event 17,  6, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer4, -1
-	object_event 17, 11, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer5, -1
-	object_event 21,  2, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer6, -1
+	object_event 11,  7, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer1, -1
+	object_event 17,  6, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer2, -1
+	object_event 17, 11, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer3, -1
+	object_event 23,  2, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer4, -1
+	object_event 29,  8, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer5, -1
+	object_event 29, 13, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer6, -1
 

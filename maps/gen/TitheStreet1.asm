@@ -9,6 +9,20 @@ TitheStreet1_MapScripts:
 TitheStreet1Pickup:
 	itemball TM_ROCK_SMASH
 
+TitheStreet1Hidden:
+	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_STREET1_HIDDEN
+
+TitheStreet1Hermit:
+	jumptextfaceplayer TitheStreet1HermitText
+
+TitheStreet1HermitText:
+	text "A trainer called"
+	line "me a vagrant. I"
+	para "called him a"
+	line "customer. We both"
+	para "lost money."
+	done
+
 TitheStreet1AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -139,18 +153,21 @@ TitheStreet1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event  3, 35, TITHE_STREET1_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  6, 32, BGEVENT_ITEM, TitheStreet1Hidden
 
 	def_object_events
-	object_event 16, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet1Pickup, EVENT_GEN_TITHE_STREET1_PICKUP
-	object_event 16, 28, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer0, -1
-	object_event 21, 28, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer1, -1
-	object_event 12, 24, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer2, -1
-	object_event 17, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer3, -1
-	object_event 12, 16, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer4, -1
-	object_event  8, 12, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer5, -1
-	object_event 13, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer6, -1
+	object_event  7, 36, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet1Pickup, EVENT_GEN_TITHE_STREET1_PICKUP
+	object_event  5, 36, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet1Hermit, -1
+	object_event 16, 38, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer0, -1
+	object_event 10, 32, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer1, -1
+	object_event 15, 32, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer2, -1
+	object_event 17, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer3, -1
+	object_event 14, 20, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer4, -1
+	object_event 12, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer5, -1
+	object_event 17, 14, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer6, -1
 

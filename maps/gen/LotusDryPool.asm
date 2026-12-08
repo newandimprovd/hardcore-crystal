@@ -52,7 +52,7 @@ LotusDryPoolTrainer1BeatenText:
 	done
 
 LotusDryPoolTrainer1:
-	trainer L_LIFEGUARD, 138, EVENT_GEN_LOTUS_DRY_POOL_1, LotusDryPoolTrainer1SeenText, LotusDryPoolTrainer1BeatenText, 0, LotusDryPoolAfterScript
+	trainer L_SWIMMERM, 140, EVENT_GEN_LOTUS_DRY_POOL_1, LotusDryPoolTrainer1SeenText, LotusDryPoolTrainer1BeatenText, 0, LotusDryPoolAfterScript
 
 LotusDryPoolTrainer2SeenText:
 	text "The cabana boy is"
@@ -68,7 +68,7 @@ LotusDryPoolTrainer2BeatenText:
 	done
 
 LotusDryPoolTrainer2:
-	trainer L_SWIMMERM, 140, EVENT_GEN_LOTUS_DRY_POOL_2, LotusDryPoolTrainer2SeenText, LotusDryPoolTrainer2BeatenText, 0, LotusDryPoolAfterScript
+	trainer L_SWIMMERM, 141, EVENT_GEN_LOTUS_DRY_POOL_2, LotusDryPoolTrainer2SeenText, LotusDryPoolTrainer2BeatenText, 0, LotusDryPoolAfterScript
 
 LotusDryPoolTrainer3SeenText:
 	text "The sea does not"
@@ -84,7 +84,7 @@ LotusDryPoolTrainer3BeatenText:
 	done
 
 LotusDryPoolTrainer3:
-	trainer L_SUNBATHER, 139, EVENT_GEN_LOTUS_DRY_POOL_3, LotusDryPoolTrainer3SeenText, LotusDryPoolTrainer3BeatenText, 0, LotusDryPoolAfterScript
+	trainer L_LIFEGUARD, 138, EVENT_GEN_LOTUS_DRY_POOL_3, LotusDryPoolTrainer3SeenText, LotusDryPoolTrainer3BeatenText, 0, LotusDryPoolAfterScript
 
 LotusDryPoolTrainer4SeenText:
 	text "Sun cream. Sun"
@@ -98,7 +98,7 @@ LotusDryPoolTrainer4BeatenText:
 	done
 
 LotusDryPoolTrainer4:
-	trainer L_LIFEGUARD, 139, EVENT_GEN_LOTUS_DRY_POOL_4, LotusDryPoolTrainer4SeenText, LotusDryPoolTrainer4BeatenText, 0, LotusDryPoolAfterScript
+	trainer L_SWIMMERF, 144, EVENT_GEN_LOTUS_DRY_POOL_4, LotusDryPoolTrainer4SeenText, LotusDryPoolTrainer4BeatenText, 0, LotusDryPoolAfterScript
 
 LotusDryPoolHermit0:
 	faceplayer
@@ -111,7 +111,7 @@ LotusDryPoolHermit0:
 	waitbutton
 	closetext
 	winlosstext LotusDryPoolHermit0BeatenText, 0
-	loadtrainer G_GRANNY, 152
+	loadtrainer G_GRANNY, 153
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_LOTUS_DRY_POOL_HERMIT0
@@ -186,7 +186,7 @@ LotusDryPoolHermit1:
 	waitbutton
 	closetext
 	winlosstext LotusDryPoolHermit1BeatenText, 0
-	loadtrainer G_SHAMAN, 156
+	loadtrainer G_SHAMAN, 154
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_LOTUS_DRY_POOL_HERMIT1
@@ -283,22 +283,22 @@ LotusDryPool_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 11, LOTUS_STREET4, 1
+	warp_event 29, 11, LOTUS_STREET4, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 10, BGEVENT_READ, LotusDryPoolSign
-	bg_event 19, 33, BGEVENT_READ, LotusDryPoolPlaque
+	bg_event 25,  9, BGEVENT_READ, LotusDryPoolSign
+	bg_event 34, 46, BGEVENT_READ, LotusDryPoolPlaque
 
 	def_object_events
-	object_event 19, 19, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, LotusDryPoolTrainer0, -1
-	object_event 26, 13, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, LotusDryPoolTrainer1, -1
-	object_event 17, 15, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusDryPoolTrainer2, -1
-	object_event 26, 30, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusDryPoolTrainer3, -1
-	object_event 12,  9, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, LotusDryPoolTrainer4, -1
-	object_event  8,  8, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusDryPoolHermit0, -1
-	object_event 30, 30, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusDryPoolHermit1, -1
-	object_event 15, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusDryPoolBALL0, EVENT_GEN_LOTUS_DRY_POOL_BALL0
-	object_event 10, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusDryPoolBALL1, EVENT_GEN_LOTUS_DRY_POOL_BALL1
+	object_event 16, 15, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusDryPoolTrainer0, -1
+	object_event 11, 18, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, LotusDryPoolTrainer1, -1
+	object_event 36, 42, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, LotusDryPoolTrainer2, -1
+	object_event 20, 33, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, LotusDryPoolTrainer3, -1
+	object_event 24, 12, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusDryPoolTrainer4, -1
+	object_event 46, 42, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusDryPoolHermit0, -1
+	object_event 36, 12, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusDryPoolHermit1, -1
+	object_event 20, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusDryPoolBALL0, EVENT_GEN_LOTUS_DRY_POOL_BALL0
+	object_event 12, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusDryPoolBALL1, EVENT_GEN_LOTUS_DRY_POOL_BALL1
 

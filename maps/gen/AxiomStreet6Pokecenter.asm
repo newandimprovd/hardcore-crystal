@@ -15,11 +15,12 @@ AxiomStreet6PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet6PokecenterNpc0Text
 
 AxiomStreet6PokecenterNpc0Text:
-	text "I read a banned"
-	line "book once. It was"
-	para "about a garden. I"
-	line "am planting its"
-	para "sequel."
+	text "I keep a plant. It"
+	line "has not been"
+	para "assigned a group."
+	line "It is the freest"
+	para "thing in the"
+	line "country."
 	done
 
 AxiomStreet6Pokecenter_MapEvents:

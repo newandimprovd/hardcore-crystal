@@ -13,11 +13,12 @@ TitheBendB9Hermit:
 	jumptextfaceplayer TitheBendB9HermitText
 
 TitheBendB9HermitText:
-	text "Do not look for"
-	line "the exit. The exit"
-	para "looks for you. It"
-	line "carries a"
-	para "clipboard."
+	text "My landlord is the"
+	line "church and my"
+	para "church is the"
+	line "landlord. I pray"
+	para "rent and I pay"
+	line "prayers."
 	done
 
 TitheBendB9_MapEvents:
@@ -28,8 +29,8 @@ TitheBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 16,  2, BGEVENT_ITEM, TitheBendB9Hidden
+	bg_event 14, 10, BGEVENT_ITEM, TitheBendB9Hidden
 
 	def_object_events
-	object_event 22,  4, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
+	object_event 18, 12, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
 

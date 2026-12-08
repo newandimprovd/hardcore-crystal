@@ -70,7 +70,7 @@ PurgDown2Trainer0BeatenText:
 	done
 
 PurgDown2Trainer0:
-	trainer T_BEGGAR, 139, EVENT_GEN_PURG_DOWN2_0, PurgDown2Trainer0SeenText, PurgDown2Trainer0BeatenText, 0, PurgDown2AfterScript
+	trainer L_SAILOR, 133, EVENT_GEN_PURG_DOWN2_0, PurgDown2Trainer0SeenText, PurgDown2Trainer0BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer1SeenText:
 	text "I was a"
@@ -89,7 +89,7 @@ PurgDown2Trainer1BeatenText:
 	done
 
 PurgDown2Trainer1:
-	trainer L_SAILOR, 135, EVENT_GEN_PURG_DOWN2_1, PurgDown2Trainer1SeenText, PurgDown2Trainer1BeatenText, 0, PurgDown2AfterScript
+	trainer U_SERFF, 138, EVENT_GEN_PURG_DOWN2_1, PurgDown2Trainer1SeenText, PurgDown2Trainer1BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer2SeenText:
 	text "I came here for"
@@ -107,7 +107,7 @@ PurgDown2Trainer2BeatenText:
 	done
 
 PurgDown2Trainer2:
-	trainer L_SAILOR, 136, EVENT_GEN_PURG_DOWN2_2, PurgDown2Trainer2SeenText, PurgDown2Trainer2BeatenText, 0, PurgDown2AfterScript
+	trainer U_DOCTOR, 140, EVENT_GEN_PURG_DOWN2_2, PurgDown2Trainer2SeenText, PurgDown2Trainer2BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer3SeenText:
 	text "The dead have a"
@@ -122,7 +122,7 @@ PurgDown2Trainer3BeatenText:
 	done
 
 PurgDown2Trainer3:
-	trainer U_SERFF, 136, EVENT_GEN_PURG_DOWN2_3, PurgDown2Trainer3SeenText, PurgDown2Trainer3BeatenText, 0, PurgDown2AfterScript
+	trainer G_SHAMAN, 134, EVENT_GEN_PURG_DOWN2_3, PurgDown2Trainer3SeenText, PurgDown2Trainer3BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer4SeenText:
 	text "If a trainer falls"
@@ -140,7 +140,7 @@ PurgDown2Trainer4BeatenText:
 	done
 
 PurgDown2Trainer4:
-	trainer L_SAILOR, 137, EVENT_GEN_PURG_DOWN2_4, PurgDown2Trainer4SeenText, PurgDown2Trainer4BeatenText, 0, PurgDown2AfterScript
+	trainer U_DOCTOR, 141, EVENT_GEN_PURG_DOWN2_4, PurgDown2Trainer4SeenText, PurgDown2Trainer4BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer5SeenText:
 	text "You smell like a"
@@ -156,7 +156,7 @@ PurgDown2Trainer5BeatenText:
 	done
 
 PurgDown2Trainer5:
-	trainer L_SAILOR, 138, EVENT_GEN_PURG_DOWN2_5, PurgDown2Trainer5SeenText, PurgDown2Trainer5BeatenText, 0, PurgDown2AfterScript
+	trainer G_SHAMAN, 135, EVENT_GEN_PURG_DOWN2_5, PurgDown2Trainer5SeenText, PurgDown2Trainer5BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer6SeenText:
 	text "A cave is only a"
@@ -174,7 +174,7 @@ PurgDown2Trainer6BeatenText:
 	done
 
 PurgDown2Trainer6:
-	trainer U_SERF, 135, EVENT_GEN_PURG_DOWN2_6, PurgDown2Trainer6SeenText, PurgDown2Trainer6BeatenText, 0, PurgDown2AfterScript
+	trainer L_SAILOR, 134, EVENT_GEN_PURG_DOWN2_6, PurgDown2Trainer6SeenText, PurgDown2Trainer6BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Trainer7SeenText:
 	text "Free will,"
@@ -191,7 +191,7 @@ PurgDown2Trainer7BeatenText:
 	done
 
 PurgDown2Trainer7:
-	trainer U_SERF, 136, EVENT_GEN_PURG_DOWN2_7, PurgDown2Trainer7SeenText, PurgDown2Trainer7BeatenText, 0, PurgDown2AfterScript
+	trainer G_GRANNY, 139, EVENT_GEN_PURG_DOWN2_7, PurgDown2Trainer7SeenText, PurgDown2Trainer7BeatenText, 0, PurgDown2AfterScript
 
 PurgDown2Hermit0:
 	faceplayer
@@ -204,7 +204,7 @@ PurgDown2Hermit0:
 	waitbutton
 	closetext
 	winlosstext PurgDown2Hermit0BeatenText, 0
-	loadtrainer G_SHAMAN, 137
+	loadtrainer G_SHAMAN, 136
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_PURG_DOWN2_HERMIT0
@@ -279,7 +279,7 @@ PurgDown2Hermit1:
 	waitbutton
 	closetext
 	winlosstext PurgDown2Hermit1BeatenText, 0
-	loadtrainer G_ELDER, 137
+	loadtrainer G_ELDER, 141
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_PURG_DOWN2_HERMIT1
@@ -351,26 +351,26 @@ PurgDown2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 15, 11, PURG_DOWN1, 2
-	warp_event  9, 29, PURG_DOWN3, 1
+	warp_event 23, 11, PURG_DOWN1, 2
+	warp_event 41, 49, PURG_DOWN3, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event 10, 20, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Gate0Script, EVENT_GEN_PURG_DOWN2_GATE0
-	object_event 11, 20, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Gate0Script, EVENT_GEN_PURG_DOWN2_GATE0
-	object_event 17, 25, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer0, -1
-	object_event 16, 29, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, PurgDown2Trainer1, -1
-	object_event 24, 26, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, PurgDown2Trainer2, -1
-	object_event 26, 31, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer3, -1
-	object_event 20, 10, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer4, -1
-	object_event 12, 28, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer5, -1
-	object_event 10, 12, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer6, -1
-	object_event 24, 11, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer7, -1
-	object_event 28, 10, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgDown2Hermit0, -1
-	object_event 30, 30, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Hermit1, -1
-	object_event 20, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgDown2BALL0, EVENT_GEN_PURG_DOWN2_BALL0
-	object_event 19,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgDown2BALL1, EVENT_GEN_PURG_DOWN2_BALL1
+	object_event 12, 28, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Gate0Script, EVENT_GEN_PURG_DOWN2_GATE0
+	object_event 13, 28, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Gate0Script, EVENT_GEN_PURG_DOWN2_GATE0
+	object_event 25, 14, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer0, -1
+	object_event 20, 37, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, PurgDown2Trainer1, -1
+	object_event 30, 40, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer2, -1
+	object_event 11, 18, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer3, -1
+	object_event 14, 40, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer4, -1
+	object_event 28, 45, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgDown2Trainer5, -1
+	object_event 11, 37, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, PurgDown2Trainer6, -1
+	object_event 33, 43, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, PurgDown2Trainer7, -1
+	object_event 36,  8, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgDown2Hermit0, -1
+	object_event 14, 44, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Hermit1, -1
+	object_event 24, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgDown2BALL0, EVENT_GEN_PURG_DOWN2_BALL0
+	object_event 22, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgDown2BALL1, EVENT_GEN_PURG_DOWN2_BALL1
 

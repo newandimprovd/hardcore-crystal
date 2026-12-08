@@ -31,7 +31,7 @@ GroveHollowOakTrainer0BeatenText:
 	done
 
 GroveHollowOakTrainer0:
-	trainer G_GRANNY, 149, EVENT_GEN_GROVE_HOLLOW_OAK_0, GroveHollowOakTrainer0SeenText, GroveHollowOakTrainer0BeatenText, 0, GroveHollowOakAfterScript
+	trainer G_BIRDER, 136, EVENT_GEN_GROVE_HOLLOW_OAK_0, GroveHollowOakTrainer0SeenText, GroveHollowOakTrainer0BeatenText, 0, GroveHollowOakAfterScript
 
 GroveHollowOakTrainer1SeenText:
 	text "Shh. The roots are"
@@ -47,7 +47,7 @@ GroveHollowOakTrainer1BeatenText:
 	done
 
 GroveHollowOakTrainer1:
-	trainer G_BIRDER, 136, EVENT_GEN_GROVE_HOLLOW_OAK_1, GroveHollowOakTrainer1SeenText, GroveHollowOakTrainer1BeatenText, 0, GroveHollowOakAfterScript
+	trainer G_GRANNY, 150, EVENT_GEN_GROVE_HOLLOW_OAK_1, GroveHollowOakTrainer1SeenText, GroveHollowOakTrainer1BeatenText, 0, GroveHollowOakAfterScript
 
 GroveHollowOakTrainer2SeenText:
 	text "Every tree here"
@@ -81,7 +81,7 @@ GroveHollowOakTrainer3BeatenText:
 	done
 
 GroveHollowOakTrainer3:
-	trainer G_SHAMAN, 151, EVENT_GEN_GROVE_HOLLOW_OAK_3, GroveHollowOakTrainer3SeenText, GroveHollowOakTrainer3BeatenText, 0, GroveHollowOakAfterScript
+	trainer G_FORAGER, 133, EVENT_GEN_GROVE_HOLLOW_OAK_3, GroveHollowOakTrainer3SeenText, GroveHollowOakTrainer3BeatenText, 0, GroveHollowOakAfterScript
 
 GroveHollowOakTrainer4SeenText:
 	text "The oak remembers"
@@ -97,7 +97,7 @@ GroveHollowOakTrainer4BeatenText:
 	done
 
 GroveHollowOakTrainer4:
-	trainer G_SPROUT, 140, EVENT_GEN_GROVE_HOLLOW_OAK_4, GroveHollowOakTrainer4SeenText, GroveHollowOakTrainer4BeatenText, 0, GroveHollowOakAfterScript
+	trainer G_ELDER, 154, EVENT_GEN_GROVE_HOLLOW_OAK_4, GroveHollowOakTrainer4SeenText, GroveHollowOakTrainer4BeatenText, 0, GroveHollowOakAfterScript
 
 GroveHollowOakHermit0:
 	faceplayer
@@ -110,7 +110,7 @@ GroveHollowOakHermit0:
 	waitbutton
 	closetext
 	winlosstext GroveHollowOakHermit0BeatenText, 0
-	loadtrainer G_GRANNY, 150
+	loadtrainer G_GRANNY, 151
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_GROVE_HOLLOW_OAK_HERMIT0
@@ -184,7 +184,7 @@ GroveHollowOakHermit1:
 	waitbutton
 	closetext
 	winlosstext GroveHollowOakHermit1BeatenText, 0
-	loadtrainer G_SHAMAN, 152
+	loadtrainer G_SHAMAN, 150
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_GROVE_HOLLOW_OAK_HERMIT1
@@ -285,22 +285,22 @@ GroveHollowOak_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11,  9, GROVE_STREET4, 1
+	warp_event 13,  9, GROVE_STREET4, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 13,  7, BGEVENT_READ, GroveHollowOakSign
-	bg_event 16, 32, BGEVENT_READ, GroveHollowOakPlaque
+	bg_event 11, 11, BGEVENT_READ, GroveHollowOakSign
+	bg_event 20, 48, BGEVENT_READ, GroveHollowOakPlaque
 
 	def_object_events
-	object_event 14,  9, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 4, GroveHollowOakTrainer0, -1
-	object_event 19, 30, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer1, -1
-	object_event 22,  8, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer2, -1
-	object_event 12, 17, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer3, -1
-	object_event  8, 31, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer4, -1
-	object_event 26,  8, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveHollowOakHermit0, -1
-	object_event 26, 30, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHollowOakHermit1, -1
-	object_event 14, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveHollowOakBALL0, EVENT_GEN_GROVE_HOLLOW_OAK_BALL0
-	object_event 13, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveHollowOakBALL1, EVENT_GEN_GROVE_HOLLOW_OAK_BALL1
+	object_event 33, 24, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer0, -1
+	object_event 19, 44, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer1, -1
+	object_event 28, 26, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, GroveHollowOakTrainer2, -1
+	object_event 49, 25, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer3, -1
+	object_event 38, 24, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveHollowOakTrainer4, -1
+	object_event 36, 44, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveHollowOakHermit0, -1
+	object_event 42, 44, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHollowOakHermit1, -1
+	object_event 11, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveHollowOakBALL0, EVENT_GEN_GROVE_HOLLOW_OAK_BALL0
+	object_event 44, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveHollowOakBALL1, EVENT_GEN_GROVE_HOLLOW_OAK_BALL1
 

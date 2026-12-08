@@ -29,8 +29,8 @@ AxiomBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4, 21, BGEVENT_ITEM, AxiomBendA2Hidden
+	bg_event  7, 19, BGEVENT_ITEM, AxiomBendA2Hidden
 
 	def_object_events
-	object_event 13, 18, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
+	object_event  6, 19, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
 

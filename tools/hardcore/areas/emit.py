@@ -44,8 +44,14 @@ def emit_data(w):
         o.append("")
     o.append("ENDSECTION\n")
     for key, g in w.groups.items():
+        part, used = 1, 0  # a bank holds 0x4000 bytes: a group whose maps are larger is cut into several sections (alpha 3.4, the 28 block floors of Purgatorio)
         o.append(f'SECTION "{g.camel} Blocks", ROMX\n')
         for m in g.maps:
+            if used and used + len(m.blocks) > 0x3F00:
+                part, used = part + 1, 0
+                o.append("ENDSECTION\n")
+                o.append(f'SECTION "{g.camel} Blocks {part}", ROMX\n')
+            used += len(m.blocks)
             o.append(f'{m.name}_Blocks:\n\tINCBIN "maps/gen/{m.name}.blk"\n')
         o.append("ENDSECTION\n")
     for key, g in w.groups.items():

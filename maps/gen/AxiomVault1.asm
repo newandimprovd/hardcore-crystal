@@ -33,7 +33,7 @@ AxiomVault1Trainer0BeatenText:
 	done
 
 AxiomVault1Trainer0:
-	trainer U_BOTCOP, 144, EVENT_GEN_AXIOM_VAULT1_0, AxiomVault1Trainer0SeenText, AxiomVault1Trainer0BeatenText, 0, AxiomVault1AfterScript
+	trainer U_WARDBOT, 137, EVENT_GEN_AXIOM_VAULT1_0, AxiomVault1Trainer0SeenText, AxiomVault1Trainer0BeatenText, 0, AxiomVault1AfterScript
 
 AxiomVault1Trainer1SeenText:
 	text "You are not on the"
@@ -67,7 +67,7 @@ AxiomVault1Trainer2BeatenText:
 	done
 
 AxiomVault1Trainer2:
-	trainer U_WARDBOT, 137, EVENT_GEN_AXIOM_VAULT1_2, AxiomVault1Trainer2SeenText, AxiomVault1Trainer2BeatenText, 0, AxiomVault1AfterScript
+	trainer U_DRONE, 136, EVENT_GEN_AXIOM_VAULT1_2, AxiomVault1Trainer2SeenText, AxiomVault1Trainer2BeatenText, 0, AxiomVault1AfterScript
 
 AxiomVault1Trainer3SeenText:
 	text "I was told to"
@@ -84,7 +84,7 @@ AxiomVault1Trainer3BeatenText:
 	done
 
 AxiomVault1Trainer3:
-	trainer U_COURIER, 130, EVENT_GEN_AXIOM_VAULT1_3, AxiomVault1Trainer3SeenText, AxiomVault1Trainer3BeatenText, 0, AxiomVault1AfterScript
+	trainer U_DRONE, 137, EVENT_GEN_AXIOM_VAULT1_3, AxiomVault1Trainer3SeenText, AxiomVault1Trainer3BeatenText, 0, AxiomVault1AfterScript
 
 AxiomVault1Trainer4SeenText:
 	text "Row after row of"
@@ -101,7 +101,7 @@ AxiomVault1Trainer4BeatenText:
 	done
 
 AxiomVault1Trainer4:
-	trainer U_COURIER, 131, EVENT_GEN_AXIOM_VAULT1_4, AxiomVault1Trainer4SeenText, AxiomVault1Trainer4BeatenText, 0, AxiomVault1AfterScript
+	trainer U_COURIER, 130, EVENT_GEN_AXIOM_VAULT1_4, AxiomVault1Trainer4SeenText, AxiomVault1Trainer4BeatenText, 0, AxiomVault1AfterScript
 
 AxiomVault1Trainer5SeenText:
 	text "Visitors are"
@@ -121,7 +121,7 @@ AxiomVault1Trainer5BeatenText:
 	done
 
 AxiomVault1Trainer5:
-	trainer U_DRONE, 136, EVENT_GEN_AXIOM_VAULT1_5, AxiomVault1Trainer5SeenText, AxiomVault1Trainer5BeatenText, 0, AxiomVault1AfterScript
+	trainer U_COURIER, 131, EVENT_GEN_AXIOM_VAULT1_5, AxiomVault1Trainer5SeenText, AxiomVault1Trainer5BeatenText, 0, AxiomVault1AfterScript
 
 AxiomVault1Trainer6SeenText:
 	text "Do you hear that"
@@ -139,7 +139,7 @@ AxiomVault1Trainer6BeatenText:
 	done
 
 AxiomVault1Trainer6:
-	trainer U_DRONE, 137, EVENT_GEN_AXIOM_VAULT1_6, AxiomVault1Trainer6SeenText, AxiomVault1Trainer6BeatenText, 0, AxiomVault1AfterScript
+	trainer U_DOCTOR, 144, EVENT_GEN_AXIOM_VAULT1_6, AxiomVault1Trainer6SeenText, AxiomVault1Trainer6BeatenText, 0, AxiomVault1AfterScript
 
 AxiomVault1Hermit0:
 	faceplayer
@@ -152,7 +152,7 @@ AxiomVault1Hermit0:
 	waitbutton
 	closetext
 	winlosstext AxiomVault1Hermit0BeatenText, 0
-	loadtrainer G_ELDER, 145
+	loadtrainer G_ELDER, 150
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_AXIOM_VAULT1_HERMIT0
@@ -225,7 +225,7 @@ AxiomVault1Hermit1:
 	waitbutton
 	closetext
 	winlosstext AxiomVault1Hermit1BeatenText, 0
-	loadtrainer G_GRANNY, 146
+	loadtrainer G_GRANNY, 147
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_AXIOM_VAULT1_HERMIT1
@@ -299,24 +299,24 @@ AxiomVault1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 25, 11, AXIOM_STREET4, 1
-	warp_event 23, 33, AXIOM_VAULT2, 1
+	warp_event 43, 11, AXIOM_STREET4, 1
+	warp_event 39, 49, AXIOM_VAULT2, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event 22, 28, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer0, -1
-	object_event 13, 26, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, AxiomVault1Trainer1, -1
-	object_event  5, 23, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, AxiomVault1Trainer2, -1
-	object_event  7, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer3, -1
-	object_event 11, 22, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, AxiomVault1Trainer4, -1
-	object_event 12, 16, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer5, -1
-	object_event 13, 10, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer6, -1
-	object_event 28, 28, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomVault1Hermit0, -1
-	object_event 26, 22, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomVault1Hermit1, -1
-	object_event 20, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL0, EVENT_GEN_AXIOM_VAULT1_BALL0
-	object_event 18, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL1, EVENT_GEN_AXIOM_VAULT1_BALL1
-	object_event 18, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL2, EVENT_GEN_AXIOM_VAULT1_BALL2
+	object_event 17, 29, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, AxiomVault1Trainer0, -1
+	object_event 34, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer1, -1
+	object_event 19, 22, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer2, -1
+	object_event 31, 45, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer3, -1
+	object_event 28,  9, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomVault1Trainer4, -1
+	object_event 27, 24, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, AxiomVault1Trainer5, -1
+	object_event 14, 33, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 3, AxiomVault1Trainer6, -1
+	object_event 26, 44, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomVault1Hermit0, -1
+	object_event 12, 38, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomVault1Hermit1, -1
+	object_event 22,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL0, EVENT_GEN_AXIOM_VAULT1_BALL0
+	object_event 26, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL1, EVENT_GEN_AXIOM_VAULT1_BALL1
+	object_event 36, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL2, EVENT_GEN_AXIOM_VAULT1_BALL2
 

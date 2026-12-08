@@ -34,7 +34,7 @@ TitheOssuaryTrainer0BeatenText:
 	done
 
 TitheOssuaryTrainer0:
-	trainer T_PRIEST, 143, EVENT_GEN_TITHE_OSSUARY_0, TitheOssuaryTrainer0SeenText, TitheOssuaryTrainer0BeatenText, 0, TitheOssuaryAfterScript
+	trainer T_PRIEST, 144, EVENT_GEN_TITHE_OSSUARY_0, TitheOssuaryTrainer0SeenText, TitheOssuaryTrainer0BeatenText, 0, TitheOssuaryAfterScript
 
 TitheOssuaryTrainer1SeenText:
 	text "Mind the bones."
@@ -50,7 +50,7 @@ TitheOssuaryTrainer1BeatenText:
 	done
 
 TitheOssuaryTrainer1:
-	trainer T_PRIEST, 144, EVENT_GEN_TITHE_OSSUARY_1, TitheOssuaryTrainer1SeenText, TitheOssuaryTrainer1BeatenText, 0, TitheOssuaryAfterScript
+	trainer T_NUN, 146, EVENT_GEN_TITHE_OSSUARY_1, TitheOssuaryTrainer1SeenText, TitheOssuaryTrainer1BeatenText, 0, TitheOssuaryAfterScript
 
 TitheOssuaryTrainer2SeenText:
 	text "We hide the"
@@ -69,7 +69,7 @@ TitheOssuaryTrainer2BeatenText:
 	done
 
 TitheOssuaryTrainer2:
-	trainer T_NUN, 142, EVENT_GEN_TITHE_OSSUARY_2, TitheOssuaryTrainer2SeenText, TitheOssuaryTrainer2BeatenText, 0, TitheOssuaryAfterScript
+	trainer T_PRIEST, 145, EVENT_GEN_TITHE_OSSUARY_2, TitheOssuaryTrainer2SeenText, TitheOssuaryTrainer2BeatenText, 0, TitheOssuaryAfterScript
 
 TitheOssuaryTrainer3SeenText:
 	text "A penny for your"
@@ -85,7 +85,7 @@ TitheOssuaryTrainer3BeatenText:
 	done
 
 TitheOssuaryTrainer3:
-	trainer T_COP, 146, EVENT_GEN_TITHE_OSSUARY_3, TitheOssuaryTrainer3SeenText, TitheOssuaryTrainer3BeatenText, 0, TitheOssuaryAfterScript
+	trainer T_SUIT, 142, EVENT_GEN_TITHE_OSSUARY_3, TitheOssuaryTrainer3SeenText, TitheOssuaryTrainer3BeatenText, 0, TitheOssuaryAfterScript
 
 TitheOssuaryTrainer4SeenText:
 	text "Forgive me, I am"
@@ -101,7 +101,7 @@ TitheOssuaryTrainer4BeatenText:
 	done
 
 TitheOssuaryTrainer4:
-	trainer T_BEGGAR, 146, EVENT_GEN_TITHE_OSSUARY_4, TitheOssuaryTrainer4SeenText, TitheOssuaryTrainer4BeatenText, 0, TitheOssuaryAfterScript
+	trainer T_SUIT, 143, EVENT_GEN_TITHE_OSSUARY_4, TitheOssuaryTrainer4SeenText, TitheOssuaryTrainer4BeatenText, 0, TitheOssuaryAfterScript
 
 TitheOssuaryHermit0:
 	faceplayer
@@ -114,7 +114,7 @@ TitheOssuaryHermit0:
 	waitbutton
 	closetext
 	winlosstext TitheOssuaryHermit0BeatenText, 0
-	loadtrainer G_SHAMAN, 150
+	loadtrainer G_SHAMAN, 149
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_TITHE_OSSUARY_HERMIT0
@@ -186,7 +186,7 @@ TitheOssuaryHermit1:
 	waitbutton
 	closetext
 	winlosstext TitheOssuaryHermit1BeatenText, 0
-	loadtrainer G_ELDER, 148
+	loadtrainer G_ELDER, 153
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_TITHE_OSSUARY_HERMIT1
@@ -285,22 +285,22 @@ TitheOssuary_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11, 11, TITHE_STREET8, 1
+	warp_event 15, 11, TITHE_STREET8, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 12,  8, BGEVENT_READ, TitheOssuarySign
-	bg_event 16, 32, BGEVENT_READ, TitheOssuaryPlaque
+	bg_event 17,  9, BGEVENT_READ, TitheOssuarySign
+	bg_event 24, 46, BGEVENT_READ, TitheOssuaryPlaque
 
 	def_object_events
-	object_event 21, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TitheOssuaryTrainer0, -1
-	object_event 17, 20, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer1, -1
-	object_event 22, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer2, -1
-	object_event 17, 15, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer3, -1
-	object_event 26, 21, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer4, -1
-	object_event  8, 24, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheOssuaryHermit0, -1
-	object_event  8, 16, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheOssuaryHermit1, -1
-	object_event 21, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheOssuaryBALL0, EVENT_GEN_TITHE_OSSUARY_BALL0
-	object_event 18, 30, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheOssuaryBALL1, EVENT_GEN_TITHE_OSSUARY_BALL1
+	object_event 29, 18, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer0, -1
+	object_event 27, 22, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TitheOssuaryTrainer1, -1
+	object_event 14, 26, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer2, -1
+	object_event 28, 32, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheOssuaryTrainer3, -1
+	object_event 36, 33, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, TitheOssuaryTrainer4, -1
+	object_event 18, 38, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheOssuaryHermit0, -1
+	object_event 42, 16, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheOssuaryHermit1, -1
+	object_event 34, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheOssuaryBALL0, EVENT_GEN_TITHE_OSSUARY_BALL0
+	object_event 27, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheOssuaryBALL1, EVENT_GEN_TITHE_OSSUARY_BALL1
 

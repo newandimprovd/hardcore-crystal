@@ -13,12 +13,12 @@ LotusBendB5Hermit:
 	jumptextfaceplayer LotusBendB5HermitText
 
 LotusBendB5HermitText:
-	text "Do not mention the"
-	line "mansion on the"
-	para "hill. The hill is"
-	line "listening. It is"
-	para "also paying the"
-	line "bills."
+	text "The lotus does not"
+	line "heal. It just"
+	para "turns the volume"
+	line "down. Sometimes"
+	para "that is all you"
+	line "can afford."
 	done
 
 LotusBendB5_MapEvents:
@@ -29,8 +29,8 @@ LotusBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 12, 21, BGEVENT_ITEM, LotusBendB5Hidden
+	bg_event 12,  7, BGEVENT_ITEM, LotusBendB5Hidden
 
 	def_object_events
-	object_event  9, 17, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
+	object_event  9,  2, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
 

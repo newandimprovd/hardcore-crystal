@@ -15,12 +15,10 @@ DisStreet6PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet6PokecenterNpc0Text
 
 DisStreet6PokecenterNpc0Text:
-	text "I loved someone"
-	line "enough to sell her"
-	para "out. The"
-	line "accounting"
-	para "afterwards was"
-	line "grim."
+	text "Hell is not other"
+	line "people. It is"
+	para "other people with"
+	line "long memories."
 	done
 
 DisStreet6Pokecenter_MapEvents:

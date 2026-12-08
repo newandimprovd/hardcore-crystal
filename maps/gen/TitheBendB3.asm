@@ -13,11 +13,12 @@ TitheBendB3Hermit:
 	jumptextfaceplayer TitheBendB3HermitText
 
 TitheBendB3HermitText:
-	text "A nun told me this"
-	line "glade is blessed."
-	para "It is not. She was"
-	line "just selling the"
-	para "deed."
+	text "I have been"
+	line "praying for rain."
+	para "It rained. On the"
+	line "neighbor. I have"
+	para "been praying for"
+	line "him ever since."
 	done
 
 TitheBendB3_MapEvents:
@@ -28,8 +29,8 @@ TitheBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  6, BGEVENT_ITEM, TitheBendB3Hidden
+	bg_event 10, 11, BGEVENT_ITEM, TitheBendB3Hidden
 
 	def_object_events
-	object_event 11, 10, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+	object_event 13, 18, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
 

@@ -10,11 +10,11 @@ TitheBendA5Hermit:
 	jumptextfaceplayer TitheBendA5HermitText
 
 TitheBendA5HermitText:
-	text "A trainer called"
-	line "me a vagrant. I"
-	para "called him a"
-	line "customer. We both"
-	para "lost money."
+	text "I tried to repent."
+	line "The line was long"
+	para "and the priest"
+	line "kept checking his"
+	para "watch. I left."
 	done
 
 TitheBendA5_MapEvents:
