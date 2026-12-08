@@ -16,11 +16,11 @@ TitheStreet2Hermit:
 	jumptextfaceplayer TitheStreet2HermitText
 
 TitheStreet2HermitText:
-	text "A nun told me this"
-	line "glade is blessed."
-	para "It is not. She was"
-	line "just selling the"
-	para "deed."
+	text "The pond is clean."
+	line "That is because"
+	para "I've been drinking"
+	line "all the dirty"
+	para "bits."
 	done
 
 TitheStreet2AfterText:

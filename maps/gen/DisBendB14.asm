@@ -10,10 +10,13 @@ DisBendB14Hermit:
 	jumptextfaceplayer DisBendB14HermitText
 
 DisBendB14HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "I am told the"
+	line "Adversary weeps"
+	para "from three faces."
+	line "I have never"
+	para "checked. Weeping"
+	line "is not my"
+	para "department."
 	done
 
 DisBendB14_MapEvents:

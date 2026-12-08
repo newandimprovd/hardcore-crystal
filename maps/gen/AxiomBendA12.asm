@@ -13,11 +13,12 @@ AxiomBendA12Hermit:
 	jumptextfaceplayer AxiomBendA12HermitText
 
 AxiomBendA12HermitText:
-	text "The machines here"
-	line "are polite. They"
-	para "kill you with a"
-	line "smile and a"
-	para "receipt."
+	text "Do not tell them"
+	line "where I am. They"
+	para "will say they"
+	line "already know. It"
+	para "is a bluff."
+	line "Probably."
 	done
 
 AxiomBendA12_MapEvents:

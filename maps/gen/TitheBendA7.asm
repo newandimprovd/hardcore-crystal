@@ -13,11 +13,11 @@ TitheBendA7Hermit:
 	jumptextfaceplayer TitheBendA7HermitText
 
 TitheBendA7HermitText:
-	text "The Mayor's statue"
-	line "has a pigeon on"
-	para "its head. It is"
-	line "the most honest"
-	para "portrait of him."
+	text "I tried to repent."
+	line "The line was long"
+	para "and the priest"
+	line "kept checking his"
+	para "watch. I left."
 	done
 
 TitheBendA7_MapEvents:

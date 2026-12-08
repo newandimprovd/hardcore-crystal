@@ -30,19 +30,18 @@ DisStreet8HutDweller:
 	end
 
 DisStreet8HutDwellerText:
-	text "Hell is not other"
-	line "people. It is"
-	para "other people with"
-	line "long memories."
+	text "I used to be a"
+	line "king. Now I am an"
+	para "ice sculpture. The"
+	line "reviews are"
+	para "better."
 	done
 
 DisStreet8HutDwellerAfterText:
-	text "The walls whisper"
-	line "my name in the"
-	para "voice of everyone"
-	line "I let down. It is"
-	para "a chorus. They"
-	line "harmonise."
+	text "The only company"
+	line "here is regret. At"
+	para "least he is"
+	line "punctual."
 	done
 
 DisStreet8HutDwellerNoRoomText:

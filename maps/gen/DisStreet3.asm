@@ -16,12 +16,12 @@ DisStreet3Hermit:
 	jumptextfaceplayer DisStreet3HermitText
 
 DisStreet3HermitText:
-	text "The walls of Dis"
-	line "are tall to keep"
-	para "the rest of hell"
-	line "out. The rest of"
-	para "hell does not want"
-	line "in."
+	text "The demons are"
+	line "very professional."
+	para "They send a"
+	line "thank-you note"
+	para "after the"
+	line "screaming."
 	done
 
 DisStreet3AfterText:

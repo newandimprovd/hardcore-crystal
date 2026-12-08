@@ -10,7 +10,7 @@ GroveStreet3Pickup:
 	itemball TM_THIEF
 
 GroveStreet3Hidden:
-	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET3_HIDDEN
+	hiddenitem AWAKENING, EVENT_GEN_GROVE_STREET3_HIDDEN
 
 GroveStreet3GiftHermit:
 	faceplayer

@@ -290,3 +290,9 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 ## Engine pass 3 (6 December 2026)
 - Showdown fixes of five known deviations: Spikes stack to three layers, Rapid Spin raises Speed and clears every layer, recoil is rounded and is one third for Double-Edge, Brave Bird, Wood Hammer and Flare Blitz, Flare Blitz has its burn, the three Fangs roll status and flinch separately, trapping moves do 1/8 for four or five turns. New tests in `tools/hardcore/test_rules2.py`, added to `verify_all.sh` (66 steps). Details in `docs/BATTLE_ENGINE_STUDY.md` section 6b.
 - Not done: the 8 bit damage scaling and random-factor order, recoil capped at the target's HP, Struggle recoil, the one ply AI lookahead.
+
+## Map audit and waystations (8 December 2026)
+- Audit of our maps against vanilla Crystal (and the Emerald and HeartGold/SoulSilver decompilations): our streets are uniform corridors with 0.3 doors against 2.1, forced fights between two heals have a median of 14 to 16 against 6, dungeon maps carry 5 trainers against about 0.5. Numbers and the remedy list are in docs/MAP_DESIGN_NOTES.md; `tools/hardcore/map_metrics.py` reproduces them.
+- Done: waystations, a Pokecenter in the glade hut of one street per stretch between two plazas (17 of 30 stretches; turned streets and narrow lanes cannot take a house). Median of fights between heals 16.0 to 10.5, maximum still 20 where there is none. Respawn points, a nurse test and a static check (`check_waystations.py`) are in verify_all (69 steps, all pass).
+- Fixed: the map generator is deterministic (held items of two-type Pokemon depended on the hash seed). The held items of the generated trainers changed once because of it.
+- Not done: the other 13 stretches, doors and buildings along the streets, fewer trainers per dungeon floor, street shape variety, more enterable buildings in plazas.

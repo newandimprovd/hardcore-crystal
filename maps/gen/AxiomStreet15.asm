@@ -16,10 +16,11 @@ AxiomStreet15Hermit:
 	jumptextfaceplayer AxiomStreet15HermitText
 
 AxiomStreet15HermitText:
-	text "I'm a robot. I'm"
-	line "not allowed to say"
-	para "that. Beep. I"
-	line "mean, 'tree'."
+	text "I came here to be"
+	line "forgotten. The"
+	para "state never"
+	line "forgets. It just"
+	para "hesitates to file."
 	done
 
 AxiomStreet15AfterText:

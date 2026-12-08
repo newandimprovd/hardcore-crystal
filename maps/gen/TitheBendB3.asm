@@ -13,12 +13,11 @@ TitheBendB3Hermit:
 	jumptextfaceplayer TitheBendB3HermitText
 
 TitheBendB3HermitText:
-	text "They offered me a"
-	line "pension if I"
-	para "stopped talking. I"
-	line "am still talking."
-	para "They are still"
-	line "offering."
+	text "A nun told me this"
+	line "glade is blessed."
+	para "It is not. She was"
+	line "just selling the"
+	para "deed."
 	done
 
 TitheBendB3_MapEvents:

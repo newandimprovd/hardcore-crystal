@@ -17,10 +17,9 @@ DisStreet8Hermit:
 
 DisStreet8HermitText:
 	text "I used to be a"
-	line "king. Now I am an"
-	para "ice sculpture. The"
-	line "reviews are"
-	para "better."
+	line "lawyer. Now I'm a"
+	para "rock. The pay is"
+	line "similar."
 	done
 
 DisStreet8AfterText:
@@ -145,7 +144,7 @@ DisStreet8_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 15, DIS_STREET8_HUT, 1
+	warp_event 19, 15, DIS_STREET8_POKECENTER, 1
 
 	def_coord_events
 

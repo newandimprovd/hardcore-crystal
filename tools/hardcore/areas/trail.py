@@ -17,6 +17,7 @@ import random
 from . import counts
 from .layout import Slot, autotile, gate_objects, reach
 from .model import MapDef
+from .waystations import way_mark, way_wanted
 
 ROW0 = 5  # first block row (from the top) of trainers; rows above it are the breather
 KINDS_WILD = ["pond", "orchard", "meadow", "garden"]
@@ -47,12 +48,12 @@ def walk(R, H, W, cw, a):
     return c
 
 
-def find_spot(lo, hi, W, H, used, R, side_used=()):
+def find_spot(lo, hi, W, H, used, R, side_used=(), min_h=3):
     """A rectangle of blocks beside the corridor for a glade: (side, x0, x1, r0, r1, mouth row, lim) or None.
     lo/hi: first and last corridor block of every row."""
     best = None
     for _ in range(40):
-        h = R.choice((3, 4, 5, 5))
+        h = R.choice((3, 4, 5, 5) if min_h < 4 else (4, 5, 5))
         r0 = R.randint(4, H - 3 - h + 1)
         r1 = r0 + h - 1
         if any(r in used for r in range(r0 - 1, r1 + 2)):
@@ -377,13 +378,14 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
     stretches = plan_stretches(biome, style, H, random.Random("biome:" + name), lo, hi)
     used, glades = set(), []
     side_used = set()
+    want_way = not raw and not (rift or vault or hollow) and way_wanted(w, name)  # a waystation is due in this stretch (areas/waystations.py)
     for kind, side, r0, r1 in stretches:
         for r in range(r0 - 1, r1 + 2):
             for sd in ("LR" if side == "B" else side):
                 side_used.add((r, sd))
     rift_door = None
     for k in range(3):
-        spot = find_spot(lo, hi, W, H, used, R, side_used)
+        spot = find_spot(lo, hi, W, H, used, R, side_used, min_h=4 if (k == 0 and want_way) else 3)
         if not spot:
             break
         side_, x0, x1, r0, r1, mr, lim = spot
@@ -403,7 +405,10 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
             glades[-1]["cells"] = [cl for cl in glades[-1]["cells"] if abs(cl[0] - (2 * px + 1)) + abs(cl[1] - (2 * (r0 + 1) + 1)) > 1]
         else:
             fits = (spot[2] - spot[1] + 1) >= 3 and (spot[4] - spot[3] + 1) >= 4
-            hut = fits and not raw and not getattr(m, "huts", None) and (biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.4)
+            hut = fits and not raw and not getattr(m, "huts", None) and (want_way or biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.4)
+            if hut and want_way:
+                way_mark(w, name)
+                m.way = True
             glades.append(glade(m, kit, S, R, spot, force_kind="hut" if hut else None))
         used.update(range(r0 - 1, r1 + 2))
         for yy in range(r0, r1 + 1):

@@ -16,9 +16,11 @@ DisStreet9Hermit:
 	jumptextfaceplayer DisStreet9HermitText
 
 DisStreet9HermitText:
-	text "The river is not"
-	line "water. It's"
-	para "deadlines."
+	text "My tears freeze on"
+	line "my face. They make"
+	para "a very elegant"
+	line "mask. Some days I"
+	para "wear it to dinner."
 	done
 
 DisStreet9AfterText:

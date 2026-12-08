@@ -13,12 +13,11 @@ DisBendA7Hermit:
 	jumptextfaceplayer DisBendA7HermitText
 
 DisBendA7HermitText:
-	text "The wind comes"
-	line "from the wings of"
-	para "something large. I"
-	line "choose not to look"
-	para "up. I have good"
-	line "habits."
+	text "I used to be a"
+	line "king. Now I am an"
+	para "ice sculpture. The"
+	line "reviews are"
+	para "better."
 	done
 
 DisBendA7_MapEvents:

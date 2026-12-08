@@ -13,10 +13,10 @@ GroveBendB9Hermit:
 	jumptextfaceplayer GroveBendB9HermitText
 
 GroveBendB9HermitText:
-	text "I quit the hunt."
-	line "Now I gather. The"
-	para "salad has so far"
-	line "not fought back."
+	text "I gather berries,"
+	line "nuts and grudges."
+	para "Only the berries"
+	line "ferment properly."
 	done
 
 GroveBendB9_MapEvents:

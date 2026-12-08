@@ -16,12 +16,12 @@ TitheStreet13Hermit:
 	jumptextfaceplayer TitheStreet13HermitText
 
 TitheStreet13HermitText:
-	text "The noise of the"
-	line "city followed me"
-	para "here and sat down."
-	line "We do not speak."
-	para "It is a mutual"
-	line "understanding."
+	text "My landlord is the"
+	line "church and my"
+	para "church is the"
+	line "landlord. I pray"
+	para "rent and I pay"
+	line "prayers."
 	done
 
 TitheStreet13AfterText:

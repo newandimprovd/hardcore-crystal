@@ -13,10 +13,11 @@ GroveBendA15Hermit:
 	jumptextfaceplayer GroveBendA15HermitText
 
 GroveBendA15HermitText:
-	text "I grow my own"
-	line "food. I also grow"
-	para "my own problems."
-	line "Both are organic."
+	text "They sent me out"
+	line "to find myself. I"
+	para "looked everywhere."
+	line "I am clearly not"
+	para "that interesting."
 	done
 
 GroveBendA15_MapEvents:

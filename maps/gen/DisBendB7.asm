@@ -13,12 +13,10 @@ DisBendB7Hermit:
 	jumptextfaceplayer DisBendB7HermitText
 
 DisBendB7HermitText:
-	text "I loved someone"
-	line "enough to sell her"
-	para "out. The"
-	line "accounting"
-	para "afterwards was"
-	line "grim."
+	text "The only company"
+	line "here is regret. At"
+	para "least he is"
+	line "punctual."
 	done
 
 DisBendB7_MapEvents:

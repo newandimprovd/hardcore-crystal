@@ -10,16 +10,18 @@ TitheStreet14Pickup:
 	itemball TM_PROTECT
 
 TitheStreet14Hidden:
-	hiddenitem AWAKENING, EVENT_GEN_TITHE_STREET14_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_STREET14_HIDDEN
 
 TitheStreet14Hermit:
 	jumptextfaceplayer TitheStreet14HermitText
 
 TitheStreet14HermitText:
-	text "I count my sins"
-	line "every morning. It"
-	para "is a good way to"
-	line "stay employed."
+	text "I swept the"
+	line "cathedral steps"
+	para "for twenty years."
+	line "They never once"
+	para "swept me. I take"
+	line "that personally."
 	done
 
 TitheStreet14AfterText:
@@ -140,15 +142,16 @@ TitheStreet14_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event  3, 15, TITHE_STREET14_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 17, BGEVENT_ITEM, TitheStreet14Hidden
+	bg_event  2, 17, BGEVENT_ITEM, TitheStreet14Hidden
 
 	def_object_events
-	object_event  3, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet14Pickup, EVENT_GEN_TITHE_STREET14_PICKUP
-	object_event 11, 18, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet14Hermit, -1
+	object_event  7, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet14Pickup, EVENT_GEN_TITHE_STREET14_PICKUP
+	object_event  7, 16, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet14Hermit, -1
 	object_event 16, 24, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer0, -1
 	object_event 21, 24, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer1, -1
 	object_event 16, 20, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer2, -1

@@ -13,10 +13,11 @@ DisBendA4Hermit:
 	jumptextfaceplayer DisBendA4HermitText
 
 DisBendA4HermitText:
-	text "Time is a flat"
-	line "circle down here."
-	para "The circle is also"
-	line "frozen."
+	text "A trainer told me"
+	line "this is not real."
+	para "I told him that is"
+	line "exactly what real"
+	para "says."
 	done
 
 DisBendA4_MapEvents:
