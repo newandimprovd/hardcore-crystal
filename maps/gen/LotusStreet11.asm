@@ -205,12 +205,12 @@ LotusStreet11_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  3, 11, LOTUS_STREET11_HUT, 1
+	warp_event  3, 11, LOTUS_STREET11_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 12, BGEVENT_ITEM, LotusStreet11Hidden
+	bg_event  5, 13, BGEVENT_ITEM, LotusStreet11Hidden
 
 	def_object_events
 	object_event 12, 30, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet11GateScript, EVENT_GEN_LOTUS_STREET11_GATE

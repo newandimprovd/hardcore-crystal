@@ -16,11 +16,12 @@ TitheStreet4Hermit:
 	jumptextfaceplayer TitheStreet4HermitText
 
 TitheStreet4HermitText:
-	text "A trainer called"
-	line "me a vagrant. I"
-	para "called him a"
-	line "customer. We both"
-	para "lost money."
+	text "They offered me a"
+	line "pension if I"
+	para "stopped talking. I"
+	line "am still talking."
+	para "They are still"
+	line "offering."
 	done
 
 TitheStreet4AfterText:

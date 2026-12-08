@@ -49,17 +49,17 @@ GroveStreet6Pickup:
 	itemball TM_SWIFT
 
 GroveStreet6Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET6_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_GROVE_STREET6_HIDDEN
 
 GroveStreet6Hermit:
 	jumptextfaceplayer GroveStreet6HermitText
 
 GroveStreet6HermitText:
-	text "The mushrooms here"
-	line "talk. Mostly they"
-	para "say 'sell'. I"
-	line "don't know what."
-	para "I'm scared."
+	text "I'm founding a"
+	line "cult of one."
+	para "Membership is"
+	line "great. The leader"
+	para "is a little tired."
 	done
 
 GroveStreet6AfterText:
@@ -203,17 +203,18 @@ GroveStreet6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 19, 11, GROVE_STREET6_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 28, BGEVENT_ITEM, GroveStreet6Hidden
+	bg_event  2, 28, BGEVENT_ITEM, GroveStreet6Hidden
 
 	def_object_events
 	object_event 18, 30, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6GateScript, EVENT_GEN_GROVE_STREET6_GATE
 	object_event 19, 30, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6GateScript, EVENT_GEN_GROVE_STREET6_GATE
-	object_event 15, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet6Pickup, EVENT_GEN_GROVE_STREET6_PICKUP
-	object_event 21,  8, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6Hermit, -1
+	object_event 20, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet6Pickup, EVENT_GEN_GROVE_STREET6_PICKUP
+	object_event  3, 20, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveStreet6Hermit, -1
 	object_event 16, 28, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer0, -1
 	object_event 17, 24, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer1, -1
 	object_event 10, 20, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer2, -1

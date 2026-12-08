@@ -101,7 +101,7 @@ class Roster:
         """A held item for one mon: a booster of one of its types, or a general item of the tier.  A team never repeats an item."""
         tier = 0 if level < 25 else 1 if level < 50 else 2
         opts = []
-        for t in set(mon["types"]):
+        for t in dict.fromkeys(mon["types"]):  # unique types in a fixed order: iterating a set would change the draw with the hash seed
             if t in BOOSTER:
                 opts.append((BOOSTER[t], (4, 7, 7)[tier]))
         for name, *ws in GENERAL:

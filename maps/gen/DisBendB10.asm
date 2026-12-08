@@ -13,11 +13,10 @@ DisBendB10Hermit:
 	jumptextfaceplayer DisBendB10HermitText
 
 DisBendB10HermitText:
-	text "Come back in a"
-	line "century. I will be"
-	para "less angry. Or the"
-	line "same. The numbers"
-	para "are close."
+	text "I have a theory"
+	line "that the fire is"
+	para "only paperwork. It"
+	line "burns the same."
 	done
 
 DisBendB10_MapEvents:

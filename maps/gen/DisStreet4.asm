@@ -16,12 +16,11 @@ DisStreet4Hermit:
 	jumptextfaceplayer DisStreet4HermitText
 
 DisStreet4HermitText:
-	text "The demons are"
-	line "very professional."
-	para "They send a"
-	line "thank-you note"
-	para "after the"
-	line "screaming."
+	text "I forgave my"
+	line "betrayer. Now we"
+	para "share a block of"
+	line "ice. It is a small"
+	para "block."
 	done
 
 DisStreet4AfterText:

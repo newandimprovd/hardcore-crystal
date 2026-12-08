@@ -30,17 +30,19 @@ GroveStreet11HutDweller:
 	end
 
 GroveStreet11HutDwellerText:
-	text "I gather berries,"
-	line "nuts and grudges."
-	para "Only the berries"
-	line "ferment properly."
+	text "I stopped wearing"
+	line "clothes. The cold"
+	para "has opinions. The"
+	line "bees have"
+	para "complaints."
 	done
 
 GroveStreet11HutDwellerAfterText:
-	text "I sleep outside"
-	line "because the tent"
-	para "has too many"
-	line "opinions."
+	text "The elders say all"
+	line "things are shared."
+	para "I asked for their"
+	line "stew. They said"
+	para "not that one."
 	done
 
 GroveStreet11HutDwellerNoRoomText:

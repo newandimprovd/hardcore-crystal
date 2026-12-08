@@ -16,12 +16,12 @@ TitheStreet5Hermit:
 	jumptextfaceplayer TitheStreet5HermitText
 
 TitheStreet5HermitText:
-	text "The Church says"
-	line "the poor shall"
-	para "inherit the earth."
-	line "I am in line. The"
-	para "earth is behind a"
-	line "lot of paperwork."
+	text "The streetlights"
+	line "of the city never"
+	para "reached this"
+	line "glade. I consider"
+	para "that a gift and a"
+	line "lawsuit."
 	done
 
 TitheStreet5AfterText:

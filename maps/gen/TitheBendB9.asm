@@ -13,11 +13,11 @@ TitheBendB9Hermit:
 	jumptextfaceplayer TitheBendB9HermitText
 
 TitheBendB9HermitText:
-	text "If you meet the"
-	line "Mayor, tell him"
-	para "the hole in my"
-	line "roof is his fault."
-	para "And the roof."
+	text "Do not look for"
+	line "the exit. The exit"
+	para "looks for you. It"
+	line "carries a"
+	para "clipboard."
 	done
 
 TitheBendB9_MapEvents:

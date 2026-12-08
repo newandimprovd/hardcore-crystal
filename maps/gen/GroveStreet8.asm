@@ -13,11 +13,10 @@ GroveStreet8Hermit:
 	jumptextfaceplayer GroveStreet8HermitText
 
 GroveStreet8HermitText:
-	text "My hut is communal"
-	line "property. My"
-	para "thoughts are not."
-	line "I have put a fence"
-	para "around them."
+	text "I quit the hunt."
+	line "Now I gather. The"
+	para "salad has so far"
+	line "not fought back."
 	done
 
 GroveStreet8AfterText:

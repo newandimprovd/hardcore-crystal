@@ -10,12 +10,11 @@ TitheBendA5Hermit:
 	jumptextfaceplayer TitheBendA5HermitText
 
 TitheBendA5HermitText:
-	text "The streetlights"
-	line "of the city never"
-	para "reached this"
-	line "glade. I consider"
-	para "that a gift and a"
-	line "lawsuit."
+	text "A trainer called"
+	line "me a vagrant. I"
+	para "called him a"
+	line "customer. We both"
+	para "lost money."
 	done
 
 TitheBendA5_MapEvents:
