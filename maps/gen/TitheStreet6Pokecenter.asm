@@ -15,12 +15,10 @@ TitheStreet6PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet6PokecenterNpc0Text
 
 TitheStreet6PokecenterNpc0Text:
-	text "I came out here to"
-	line "avoid the census."
-	para "Now I count the"
-	line "trees. They do not"
-	para "respond but they"
-	line "do not charge."
+	text "The pigeons here"
+	line "are unionised. The"
+	para "strikes are mostly"
+	line "about breadcrumbs."
 	done
 
 TitheStreet6Pokecenter_MapEvents:

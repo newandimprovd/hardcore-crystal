@@ -58,14 +58,18 @@ What the numbers say, and what a player feels from them:
 - **Waystations** (`areas/waystations.py`): the 15 streets of an area lie in six stretches between seven plazas (`STRETCHES`); the first street of each stretch whose glade
   has room for a house and is not turned gets its hut as a Pokecenter (`<Area>Street<n>Pokecenter`, a nurse like every nurse outside Cherrygrove: 40 gold per level plus
   200).  The door is a respawn point (`SPAWN_<AREA>_WAY<n>`, `data/maps/area_spawn_points.asm`), so a whiteout brings the player back to the road, not to the last town.
-  17 of the 30 stretches have one (the turned streets of `areas/turn.py` cannot take a house front, and some lanes are too narrow).  Heal to heal, the median of the forced
-  fights goes from 16.0 to 10.5, the mean from 16.4 to 10.5, the maximum stays 20 in the 13 stretches without one.  `check_waystations.py` and `nurse_waystation` test it.
+  20 of the 30 stretches have one (the turned streets of `areas/turn.py` cannot take a house front).  Heal to heal, the median of the forced fights goes from 16.0 to 9.8,
+  the maximum stays 20 in the 10 stretches without one.  `check_waystations.py` and `nurse_waystation` test it.
+- **Bigger maps, same kills** (author's rule: the 500 mandatory kills stay, the maps grow): `counts.GAP` 2 to 3 block rows between trainer rows, so a street is 22 blocks long
+  where it was 17 (mean 218 blocks, Crystal's routes 231; trainers per 100 blocks 2.14 to 1.82, Crystal 1.60).  The Purgatorio floors (`purg.FLOOR_W/H/H2`) are 28 x 28 and
+  28 x 30 instead of 20 x 20 and 20 x 28 (mean dungeon map 619 blocks, trainers per 100 blocks 1.42 to 0.87; Crystal 0.44); they also reach their 8 trainers now, where the small
+  floors had room for 6 or 7, so the budget is 640 of 650 battles (500 mandatory unchanged).  `emit.py` cuts a group's block data into several ROM sections once one bank is full.
 - The generator is deterministic now: `party.item_for` iterated a set of type names, so the held items of two-type Pokemon changed with the hash seed of every run.
 
 ### Not done (in the order it would help)
-1. Waystations for the other 13 stretches (a front for the turned streets, or a gate house on the road itself instead of a glade).
+1. Waystations for the other 10 stretches (a front for the turned streets, or a gate house on the road itself instead of a glade).
 2. Doors on the streets: a berry house, a gate house at the end of a stretch, a fenced yard, so that a street has the 2 doors of a Crystal route without adding objects.
-3. Dungeon floors with 1 to 2 trainers and the rest items, ledges and a boss at the end; the displaced trainers go to the streets that are short.
+3. Dungeon floors: bigger floors thin the trainers out (0.87 per 100 blocks); the 1 to 2 trainers of a Crystal cave floor would need more floors (each costs ROM and a ladder pair).
 4. Street shape variety (width, one fork with an optional spur) as in Hoenn routes, 8 to 12 wide with ledges, not one cw 3 corridor with glades.
 5. More buildings you can enter in the plazas that nobody lives behind (towns have 4.7 doors against 8.3).
 

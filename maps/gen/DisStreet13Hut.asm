@@ -30,19 +30,19 @@ DisStreet13HutDweller:
 	end
 
 DisStreet13HutDwellerText:
-	text "I am the last"
-	line "honest man down"
-	para "here. Not by"
-	line "choice. I could"
-	para "not find the other"
-	line "kind."
+	text "I used to think"
+	line "suffering made me"
+	para "deep. The ice has"
+	line "since corrected"
+	para "me."
 	done
 
 DisStreet13HutDwellerAfterText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "There is no fire"
+	line "here. There is"
+	para "only the absence"
+	line "of it. That is the"
+	para "cruelty."
 	done
 
 DisStreet13HutDwellerNoRoomText:
@@ -57,8 +57,8 @@ DisStreet13Hut_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, DIS_STREET13, 1
-	warp_event  3,  7, DIS_STREET13, 1
+	warp_event  2,  7, DIS_STREET13, 2
+	warp_event  3,  7, DIS_STREET13, 2
 
 	def_coord_events
 

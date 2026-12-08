@@ -92,55 +92,37 @@ PurgAbyssAfterScript:
 	end
 
 PurgAbyssTrainer0SeenText:
-	text "I asked the cave"
-	line "for meaning. It"
-	para "echoed. I'll take"
-	line "your answer in a"
-	para "battle."
-	done
-
-PurgAbyssTrainer0BeatenText:
-	text "Ow. I felt that."
-	line "I'd forgotten what"
-	para "feeling was."
-	line "Thanks, I guess."
-	done
-
-PurgAbyssTrainer0:
-	trainer T_BEGGAR, 142, EVENT_GEN_PURG_ABYSS_0, PurgAbyssTrainer0SeenText, PurgAbyssTrainer0BeatenText, 0, PurgAbyssAfterScript
-
-PurgAbyssTrainer1SeenText:
 	text "I believed in"
 	line "karma. Turns out"
 	para "it's a rumour with"
 	line "a bad lawyer."
 	done
 
-PurgAbyssTrainer1BeatenText:
+PurgAbyssTrainer0BeatenText:
 	text "You won, so I get"
 	line "to lose in peace."
 	para "A fair trade."
 	done
 
-PurgAbyssTrainer1:
-	trainer U_SERF, 141, EVENT_GEN_PURG_ABYSS_1, PurgAbyssTrainer1SeenText, PurgAbyssTrainer1BeatenText, 0, PurgAbyssAfterScript
+PurgAbyssTrainer0:
+	trainer T_NUN, 138, EVENT_GEN_PURG_ABYSS_0, PurgAbyssTrainer0SeenText, PurgAbyssTrainer0BeatenText, 0, PurgAbyssAfterScript
 
-PurgAbyssTrainer2SeenText:
+PurgAbyssTrainer1SeenText:
 	text "My gravestone says"
 	line "'Here Lies a Good"
 	para "Man.' It's a typo."
 	line "It's a blessing."
 	done
 
-PurgAbyssTrainer2BeatenText:
+PurgAbyssTrainer1BeatenText:
 	text "You win. Please do"
 	line "not tell Dale."
 	done
 
-PurgAbyssTrainer2:
-	trainer T_BEGGAR, 143, EVENT_GEN_PURG_ABYSS_2, PurgAbyssTrainer2SeenText, PurgAbyssTrainer2BeatenText, 0, PurgAbyssAfterScript
+PurgAbyssTrainer1:
+	trainer T_PRIEST, 141, EVENT_GEN_PURG_ABYSS_1, PurgAbyssTrainer1SeenText, PurgAbyssTrainer1BeatenText, 0, PurgAbyssAfterScript
 
-PurgAbyssTrainer3SeenText:
+PurgAbyssTrainer2SeenText:
 	text "I once lost an"
 	line "argument to a"
 	para "stone. It's still"
@@ -149,16 +131,16 @@ PurgAbyssTrainer3SeenText:
 	line "had."
 	done
 
-PurgAbyssTrainer3BeatenText:
+PurgAbyssTrainer2BeatenText:
 	text "I'm going to lie"
 	line "down. It's what I"
 	para "do best."
 	done
 
-PurgAbyssTrainer3:
-	trainer U_SERF, 142, EVENT_GEN_PURG_ABYSS_3, PurgAbyssTrainer3SeenText, PurgAbyssTrainer3BeatenText, 0, PurgAbyssAfterScript
+PurgAbyssTrainer2:
+	trainer T_PRIEST, 142, EVENT_GEN_PURG_ABYSS_2, PurgAbyssTrainer2SeenText, PurgAbyssTrainer2BeatenText, 0, PurgAbyssAfterScript
 
-PurgAbyssTrainer4SeenText:
+PurgAbyssTrainer3SeenText:
 	text "Somebody has to"
 	line "haunt this tunnel."
 	para "The pay is"
@@ -166,14 +148,31 @@ PurgAbyssTrainer4SeenText:
 	para "hours are forever."
 	done
 
-PurgAbyssTrainer4BeatenText:
+PurgAbyssTrainer3BeatenText:
 	text "I regret nothing."
 	line "I'm too cold to"
 	para "regret."
 	done
 
+PurgAbyssTrainer3:
+	trainer U_SERFF, 140, EVENT_GEN_PURG_ABYSS_3, PurgAbyssTrainer3SeenText, PurgAbyssTrainer3BeatenText, 0, PurgAbyssAfterScript
+
+PurgAbyssTrainer4SeenText:
+	text "Do you believe in"
+	line "reincarnation? I"
+	para "do. I also believe"
+	line "I was a mattress"
+	para "last time."
+	done
+
+PurgAbyssTrainer4BeatenText:
+	text "I yield. Please"
+	line "spare me the"
+	para "sequel."
+	done
+
 PurgAbyssTrainer4:
-	trainer T_BEGGAR, 144, EVENT_GEN_PURG_ABYSS_4, PurgAbyssTrainer4SeenText, PurgAbyssTrainer4BeatenText, 0, PurgAbyssAfterScript
+	trainer T_BEGGAR, 138, EVENT_GEN_PURG_ABYSS_4, PurgAbyssTrainer4SeenText, PurgAbyssTrainer4BeatenText, 0, PurgAbyssAfterScript
 
 PurgAbyssHermit0:
 	faceplayer
@@ -186,7 +185,7 @@ PurgAbyssHermit0:
 	waitbutton
 	closetext
 	winlosstext PurgAbyssHermit0BeatenText, 0
-	loadtrainer G_SHAMAN, 139
+	loadtrainer G_SHAMAN, 143
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_PURG_ABYSS_HERMIT0
@@ -260,7 +259,7 @@ PurgAbyssHermit1:
 	waitbutton
 	closetext
 	winlosstext PurgAbyssHermit1BeatenText, 0
-	loadtrainer G_ELDER, 141
+	loadtrainer G_ELDER, 144
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_PURG_ABYSS_HERMIT1
@@ -397,26 +396,26 @@ PurgAbyss_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 23,  9, PURG_DOWN4, 2
+	warp_event 43,  7, PURG_DOWN4, 2
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 50, BGEVENT_READ, PurgAbyssPost
+	bg_event 25, 51, BGEVENT_READ, PurgAbyssPost
 
 	def_object_events
-	object_event 20, 18, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate0Script, EVENT_GEN_PURG_ABYSS_GATE0
-	object_event 21, 18, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate0Script, EVENT_GEN_PURG_ABYSS_GATE0
-	object_event 20, 36, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate1Script, EVENT_GEN_PURG_ABYSS_GATE1
-	object_event 21, 36, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate1Script, EVENT_GEN_PURG_ABYSS_GATE1
-	object_event 26,  6, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, PurgAbyssTrainer0, -1
-	object_event 13,  8, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgAbyssTrainer1, -1
-	object_event 31, 48, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, PurgAbyssTrainer2, -1
-	object_event 19, 27, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, PurgAbyssTrainer3, -1
-	object_event 14, 23, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgAbyssTrainer4, -1
-	object_event 30, 28, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgAbyssHermit0, -1
-	object_event 12, 44, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssHermit1, -1
-	object_event 27, 46, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgAbyssBALL0, EVENT_GEN_PURG_ABYSS_BALL0
-	object_event 24, 47, SPRITE_CORPSE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGraveScript, -1
-	object_event 26, 48, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgAbyssTRUMPET, EVENT_GEN_PURG_ABYSS_TRUMPET
+	object_event 14, 20, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate0Script, EVENT_GEN_PURG_ABYSS_GATE0
+	object_event 15, 20, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate0Script, EVENT_GEN_PURG_ABYSS_GATE0
+	object_event 30, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate1Script, EVENT_GEN_PURG_ABYSS_GATE1
+	object_event 31, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGate1Script, EVENT_GEN_PURG_ABYSS_GATE1
+	object_event 45, 54, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, PurgAbyssTrainer0, -1
+	object_event 14, 10, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, PurgAbyssTrainer1, -1
+	object_event 21,  6, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, PurgAbyssTrainer2, -1
+	object_event 18, 32, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, PurgAbyssTrainer3, -1
+	object_event 11, 28, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, PurgAbyssTrainer4, -1
+	object_event 10,  8, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgAbyssHermit0, -1
+	object_event 46, 28, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssHermit1, -1
+	object_event 44, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgAbyssBALL0, EVENT_GEN_PURG_ABYSS_BALL0
+	object_event 24, 48, SPRITE_CORPSE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgAbyssGraveScript, -1
+	object_event 27, 48, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgAbyssTRUMPET, EVENT_GEN_PURG_ABYSS_TRUMPET
 

@@ -13,12 +13,10 @@ LotusBendA8Hermit:
 	jumptextfaceplayer LotusBendA8HermitText
 
 LotusBendA8HermitText:
-	text "I speak with the"
-	line "gulls. They only"
-	para "ever say mine,"
-	line "mine, mine. We"
-	para "have found common"
-	line "ground."
+	text "The seagulls here"
+	line "are on a retainer."
+	para "Do not feed them."
+	line "They report."
 	done
 
 LotusBendA8_MapEvents:

@@ -13,11 +13,13 @@ AxiomBendB13Hermit:
 	jumptextfaceplayer AxiomBendB13HermitText
 
 AxiomBendB13HermitText:
-	text "A bot asked me for"
-	line "ID. I showed it a"
-	para "leaf. It accepted."
-	line "We are now"
-	para "partners."
+	text "I knit a flag from"
+	line "the trousers of"
+	para "fallen officers."
+	line "It is mostly"
+	para "pockets. It"
+	line "represents our"
+	para "dreams."
 	done
 
 AxiomBendB13_MapEvents:
@@ -28,8 +30,8 @@ AxiomBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6,  6, BGEVENT_ITEM, AxiomBendB13Hidden
+	bg_event  5, 12, BGEVENT_ITEM, AxiomBendB13Hidden
 
 	def_object_events
-	object_event  5,  7, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
+	object_event  9, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
 

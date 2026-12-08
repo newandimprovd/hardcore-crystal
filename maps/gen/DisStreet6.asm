@@ -16,12 +16,11 @@ DisStreet6Hermit:
 	jumptextfaceplayer DisStreet6HermitText
 
 DisStreet6HermitText:
-	text "The walls whisper"
-	line "my name in the"
-	para "voice of everyone"
-	line "I let down. It is"
-	para "a chorus. They"
-	line "harmonise."
+	text "I used to be a"
+	line "king. Now I am an"
+	para "ice sculpture. The"
+	line "reviews are"
+	para "better."
 	done
 
 DisStreet6AfterText:
@@ -164,21 +163,21 @@ DisStreet6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 15, DIS_STREET6_POKECENTER, 1
+	warp_event 19, 25, DIS_STREET6_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 16, 18, BGEVENT_ITEM, DisStreet6Hidden
+	bg_event 19, 27, BGEVENT_ITEM, DisStreet6Hidden
 
 	def_object_events
-	object_event 19, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet6Pickup, EVENT_GEN_DIS_STREET6_PICKUP
-	object_event 21, 21, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet6Hermit, -1
-	object_event 16, 28, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer0, -1
-	object_event 21, 28, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer1, -1
-	object_event 12, 24, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer2, -1
-	object_event 13, 20, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer3, -1
-	object_event  4, 16, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer4, -1
-	object_event  9, 16, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer5, -1
-	object_event  8, 12, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer6, -1
+	object_event 18, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet6Pickup, EVENT_GEN_DIS_STREET6_PICKUP
+	object_event 21, 30, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet6Hermit, -1
+	object_event 16, 38, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer0, -1
+	object_event 10, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer1, -1
+	object_event 15, 32, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer2, -1
+	object_event  4, 26, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer3, -1
+	object_event  9, 26, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer4, -1
+	object_event 15, 20, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer5, -1
+	object_event 12, 14, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer6, -1
 

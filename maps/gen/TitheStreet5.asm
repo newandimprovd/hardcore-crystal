@@ -16,12 +16,11 @@ TitheStreet5Hermit:
 	jumptextfaceplayer TitheStreet5HermitText
 
 TitheStreet5HermitText:
-	text "The streetlights"
-	line "of the city never"
-	para "reached this"
-	line "glade. I consider"
-	para "that a gift and a"
-	line "lawsuit."
+	text "The Mayor's statue"
+	line "has a pigeon on"
+	para "its head. It is"
+	line "the most honest"
+	para "portrait of him."
 	done
 
 TitheStreet5AfterText:
@@ -149,15 +148,15 @@ TitheStreet5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15,  4, BGEVENT_ITEM, TitheStreet5Hidden
+	bg_event 24,  8, BGEVENT_ITEM, TitheStreet5Hidden
 
 	def_object_events
-	object_event 13,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet5Pickup, EVENT_GEN_TITHE_STREET5_PICKUP
-	object_event 14,  6, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet5Hermit, -1
-	object_event 24, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer0, -1
-	object_event 24,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer1, -1
-	object_event 20, 17, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer2, -1
-	object_event 16, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer3, -1
-	object_event 12, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer4, -1
-	object_event 12, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer5, -1
+	object_event 11, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet5Pickup, EVENT_GEN_TITHE_STREET5_PICKUP
+	object_event 17, 21, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet5Hermit, -1
+	object_event 32, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer0, -1
+	object_event 32,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer1, -1
+	object_event 26, 17, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer2, -1
+	object_event 20, 15, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer3, -1
+	object_event 20, 10, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer4, -1
+	object_event 14,  6, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer5, -1
 

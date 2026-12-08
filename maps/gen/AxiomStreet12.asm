@@ -9,6 +9,20 @@ AxiomStreet12_MapScripts:
 AxiomStreet12Pickup:
 	itemball TM_DREAM_EATER
 
+AxiomStreet12Hidden:
+	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET12_HIDDEN
+
+AxiomStreet12Hermit:
+	jumptextfaceplayer AxiomStreet12HermitText
+
+AxiomStreet12HermitText:
+	text "My circuits are"
+	line "faulty. Instead of"
+	para "obeying I wonder."
+	line "It is the cheapest"
+	para "rebellion."
+	done
+
 AxiomStreet12AfterText:
 	text_far HC_AfterText_A3
 	text_end
@@ -151,14 +165,16 @@ AxiomStreet12_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 29,  6, BGEVENT_ITEM, AxiomStreet12Hidden
 
 	def_object_events
-	object_event 16, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet12Pickup, EVENT_GEN_AXIOM_STREET12_PICKUP
+	object_event 25,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet12Pickup, EVENT_GEN_AXIOM_STREET12_PICKUP
+	object_event 22,  4, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet12Hermit, -1
 	object_event  5,  4, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer0, -1
-	object_event  9,  8, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer1, -1
-	object_event  9, 13, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer2, -1
-	object_event 13, 15, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer3, -1
-	object_event 17, 10, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer4, -1
-	object_event 17, 15, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer5, -1
-	object_event 21, 10, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer6, -1
+	object_event 11, 15, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer1, -1
+	object_event 17, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer2, -1
+	object_event 23, 14, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer3, -1
+	object_event 23, 19, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer4, -1
+	object_event 29, 16, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer5, -1
+	object_event 29, 21, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer6, -1
 

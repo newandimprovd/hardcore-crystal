@@ -34,7 +34,7 @@ GroveMossChapelTrainer0BeatenText:
 	done
 
 GroveMossChapelTrainer0:
-	trainer G_SHAMAN, 153, EVENT_GEN_GROVE_MOSS_CHAPEL_0, GroveMossChapelTrainer0SeenText, GroveMossChapelTrainer0BeatenText, 0, GroveMossChapelAfterScript
+	trainer G_SHAMAN, 151, EVENT_GEN_GROVE_MOSS_CHAPEL_0, GroveMossChapelTrainer0SeenText, GroveMossChapelTrainer0BeatenText, 0, GroveMossChapelAfterScript
 
 GroveMossChapelTrainer1SeenText:
 	text "My herbal tea is"
@@ -50,7 +50,7 @@ GroveMossChapelTrainer1BeatenText:
 	done
 
 GroveMossChapelTrainer1:
-	trainer G_DRUIDESS, 131, EVENT_GEN_GROVE_MOSS_CHAPEL_1, GroveMossChapelTrainer1SeenText, GroveMossChapelTrainer1BeatenText, 0, GroveMossChapelAfterScript
+	trainer G_ELDRESS, 129, EVENT_GEN_GROVE_MOSS_CHAPEL_1, GroveMossChapelTrainer1SeenText, GroveMossChapelTrainer1BeatenText, 0, GroveMossChapelAfterScript
 
 GroveMossChapelTrainer2SeenText:
 	text "The commune said I"
@@ -67,7 +67,7 @@ GroveMossChapelTrainer2BeatenText:
 	done
 
 GroveMossChapelTrainer2:
-	trainer G_ELDRESS, 129, EVENT_GEN_GROVE_MOSS_CHAPEL_2, GroveMossChapelTrainer2SeenText, GroveMossChapelTrainer2BeatenText, 0, GroveMossChapelAfterScript
+	trainer G_SHAMAN, 152, EVENT_GEN_GROVE_MOSS_CHAPEL_2, GroveMossChapelTrainer2SeenText, GroveMossChapelTrainer2BeatenText, 0, GroveMossChapelAfterScript
 
 GroveMossChapelTrainer3SeenText:
 	text "I was a mother, a"
@@ -84,7 +84,7 @@ GroveMossChapelTrainer3BeatenText:
 	done
 
 GroveMossChapelTrainer3:
-	trainer G_SHAMAN, 154, EVENT_GEN_GROVE_MOSS_CHAPEL_3, GroveMossChapelTrainer3SeenText, GroveMossChapelTrainer3BeatenText, 0, GroveMossChapelAfterScript
+	trainer G_DRUIDESS, 131, EVENT_GEN_GROVE_MOSS_CHAPEL_3, GroveMossChapelTrainer3SeenText, GroveMossChapelTrainer3BeatenText, 0, GroveMossChapelAfterScript
 
 GroveMossChapelTrainer4SeenText:
 	text "Take off your"
@@ -101,7 +101,7 @@ GroveMossChapelTrainer4BeatenText:
 	done
 
 GroveMossChapelTrainer4:
-	trainer G_ELDRESS, 130, EVENT_GEN_GROVE_MOSS_CHAPEL_4, GroveMossChapelTrainer4SeenText, GroveMossChapelTrainer4BeatenText, 0, GroveMossChapelAfterScript
+	trainer G_DRUIDESS, 132, EVENT_GEN_GROVE_MOSS_CHAPEL_4, GroveMossChapelTrainer4SeenText, GroveMossChapelTrainer4BeatenText, 0, GroveMossChapelAfterScript
 
 GroveMossChapelHermit0:
 	faceplayer
@@ -114,7 +114,7 @@ GroveMossChapelHermit0:
 	waitbutton
 	closetext
 	winlosstext GroveMossChapelHermit0BeatenText, 0
-	loadtrainer G_ELDER, 149
+	loadtrainer G_ELDER, 155
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_GROVE_MOSS_CHAPEL_HERMIT0
@@ -188,7 +188,7 @@ GroveMossChapelHermit1:
 	waitbutton
 	closetext
 	winlosstext GroveMossChapelHermit1BeatenText, 0
-	loadtrainer G_GRANNY, 151
+	loadtrainer G_GRANNY, 152
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_GROVE_MOSS_CHAPEL_HERMIT1
@@ -288,22 +288,22 @@ GroveMossChapel_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 31,  7, GROVE_STREET8, 1
+	warp_event 13,  7, GROVE_STREET8, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 28,  8, BGEVENT_READ, GroveMossChapelSign
-	bg_event 26, 30, BGEVENT_READ, GroveMossChapelPlaque
+	bg_event 15,  5, BGEVENT_READ, GroveMossChapelSign
+	bg_event 36, 46, BGEVENT_READ, GroveMossChapelPlaque
 
 	def_object_events
-	object_event 24, 18, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer0, -1
-	object_event 25, 22, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, GroveMossChapelTrainer1, -1
-	object_event 21, 14, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer2, -1
-	object_event 20, 28, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer3, -1
-	object_event 29, 12, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer4, -1
-	object_event 16, 14, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveMossChapelHermit0, -1
-	object_event 16, 28, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveMossChapelHermit1, -1
-	object_event 25, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveMossChapelBALL0, EVENT_GEN_GROVE_MOSS_CHAPEL_BALL0
-	object_event 24, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveMossChapelBALL1, EVENT_GEN_GROVE_MOSS_CHAPEL_BALL1
+	object_event 14, 37, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer0, -1
+	object_event 40,  7, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, GroveMossChapelTrainer1, -1
+	object_event 35, 37, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer2, -1
+	object_event 33, 41, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer3, -1
+	object_event 30,  8, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveMossChapelTrainer4, -1
+	object_event 28, 40, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveMossChapelHermit0, -1
+	object_event 12, 44, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveMossChapelHermit1, -1
+	object_event 11, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveMossChapelBALL0, EVENT_GEN_GROVE_MOSS_CHAPEL_BALL0
+	object_event 34, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveMossChapelBALL1, EVENT_GEN_GROVE_MOSS_CHAPEL_BALL1
 

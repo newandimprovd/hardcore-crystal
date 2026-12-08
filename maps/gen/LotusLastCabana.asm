@@ -33,7 +33,7 @@ LotusLastCabanaTrainer0BeatenText:
 	done
 
 LotusLastCabanaTrainer0:
-	trainer L_WAITER, 130, EVENT_GEN_LOTUS_LAST_CABANA_0, LotusLastCabanaTrainer0SeenText, LotusLastCabanaTrainer0BeatenText, 0, LotusLastCabanaAfterScript
+	trainer L_MANAGER, 133, EVENT_GEN_LOTUS_LAST_CABANA_0, LotusLastCabanaTrainer0SeenText, LotusLastCabanaTrainer0BeatenText, 0, LotusLastCabanaAfterScript
 
 LotusLastCabanaTrainer1SeenText:
 	text "Sand gets"
@@ -78,7 +78,7 @@ LotusLastCabanaTrainer3BeatenText:
 	done
 
 LotusLastCabanaTrainer3:
-	trainer L_LOUNGER, 138, EVENT_GEN_LOTUS_LAST_CABANA_3, LotusLastCabanaTrainer3SeenText, LotusLastCabanaTrainer3BeatenText, 0, LotusLastCabanaAfterScript
+	trainer L_MANAGER, 134, EVENT_GEN_LOTUS_LAST_CABANA_3, LotusLastCabanaTrainer3SeenText, LotusLastCabanaTrainer3BeatenText, 0, LotusLastCabanaAfterScript
 
 LotusLastCabanaTrainer4SeenText:
 	text "The tide went out"
@@ -108,7 +108,7 @@ LotusLastCabanaHermit0:
 	waitbutton
 	closetext
 	winlosstext LotusLastCabanaHermit0BeatenText, 0
-	loadtrainer G_ELDER, 151
+	loadtrainer G_ELDER, 157
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_LOTUS_LAST_CABANA_HERMIT0
@@ -180,7 +180,7 @@ LotusLastCabanaHermit1:
 	waitbutton
 	closetext
 	winlosstext LotusLastCabanaHermit1BeatenText, 0
-	loadtrainer G_GRANNY, 153
+	loadtrainer G_GRANNY, 154
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_LOTUS_LAST_CABANA_HERMIT1
@@ -278,22 +278,22 @@ LotusLastCabana_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13,  7, LOTUS_STREET14, 1
+	warp_event 19,  7, LOTUS_STREET14, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 14,  4, BGEVENT_READ, LotusLastCabanaSign
-	bg_event 15, 29, BGEVENT_READ, LotusLastCabanaPlaque
+	bg_event 20,  4, BGEVENT_READ, LotusLastCabanaSign
+	bg_event 17, 43, BGEVENT_READ, LotusLastCabanaPlaque
 
 	def_object_events
-	object_event 14, 26, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, LotusLastCabanaTrainer0, -1
-	object_event 24, 10, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer1, -1
-	object_event 21, 23, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer2, -1
-	object_event 19,  6, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer3, -1
-	object_event 14, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer4, -1
-	object_event 28, 10, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusLastCabanaHermit0, -1
-	object_event  8, 22, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusLastCabanaHermit1, -1
-	object_event 20, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusLastCabanaBALL0, EVENT_GEN_LOTUS_LAST_CABANA_BALL0
-	object_event 21, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusLastCabanaBALL1, EVENT_GEN_LOTUS_LAST_CABANA_BALL1
+	object_event 25, 45, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, LotusLastCabanaTrainer0, -1
+	object_event 32, 22, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, LotusLastCabanaTrainer1, -1
+	object_event 33, 35, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer2, -1
+	object_event 22, 22, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer3, -1
+	object_event 22, 29, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusLastCabanaTrainer4, -1
+	object_event  8, 10, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusLastCabanaHermit0, -1
+	object_event 44, 34, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusLastCabanaHermit1, -1
+	object_event 25, 40, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusLastCabanaBALL0, EVENT_GEN_LOTUS_LAST_CABANA_BALL0
+	object_event 27, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusLastCabanaBALL1, EVENT_GEN_LOTUS_LAST_CABANA_BALL1
 

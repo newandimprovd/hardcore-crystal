@@ -13,12 +13,12 @@ TitheBendA2Hermit:
 	jumptextfaceplayer TitheBendA2HermitText
 
 TitheBendA2HermitText:
-	text "I left the city to"
-	line "escape the tithe."
-	para "The trees also"
-	line "want ten percent."
-	para "Of what, they"
-	line "won't say."
+	text "The streetlights"
+	line "of the city never"
+	para "reached this"
+	line "glade. I consider"
+	para "that a gift and a"
+	line "lawsuit."
 	done
 
 TitheBendA2_MapEvents:
@@ -29,8 +29,8 @@ TitheBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 22, BGEVENT_ITEM, TitheBendA2Hidden
+	bg_event 18, 23, BGEVENT_ITEM, TitheBendA2Hidden
 
 	def_object_events
-	object_event  2, 19, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA2Hermit, -1
+	object_event 20, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA2Hermit, -1
 

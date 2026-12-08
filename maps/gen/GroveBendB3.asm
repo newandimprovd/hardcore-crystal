@@ -28,8 +28,8 @@ GroveBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14,  5, BGEVENT_ITEM, GroveBendB3Hidden
+	bg_event 14, 17, BGEVENT_ITEM, GroveBendB3Hidden
 
 	def_object_events
-	object_event 11,  4, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB3Hermit, -1
+	object_event 11, 16, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB3Hermit, -1
 

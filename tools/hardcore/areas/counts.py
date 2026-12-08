@@ -17,7 +17,7 @@ TOTAL_CAP = 650
 ROAD_TRAINERS = 6  # Tithe Road
 TIMMY = 1  # the first kill, in Cherrygrove
 BOSSES_PER_AREA = 3
-GAP = 2  # block rows between two trainer rows of a lane
+GAP = 3  # block rows between two trainer rows of a lane (alpha 3.4: 2 made the streets twice as dense in trainers as Crystal routes)
 LANES = 15  # 3 acts of 5 lanes
 TSUNAMI_KILLS = 400  # the radio news of the tidal wave comes with this kill (New Bark Town floods)
 

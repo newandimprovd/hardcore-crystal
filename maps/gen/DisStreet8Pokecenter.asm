@@ -15,9 +15,10 @@ DisStreet8PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet8PokecenterNpc0Text
 
 DisStreet8PokecenterNpc0Text:
-	text "The river is not"
-	line "water. It's"
-	para "deadlines."
+	text "I used to be a"
+	line "lawyer. Now I'm a"
+	para "rock. The pay is"
+	line "similar."
 	done
 
 DisStreet8Pokecenter_MapEvents:

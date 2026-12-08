@@ -32,7 +32,7 @@ TitheAlmsCellarTrainer0BeatenText:
 	done
 
 TitheAlmsCellarTrainer0:
-	trainer T_NUN, 140, EVENT_GEN_TITHE_ALMS_CELLAR_0, TitheAlmsCellarTrainer0SeenText, TitheAlmsCellarTrainer0BeatenText, 0, TitheAlmsCellarAfterScript
+	trainer T_ALTARBOY, 130, EVENT_GEN_TITHE_ALMS_CELLAR_0, TitheAlmsCellarTrainer0SeenText, TitheAlmsCellarTrainer0BeatenText, 0, TitheAlmsCellarAfterScript
 
 TitheAlmsCellarTrainer1SeenText:
 	text "This cellar has a"
@@ -47,7 +47,7 @@ TitheAlmsCellarTrainer1BeatenText:
 	done
 
 TitheAlmsCellarTrainer1:
-	trainer T_BEGGAR, 145, EVENT_GEN_TITHE_ALMS_CELLAR_1, TitheAlmsCellarTrainer1SeenText, TitheAlmsCellarTrainer1BeatenText, 0, TitheAlmsCellarAfterScript
+	trainer T_ALTARBOY, 131, EVENT_GEN_TITHE_ALMS_CELLAR_1, TitheAlmsCellarTrainer1SeenText, TitheAlmsCellarTrainer1BeatenText, 0, TitheAlmsCellarAfterScript
 
 TitheAlmsCellarTrainer2SeenText:
 	text "Do you have a"
@@ -65,7 +65,7 @@ TitheAlmsCellarTrainer2BeatenText:
 	done
 
 TitheAlmsCellarTrainer2:
-	trainer T_ALTARBOY, 130, EVENT_GEN_TITHE_ALMS_CELLAR_2, TitheAlmsCellarTrainer2SeenText, TitheAlmsCellarTrainer2BeatenText, 0, TitheAlmsCellarAfterScript
+	trainer T_SISTER, 133, EVENT_GEN_TITHE_ALMS_CELLAR_2, TitheAlmsCellarTrainer2SeenText, TitheAlmsCellarTrainer2BeatenText, 0, TitheAlmsCellarAfterScript
 
 TitheAlmsCellarTrainer3SeenText:
 	text "Every candle down"
@@ -83,7 +83,7 @@ TitheAlmsCellarTrainer3BeatenText:
 	done
 
 TitheAlmsCellarTrainer3:
-	trainer T_PRIEST, 142, EVENT_GEN_TITHE_ALMS_CELLAR_3, TitheAlmsCellarTrainer3SeenText, TitheAlmsCellarTrainer3BeatenText, 0, TitheAlmsCellarAfterScript
+	trainer T_ALTARBOY, 132, EVENT_GEN_TITHE_ALMS_CELLAR_3, TitheAlmsCellarTrainer3SeenText, TitheAlmsCellarTrainer3BeatenText, 0, TitheAlmsCellarAfterScript
 
 TitheAlmsCellarTrainer4SeenText:
 	text "The Lord provides."
@@ -96,7 +96,7 @@ TitheAlmsCellarTrainer4BeatenText:
 	done
 
 TitheAlmsCellarTrainer4:
-	trainer T_NUN, 141, EVENT_GEN_TITHE_ALMS_CELLAR_4, TitheAlmsCellarTrainer4SeenText, TitheAlmsCellarTrainer4BeatenText, 0, TitheAlmsCellarAfterScript
+	trainer T_NUN, 145, EVENT_GEN_TITHE_ALMS_CELLAR_4, TitheAlmsCellarTrainer4SeenText, TitheAlmsCellarTrainer4BeatenText, 0, TitheAlmsCellarAfterScript
 
 TitheAlmsCellarHermit0:
 	faceplayer
@@ -109,7 +109,7 @@ TitheAlmsCellarHermit0:
 	waitbutton
 	closetext
 	winlosstext TitheAlmsCellarHermit0BeatenText, 0
-	loadtrainer G_ELDER, 147
+	loadtrainer G_ELDER, 152
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_TITHE_ALMS_CELLAR_HERMIT0
@@ -180,7 +180,7 @@ TitheAlmsCellarHermit1:
 	waitbutton
 	closetext
 	winlosstext TitheAlmsCellarHermit1BeatenText, 0
-	loadtrainer G_GRANNY, 148
+	loadtrainer G_GRANNY, 149
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_TITHE_ALMS_CELLAR_HERMIT1
@@ -281,22 +281,22 @@ TitheAlmsCellar_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11,  9, TITHE_STREET4, 1
+	warp_event 15,  9, TITHE_STREET4, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 13,  7, BGEVENT_READ, TitheAlmsCellarSign
-	bg_event 24, 28, BGEVENT_READ, TitheAlmsCellarPlaque
+	bg_event 17,  7, BGEVENT_READ, TitheAlmsCellarSign
+	bg_event 38, 48, BGEVENT_READ, TitheAlmsCellarPlaque
 
 	def_object_events
-	object_event 16, 19, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheAlmsCellarTrainer0, -1
-	object_event 24, 35, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TitheAlmsCellarTrainer1, -1
-	object_event 15,  9, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 4, TitheAlmsCellarTrainer2, -1
-	object_event 26, 29, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheAlmsCellarTrainer3, -1
-	object_event 16, 25, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheAlmsCellarTrainer4, -1
-	object_event 24, 20, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheAlmsCellarHermit0, -1
-	object_event  8, 14, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheAlmsCellarHermit1, -1
-	object_event 29, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheAlmsCellarBALL0, EVENT_GEN_TITHE_ALMS_CELLAR_BALL0
-	object_event 20, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheAlmsCellarBALL1, EVENT_GEN_TITHE_ALMS_CELLAR_BALL1
+	object_event 22, 22, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheAlmsCellarTrainer0, -1
+	object_event 21, 12, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 3, TitheAlmsCellarTrainer1, -1
+	object_event 22, 30, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 4, TitheAlmsCellarTrainer2, -1
+	object_event 35, 50, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheAlmsCellarTrainer3, -1
+	object_event 27, 40, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheAlmsCellarTrainer4, -1
+	object_event 16, 24, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheAlmsCellarHermit0, -1
+	object_event 36,  8, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheAlmsCellarHermit1, -1
+	object_event 43, 43, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheAlmsCellarBALL0, EVENT_GEN_TITHE_ALMS_CELLAR_BALL0
+	object_event 30, 47, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheAlmsCellarBALL1, EVENT_GEN_TITHE_ALMS_CELLAR_BALL1
 

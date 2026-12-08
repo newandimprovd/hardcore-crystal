@@ -34,7 +34,7 @@ AxiomBreakRoomTrainer0BeatenText:
 	done
 
 AxiomBreakRoomTrainer0:
-	trainer U_EXEC, 131, EVENT_GEN_AXIOM_BREAK_ROOM_0, AxiomBreakRoomTrainer0SeenText, AxiomBreakRoomTrainer0BeatenText, 0, AxiomBreakRoomAfterScript
+	trainer U_GUARD, 137, EVENT_GEN_AXIOM_BREAK_ROOM_0, AxiomBreakRoomTrainer0SeenText, AxiomBreakRoomTrainer0BeatenText, 0, AxiomBreakRoomAfterScript
 
 AxiomBreakRoomTrainer1SeenText:
 	text "Efficiency is a"
@@ -49,7 +49,7 @@ AxiomBreakRoomTrainer1BeatenText:
 	done
 
 AxiomBreakRoomTrainer1:
-	trainer U_WARDBOT, 139, EVENT_GEN_AXIOM_BREAK_ROOM_1, AxiomBreakRoomTrainer1SeenText, AxiomBreakRoomTrainer1BeatenText, 0, AxiomBreakRoomAfterScript
+	trainer U_MADDOC, 141, EVENT_GEN_AXIOM_BREAK_ROOM_1, AxiomBreakRoomTrainer1SeenText, AxiomBreakRoomTrainer1BeatenText, 0, AxiomBreakRoomAfterScript
 
 AxiomBreakRoomTrainer2SeenText:
 	text "Please take a"
@@ -64,7 +64,7 @@ AxiomBreakRoomTrainer2BeatenText:
 	done
 
 AxiomBreakRoomTrainer2:
-	trainer U_GUARD, 137, EVENT_GEN_AXIOM_BREAK_ROOM_2, AxiomBreakRoomTrainer2SeenText, AxiomBreakRoomTrainer2BeatenText, 0, AxiomBreakRoomAfterScript
+	trainer U_MADDOC, 142, EVENT_GEN_AXIOM_BREAK_ROOM_2, AxiomBreakRoomTrainer2SeenText, AxiomBreakRoomTrainer2BeatenText, 0, AxiomBreakRoomAfterScript
 
 AxiomBreakRoomTrainer3SeenText:
 	text "You are in a room"
@@ -79,7 +79,7 @@ AxiomBreakRoomTrainer3BeatenText:
 	done
 
 AxiomBreakRoomTrainer3:
-	trainer U_EXEC, 132, EVENT_GEN_AXIOM_BREAK_ROOM_3, AxiomBreakRoomTrainer3SeenText, AxiomBreakRoomTrainer3BeatenText, 0, AxiomBreakRoomAfterScript
+	trainer U_EXEC, 131, EVENT_GEN_AXIOM_BREAK_ROOM_3, AxiomBreakRoomTrainer3SeenText, AxiomBreakRoomTrainer3BeatenText, 0, AxiomBreakRoomAfterScript
 
 AxiomBreakRoomTrainer4SeenText:
 	text "The coffee machine"
@@ -96,7 +96,7 @@ AxiomBreakRoomTrainer4BeatenText:
 	done
 
 AxiomBreakRoomTrainer4:
-	trainer U_MATCHMAKER, 136, EVENT_GEN_AXIOM_BREAK_ROOM_4, AxiomBreakRoomTrainer4SeenText, AxiomBreakRoomTrainer4BeatenText, 0, AxiomBreakRoomAfterScript
+	trainer U_WARDBOT, 138, EVENT_GEN_AXIOM_BREAK_ROOM_4, AxiomBreakRoomTrainer4SeenText, AxiomBreakRoomTrainer4BeatenText, 0, AxiomBreakRoomAfterScript
 
 AxiomBreakRoomHermit0:
 	faceplayer
@@ -109,7 +109,7 @@ AxiomBreakRoomHermit0:
 	waitbutton
 	closetext
 	winlosstext AxiomBreakRoomHermit0BeatenText, 0
-	loadtrainer G_SHAMAN, 155
+	loadtrainer G_SHAMAN, 153
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_AXIOM_BREAK_ROOM_HERMIT0
@@ -181,7 +181,7 @@ AxiomBreakRoomHermit1:
 	waitbutton
 	closetext
 	winlosstext AxiomBreakRoomHermit1BeatenText, 0
-	loadtrainer G_ELDER, 150
+	loadtrainer G_ELDER, 156
 	startbattle
 	reloadmapafterbattle
 	setevent EVENT_GEN_AXIOM_BREAK_ROOM_HERMIT1
@@ -279,22 +279,22 @@ AxiomBreakRoom_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27,  9, AXIOM_STREET8, 1
+	warp_event 47,  9, AXIOM_STREET8, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 25, 11, BGEVENT_READ, AxiomBreakRoomSign
-	bg_event 15, 31, BGEVENT_READ, AxiomBreakRoomPlaque
+	bg_event 45, 11, BGEVENT_READ, AxiomBreakRoomSign
+	bg_event 22, 48, BGEVENT_READ, AxiomBreakRoomPlaque
 
 	def_object_events
-	object_event 10, 29, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomBreakRoomTrainer0, -1
-	object_event 26, 15, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomBreakRoomTrainer1, -1
-	object_event 12, 22, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomBreakRoomTrainer2, -1
-	object_event 17, 27, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomBreakRoomTrainer3, -1
-	object_event 27, 27, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomBreakRoomTrainer4, -1
-	object_event 12, 16, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBreakRoomHermit0, -1
-	object_event 10, 10, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBreakRoomHermit1, -1
-	object_event 21, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBreakRoomBALL0, EVENT_GEN_AXIOM_BREAK_ROOM_BALL0
-	object_event 27, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBreakRoomBALL1, EVENT_GEN_AXIOM_BREAK_ROOM_BALL1
+	object_event 18, 44, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, AxiomBreakRoomTrainer0, -1
+	object_event 18, 24, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 3, AxiomBreakRoomTrainer1, -1
+	object_event 45, 22, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomBreakRoomTrainer2, -1
+	object_event 26, 41, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, AxiomBreakRoomTrainer3, -1
+	object_event 30, 43, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 3, AxiomBreakRoomTrainer4, -1
+	object_event 14, 44, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBreakRoomHermit0, -1
+	object_event 14, 16, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBreakRoomHermit1, -1
+	object_event 34, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBreakRoomBALL0, EVENT_GEN_AXIOM_BREAK_ROOM_BALL0
+	object_event 38, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBreakRoomBALL1, EVENT_GEN_AXIOM_BREAK_ROOM_BALL1
 

@@ -10,12 +10,11 @@ DisBendA14Hermit:
 	jumptextfaceplayer DisBendA14HermitText
 
 DisBendA14HermitText:
-	text "I came to Judecca"
-	line "for the view."
-	para "There is no view."
-	line "Only a very still"
-	para "lake and a man who"
-	line "snores."
+	text "They give us one"
+	line "hour of warmth"
+	para "every century. I"
+	line "do not use it. I"
+	para "am saving it."
 	done
 
 DisBendA14_MapEvents:

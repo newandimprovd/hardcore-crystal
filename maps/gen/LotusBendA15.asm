@@ -13,12 +13,11 @@ LotusBendA15Hermit:
 	jumptextfaceplayer LotusBendA15HermitText
 
 LotusBendA15HermitText:
-	text "I have forgotten"
-	line "what day it is. It"
-	para "is wonderful."
-	line "Nobody has told"
-	para "me. I hope it"
-	line "stays that way."
+	text "I've been lying on"
+	line "this beach for"
+	para "eleven years. The"
+	line "tide has asked me"
+	para "to move twice."
 	done
 
 LotusBendA15_MapEvents:
@@ -29,8 +28,8 @@ LotusBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10, 22, BGEVENT_ITEM, LotusBendA15Hidden
+	bg_event 20, 20, BGEVENT_ITEM, LotusBendA15Hidden
 
 	def_object_events
-	object_event  4, 21, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
+	object_event 19, 22, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
 

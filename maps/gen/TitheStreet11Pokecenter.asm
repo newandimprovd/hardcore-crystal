@@ -15,12 +15,11 @@ TitheStreet11PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet11PokecenterNpc0Text
 
 TitheStreet11PokecenterNpc0Text:
-	text "My ex wife took"
-	line "the house and the"
-	para "dog. I kept the"
-	line "glade and the"
-	para "grudge. The grudge"
-	line "is growing better."
+	text "I've lived here"
+	line "nine years. Nobody"
+	para "has come to arrest"
+	line "me. I find that"
+	para "deeply insulting."
 	done
 
 TitheStreet11Pokecenter_MapEvents:

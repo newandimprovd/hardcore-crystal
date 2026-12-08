@@ -30,8 +30,8 @@ GroveBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 16, BGEVENT_ITEM, GroveBendA2Hidden
+	bg_event  5, 18, BGEVENT_ITEM, GroveBendA2Hidden
 
 	def_object_events
-	object_event 21, 17, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendA2Hermit, -1
+	object_event  5, 19, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendA2Hermit, -1
 
