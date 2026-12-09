@@ -10,18 +10,17 @@ LotusStreet5Pickup:
 	itemball TM_SHADOW_BALL
 
 LotusStreet5Hidden:
-	hiddenitem PP_UP, EVENT_GEN_LOTUS_STREET5_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET5_HIDDEN
 
 LotusStreet5Hermit:
 	jumptextfaceplayer LotusStreet5HermitText
 
 LotusStreet5HermitText:
-	text "Do not mention the"
-	line "mansion on the"
-	para "hill. The hill is"
-	line "listening. It is"
-	para "also paying the"
-	line "bills."
+	text "I eat lotus seeds."
+	line "They do not make"
+	para "me forget. They"
+	line "make me not mind."
+	para "It is an upgrade."
 	done
 
 LotusStreet5AfterText:
@@ -159,15 +158,16 @@ LotusStreet5_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 13, 17, LOTUS_STREET5_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 11, 19, BGEVENT_ITEM, LotusStreet5Hidden
+	bg_event  9, 21, BGEVENT_ITEM, LotusStreet5Hidden
 
 	def_object_events
-	object_event 13, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet5Pickup, EVENT_GEN_LOTUS_STREET5_PICKUP
-	object_event  7, 20, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet5Hermit, -1
+	object_event 10, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet5Pickup, EVENT_GEN_LOTUS_STREET5_PICKUP
+	object_event  6, 18, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet5Hermit, -1
 	object_event  5,  6, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer0, -1
 	object_event 11,  7, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer1, -1
 	object_event 17,  6, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer2, -1

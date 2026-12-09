@@ -15,11 +15,10 @@ DisStreet8PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet8PokecenterNpc0Text
 
 DisStreet8PokecenterNpc0Text:
-	text "Come back in a"
-	line "century. I will be"
-	para "less angry. Or the"
-	line "same. The numbers"
-	para "are close."
+	text "I used to be a"
+	line "lawyer. Now I'm a"
+	para "rock. The pay is"
+	line "similar."
 	done
 
 DisStreet8Pokecenter_MapEvents:

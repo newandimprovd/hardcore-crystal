@@ -15,11 +15,12 @@ GroveStreet14PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet14PokecenterNpc0Text
 
 GroveStreet14PokecenterNpc0Text:
-	text "I am the commune's"
-	line "official loner. It"
-	para "is a rotating"
-	line "post. I have held"
-	para "it since spring."
+	text "Everyone here is"
+	line "beautiful and"
+	para "nobody cares. I"
+	line "wish someone would"
+	para "at least pretend"
+	line "to notice."
 	done
 
 GroveStreet14Pokecenter_MapEvents:

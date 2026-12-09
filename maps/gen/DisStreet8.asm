@@ -16,11 +16,11 @@ DisStreet8Hermit:
 	jumptextfaceplayer DisStreet8HermitText
 
 DisStreet8HermitText:
-	text "Everyone here"
-	line "betrayed someone."
-	para "We keep a polite"
-	line "silence. It is the"
-	para "only kind left."
+	text "My tears freeze on"
+	line "my face. They make"
+	para "a very elegant"
+	line "mask. Some days I"
+	para "wear it to dinner."
 	done
 
 DisStreet8AfterText:

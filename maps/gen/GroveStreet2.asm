@@ -9,9 +9,6 @@ GroveStreet2_MapScripts:
 GroveStreet2Pickup:
 	itemball TM_ATTRACT
 
-GroveStreet2Hidden:
-	hiddenitem AWAKENING, EVENT_GEN_GROVE_STREET2_HIDDEN
-
 GroveStreet2Hermit:
 	jumptextfaceplayer GroveStreet2HermitText
 
@@ -138,15 +135,15 @@ GroveStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 17, 19, GROVE_STREET2_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 16, 15, BGEVENT_ITEM, GroveStreet2Hidden
 
 	def_object_events
-	object_event 14, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet2Pickup, EVENT_GEN_GROVE_STREET2_PICKUP
-	object_event 17, 19, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet2Hermit, -1
+	object_event 16, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet2Pickup, EVENT_GEN_GROVE_STREET2_PICKUP
+	object_event 13, 19, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet2Hermit, -1
 	object_event  5,  8, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer0, -1
 	object_event 11,  6, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer1, -1
 	object_event 11, 11, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer2, -1

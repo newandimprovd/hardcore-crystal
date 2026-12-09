@@ -16,10 +16,12 @@ AxiomStreet14Hermit:
 	jumptextfaceplayer AxiomStreet14HermitText
 
 AxiomStreet14HermitText:
-	text "I'm a robot. I'm"
-	line "not allowed to say"
-	para "that. Beep. I"
-	line "mean, 'tree'."
+	text "The sorting hall"
+	line "has a very kind"
+	para "guard. He weeps"
+	line "each day. He is a"
+	para "robot. Do not ask"
+	line "me how."
 	done
 
 AxiomStreet14AfterText:

@@ -16,12 +16,11 @@ AxiomStreet2Hermit:
 	jumptextfaceplayer AxiomStreet2HermitText
 
 AxiomStreet2HermitText:
-	text "They tell us the"
-	line "sorting is for our"
-	para "own good. My good"
-	line "is somewhere in a"
-	para "basement,"
-	line "labelled."
+	text "I live on dust,"
+	line "water and spite."
+	para "The state cannot"
+	line "tax the spite. Not"
+	para "yet."
 	done
 
 AxiomStreet2AfterText:
@@ -165,15 +164,17 @@ AxiomStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 13, 19, AXIOM_STREET2_POKECENTER, 1
+	warp_event 29,  5, AXIOM_STREET2_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 29,  5, BGEVENT_ITEM, AxiomStreet2Hidden
+	bg_event 30,  8, BGEVENT_ITEM, AxiomStreet2Hidden
 
 	def_object_events
-	object_event 14, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet2Pickup, EVENT_GEN_AXIOM_STREET2_PICKUP
-	object_event 33,  4, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet2Hermit, -1
+	object_event 34,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet2Pickup, EVENT_GEN_AXIOM_STREET2_PICKUP
+	object_event 33,  6, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet2Hermit, -1
 	object_event 38, 13, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer0, -1
 	object_event 32, 14, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer1, -1
 	object_event 26, 17, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer2, -1

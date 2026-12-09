@@ -13,12 +13,13 @@ LotusBendB9Hermit:
 	jumptextfaceplayer LotusBendB9HermitText
 
 LotusBendB9HermitText:
-	text "The boss has maids"
-	line "and a moat. I have"
-	para "a towel and a"
-	line "conscience. The"
-	para "towel is more"
-	line "useful."
+	text "I buried a"
+	line "treasure here. I"
+	para "have since dug it"
+	line "up and buried it"
+	para "elsewhere. I am"
+	line "hiding it from"
+	para "myself."
 	done
 
 LotusBendB9_MapEvents:

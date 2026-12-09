@@ -16,11 +16,11 @@ GroveStreet10Hermit:
 	jumptextfaceplayer GroveStreet10HermitText
 
 GroveStreet10HermitText:
-	text "I stopped wearing"
-	line "clothes. The cold"
-	para "has opinions. The"
-	line "bees have"
-	para "complaints."
+	text "The elders say all"
+	line "things are shared."
+	para "I asked for their"
+	line "stew. They said"
+	para "not that one."
 	done
 
 GroveStreet10PurgFlagScript:

@@ -52,12 +52,11 @@ LotusStreet11Hermit:
 	jumptextfaceplayer LotusStreet11HermitText
 
 LotusStreet11HermitText:
-	text "I have forgotten"
-	line "what day it is. It"
-	para "is wonderful."
-	line "Nobody has told"
-	para "me. I hope it"
-	line "stays that way."
+	text "I tried to work."
+	line "The sand reminded"
+	para "me that everything"
+	line "is a long way back"
+	para "to dust."
 	done
 
 LotusStreet11AfterText:

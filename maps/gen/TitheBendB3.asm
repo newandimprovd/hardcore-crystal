@@ -13,12 +13,11 @@ TitheBendB3Hermit:
 	jumptextfaceplayer TitheBendB3HermitText
 
 TitheBendB3HermitText:
-	text "I have been"
-	line "praying for rain."
-	para "It rained. On the"
-	line "neighbor. I have"
-	para "been praying for"
-	line "him ever since."
+	text "I tried to repent."
+	line "The line was long"
+	para "and the priest"
+	line "kept checking his"
+	para "watch. I left."
 	done
 
 TitheBendB3_MapEvents:
@@ -29,8 +28,8 @@ TitheBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10, 11, BGEVENT_ITEM, TitheBendB3Hidden
+	bg_event  7, 13, BGEVENT_ITEM, TitheBendB3Hidden
 
 	def_object_events
-	object_event 13, 18, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+	object_event  9, 18, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
 

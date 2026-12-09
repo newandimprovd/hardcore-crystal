@@ -55,11 +55,11 @@ GroveStreet6Hermit:
 	jumptextfaceplayer GroveStreet6HermitText
 
 GroveStreet6HermitText:
-	text "I'm founding a"
-	line "cult of one."
-	para "Membership is"
-	line "great. The leader"
-	para "is a little tired."
+	text "My hut is communal"
+	line "property. My"
+	para "thoughts are not."
+	line "I have put a fence"
+	para "around them."
 	done
 
 GroveStreet6AfterText:

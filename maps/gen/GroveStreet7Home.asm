@@ -11,13 +11,11 @@ GroveStreet7HomeNpc0Script:
 	jumptextfaceplayer GroveStreet7HomeNpc0Text
 
 GroveStreet7HomeNpc0Text:
-	text "The elder says the"
-	line "forest forgives"
-	para "all. The forest"
-	line "has not been"
-	para "consulted. It has"
-	line "been quiet about"
-	para "it."
+	text "I came to find"
+	line "myself. I found a"
+	para "goat. We have"
+	line "agreed to share"
+	para "the credit."
 	done
 
 GroveStreet7Home_MapEvents:

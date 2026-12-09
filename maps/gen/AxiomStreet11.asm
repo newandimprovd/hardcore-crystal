@@ -48,7 +48,7 @@ AxiomStreet11Pickup:
 	itemball TM_NIGHTMARE
 
 AxiomStreet11Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET11_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_AXIOM_STREET11_HIDDEN
 
 AxiomStreet11GiftHermit:
 	faceplayer

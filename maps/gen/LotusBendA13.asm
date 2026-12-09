@@ -13,13 +13,9 @@ LotusBendA13Hermit:
 	jumptextfaceplayer LotusBendA13HermitText
 
 LotusBendA13HermitText:
-	text "I buried a"
-	line "treasure here. I"
-	para "have since dug it"
-	line "up and buried it"
-	para "elsewhere. I am"
-	line "hiding it from"
-	para "myself."
+	text "Every wave is an"
+	line "apology that never"
+	para "quite arrives."
 	done
 
 LotusBendA13_MapEvents:

@@ -16,12 +16,9 @@ TitheStreet12Hermit:
 	jumptextfaceplayer TitheStreet12HermitText
 
 TitheStreet12HermitText:
-	text "I used to be a"
-	line "priest. Now I am a"
-	para "hermit. The pay is"
-	line "identical and the"
-	para "confessions are"
-	line "shorter."
+	text "Do not drink from"
+	line "the stream. It has"
+	para "been taxed."
 	done
 
 TitheStreet12AfterText:

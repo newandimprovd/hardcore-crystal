@@ -10,15 +10,17 @@ LotusStreet9Pickup:
 	itemball TM_FIRE_BLAST
 
 LotusStreet9Hidden:
-	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET9_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET9_HIDDEN
 
 LotusStreet9Hermit:
 	jumptextfaceplayer LotusStreet9HermitText
 
 LotusStreet9HermitText:
-	text "My yacht is a deck"
-	line "chair with"
-	para "ambition."
+	text "I've been lying on"
+	line "this beach for"
+	para "eleven years. The"
+	line "tide has asked me"
+	para "to move twice."
 	done
 
 LotusStreet9AfterText:
@@ -139,15 +141,16 @@ LotusStreet9_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 31,  7, LOTUS_STREET9_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 26,  2, BGEVENT_ITEM, LotusStreet9Hidden
+	bg_event 26,  8, BGEVENT_ITEM, LotusStreet9Hidden
 
 	def_object_events
-	object_event 28,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet9Pickup, EVENT_GEN_LOTUS_STREET9_PICKUP
-	object_event 27,  8, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet9Hermit, -1
+	object_event 31,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet9Pickup, EVENT_GEN_LOTUS_STREET9_PICKUP
+	object_event 30,  2, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet9Hermit, -1
 	object_event 32, 19, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer0, -1
 	object_event 32, 14, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer1, -1
 	object_event 26, 19, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer2, -1

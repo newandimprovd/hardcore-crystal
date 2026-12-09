@@ -58,8 +58,8 @@ What the numbers say, and what a player feels from them:
 - **Waystations** (`areas/waystations.py`): the 15 streets of an area lie in six stretches between seven plazas (`STRETCHES`); the first street of each stretch whose glade
   has room for a house and is not turned gets its hut as a Pokecenter (`<Area>Street<n>Pokecenter`, a nurse like every nurse outside Cherrygrove: 40 gold per level plus
   200).  The door is a respawn point (`SPAWN_<AREA>_WAY<n>`, `data/maps/area_spawn_points.asm`), so a whiteout brings the player back to the road, not to the last town.
-  20 of the 30 stretches have one (the turned streets of `areas/turn.py` cannot take a house front).  Heal to heal, the median of the forced fights goes from 16.0 to 9.8,
-  the maximum stays 20 in the 10 stretches without one.  `check_waystations.py` and `nurse_waystation` test it.
+  29 of the 30 stretches have one (turned streets too, see "Houses on turned streets" below).  Heal to heal, the median of the forced fights goes from 16.0 to 9.5, the mean
+  is 8.4 and the maximum 17 (Crystal: median 6).  `check_waystations.py` and `nurse_waystation` test it.
 - **Bigger maps, same kills** (author's rule: the 500 mandatory kills stay, the maps grow): `counts.GAP` 2 to 3 block rows between trainer rows, so a street is 22 blocks long
   where it was 17 (mean 218 blocks, Crystal's routes 231; trainers per 100 blocks 2.14 to 1.82, Crystal 1.60).  The Purgatorio floors (`purg.FLOOR_W/H/H2`) are 28 x 28 and
   28 x 30 instead of 20 x 20 and 20 x 28 (mean dungeon map 619 blocks, trainers per 100 blocks 1.42 to 0.87; Crystal 0.44); they also reach their 8 trainers now, where the small
@@ -68,14 +68,19 @@ What the numbers say, and what a player feels from them:
 
 - **Roadside homes with dialogue** (`areas/homes.py`, `areas/lines4_homes.py`): a glade house that is not a waystation is now mostly a home (`HOME_SHARE` 0.6): one resident, in 40 of 100
   homes a second person, who only talk, in the voice of the area (the parish counts, the commune shares, the state sorts, the shore forgets, the ice remembers).  A lane may have a
-  second house in another glade.  Each area has 9 to 10 resident lines and 5 kin lines in a shuffled deck.  Only 9 homes and 2 hermit rooms came out (`<Street>Home`, `<Street>Home1`)
-  next to the 20 waystations: a house needs a glade and a glade needs an unturned lane, and about a third of the lanes are turned.  Doors per route map went from 0.3 to 0.4, Crystal has 2.1.
+  second house in another glade.  Each area has 9 to 10 resident lines and 5 kin lines in a shuffled deck.  18 homes and 9 hermit rooms came out (`<Street>Home`, `<Street>Home1`)
+  next to the 29 waystations.  Doors per route map went from 0.3 to 0.6, Crystal has 2.1.
   `check_variety` has a category for them (limit 10 percent repeats, now 0 of 11), `test_home.py` walks in, reads the first words of the resident from the screen and walks out.
 - `emit.py` removes generated map files that are no longer generated (50 stale ones were still in `maps/gen`, and the checkers read the directory).
 
+- **Houses on turned streets** (`trail.stamp_house_turned`): `turn.rotate` moves the blocks of a lane one by one, so a house stamped upright came out with its roof beside its front and
+  the door facing a wall.  For a lane that is turned `rot` quarter turns afterwards the four blocks are now put where the turn makes them a roof over a front, the door warp is the cell
+  the turn maps to the door cell, and the block in front of the door must be open ground that can be reached from the mouth of the glade (breadth first search; the glade stays a
+  meadow when there is no such place).  A waystation's respawn cell is moved with the lane (`m.cell_refs`).  This is what took the waystations from 20 to 29 and the homes from 9 to 18.
+
 ### Not done (in the order it would help)
-1. Waystations for the other 10 stretches (a front for the turned streets, or a gate house on the road itself instead of a glade).
-2. Doors on the streets: houses on the turned streets (the house front has to be chosen after the turn, `areas/turn.py`), wider streets so that every lane has two glades, a gate house at the end of a stretch.
+1. A waystation for the last stretch (Dis, lanes 1 to 3, no lane there has a glade tall enough).
+2. More doors on the streets (0.6 per route map, Crystal 2.1): wider streets so that every lane has two glades, classic gate houses on the road (`trail` can draw one, `north="door"`, but no lane uses it and a lane would need a door at its south end too).
 3. Dungeon floors: bigger floors thin the trainers out (0.87 per 100 blocks); the 1 to 2 trainers of a Crystal cave floor would need more floors (each costs ROM and a ladder pair).
 4. Street shape variety (width, one fork with an optional spur) as in Hoenn routes, 8 to 12 wide with ledges, not one cw 3 corridor with glades.
 5. More buildings you can enter in the plazas that nobody lives behind (towns have 4.7 doors against 8.3).

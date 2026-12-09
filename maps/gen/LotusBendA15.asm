@@ -13,11 +13,10 @@ LotusBendA15Hermit:
 	jumptextfaceplayer LotusBendA15HermitText
 
 LotusBendA15HermitText:
-	text "The sea is in no"
-	line "hurry. I have"
-	para "decided to be like"
-	line "the sea. I owe"
-	para "three months rent."
+	text "The rival is not a"
+	line "villain. He is a"
+	para "very organised"
+	line "mood."
 	done
 
 LotusBendA15_MapEvents:

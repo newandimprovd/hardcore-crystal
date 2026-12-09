@@ -122,6 +122,8 @@ def rotate(m, slots, kit, k, R=None):
         wp.x, wp.y = cell(wp.x, wp.y)
     m.coords = [(*cell(x, y), sc, sn) for (x, y, sc, sn) in m.coords]
     m.bgs = [(*cell(x, y), f, s) for (x, y, f, s) in m.bgs]
+    for ref in getattr(m, "cell_refs", []):
+        ref[0], ref[1] = cell(ref[0], ref[1])
     for s in slots:
         s.x, s.y = cell(s.x, s.y)
         s.face = face(s.face)

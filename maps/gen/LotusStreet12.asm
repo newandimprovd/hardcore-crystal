@@ -16,11 +16,10 @@ LotusStreet12Hermit:
 	jumptextfaceplayer LotusStreet12HermitText
 
 LotusStreet12HermitText:
-	text "I've been lying on"
-	line "this beach for"
-	para "eleven years. The"
-	line "tide has asked me"
-	para "to move twice."
+	text "I drift. It is the"
+	line "only skill I have"
+	para "kept from my old"
+	line "career."
 	done
 
 LotusStreet12AfterText:

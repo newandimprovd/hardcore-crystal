@@ -13,10 +13,12 @@ GroveBendA9Hermit:
 	jumptextfaceplayer GroveBendA9HermitText
 
 GroveBendA9HermitText:
-	text "I gather berries,"
-	line "nuts and grudges."
-	para "Only the berries"
-	line "ferment properly."
+	text "A mushroom told me"
+	line "to leave the"
+	para "tribe. I did. It"
+	line "was the same"
+	para "mushroom that told"
+	line "me to join."
 	done
 
 GroveBendA9_MapEvents:
