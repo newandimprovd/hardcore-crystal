@@ -28,5 +28,5 @@ LotusBendA2_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 19, 20, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA2Hermit, -1
+	object_event 27, 17, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA2Hermit, -1
 

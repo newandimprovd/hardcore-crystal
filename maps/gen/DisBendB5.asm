@@ -13,12 +13,10 @@ DisBendB5Hermit:
 	jumptextfaceplayer DisBendB5HermitText
 
 DisBendB5HermitText:
-	text "I loved someone"
-	line "enough to sell her"
-	para "out. The"
-	line "accounting"
-	para "afterwards was"
-	line "grim."
+	text "Hell is not other"
+	line "people. It is"
+	para "other people with"
+	line "long memories."
 	done
 
 DisBendB5_MapEvents:
@@ -29,8 +27,8 @@ DisBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 18, BGEVENT_ITEM, DisBendB5Hidden
+	bg_event  4,  8, BGEVENT_ITEM, DisBendB5Hidden
 
 	def_object_events
-	object_event  9, 19, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
+	object_event  8,  6, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
 

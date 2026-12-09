@@ -9,20 +9,6 @@ DisStreet8_MapScripts:
 DisStreet8Pickup:
 	itemball ELIXER
 
-DisStreet8Hidden:
-	hiddenitem ELIXER, EVENT_GEN_DIS_STREET8_HIDDEN
-
-DisStreet8Hermit:
-	jumptextfaceplayer DisStreet8HermitText
-
-DisStreet8HermitText:
-	text "My tears freeze on"
-	line "my face. They make"
-	para "a very elegant"
-	line "mask. Some days I"
-	para "wear it to dinner."
-	done
-
 DisStreet8AfterText:
 	text_far HC_AfterText_A5
 	text_end
@@ -145,20 +131,17 @@ DisStreet8_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 23, DIS_STREET8_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 27, BGEVENT_ITEM, DisStreet8Hidden
 
 	def_object_events
-	object_event 21, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet8Pickup, EVENT_GEN_DIS_STREET8_PICKUP
-	object_event 19, 29, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet8Hermit, -1
+	object_event 21, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet8Pickup, EVENT_GEN_DIS_STREET8_PICKUP
 	object_event 12, 32, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer0, -1
 	object_event 17, 32, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer1, -1
-	object_event  6, 26, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer2, -1
-	object_event 11, 26, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer3, -1
-	object_event  8, 20, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer4, -1
-	object_event 19, 14, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer5, -1
+	object_event 18, 26, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer2, -1
+	object_event 23, 26, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer3, -1
+	object_event 16, 20, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer4, -1
+	object_event 23, 14, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet8Trainer5, -1
 

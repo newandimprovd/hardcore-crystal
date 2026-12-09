@@ -13,11 +13,11 @@ GroveBendB5Hermit:
 	jumptextfaceplayer GroveBendB5HermitText
 
 GroveBendB5HermitText:
-	text "Have you tried not"
-	line "fighting? I've"
-	para "been not fighting"
-	line "for years. Nobody"
-	para "asked me to stop."
+	text "My hut is communal"
+	line "property. My"
+	para "thoughts are not."
+	line "I have put a fence"
+	para "around them."
 	done
 
 GroveBendB5_MapEvents:
@@ -28,8 +28,8 @@ GroveBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 23,  8, BGEVENT_ITEM, GroveBendB5Hidden
+	bg_event 23, 24, BGEVENT_ITEM, GroveBendB5Hidden
 
 	def_object_events
-	object_event 23, 10, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
+	object_event 21, 14, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
 

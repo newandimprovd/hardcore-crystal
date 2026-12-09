@@ -15,11 +15,12 @@ TitheStreet14PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet14PokecenterNpc0Text
 
 TitheStreet14PokecenterNpc0Text:
-	text "I confessed to a"
-	line "cop once. He wrote"
-	para "it down and"
-	line "thanked me. Now it"
-	para "is his hobby."
+	text "I used to audit"
+	line "the collection"
+	para "plate. The numbers"
+	line "were holy. They"
+	para "also did not add"
+	line "up."
 	done
 
 TitheStreet14Pokecenter_MapEvents:

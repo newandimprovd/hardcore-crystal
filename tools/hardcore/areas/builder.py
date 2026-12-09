@@ -362,7 +362,7 @@ def turned_run(w, g, rng, act, below, lanes_no, trainers, direction):
     from . import counts
     kit, tag = act.kit, act.tag
     k = 1 if direction == "E" else 3
-    cw, W, BH = 3, 12, 14
+    cw, W, BH = 3, counts.STREET_W, 14
     east = direction == "E"
     lane_side_in = "W" if east else "E"
     first = lanes_no[0]

@@ -30,19 +30,18 @@ LotusStreet13HutDweller:
 	end
 
 LotusStreet13HutDwellerText:
-	text "I used to be a"
-	line "hitman. Now I am a"
-	para "beach chair"
-	line "attendant. The"
-	para "targets are much"
-	line "quieter."
+	text "They say a"
+	line "crimelord owns the"
+	para "coast. I think the"
+	line "coast owns him. He"
+	para "just signs."
 	done
 
 LotusStreet13HutDwellerAfterText:
-	text "I gave up ambition"
-	line "on a Tuesday. It"
-	para "was my best"
-	line "Tuesday."
+	text "I drift. It is the"
+	line "only skill I have"
+	para "kept from my old"
+	line "career."
 	done
 
 LotusStreet13HutDwellerNoRoomText:

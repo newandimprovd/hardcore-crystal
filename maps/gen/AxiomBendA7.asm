@@ -13,12 +13,13 @@ AxiomBendA7Hermit:
 	jumptextfaceplayer AxiomBendA7HermitText
 
 AxiomBendA7HermitText:
-	text "The patrol bots"
-	line "like dull people."
-	para "I became dull. It"
-	line "saved my life and"
-	para "ruined my"
-	line "personality."
+	text "A drone asked me"
+	line "for my purpose. I"
+	para "said bush. It"
+	line "logged me as"
+	para "flora. I am a"
+	line "protected species"
+	para "now."
 	done
 
 AxiomBendA7_MapEvents:
@@ -29,8 +30,8 @@ AxiomBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 22, BGEVENT_ITEM, AxiomBendA7Hidden
+	bg_event 15, 22, BGEVENT_ITEM, AxiomBendA7Hidden
 
 	def_object_events
-	object_event 16, 16, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
+	object_event 12, 15, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
 

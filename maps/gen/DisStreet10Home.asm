@@ -11,12 +11,11 @@ DisStreet10HomeNpc0Script:
 	jumptextfaceplayer DisStreet10HomeNpc0Text
 
 DisStreet10HomeNpc0Text:
-	text "I owe a debt to a"
-	line "man who froze"
-	para "first. We argue"
-	line "about the interest"
-	para "through a very"
-	line "thin wall."
+	text "Do not look at the"
+	line "lake too long. It"
+	para "looks back with"
+	line "the faces you used"
+	para "to trust."
 	done
 
 DisStreet10Home_MapEvents:

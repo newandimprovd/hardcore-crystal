@@ -11,13 +11,13 @@ LotusStreet11Home1Npc0Script:
 	jumptextfaceplayer LotusStreet11Home1Npc0Text
 
 LotusStreet11Home1Npc0Text:
-	text "The seeds taste"
-	line "like the"
-	para "afternoon. I"
-	line "recommend the"
-	para "afternoon. I"
-	line "recommend very"
-	para "little else."
+	text "The tide came up"
+	line "to the door last"
+	para "night and asked if"
+	line "I wanted to leave."
+	para "I said tomorrow."
+	line "It said it would"
+	para "wait."
 	done
 
 LotusStreet11Home1_MapEvents:

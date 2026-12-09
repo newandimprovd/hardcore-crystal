@@ -30,19 +30,20 @@ GroveStreet13HutDweller:
 	end
 
 GroveStreet13HutDwellerText:
-	text "They sent me out"
-	line "to find myself. I"
-	para "looked everywhere."
-	line "I am clearly not"
-	para "that interesting."
+	text "There is a"
+	line "mushroom here that"
+	para "agrees with"
+	line "everything. I call"
+	para "it my spouse."
 	done
 
 GroveStreet13HutDwellerAfterText:
-	text "I am the commune's"
-	line "official loner. It"
-	para "is a rotating"
-	line "post. I have held"
-	para "it since spring."
+	text "Everyone here is"
+	line "beautiful and"
+	para "nobody cares. I"
+	line "wish someone would"
+	para "at least pretend"
+	line "to notice."
 	done
 
 GroveStreet13HutDwellerNoRoomText:

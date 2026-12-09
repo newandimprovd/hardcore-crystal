@@ -29,8 +29,8 @@ LotusBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 12,  7, BGEVENT_ITEM, LotusBendB5Hidden
+	bg_event  9, 19, BGEVENT_ITEM, LotusBendB5Hidden
 
 	def_object_events
-	object_event  9,  2, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
+	object_event  6, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
 

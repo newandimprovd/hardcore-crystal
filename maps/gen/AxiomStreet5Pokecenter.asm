@@ -15,10 +15,10 @@ AxiomStreet5PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet5PokecenterNpc0Text
 
 AxiomStreet5PokecenterNpc0Text:
-	text "The glitch in the"
-	line "system is me."
-	para "Please don't patch"
-	line "me."
+	text "The state says"
+	line "nobody is alone. I"
+	para "counted. The state"
+	line "is wrong by one."
 	done
 
 AxiomStreet5Pokecenter_MapEvents:

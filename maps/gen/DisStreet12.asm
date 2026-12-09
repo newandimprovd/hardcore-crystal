@@ -9,6 +9,57 @@ DisStreet12_MapScripts:
 DisStreet12Pickup:
 	itemball ELIXER
 
+DisStreet12Hidden:
+	hiddenitem PP_UP, EVENT_GEN_DIS_STREET12_HIDDEN
+
+DisStreet12GiftHermit:
+	faceplayer
+	opentext
+	checkevent EVENT_GEN_DIS_STREET12_HGIFT
+	iftrue .Done
+	writetext DisStreet12GiftHermitText
+	waitbutton
+	verbosegiveitem HEAL_CHARM
+	iffalse .NoRoom
+	setevent EVENT_GEN_DIS_STREET12_HGIFT
+.Done:
+	writetext DisStreet12GiftHermitAfterText
+	waitbutton
+	closetext
+	end
+
+.NoRoom:
+	writetext DisStreet12GiftHermitNoRoomText
+	waitbutton
+	closetext
+	end
+
+DisStreet12GiftHermitText:
+	text "I'm a monk of the"
+	line "long walk. Take"
+	para "this HEAL CHARM."
+	line "Your party mends a"
+	para "little with every"
+	line "step. Not the"
+	para "dead, though."
+	line "Never the dead."
+	done
+
+DisStreet12GiftHermitAfterText:
+	text "Keep walking. It's"
+	line "the only thing"
+	para "down here that's"
+	line "free."
+	done
+
+DisStreet12GiftHermitNoRoomText:
+	text "Your bag is full."
+	line "The gift will"
+	para "wait. So will I. I"
+	line "have nothing else"
+	para "on."
+	done
+
 DisStreet12AfterText:
 	text_far HC_AfterText_A5
 	text_end
@@ -140,18 +191,21 @@ DisStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 27, 31, DIS_STREET12_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 29, 36, BGEVENT_ITEM, DisStreet12Hidden
 
 	def_object_events
-	object_event  8, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet12Pickup, EVENT_GEN_DIS_STREET12_PICKUP
-	object_event 14, 38, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer0, -1
-	object_event 13, 32, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer1, -1
-	object_event 14, 26, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer2, -1
-	object_event  8, 20, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer3, -1
-	object_event 13, 20, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer4, -1
-	object_event  2, 14, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer5, -1
-	object_event  7, 14, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer6, -1
+	object_event 25, 34, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet12Pickup, EVENT_GEN_DIS_STREET12_PICKUP
+	object_event 27, 36, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet12GiftHermit, -1
+	object_event 10, 38, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer0, -1
+	object_event 21, 32, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer1, -1
+	object_event 10, 26, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer2, -1
+	object_event 12, 20, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer3, -1
+	object_event 17, 20, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer4, -1
+	object_event  6, 14, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer5, -1
+	object_event 11, 14, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet12Trainer6, -1
 

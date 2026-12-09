@@ -10,7 +10,7 @@ TitheRoadPickup:
 	itemball TM_HEADBUTT
 
 TitheRoadHidden:
-	hiddenitem REVIVE, EVENT_GEN_TITHE_ROAD_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_ROAD_HIDDEN
 
 TitheRoadGiftHermit:
 	faceplayer
@@ -229,22 +229,22 @@ TitheRoad_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11,  3, TITHE_CHECKPOINT, 3
-	warp_event 19, 15, TITHE_ROAD_HUT, 1
+	warp_event 19,  3, TITHE_CHECKPOINT, 3
+	warp_event  3, 15, TITHE_ROAD_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 16, 13, BGEVENT_ITEM, TitheRoadHidden
+	bg_event  2, 20, BGEVENT_ITEM, TitheRoadHidden
 	bg_event  3, 33, BGEVENT_READ, TitheRoadTipsSign
 
 	def_object_events
-	object_event 20, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheRoadPickup, EVENT_GEN_TITHE_ROAD_PICKUP
-	object_event 17, 20, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheRoadGiftHermit, -1
+	object_event 10, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheRoadPickup, EVENT_GEN_TITHE_ROAD_PICKUP
+	object_event  7, 21, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheRoadGiftHermit, -1
 	object_event  4, 32, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer0, -1
 	object_event  9, 32, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer1, -1
 	object_event 10, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer2, -1
-	object_event 13, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer3, -1
-	object_event  6, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer4, -1
-	object_event 11, 14, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer5, -1
+	object_event 21, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer3, -1
+	object_event 18, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer4, -1
+	object_event 23, 14, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer5, -1
 

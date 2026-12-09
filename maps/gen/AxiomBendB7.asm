@@ -13,12 +13,12 @@ AxiomBendB7Hermit:
 	jumptextfaceplayer AxiomBendB7HermitText
 
 AxiomBendB7HermitText:
-	text "I fell in love"
-	line "with someone of"
-	para "the wrong type. We"
-	line "meet here. The"
-	para "trees have not"
-	line "reported us."
+	text "Form 27-B:"
+	line "'Request to leave"
+	para "Form 27-A'. I"
+	line "filed it. Nobody"
+	para "replied. This is"
+	line "freedom."
 	done
 
 AxiomBendB7_MapEvents:
@@ -29,8 +29,8 @@ AxiomBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4, 21, BGEVENT_ITEM, AxiomBendB7Hidden
+	bg_event  5, 14, BGEVENT_ITEM, AxiomBendB7Hidden
 
 	def_object_events
-	object_event 10, 20, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
+	object_event 12, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
 

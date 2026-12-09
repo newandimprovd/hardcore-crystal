@@ -13,10 +13,9 @@ LotusBendB13Hermit:
 	jumptextfaceplayer LotusBendB13HermitText
 
 LotusBendB13HermitText:
-	text "The sunset here is"
-	line "wonderful. It"
-	para "reminds me of the"
-	line "end of everything."
+	text "Every wave is an"
+	line "apology that never"
+	para "quite arrives."
 	done
 
 LotusBendB13_MapEvents:
@@ -27,8 +26,8 @@ LotusBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  8,  3, BGEVENT_ITEM, LotusBendB13Hidden
+	bg_event  9, 29, BGEVENT_ITEM, LotusBendB13Hidden
 
 	def_object_events
-	object_event 12, 10, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
+	object_event 11, 28, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
 
