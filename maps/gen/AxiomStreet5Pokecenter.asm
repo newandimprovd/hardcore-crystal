@@ -15,10 +15,11 @@ AxiomStreet5PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet5PokecenterNpc0Text
 
 AxiomStreet5PokecenterNpc0Text:
-	text "The glitch in the"
-	line "system is me."
-	para "Please don't patch"
-	line "me."
+	text "I live on dust,"
+	line "water and spite."
+	para "The state cannot"
+	line "tax the spite. Not"
+	para "yet."
 	done
 
 AxiomStreet5Pokecenter_MapEvents:

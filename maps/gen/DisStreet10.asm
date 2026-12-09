@@ -16,11 +16,12 @@ DisStreet10Hermit:
 	jumptextfaceplayer DisStreet10HermitText
 
 DisStreet10HermitText:
-	text "The ice here is"
-	line "very honest. It"
-	para "never melts for"
-	line "anyone. I find it"
-	para "refreshing."
+	text "I came to Judecca"
+	line "for the view."
+	para "There is no view."
+	line "Only a very still"
+	para "lake and a man who"
+	line "snores."
 	done
 
 DisStreet10AfterText:

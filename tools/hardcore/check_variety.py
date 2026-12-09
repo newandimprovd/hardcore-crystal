@@ -67,6 +67,7 @@ CATS = [  # (name, label regex, limit on the share of blocks that repeat another
     ("fighter, after the fight", r"Trainer\d+BeatenText$", 0.20),
     ("townsfolk and debaters", r"(Persona\d+|Townie\d+|DebateA|DebateB)Text$", 0.05),
     ("inside the Pokecenter, Mart, houses", r"(Pokecenter|Mart|House|Boutique)\d+b?Npc\d+Text$", 0.20),
+    ("roadside homes", r"Home\d*Npc\d+Text$", 0.10),
     ("hermits (not the full-bag lines)", r"Hermit\d*(Seen|Beaten|Gift|After)?Text$|GiftHermit(After)?Text$", 0.20),
     ("gift givers (not the full-bag lines)", r"Giver(After)?Text$", 0.20),
     ("duelists and bosses", r"(Duel(Seen|Beaten|After)|Boss(Seen|Beaten|After))Text$", 0.05),

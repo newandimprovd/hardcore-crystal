@@ -16,9 +16,11 @@ DisStreet14Hermit:
 	jumptextfaceplayer DisStreet14HermitText
 
 DisStreet14HermitText:
-	text "Be careful. The"
-	line "trainers are the"
-	para "nice ones."
+	text "There is no fire"
+	line "here. There is"
+	para "only the absence"
+	line "of it. That is the"
+	para "cruelty."
 	done
 
 DisStreet14AfterText:

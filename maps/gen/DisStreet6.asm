@@ -16,11 +16,12 @@ DisStreet6Hermit:
 	jumptextfaceplayer DisStreet6HermitText
 
 DisStreet6HermitText:
-	text "I used to be a"
-	line "king. Now I am an"
-	para "ice sculpture. The"
-	line "reviews are"
-	para "better."
+	text "The walls whisper"
+	line "my name in the"
+	para "voice of everyone"
+	line "I let down. It is"
+	para "a chorus. They"
+	line "harmonise."
 	done
 
 DisStreet6AfterText:

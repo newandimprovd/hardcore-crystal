@@ -9,9 +9,6 @@ GroveStreet7_MapScripts:
 GroveStreet7Pickup:
 	itemball TM_FIRE_PUNCH
 
-GroveStreet7Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET7_HIDDEN
-
 GroveStreet7Hermit:
 	jumptextfaceplayer GroveStreet7HermitText
 
@@ -160,15 +157,15 @@ GroveStreet7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 19, 31, GROVE_STREET7_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 31, BGEVENT_ITEM, GroveStreet7Hidden
 
 	def_object_events
-	object_event 18, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet7Pickup, EVENT_GEN_GROVE_STREET7_PICKUP
-	object_event 13, 34, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet7Hermit, -1
+	object_event 16, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet7Pickup, EVENT_GEN_GROVE_STREET7_PICKUP
+	object_event 17, 36, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet7Hermit, -1
 	object_event  6, 38, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer0, -1
 	object_event 11, 38, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer1, -1
 	object_event  2, 32, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer2, -1

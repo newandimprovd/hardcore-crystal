@@ -10,10 +10,10 @@ AxiomBendB9Hermit:
 	jumptextfaceplayer AxiomBendB9HermitText
 
 AxiomBendB9HermitText:
-	text "Love is a clerical"
-	line "error. Mine has"
-	para "been pending for"
-	line "fifteen years."
+	text "Every axiom here"
+	line "is true until it"
+	para "becomes"
+	line "inconvenient."
 	done
 
 AxiomBendB9_MapEvents:

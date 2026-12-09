@@ -1,0 +1,100 @@
+"""The people in the roadside homes (alpha 3.4, areas/homes.py): RESIDENT is the one who opens the door, KIN the second person some of the homes have.  Drawn from a
+shuffled deck per area (builder.fresh_line), so no line is spoken twice in an area before the pool is used up.  Each area has its own voice: the parish counts, the
+commune shares, the state sorts, the shore forgets, the ice remembers."""
+
+RESIDENT = {
+    "Tithe": [
+        "This house is exempt from tithe because it is technically a chapel. The chapel is technically a tax office. Nobody has checked the technically.",
+        "We pay the tithe in advance now. It saves the collector a trip and us a conversation.",
+        "My husband went to confess in Lowtown. The queue is eleven years long. He sends postcards from the middle.",
+        "A priest blessed the well and a clerk taxed the blessing. We drink the receipts.",
+        "The bell rings at noon for the poor and at one for the people who bill the poor. Both bells are on time.",
+        "I rent the front room to a man who claims to be a saint. He pays late. I assume that is the miracle.",
+        "Trainers pass every day. Fewer of them every week. The census office is delighted. It likes a short list.",
+        "I was told charity begins at home. I looked. It was a very short beginning.",
+        "Take a biscuit. It is not blessed. It is merely stale, which in this parish is the same thing.",
+        "The Mayor says the road is safe now. He says it every day, to a different widow.",
+    ],
+    "Grove": [
+        "The commune owns this cottage. The commune also owns me. I think I got the nicer end of the arrangement. I have not been told.",
+        "We share everything here. Last week we shared a mushroom. Three of us are still talking to the ceiling.",
+        "The elder says the forest forgives all. The forest has not been consulted. It has been quiet about it.",
+        "I came to find myself. I found a goat. We have agreed to share the credit.",
+        "We hold no private property. We do hold a private grudge. It is communal, so it is fine.",
+        "People go into the trees singing and come out humming. I have stopped asking what happened to the rest of the verse.",
+        "The tea is communal. So is the rash. Please do not look at me like that.",
+        "A shaman moved in last spring. She charges for the dreams. The nightmares come free with the room.",
+        "Take off your shoes at the door. It is not a rule. The floor has simply been very emotional lately.",
+    ],
+    "Axiom": [
+        "This household has been rated adequate. Adequate households are visited twice a year. We are rarely visited.",
+        "The drone scans the window every dawn. If you wave, the score improves. I wave. I do not know what for.",
+        "My wife was reassigned to a better wife. I am told it was a lateral move.",
+        "Everyone here is the right type. The trouble is that the type is occasionally wrong.",
+        "We had a dispute with the neighbour. The system resolved it. The neighbour has been resolved too.",
+        "The road is monitored. If you fall, a drone logs the fall. It does not help you up. It does log it very well.",
+        "I submit a form each week confirming I am happy. The form is longer than the happiness.",
+        "The city optimizes everything. It optimized my bedtime, my breakfast and, last month, my opinions.",
+        "A man in a grey coat asked if I felt observed. I said yes. He seemed relieved. He wrote it down.",
+    ],
+    "Lotus": [
+        "I have not made a decision in six years. They have been the best six years of my life. I will decide later whether to say so.",
+        "Sit anywhere. Take anything. If you find what you came for, please do not tell me. I would hate to be responsible.",
+        "The boss sends maids to dust the beach. The sand is not impressed. Neither am I. It is lovely.",
+        "I was a lawyer. Then I was a lotus eater. The clients complain less now.",
+        "We do not sleep here. We drift. The difference is mostly the paperwork.",
+        "The tide came up to the door last night and asked if I wanted to leave. I said tomorrow. It said it would wait.",
+        "Everybody in this house is on holiday. Nobody remembers from what.",
+        "A trainer asked me to fight. I said maybe. It has been a very long maybe.",
+        "The seeds taste like the afternoon. I recommend the afternoon. I recommend very little else.",
+    ],
+    "Dis": [
+        "Everyone in this house betrayed someone. We eat in silence. It is the only courtesy we can afford.",
+        "The cold is honest. It does not pretend to like you. I find it a relief after the family.",
+        "I owe a debt to a man who froze first. We argue about the interest through a very thin wall.",
+        "The ground shakes when he turns over. We have a rota for who holds the cups.",
+        "We were told this was temporary. That was a considerable time ago. The temporary is very well established.",
+        "The last guest took the road to the rim. He sent back his coat. It was the warmest thing he ever gave me.",
+        "I keep a candle for each person I wronged. I am running out of candles. The wax is not the problem.",
+        "Do not look at the lake too long. It looks back with the faces you used to trust.",
+        "A soul came through last night asking for a lawyer. I gave him a spoon. It is the fairer tool down here.",
+    ],
+}
+
+KIN = {
+    "Tithe": [
+        "Mother says never trust a man in a collar. Father is a man in a collar. We eat in separate rooms.",
+        "I collect indulgences. I have enough to sin until Thursday.",
+        "Shh. The ledger is asleep. When it wakes it always finds something we owe.",
+        "I asked the saint if he was real. He sent me an invoice.",
+        "My dog is excommunicated. He is still the best member of this household.",
+    ],
+    "Grove": [
+        "I was born in the commune. I have never owned a sock. I have owned a feeling.",
+        "Grandpa talks to the moss. The moss, I believe, is winning the argument.",
+        "We are not a cult. A cult would have better snacks.",
+        "My name is Birch this week. Ask me again after the equinox.",
+        "The bees told me you are not nice. They did not say it unkindly.",
+    ],
+    "Axiom": [
+        "I scored ninety seven on the loyalty test. Dad scored ninety eight. We are not speaking.",
+        "I am not allowed to draw outside the lines. The lines are not allowed outside either.",
+        "The toaster reports me. It has never said what for.",
+        "Mother says efficiency is a form of love. She has sorted the cutlery by affection.",
+        "I once saw a person smile without permission. It was a very good afternoon.",
+    ],
+    "Lotus": [
+        "I forgot my own name this morning. The new one is better.",
+        "I am not lazy. I am conserving a very large amount of ambition.",
+        "The maid brought me a drink I did not order. It was exactly what I did not know I wanted.",
+        "Daddy says tomorrow we will leave. Daddy has said that since I was small. I am not small.",
+        "There was a war, I think. We had a nap and it was over.",
+    ],
+    "Dis": [
+        "I sold my brother for a pair of boots. They are very good boots. They are also very cold.",
+        "I have forgiven nobody. It keeps my hands busy.",
+        "Mother says the thaw is coming. Mother also says the sky is a ceiling. She says many things.",
+        "I am not afraid of the dark. I am afraid of the person standing in it, waiting for me to say sorry.",
+        "We have a pet. It is also in the lake. It does not wave.",
+    ],
+}

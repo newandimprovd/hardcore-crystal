@@ -13,10 +13,11 @@ DisBendA9Hermit:
 	jumptextfaceplayer DisBendA9HermitText
 
 DisBendA9HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "My tears freeze on"
+	line "my face. They make"
+	para "a very elegant"
+	line "mask. Some days I"
+	para "wear it to dinner."
 	done
 
 DisBendA9_MapEvents:

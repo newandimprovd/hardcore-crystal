@@ -15,7 +15,7 @@ TitheStreet11Pickup:
 	itemball ETHER
 
 TitheStreet11Hidden:
-	hiddenitem AWAKENING, EVENT_GEN_TITHE_STREET11_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_STREET11_HIDDEN
 
 TitheStreet11Hermit:
 	jumptextfaceplayer TitheStreet11HermitText
@@ -167,17 +167,18 @@ TitheStreet11_MapEvents:
 
 	def_warp_events
 	warp_event  3, 13, TITHE_STREET11_POKECENTER, 1
+	warp_event  3, 35, TITHE_STREET11_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 11, 18, BGEVENT_ITEM, TitheStreet11Hidden
+	bg_event 10, 19, BGEVENT_ITEM, TitheStreet11Hidden
 
 	def_object_events
 	object_event 16, 40, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet11BoulderScript, -1
 	object_event 17, 40, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet11BoulderScript, -1
-	object_event  4, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet11Pickup, EVENT_GEN_TITHE_STREET11_PICKUP
-	object_event  2, 15, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet11Hermit, -1
+	object_event 11, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet11Pickup, EVENT_GEN_TITHE_STREET11_PICKUP
+	object_event  9, 16, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet11Hermit, -1
 	object_event 14, 38, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer0, -1
 	object_event 12, 32, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer1, -1
 	object_event 17, 32, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer2, -1
