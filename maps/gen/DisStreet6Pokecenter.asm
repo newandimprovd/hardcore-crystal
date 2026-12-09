@@ -15,10 +15,12 @@ DisStreet6PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet6PokecenterNpc0Text
 
 DisStreet6PokecenterNpc0Text:
-	text "Hell is not other"
-	line "people. It is"
-	para "other people with"
-	line "long memories."
+	text "The walls whisper"
+	line "my name in the"
+	para "voice of everyone"
+	line "I let down. It is"
+	para "a chorus. They"
+	line "harmonise."
 	done
 
 DisStreet6Pokecenter_MapEvents:

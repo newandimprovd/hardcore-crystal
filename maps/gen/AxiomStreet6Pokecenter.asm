@@ -15,12 +15,12 @@ AxiomStreet6PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet6PokecenterNpc0Text
 
 AxiomStreet6PokecenterNpc0Text:
-	text "I keep a plant. It"
-	line "has not been"
-	para "assigned a group."
-	line "It is the freest"
-	para "thing in the"
-	line "country."
+	text "I fell in love"
+	line "with someone of"
+	para "the wrong type. We"
+	line "meet here. The"
+	para "trees have not"
+	line "reported us."
 	done
 
 AxiomStreet6Pokecenter_MapEvents:

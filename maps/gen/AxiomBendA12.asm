@@ -13,11 +13,12 @@ AxiomBendA12Hermit:
 	jumptextfaceplayer AxiomBendA12HermitText
 
 AxiomBendA12HermitText:
-	text "A bot asked me for"
-	line "ID. I showed it a"
-	para "leaf. It accepted."
-	line "We are now"
-	para "partners."
+	text "The state counts"
+	line "my steps and my"
+	para "sins. Here I take"
+	line "them off the"
+	para "books. The books"
+	line "are still angry."
 	done
 
 AxiomBendA12_MapEvents:
@@ -28,8 +29,8 @@ AxiomBendA12_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 18, BGEVENT_ITEM, AxiomBendA12Hidden
+	bg_event 16, 20, BGEVENT_ITEM, AxiomBendA12Hidden
 
 	def_object_events
-	object_event 14, 18, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBendA12Hermit, -1
+	object_event 22, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBendA12Hermit, -1
 

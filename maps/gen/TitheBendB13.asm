@@ -13,11 +13,11 @@ TitheBendB13Hermit:
 	jumptextfaceplayer TitheBendB13HermitText
 
 TitheBendB13HermitText:
-	text "Take the roots."
-	line "Take the berries."
-	para "Take whatever. I'm"
-	line "not the"
-	para "government."
+	text "I confessed to a"
+	line "cop once. He wrote"
+	para "it down and"
+	line "thanked me. Now it"
+	para "is his hobby."
 	done
 
 TitheBendB13_MapEvents:
@@ -28,8 +28,8 @@ TitheBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 12, 13, BGEVENT_ITEM, TitheBendB13Hidden
+	bg_event 12,  6, BGEVENT_ITEM, TitheBendB13Hidden
 
 	def_object_events
-	object_event  4,  2, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
+	object_event  5,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
 

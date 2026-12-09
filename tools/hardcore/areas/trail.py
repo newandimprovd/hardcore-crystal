@@ -361,7 +361,7 @@ def landscape(m, kit, S, R, base, protect):
         made += 1
 
 
-def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=12, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0):
+def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=counts.STREET_W, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0):
     S = kit.extra["scn"]
     style = kit.extra["style"]
     rows = trainers - trainers // 3

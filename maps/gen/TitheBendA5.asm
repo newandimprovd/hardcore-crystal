@@ -29,5 +29,5 @@ TitheBendA5_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 17, 17, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA5Hermit, -1
+	object_event  3, 17, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA5Hermit, -1
 

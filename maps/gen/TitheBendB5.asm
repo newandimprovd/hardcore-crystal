@@ -29,8 +29,8 @@ TitheBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17,  6, BGEVENT_ITEM, TitheBendB5Hidden
+	bg_event 17, 26, BGEVENT_ITEM, TitheBendB5Hidden
 
 	def_object_events
-	object_event 20,  4, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
+	object_event 22, 25, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
 

@@ -15,11 +15,10 @@ AxiomStreet14PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet14PokecenterNpc0Text
 
 AxiomStreet14PokecenterNpc0Text:
-	text "I came here to be"
-	line "forgotten. The"
-	para "state never"
-	line "forgets. It just"
-	para "hesitates to file."
+	text "I deleted myself"
+	line "from the registry."
+	para "Now I am free. And"
+	line "also uninsured."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

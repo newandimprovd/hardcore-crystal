@@ -28,8 +28,8 @@ DisBendA4_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13, 15, BGEVENT_ITEM, DisBendA4Hidden
+	bg_event 21, 15, BGEVENT_ITEM, DisBendA4Hidden
 
 	def_object_events
-	object_event 12, 15, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisBendA4Hermit, -1
+	object_event 20, 15, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisBendA4Hermit, -1
 

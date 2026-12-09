@@ -13,12 +13,11 @@ GroveBendA9Hermit:
 	jumptextfaceplayer GroveBendA9HermitText
 
 GroveBendA9HermitText:
-	text "A mushroom told me"
-	line "to leave the"
-	para "tribe. I did. It"
-	line "was the same"
-	para "mushroom that told"
-	line "me to join."
+	text "I stopped wearing"
+	line "clothes. The cold"
+	para "has opinions. The"
+	line "bees have"
+	para "complaints."
 	done
 
 GroveBendA9_MapEvents:
@@ -29,8 +28,8 @@ GroveBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 21, BGEVENT_ITEM, GroveBendA9Hidden
+	bg_event 11, 20, BGEVENT_ITEM, GroveBendA9Hidden
 
 	def_object_events
-	object_event 10, 18, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA9Hermit, -1
+	object_event  6, 20, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA9Hermit, -1
 

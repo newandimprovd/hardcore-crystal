@@ -9,6 +9,17 @@ TitheStreet13_MapScripts:
 TitheStreet13Pickup:
 	itemball TM_ENDURE
 
+TitheStreet13Hermit:
+	jumptextfaceplayer TitheStreet13HermitText
+
+TitheStreet13HermitText:
+	text "Take the roots."
+	line "Take the berries."
+	para "Take whatever. I'm"
+	line "not the"
+	para "government."
+	done
+
 TitheStreet13AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -126,17 +137,19 @@ TitheStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 19, 17, TITHE_STREET13_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event 21, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet13Pickup, EVENT_GEN_TITHE_STREET13_PICKUP
+	object_event 20, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet13Pickup, EVENT_GEN_TITHE_STREET13_PICKUP
+	object_event 22, 25, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet13Hermit, -1
 	object_event  5,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer0, -1
 	object_event  5, 11, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer1, -1
-	object_event 11, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer2, -1
-	object_event 17, 12, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer3, -1
-	object_event 17, 17, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer4, -1
-	object_event 23, 17, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer5, -1
+	object_event 11,  2, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer2, -1
+	object_event 11,  7, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer3, -1
+	object_event 17,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer4, -1
+	object_event 23,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer5, -1
 

@@ -28,5 +28,5 @@ DisBendB14_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 13, 15, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB14Hermit, -1
+	object_event 21, 15, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB14Hermit, -1
 

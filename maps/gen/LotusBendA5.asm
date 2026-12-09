@@ -7,7 +7,7 @@ LotusBendA5_MapScripts:
 	def_callbacks
 
 LotusBendA5Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_BEND_A5_HIDDEN
+	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A5_HIDDEN
 
 LotusBendA5Hermit:
 	jumptextfaceplayer LotusBendA5HermitText
@@ -29,8 +29,8 @@ LotusBendA5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 21, BGEVENT_ITEM, LotusBendA5Hidden
+	bg_event  9, 14, BGEVENT_ITEM, LotusBendA5Hidden
 
 	def_object_events
-	object_event 16, 20, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
+	object_event 15, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
 

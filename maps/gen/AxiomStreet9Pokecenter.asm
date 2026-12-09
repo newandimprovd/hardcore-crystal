@@ -15,13 +15,12 @@ AxiomStreet9PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet9PokecenterNpc0Text
 
 AxiomStreet9PokecenterNpc0Text:
-	text "A drone asked me"
-	line "for my purpose. I"
-	para "said bush. It"
-	line "logged me as"
-	para "flora. I am a"
-	line "protected species"
-	para "now."
+	text "Do not tell them"
+	line "where I am. They"
+	para "will say they"
+	line "already know. It"
+	para "is a bluff."
+	line "Probably."
 	done
 
 AxiomStreet9Pokecenter_MapEvents:

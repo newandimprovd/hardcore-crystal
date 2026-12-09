@@ -11,11 +11,13 @@ AxiomStreet15HomeNpc0Script:
 	jumptextfaceplayer AxiomStreet15HomeNpc0Text
 
 AxiomStreet15HomeNpc0Text:
-	text "My wife was"
-	line "reassigned to a"
-	para "better wife. I am"
-	line "told it was a"
-	para "lateral move."
+	text "We had a dispute"
+	line "with the"
+	para "neighbour. The"
+	line "system resolved"
+	para "it. The neighbour"
+	line "has been resolved"
+	para "too."
 	done
 
 AxiomStreet15Home_MapEvents:

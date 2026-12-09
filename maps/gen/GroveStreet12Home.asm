@@ -12,11 +12,13 @@ GroveStreet12HomeNpc0Script:
 	jumptextfaceplayer GroveStreet12HomeNpc0Text
 
 GroveStreet12HomeNpc0Text:
-	text "The tea is"
-	line "communal. So is"
-	para "the rash. Please"
-	line "do not look at me"
-	para "like that."
+	text "A shaman moved in"
+	line "last spring. She"
+	para "charges for the"
+	line "dreams. The"
+	para "nightmares come"
+	line "free with the"
+	para "room."
 	done
 
 GroveStreet12HomeNpc1Script:

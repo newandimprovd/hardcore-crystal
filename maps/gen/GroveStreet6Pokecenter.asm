@@ -15,12 +15,11 @@ GroveStreet6PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet6PokecenterNpc0Text
 
 GroveStreet6PokecenterNpc0Text:
-	text "I tried to hunt a"
-	line "deer. We stared at"
-	para "each other. We"
-	line "both went home and"
-	para "thought about our"
-	line "lives."
+	text "I'm founding a"
+	line "cult of one."
+	para "Membership is"
+	line "great. The leader"
+	para "is a little tired."
 	done
 
 GroveStreet6Pokecenter_MapEvents:

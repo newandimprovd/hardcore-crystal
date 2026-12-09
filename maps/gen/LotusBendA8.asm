@@ -13,11 +13,9 @@ LotusBendA8Hermit:
 	jumptextfaceplayer LotusBendA8HermitText
 
 LotusBendA8HermitText:
-	text "I saw a trainer"
-	line "yawn mid-attack."
-	para "It was the most"
-	line "honest violence I"
-	para "have ever seen."
+	text "My yacht is a deck"
+	line "chair with"
+	para "ambition."
 	done
 
 LotusBendA8_MapEvents:
@@ -28,8 +26,8 @@ LotusBendA8_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 16, BGEVENT_ITEM, LotusBendA8Hidden
+	bg_event 10, 18, BGEVENT_ITEM, LotusBendA8Hidden
 
 	def_object_events
-	object_event  8, 20, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA8Hermit, -1
+	object_event 16, 23, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA8Hermit, -1
 
