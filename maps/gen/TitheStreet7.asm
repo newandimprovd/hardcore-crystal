@@ -9,18 +9,16 @@ TitheStreet7_MapScripts:
 TitheStreet7Pickup:
 	itemball ETHER
 
-TitheStreet7Hidden:
-	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET7_HIDDEN
-
 TitheStreet7Hermit:
 	jumptextfaceplayer TitheStreet7HermitText
 
 TitheStreet7HermitText:
-	text "A policeman came"
-	line "by last week. I"
-	para "gave him the"
-	line "glade. He gave me"
-	para "a ticket for it."
+	text "My landlord is the"
+	line "church and my"
+	para "church is the"
+	line "landlord. I pray"
+	para "rent and I pay"
+	line "prayers."
 	done
 
 TitheStreet7AfterText:
@@ -143,15 +141,15 @@ TitheStreet7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event  9, 17, TITHE_STREET7_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 14, BGEVENT_ITEM, TitheStreet7Hidden
 
 	def_object_events
-	object_event 10, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet7Pickup, EVENT_GEN_TITHE_STREET7_PICKUP
-	object_event 11, 17, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet7Hermit, -1
+	object_event 12, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet7Pickup, EVENT_GEN_TITHE_STREET7_PICKUP
+	object_event  7, 21, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet7Hermit, -1
 	object_event  5,  6, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer0, -1
 	object_event  5, 11, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer1, -1
 	object_event 11,  6, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer2, -1

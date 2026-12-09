@@ -11,12 +11,13 @@ GroveStreet6Home1Npc0Script:
 	jumptextfaceplayer GroveStreet6Home1Npc0Text
 
 GroveStreet6Home1Npc0Text:
-	text "Take off your"
-	line "shoes at the door."
-	para "It is not a rule."
-	line "The floor has"
-	para "simply been very"
-	line "emotional lately."
+	text "We share"
+	line "everything here."
+	para "Last week we"
+	line "shared a mushroom."
+	para "Three of us are"
+	line "still talking to"
+	para "the ceiling."
 	done
 
 GroveStreet6Home1_MapEvents:

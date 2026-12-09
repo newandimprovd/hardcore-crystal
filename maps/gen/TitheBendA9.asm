@@ -10,11 +10,11 @@ TitheBendA9Hermit:
 	jumptextfaceplayer TitheBendA9HermitText
 
 TitheBendA9HermitText:
-	text "I buried my"
-	line "savings here and"
-	para "forgot where. This"
-	line "is what I call a"
-	para "retirement plan."
+	text "I've lived here"
+	line "nine years. Nobody"
+	para "has come to arrest"
+	line "me. I find that"
+	para "deeply insulting."
 	done
 
 TitheBendA9_MapEvents:

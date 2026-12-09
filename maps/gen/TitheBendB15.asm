@@ -13,10 +13,11 @@ TitheBendB15Hermit:
 	jumptextfaceplayer TitheBendB15HermitText
 
 TitheBendB15HermitText:
-	text "The Mayor promised"
-	line "me a house. I am"
-	para "living in his"
-	line "promise. It leaks."
+	text "I used to be a"
+	line "loan officer. Now"
+	para "I'm a loan."
+	line "Somebody owes me"
+	para "an apology."
 	done
 
 TitheBendB15_MapEvents:

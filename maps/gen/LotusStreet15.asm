@@ -9,18 +9,14 @@ LotusStreet15_MapScripts:
 LotusStreet15Pickup:
 	itemball TM_HIDDEN_POWER
 
-LotusStreet15Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET15_HIDDEN
-
 LotusStreet15Hermit:
 	jumptextfaceplayer LotusStreet15HermitText
 
 LotusStreet15HermitText:
-	text "I tried to work."
-	line "The sand reminded"
-	para "me that everything"
-	line "is a long way back"
-	para "to dust."
+	text "The tide keeps"
+	line "bringing me things"
+	para "I lost. It never"
+	line "brings the people."
 	done
 
 LotusStreet15AfterText:
@@ -139,15 +135,15 @@ LotusStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 31, 17, LOTUS_STREET15_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 25, 13, BGEVENT_ITEM, LotusStreet15Hidden
 
 	def_object_events
-	object_event 31, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet15Pickup, EVENT_GEN_LOTUS_STREET15_PICKUP
-	object_event 28, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet15Hermit, -1
+	object_event 27, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet15Pickup, EVENT_GEN_LOTUS_STREET15_PICKUP
+	object_event 27, 12, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet15Hermit, -1
 	object_event 32,  9, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer0, -1
 	object_event 32,  4, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer1, -1
 	object_event 26,  9, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer2, -1

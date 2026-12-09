@@ -13,11 +13,10 @@ GroveBendA15Hermit:
 	jumptextfaceplayer GroveBendA15HermitText
 
 GroveBendA15HermitText:
-	text "There is a"
-	line "mushroom here that"
-	para "agrees with"
-	line "everything. I call"
-	para "it my spouse."
+	text "I am not lost. The"
+	line "forest is simply"
+	para "taking the long"
+	line "way around me."
 	done
 
 GroveBendA15_MapEvents:

@@ -16,11 +16,11 @@ TitheStreet14Hermit:
 	jumptextfaceplayer TitheStreet14HermitText
 
 TitheStreet14HermitText:
-	text "People on the road"
-	line "keep screaming and"
-	para "fainting. I think"
-	line "it's a wellness"
-	para "program."
+	text "Sin is cheap now."
+	line "Forgiveness has a"
+	para "premium tier. I"
+	line "have neither. I"
+	para "have mushrooms."
 	done
 
 TitheStreet14AfterText:

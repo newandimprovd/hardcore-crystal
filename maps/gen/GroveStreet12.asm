@@ -10,18 +10,18 @@ GroveStreet12Pickup:
 	itemball REVIVE
 
 GroveStreet12Hidden:
-	hiddenitem ETHER, EVENT_GEN_GROVE_STREET12_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET12_HIDDEN
 
 GroveStreet12Hermit:
 	jumptextfaceplayer GroveStreet12HermitText
 
 GroveStreet12HermitText:
-	text "I tried to join"
-	line "the commune. They"
-	para "asked for my"
-	line "savings, my shoes"
-	para "and my opinions. I"
-	line "kept the opinions."
+	text "There is no"
+	line "jealousy here. I"
+	para "say that through"
+	line "gritted teeth and"
+	para "a very serious"
+	line "smile."
 	done
 
 GroveStreet12AfterText:
@@ -156,15 +156,16 @@ GroveStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 13, 19, GROVE_STREET12_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 32,  3, BGEVENT_ITEM, GroveStreet12Hidden
+	bg_event 11, 17, BGEVENT_ITEM, GroveStreet12Hidden
 
 	def_object_events
-	object_event 34,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet12Pickup, EVENT_GEN_GROVE_STREET12_PICKUP
-	object_event 15, 18, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet12Hermit, -1
+	object_event 10, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet12Pickup, EVENT_GEN_GROVE_STREET12_PICKUP
+	object_event  9, 18, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet12Hermit, -1
 	object_event 38, 11, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer0, -1
 	object_event 32, 17, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer1, -1
 	object_event 32, 12, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer2, -1

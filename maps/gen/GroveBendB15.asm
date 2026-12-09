@@ -13,11 +13,11 @@ GroveBendB15Hermit:
 	jumptextfaceplayer GroveBendB15HermitText
 
 GroveBendB15HermitText:
-	text "This glade belongs"
-	line "to everyone."
-	para "Please leave. I"
-	line "mean it"
-	para "communally."
+	text "Our law is simple."
+	line "Share, sing and do"
+	para "not wake the bear."
+	line "I can do two of"
+	para "those."
 	done
 
 GroveBendB15_MapEvents:

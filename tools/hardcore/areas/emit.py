@@ -122,7 +122,8 @@ def emit_roof_pals(w):
 def emit_spawns(w):
     c = [HEADER]
     t = [HEADER]
-    for const, m, x, y in w.spawns:
+    for const, m, *xy in w.spawns:
+        x, y = xy[0] if len(xy) == 1 else xy  # a list [x, y] when the lane is turned afterwards
         c.append(f"\tconst SPAWN_{const}")
         t.append(f"\tspawn {m.const}, {x:2d}, {y:2d}")
     write("constants/area_spawn_constants.asm", "\n".join(c) + "\n")

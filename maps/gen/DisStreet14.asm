@@ -10,17 +10,15 @@ DisStreet14Pickup:
 	itemball HYPER_POTION
 
 DisStreet14Hidden:
-	hiddenitem PP_UP, EVENT_GEN_DIS_STREET14_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_DIS_STREET14_HIDDEN
 
 DisStreet14Hermit:
 	jumptextfaceplayer DisStreet14HermitText
 
 DisStreet14HermitText:
-	text "There is no fire"
-	line "here. There is"
-	para "only the absence"
-	line "of it. That is the"
-	para "cruelty."
+	text "Be careful. The"
+	line "trainers are the"
+	para "nice ones."
 	done
 
 DisStreet14AfterText:
@@ -144,15 +142,16 @@ DisStreet14_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 23,  5, DIS_STREET14_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 25,  7, BGEVENT_ITEM, DisStreet14Hidden
+	bg_event 28,  2, BGEVENT_ITEM, DisStreet14Hidden
 
 	def_object_events
-	object_event 22,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet14Pickup, EVENT_GEN_DIS_STREET14_PICKUP
-	object_event 26,  2, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet14Hermit, -1
+	object_event 20,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet14Pickup, EVENT_GEN_DIS_STREET14_PICKUP
+	object_event 20,  3, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet14Hermit, -1
 	object_event 32, 11, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet14Trainer0, -1
 	object_event 32,  6, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet14Trainer1, -1
 	object_event 26, 17, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet14Trainer2, -1

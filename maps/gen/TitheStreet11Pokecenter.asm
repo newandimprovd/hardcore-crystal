@@ -15,11 +15,13 @@ TitheStreet11PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet11PokecenterNpc0Text
 
 TitheStreet11PokecenterNpc0Text:
-	text "I've lived here"
-	line "nine years. Nobody"
-	para "has come to arrest"
-	line "me. I find that"
-	para "deeply insulting."
+	text "They say the meek"
+	line "shall inherit the"
+	para "earth. The meek"
+	line "are still on a"
+	para "waitlist. I am"
+	line "number nine"
+	para "thousand."
 	done
 
 TitheStreet11Pokecenter_MapEvents:

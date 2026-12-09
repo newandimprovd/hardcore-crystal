@@ -10,11 +10,13 @@ TitheBendA5Hermit:
 	jumptextfaceplayer TitheBendA5HermitText
 
 TitheBendA5HermitText:
-	text "I tried to repent."
-	line "The line was long"
-	para "and the priest"
-	line "kept checking his"
-	para "watch. I left."
+	text "I have a theory"
+	line "that the city is"
+	para "one large building"
+	line "with bad plumbing."
+	para "Nobody listens."
+	line "The plumbing"
+	para "agrees."
 	done
 
 TitheBendA5_MapEvents:

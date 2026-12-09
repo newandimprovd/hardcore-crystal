@@ -13,9 +13,11 @@ TitheBendA15Hermit:
 	jumptextfaceplayer TitheBendA15HermitText
 
 TitheBendA15HermitText:
-	text "Do not drink from"
-	line "the stream. It has"
-	para "been taxed."
+	text "I traded my watch"
+	line "for a hole in the"
+	para "ground. It is a"
+	line "good hole. It has"
+	para "never been late."
 	done
 
 TitheBendA15_MapEvents:

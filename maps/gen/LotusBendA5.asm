@@ -13,11 +13,12 @@ LotusBendA5Hermit:
 	jumptextfaceplayer LotusBendA5HermitText
 
 LotusBendA5HermitText:
-	text "Nobody here"
-	line "fights. They hire"
-	para "someone to be"
-	line "angry for them. I"
-	para "am between jobs."
+	text "The lotus does not"
+	line "heal. It just"
+	para "turns the volume"
+	line "down. Sometimes"
+	para "that is all you"
+	line "can afford."
 	done
 
 LotusBendA5_MapEvents:

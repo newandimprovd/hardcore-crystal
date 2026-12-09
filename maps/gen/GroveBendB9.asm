@@ -13,10 +13,11 @@ GroveBendB9Hermit:
 	jumptextfaceplayer GroveBendB9HermitText
 
 GroveBendB9HermitText:
-	text "I sleep outside"
-	line "because the tent"
-	para "has too many"
-	line "opinions."
+	text "I stopped wearing"
+	line "clothes. The cold"
+	para "has opinions. The"
+	line "bees have"
+	para "complaints."
 	done
 
 GroveBendB9_MapEvents:

@@ -16,13 +16,12 @@ AxiomStreet15Hermit:
 	jumptextfaceplayer AxiomStreet15HermitText
 
 AxiomStreet15HermitText:
-	text "I knit a flag from"
-	line "the trousers of"
-	para "fallen officers."
-	line "It is mostly"
-	para "pockets. It"
-	line "represents our"
-	para "dreams."
+	text "We were not"
+	line "allowed to grieve."
+	para "I am grieving"
+	line "here, quietly. The"
+	para "leaves keep the"
+	line "minutes."
 	done
 
 AxiomStreet15AfterText:

@@ -11,13 +11,12 @@ AxiomStreet14Home1Npc0Script:
 	jumptextfaceplayer AxiomStreet14Home1Npc0Text
 
 AxiomStreet14Home1Npc0Text:
-	text "This household has"
-	line "been rated"
-	para "adequate. Adequate"
-	line "households are"
-	para "visited twice a"
-	line "year. We are"
-	para "rarely visited."
+	text "Everyone here is"
+	line "the right type."
+	para "The trouble is"
+	line "that the type is"
+	para "occasionally"
+	line "wrong."
 	done
 
 AxiomStreet14Home1_MapEvents:
