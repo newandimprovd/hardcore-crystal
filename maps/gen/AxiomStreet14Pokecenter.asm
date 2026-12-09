@@ -15,12 +15,11 @@ AxiomStreet14PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet14PokecenterNpc0Text
 
 AxiomStreet14PokecenterNpc0Text:
-	text "If you are a"
-	line "human, do not hum."
-	para "Humming is"
-	line "deviant. My heart"
-	para "still does it"
-	line "every night."
+	text "A bot asked me for"
+	line "ID. I showed it a"
+	para "leaf. It accepted."
+	line "We are now"
+	para "partners."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

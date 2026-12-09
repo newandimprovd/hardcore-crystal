@@ -52,11 +52,12 @@ AxiomStreet6Hermit:
 	jumptextfaceplayer AxiomStreet6HermitText
 
 AxiomStreet6HermitText:
-	text "I broke a rule."
-	line "The punishment is"
-	para "to explain it to a"
-	line "form. The form has"
-	para "no field for it."
+	text "I keep a plant. It"
+	line "has not been"
+	para "assigned a group."
+	line "It is the freest"
+	para "thing in the"
+	line "country."
 	done
 
 AxiomStreet6AfterText:
@@ -209,7 +210,7 @@ AxiomStreet6_MapEvents:
 	object_event 14, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet6GateScript, EVENT_GEN_AXIOM_STREET6_GATE
 	object_event 15, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet6GateScript, EVENT_GEN_AXIOM_STREET6_GATE
 	object_event 10, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet6Pickup, EVENT_GEN_AXIOM_STREET6_PICKUP
-	object_event 21, 12, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet6Hermit, -1
+	object_event 21, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet6Hermit, -1
 	object_event 12, 38, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet6Trainer0, -1
 	object_event 16, 32, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet6Trainer1, -1
 	object_event 21, 32, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet6Trainer2, -1

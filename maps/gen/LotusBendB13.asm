@@ -13,9 +13,11 @@ LotusBendB13Hermit:
 	jumptextfaceplayer LotusBendB13HermitText
 
 LotusBendB13HermitText:
-	text "I wanted to be"
-	line "loved. I settled"
-	para "for being tanned."
+	text "I lie so still the"
+	line "seagulls file me"
+	para "as furniture. I"
+	line "have been rated"
+	para "very comfortable."
 	done
 
 LotusBendB13_MapEvents:

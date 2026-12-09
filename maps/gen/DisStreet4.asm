@@ -16,12 +16,11 @@ DisStreet4Hermit:
 	jumptextfaceplayer DisStreet4HermitText
 
 DisStreet4HermitText:
-	text "The wind comes"
-	line "from the wings of"
-	para "something large. I"
-	line "choose not to look"
-	para "up. I have good"
-	line "habits."
+	text "I forgave my"
+	line "betrayer. Now we"
+	para "share a block of"
+	line "ice. It is a small"
+	para "block."
 	done
 
 DisStreet4AfterText:

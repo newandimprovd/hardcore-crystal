@@ -16,13 +16,12 @@ AxiomStreet9Hermit:
 	jumptextfaceplayer AxiomStreet9HermitText
 
 AxiomStreet9HermitText:
-	text "A drone asked me"
-	line "for my purpose. I"
-	para "said bush. It"
-	line "logged me as"
-	para "flora. I am a"
-	line "protected species"
-	para "now."
+	text "I used to be a"
+	line "gene auditor. I"
+	para "audited myself"
+	line "once. I have been"
+	para "in this glade ever"
+	line "since."
 	done
 
 AxiomStreet9AfterText:

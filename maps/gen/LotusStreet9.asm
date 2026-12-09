@@ -16,11 +16,9 @@ LotusStreet9Hermit:
 	jumptextfaceplayer LotusStreet9HermitText
 
 LotusStreet9HermitText:
-	text "Everyone is so"
-	line "relaxed here."
-	para "That's what giving"
-	line "up looks like with"
-	para "a tan."
+	text "My yacht is a deck"
+	line "chair with"
+	para "ambition."
 	done
 
 LotusStreet9AfterText:

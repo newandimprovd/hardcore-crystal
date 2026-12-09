@@ -16,13 +16,12 @@ DisStreet15Hermit:
 	jumptextfaceplayer DisStreet15HermitText
 
 DisStreet15HermitText:
-	text "I betrayed a"
-	line "friend for a loan."
-	para "Now I am frozen to"
-	line "the waist. The"
-	para "loan is frozen"
-	line "too. Small"
-	para "comfort."
+	text "Finnegan is"
+	line "asleep. When he"
+	para "turns over the"
+	line "weather changes. I"
+	para "have learned to"
+	line "sit very still."
 	done
 
 DisStreet15AfterText:

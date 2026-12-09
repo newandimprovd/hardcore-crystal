@@ -10,7 +10,7 @@ GroveStreet2Pickup:
 	itemball TM_ATTRACT
 
 GroveStreet2Hidden:
-	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET2_HIDDEN
+	hiddenitem AWAKENING, EVENT_GEN_GROVE_STREET2_HIDDEN
 
 GroveStreet2Hermit:
 	jumptextfaceplayer GroveStreet2HermitText

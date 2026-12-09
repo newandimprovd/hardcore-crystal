@@ -69,6 +69,9 @@ step ending python3 tools/hardcore/test_story.py ending /home/claude/scratch/stF
 read -r HC HX HY <<< "$(python3 tools/hardcore/hut_spawn.py)"
 step b_hut $TB hut1 TEST_MAP=$HC TEST_X=$HX TEST_Y=$HY TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
 step hut python3 tools/hardcore/test_hut.py /home/claude/scratch/hut1.gbc
+read -r HMC HMX HMY <<< "$(python3 tools/hardcore/home_spawn.py)"
+step b_home $TB home1 TEST_MAP=$HMC TEST_X=$HMX TEST_Y=$HMY TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step home python3 tools/hardcore/test_home.py /home/claude/scratch/home1.gbc
 step b_endA $TB endA TEST_MAP=JUDECCA_CENTRE TEST_X=4 TEST_Y=17 TEST_MON=DEATHROLL TEST_LEVEL=100 TEST_REVEALED=1 TEST_STORY=2 TEST_FULLDEX=1 TEST_NAME=CHRIS
 step fulldex python3 tools/hardcore/test_fulldex.py /home/claude/scratch/endA.gbc
 step b_cw $TB cw TEST_MAP=TITHE_PLAZA4 TEST_X=17 TEST_Y=24 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0

@@ -379,13 +379,15 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
     used, glades = set(), []
     side_used = set()
     want_way = not raw and not (rift or vault or hollow) and way_wanted(w, name)  # a waystation is due in this stretch (areas/waystations.py)
+    # a glade house (a waystation, a home or a hermit's room) is wanted on most lanes: the first glade is then asked to be tall enough for one
+    want_hut = not raw and not (rift or vault or hollow) and (want_way or biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.75)
     for kind, side, r0, r1 in stretches:
         for r in range(r0 - 1, r1 + 2):
             for sd in ("LR" if side == "B" else side):
                 side_used.add((r, sd))
     rift_door = None
     for k in range(3):
-        spot = find_spot(lo, hi, W, H, used, R, side_used, min_h=4 if (k == 0 and want_way) else 3)
+        spot = find_spot(lo, hi, W, H, used, R, side_used, min_h=4 if want_hut else 3)
         if not spot:
             break
         side_, x0, x1, r0, r1, mr, lim = spot
@@ -405,7 +407,9 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
             glades[-1]["cells"] = [cl for cl in glades[-1]["cells"] if abs(cl[0] - (2 * px + 1)) + abs(cl[1] - (2 * (r0 + 1) + 1)) > 1]
         else:
             fits = (spot[2] - spot[1] + 1) >= 3 and (spot[4] - spot[3] + 1) >= 4
-            hut = fits and not raw and not getattr(m, "huts", None) and (want_way or biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.4)
+            n_huts = len(getattr(m, "huts", None) or [])
+            # the first house is a waystation, a hermit's room or a home; a second glade holds one more home (a house with a person who talks, areas/homes.py)
+            hut = fits and want_hut and (n_huts == 0 or (n_huts == 1 and random.Random("home2:" + name).random() < 0.8))  # the odds were 0.4 before alpha 3.4: most of them are homes now (areas/homes.py)
             if hut and want_way:
                 way_mark(w, name)
                 m.way = True

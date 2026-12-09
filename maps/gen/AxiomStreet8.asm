@@ -16,12 +16,12 @@ AxiomStreet8Hermit:
 	jumptextfaceplayer AxiomStreet8HermitText
 
 AxiomStreet8HermitText:
-	text "I used to be a"
-	line "gene auditor. I"
-	para "audited myself"
-	line "once. I have been"
-	para "in this glade ever"
-	line "since."
+	text "The patrol bots"
+	line "like dull people."
+	para "I became dull. It"
+	line "saved my life and"
+	para "ruined my"
+	line "personality."
 	done
 
 AxiomStreet8AfterText:

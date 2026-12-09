@@ -13,10 +13,11 @@ DisBendA7Hermit:
 	jumptextfaceplayer DisBendA7HermitText
 
 DisBendA7HermitText:
-	text "The only company"
-	line "here is regret. At"
-	para "least he is"
-	line "punctual."
+	text "I used to be a"
+	line "king. Now I am an"
+	para "ice sculpture. The"
+	line "reviews are"
+	para "better."
 	done
 
 DisBendA7_MapEvents:

@@ -13,10 +13,12 @@ AxiomBendA9Hermit:
 	jumptextfaceplayer AxiomBendA9HermitText
 
 AxiomBendA9HermitText:
-	text "Every axiom here"
-	line "is true until it"
-	para "becomes"
-	line "inconvenient."
+	text "I fell in love"
+	line "with someone of"
+	para "the wrong type. We"
+	line "meet here. The"
+	para "trees have not"
+	line "reported us."
 	done
 
 AxiomBendA9_MapEvents:

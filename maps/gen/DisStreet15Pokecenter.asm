@@ -15,11 +15,11 @@ DisStreet15PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet15PokecenterNpc0Text
 
 DisStreet15PokecenterNpc0Text:
-	text "A demon asked me"
-	line "for my soul. I"
-	para "said it was in the"
-	line "shop. He is"
-	para "waiting."
+	text "They give us one"
+	line "hour of warmth"
+	para "every century. I"
+	line "do not use it. I"
+	para "am saving it."
 	done
 
 DisStreet15Pokecenter_MapEvents:
