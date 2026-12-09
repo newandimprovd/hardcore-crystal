@@ -13,13 +13,9 @@ LotusBendB9Hermit:
 	jumptextfaceplayer LotusBendB9HermitText
 
 LotusBendB9HermitText:
-	text "I buried a"
-	line "treasure here. I"
-	para "have since dug it"
-	line "up and buried it"
-	para "elsewhere. I am"
-	line "hiding it from"
-	para "myself."
+	text "I wanted to be"
+	line "loved. I settled"
+	para "for being tanned."
 	done
 
 LotusBendB9_MapEvents:
@@ -30,8 +26,8 @@ LotusBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 15, BGEVENT_ITEM, LotusBendB9Hidden
+	bg_event 18,  5, BGEVENT_ITEM, LotusBendB9Hidden
 
 	def_object_events
-	object_event 19, 21, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
+	object_event 20,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
 

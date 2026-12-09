@@ -30,19 +30,19 @@ GroveStreet15HutDweller:
 	end
 
 GroveStreet15HutDwellerText:
-	text "I traded my last"
-	line "shirt for a song."
-	para "The song was"
-	line "worse. I have it"
-	para "memorised."
+	text "Our law is simple."
+	line "Share, sing and do"
+	para "not wake the bear."
+	line "I can do two of"
+	para "those."
 	done
 
 GroveStreet15HutDwellerAfterText:
-	text "This tree is my"
-	line "friend. The tree"
-	para "has not said so."
-	line "It also has not"
-	para "said no."
+	text "The commune shares"
+	line "everything. Last"
+	para "week it shared my"
+	line "cold. I call it"
+	para "the free market."
 	done
 
 GroveStreet15HutDwellerNoRoomText:

@@ -9,6 +9,21 @@ DisStreet4_MapScripts:
 DisStreet4Pickup:
 	itemball TM_DYNAMICPUNCH
 
+DisStreet4Hidden:
+	hiddenitem PP_UP, EVENT_GEN_DIS_STREET4_HIDDEN
+
+DisStreet4Hermit:
+	jumptextfaceplayer DisStreet4HermitText
+
+DisStreet4HermitText:
+	text "I loved someone"
+	line "enough to sell her"
+	para "out. The"
+	line "accounting"
+	para "afterwards was"
+	line "grim."
+	done
+
 DisStreet4AfterText:
 	text_far HC_AfterText_A5
 	text_end
@@ -150,18 +165,22 @@ DisStreet4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 13, 25, DIS_STREET4_POKECENTER, 1
+	warp_event 27, 27, DIS_STREET4_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 28, 22, BGEVENT_ITEM, DisStreet4Hidden
 
 	def_object_events
-	object_event 30, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet4Pickup, EVENT_GEN_DIS_STREET4_PICKUP
+	object_event 13, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet4Pickup, EVENT_GEN_DIS_STREET4_PICKUP
+	object_event 35, 24, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet4Hermit, -1
 	object_event  5,  4, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer0, -1
 	object_event  5,  9, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer1, -1
 	object_event 11, 10, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer2, -1
 	object_event 17, 17, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer3, -1
-	object_event 23,  6, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer4, -1
-	object_event 23, 11, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer5, -1
+	object_event 23, 18, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer4, -1
+	object_event 23, 23, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer5, -1
 	object_event 29, 12, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer6, -1
 

@@ -30,8 +30,8 @@ DisBendB10_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4,  8, BGEVENT_ITEM, DisBendB10Hidden
+	bg_event  4, 18, BGEVENT_ITEM, DisBendB10Hidden
 
 	def_object_events
-	object_event  5,  8, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
+	object_event  5, 18, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
 

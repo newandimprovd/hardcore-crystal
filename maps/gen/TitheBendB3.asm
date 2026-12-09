@@ -28,8 +28,8 @@ TitheBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 13, BGEVENT_ITEM, TitheBendB3Hidden
+	bg_event  9,  8, BGEVENT_ITEM, TitheBendB3Hidden
 
 	def_object_events
-	object_event  9, 18, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+	object_event 11, 14, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
 

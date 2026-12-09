@@ -10,17 +10,18 @@ LotusStreet14Pickup:
 	itemball ULTRA_BALL
 
 LotusStreet14Hidden:
-	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET14_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET14_HIDDEN
 
 LotusStreet14Hermit:
 	jumptextfaceplayer LotusStreet14HermitText
 
 LotusStreet14HermitText:
-	text "Everyone says the"
-	line "sea is calming."
-	para "The sea is a bully"
-	line "with good"
-	para "lighting."
+	text "I used to be a"
+	line "hitman. Now I am a"
+	para "beach chair"
+	line "attendant. The"
+	para "targets are much"
+	line "quieter."
 	done
 
 LotusStreet14AfterText:
@@ -164,21 +165,21 @@ LotusStreet14_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2, 25, LOTUS_LAST_CABANA, 1
+	warp_event 24, 21, LOTUS_LAST_CABANA, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 12, 25, BGEVENT_ITEM, LotusStreet14Hidden
+	bg_event 24, 12, BGEVENT_ITEM, LotusStreet14Hidden
 
 	def_object_events
-	object_event  9, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet14Pickup, EVENT_GEN_LOTUS_STREET14_PICKUP
-	object_event 11, 26, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet14Hermit, -1
+	object_event 23, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet14Pickup, EVENT_GEN_LOTUS_STREET14_PICKUP
+	object_event 18, 11, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet14Hermit, -1
 	object_event 10, 38, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer0, -1
-	object_event 16, 32, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer1, -1
-	object_event 21, 32, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer2, -1
-	object_event 21, 26, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer3, -1
-	object_event 12, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer4, -1
-	object_event 17, 20, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer5, -1
-	object_event 14, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer6, -1
+	object_event  4, 32, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer1, -1
+	object_event  9, 32, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer2, -1
+	object_event  7, 26, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer3, -1
+	object_event  6, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer4, -1
+	object_event 11, 20, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer5, -1
+	object_event  4, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer6, -1
 

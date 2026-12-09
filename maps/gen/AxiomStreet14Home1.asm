@@ -11,12 +11,13 @@ AxiomStreet14Home1Npc0Script:
 	jumptextfaceplayer AxiomStreet14Home1Npc0Text
 
 AxiomStreet14Home1Npc0Text:
-	text "Everyone here is"
-	line "the right type."
-	para "The trouble is"
-	line "that the type is"
-	para "occasionally"
-	line "wrong."
+	text "The road is"
+	line "monitored. If you"
+	para "fall, a drone logs"
+	line "the fall. It does"
+	para "not help you up."
+	line "It does log it"
+	para "very well."
 	done
 
 AxiomStreet14Home1_MapEvents:

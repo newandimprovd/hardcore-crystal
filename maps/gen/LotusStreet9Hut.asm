@@ -30,18 +30,18 @@ LotusStreet9HutDweller:
 	end
 
 LotusStreet9HutDwellerText:
-	text "I wanted to be"
-	line "loved. I settled"
-	para "for being tanned."
+	text "I saw a trainer"
+	line "yawn mid-attack."
+	para "It was the most"
+	line "honest violence I"
+	para "have ever seen."
 	done
 
 LotusStreet9HutDwellerAfterText:
-	text "Every crime here"
-	line "is paid in"
-	para "advance. It makes"
-	line "the weather"
-	para "pleasant and the"
-	line "murders polite."
+	text "I came to the"
+	line "coast to forget. I"
+	para "forgot why. Best"
+	line "vacation ever."
 	done
 
 LotusStreet9HutDwellerNoRoomText:

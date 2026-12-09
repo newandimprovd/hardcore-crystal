@@ -15,10 +15,11 @@ LotusStreet11PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet11PokecenterNpc0Text
 
 LotusStreet11PokecenterNpc0Text:
-	text "The sand is warm"
-	line "and the future is"
-	para "not. I choose the"
-	line "sand."
+	text "I've been lying on"
+	line "this beach for"
+	para "eleven years. The"
+	line "tide has asked me"
+	para "to move twice."
 	done
 
 LotusStreet11Pokecenter_MapEvents:

@@ -16,6 +16,7 @@ import random
 
 from .layout import autotile, reach
 from .model import MapDef
+from . import counts
 from .trail import find_spot, glade, landscape
 
 OPP = {"N": "S", "S": "N", "E": "W", "W": "E"}
@@ -139,7 +140,7 @@ def rotate(m, slots, kit, k, R=None):
         gd["cells"] = [c for c in gd["cells"] if c in r]
 
 
-def bend(g, name, kit, *, kind, a, r_t, landmark, music, cw=3, pal="PALETTE_DAY", W=12, H=14):
+def bend(g, name, kit, *, kind, a, r_t, landmark, music, cw=3, pal="PALETTE_DAY", W=counts.STREET_W, H=14):
     """A bend in the frame of a vertical lane: entered at the bottom on columns a.., the corridor runs up to the block row r_t and then
     right (kind R, to the east edge) or left (kind L, to the west edge) on rows r_t..r_t+cw-1.  Returns the map, not yet turned."""
     S = kit.extra["scn"]

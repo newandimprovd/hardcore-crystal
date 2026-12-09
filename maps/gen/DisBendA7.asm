@@ -13,10 +13,9 @@ DisBendA7Hermit:
 	jumptextfaceplayer DisBendA7HermitText
 
 DisBendA7HermitText:
-	text "The only company"
-	line "here is regret. At"
-	para "least he is"
-	line "punctual."
+	text "The river is not"
+	line "water. It's"
+	para "deadlines."
 	done
 
 DisBendA7_MapEvents:
@@ -27,8 +26,8 @@ DisBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 18, BGEVENT_ITEM, DisBendA7Hidden
+	bg_event 10, 20, BGEVENT_ITEM, DisBendA7Hidden
 
 	def_object_events
-	object_event  6, 23, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendA7Hermit, -1
+	object_event  8, 21, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendA7Hermit, -1
 

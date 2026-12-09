@@ -16,9 +16,11 @@ DisStreet7Hermit:
 	jumptextfaceplayer DisStreet7HermitText
 
 DisStreet7HermitText:
-	text "The river is not"
-	line "water. It's"
-	para "deadlines."
+	text "Come back in a"
+	line "century. I will be"
+	para "less angry. Or the"
+	line "same. The numbers"
+	para "are close."
 	done
 
 DisStreet7AfterText:
@@ -161,11 +163,11 @@ DisStreet7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 17, BGEVENT_ITEM, DisStreet7Hidden
+	bg_event 13, 27, BGEVENT_ITEM, DisStreet7Hidden
 
 	def_object_events
-	object_event 15, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet7Pickup, EVENT_GEN_DIS_STREET7_PICKUP
-	object_event 12, 19, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet7Hermit, -1
+	object_event 37, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet7Pickup, EVENT_GEN_DIS_STREET7_PICKUP
+	object_event 38, 19, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet7Hermit, -1
 	object_event 38, 13, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer0, -1
 	object_event 38,  8, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer1, -1
 	object_event 32,  7, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer2, -1

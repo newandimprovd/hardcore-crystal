@@ -13,12 +13,11 @@ AxiomBendB13Hermit:
 	jumptextfaceplayer AxiomBendB13HermitText
 
 AxiomBendB13HermitText:
-	text "The state counts"
-	line "my steps and my"
-	para "sins. Here I take"
-	line "them off the"
-	para "books. The books"
-	line "are still angry."
+	text "I have proven that"
+	line "I exist. It took"
+	para "six months. The"
+	line "proof expired on"
+	para "Tuesday."
 	done
 
 AxiomBendB13_MapEvents:
@@ -29,8 +28,8 @@ AxiomBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 12, BGEVENT_ITEM, AxiomBendB13Hidden
+	bg_event  4,  4, BGEVENT_ITEM, AxiomBendB13Hidden
 
 	def_object_events
-	object_event  9, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
+	object_event  8, 11, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
 

@@ -15,12 +15,11 @@ GroveStreet14PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet14PokecenterNpc0Text
 
 GroveStreet14PokecenterNpc0Text:
-	text "Everyone here is"
-	line "beautiful and"
-	para "nobody cares. I"
-	line "wish someone would"
-	para "at least pretend"
-	line "to notice."
+	text "I traded my last"
+	line "shirt for a song."
+	para "The song was"
+	line "worse. I have it"
+	para "memorised."
 	done
 
 GroveStreet14Pokecenter_MapEvents:

@@ -13,12 +13,11 @@ AxiomBendA2Hermit:
 	jumptextfaceplayer AxiomBendA2HermitText
 
 AxiomBendA2HermitText:
-	text "My daughter was"
-	line "sorted at birth. I"
-	para "am told the filing"
-	line "was very"
-	para "efficient. I kept"
-	line "the receipt."
+	text "I live on dust,"
+	line "water and spite."
+	para "The state cannot"
+	line "tax the spite. Not"
+	para "yet."
 	done
 
 AxiomBendA2_MapEvents:
@@ -29,8 +28,8 @@ AxiomBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 19, BGEVENT_ITEM, AxiomBendA2Hidden
+	bg_event 18, 20, BGEVENT_ITEM, AxiomBendA2Hidden
 
 	def_object_events
-	object_event  6, 19, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
+	object_event 15, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
 
