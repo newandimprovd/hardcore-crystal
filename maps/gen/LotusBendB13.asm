@@ -13,11 +13,10 @@ LotusBendB13Hermit:
 	jumptextfaceplayer LotusBendB13HermitText
 
 LotusBendB13HermitText:
-	text "I lie so still the"
-	line "seagulls file me"
-	para "as furniture. I"
-	line "have been rated"
-	para "very comfortable."
+	text "The sunset here is"
+	line "wonderful. It"
+	para "reminds me of the"
+	line "end of everything."
 	done
 
 LotusBendB13_MapEvents:
@@ -28,8 +27,8 @@ LotusBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  5, BGEVENT_ITEM, LotusBendB13Hidden
+	bg_event  8,  3, BGEVENT_ITEM, LotusBendB13Hidden
 
 	def_object_events
-	object_event 10,  2, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
+	object_event 12, 10, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
 

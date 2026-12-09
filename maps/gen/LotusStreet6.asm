@@ -50,11 +50,11 @@ LotusStreet6Hermit:
 	jumptextfaceplayer LotusStreet6HermitText
 
 LotusStreet6HermitText:
-	text "I eat lotus seeds."
-	line "They do not make"
-	para "me forget. They"
-	line "make me not mind."
-	para "It is an upgrade."
+	text "I sold my soul for"
+	line "a better view. The"
+	para "view is fine. The"
+	line "soul was only a"
+	para "bit worn."
 	done
 
 LotusStreet6AfterText:

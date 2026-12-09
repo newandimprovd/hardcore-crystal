@@ -13,12 +13,11 @@ TitheBendA7Hermit:
 	jumptextfaceplayer TitheBendA7HermitText
 
 TitheBendA7HermitText:
-	text "My ex wife took"
-	line "the house and the"
-	para "dog. I kept the"
-	line "glade and the"
-	para "grudge. The grudge"
-	line "is growing better."
+	text "The bishop blessed"
+	line "this spot. Then he"
+	para "sold it. I am a"
+	line "tenant of a"
+	para "blessing."
 	done
 
 TitheBendA7_MapEvents:

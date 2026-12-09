@@ -10,11 +10,11 @@ DisBendA14Hermit:
 	jumptextfaceplayer DisBendA14HermitText
 
 DisBendA14HermitText:
-	text "I used to think"
-	line "suffering made me"
-	para "deep. The ice has"
-	line "since corrected"
-	para "me."
+	text "There is no fire"
+	line "here. There is"
+	para "only the absence"
+	line "of it. That is the"
+	para "cruelty."
 	done
 
 DisBendA14_MapEvents:

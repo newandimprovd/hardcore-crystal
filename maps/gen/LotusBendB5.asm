@@ -13,12 +13,12 @@ LotusBendB5Hermit:
 	jumptextfaceplayer LotusBendB5HermitText
 
 LotusBendB5HermitText:
-	text "The lotus does not"
-	line "heal. It just"
-	para "turns the volume"
-	line "down. Sometimes"
-	para "that is all you"
-	line "can afford."
+	text "I speak with the"
+	line "gulls. They only"
+	para "ever say mine,"
+	line "mine, mine. We"
+	para "have found common"
+	line "ground."
 	done
 
 LotusBendB5_MapEvents:

@@ -13,11 +13,12 @@ AxiomBendB13Hermit:
 	jumptextfaceplayer AxiomBendB13HermitText
 
 AxiomBendB13HermitText:
-	text "This glade is not"
-	line "on the map. I am"
-	para "not on the map. We"
-	line "are a perfect"
-	para "couple."
+	text "The state counts"
+	line "my steps and my"
+	para "sins. Here I take"
+	line "them off the"
+	para "books. The books"
+	line "are still angry."
 	done
 
 AxiomBendB13_MapEvents:

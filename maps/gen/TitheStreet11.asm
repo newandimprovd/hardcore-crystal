@@ -21,12 +21,11 @@ TitheStreet11Hermit:
 	jumptextfaceplayer TitheStreet11HermitText
 
 TitheStreet11HermitText:
-	text "I swept the"
-	line "cathedral steps"
-	para "for twenty years."
-	line "They never once"
-	para "swept me. I take"
-	line "that personally."
+	text "People on the road"
+	line "keep screaming and"
+	para "fainting. I think"
+	line "it's a wellness"
+	para "program."
 	done
 
 TitheStreet11AfterText:

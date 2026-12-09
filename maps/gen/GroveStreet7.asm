@@ -13,10 +13,11 @@ GroveStreet7Hermit:
 	jumptextfaceplayer GroveStreet7HermitText
 
 GroveStreet7HermitText:
-	text "I quit the hunt."
-	line "Now I gather. The"
-	para "salad has so far"
-	line "not fought back."
+	text "I'm founding a"
+	line "cult of one."
+	para "Membership is"
+	line "great. The leader"
+	para "is a little tired."
 	done
 
 GroveStreet7AfterText:

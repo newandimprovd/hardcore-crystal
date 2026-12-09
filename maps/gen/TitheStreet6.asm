@@ -49,11 +49,11 @@ TitheStreet6Hermit:
 	jumptextfaceplayer TitheStreet6HermitText
 
 TitheStreet6HermitText:
-	text "If you meet the"
-	line "Mayor, tell him"
-	para "the hole in my"
-	line "roof is his fault."
-	para "And the roof."
+	text "I buried my"
+	line "savings here and"
+	para "forgot where. This"
+	line "is what I call a"
+	para "retirement plan."
 	done
 
 TitheStreet6AfterText:

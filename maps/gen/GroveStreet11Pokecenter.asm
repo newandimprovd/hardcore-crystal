@@ -15,11 +15,12 @@ GroveStreet11PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet11PokecenterNpc0Text
 
 GroveStreet11PokecenterNpc0Text:
-	text "The elders say all"
-	line "things are shared."
-	para "I asked for their"
-	line "stew. They said"
-	para "not that one."
+	text "A shaman told me"
+	line "the forest has a"
+	para "body and I am its"
+	line "appendix. I have"
+	para "felt inflamed"
+	line "since."
 	done
 
 GroveStreet11Pokecenter_MapEvents:

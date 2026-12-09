@@ -13,11 +13,11 @@ GroveBendB13Hermit:
 	jumptextfaceplayer GroveBendB13HermitText
 
 GroveBendB13HermitText:
-	text "They sent me out"
-	line "to find myself. I"
-	para "looked everywhere."
-	line "I am clearly not"
-	para "that interesting."
+	text "There is a"
+	line "mushroom here that"
+	para "agrees with"
+	line "everything. I call"
+	para "it my spouse."
 	done
 
 GroveBendB13_MapEvents:

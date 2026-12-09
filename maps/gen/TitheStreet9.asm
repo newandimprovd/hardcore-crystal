@@ -9,18 +9,16 @@ TitheStreet9_MapScripts:
 TitheStreet9Pickup:
 	itemball TM_DEFENSE_CURL
 
-TitheStreet9Hidden:
-	hiddenitem ETHER, EVENT_GEN_TITHE_STREET9_HIDDEN
-
 TitheStreet9Hermit:
 	jumptextfaceplayer TitheStreet9HermitText
 
 TitheStreet9HermitText:
-	text "The bishop blessed"
-	line "this spot. Then he"
-	para "sold it. I am a"
-	line "tenant of a"
-	para "blessing."
+	text "I used to be a"
+	line "priest. Now I am a"
+	para "hermit. The pay is"
+	line "identical and the"
+	para "confessions are"
+	line "shorter."
 	done
 
 TitheStreet9AfterText:
@@ -141,15 +139,15 @@ TitheStreet9_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 23,  5, TITHE_STREET9_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 29,  3, BGEVENT_ITEM, TitheStreet9Hidden
 
 	def_object_events
-	object_event 24,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet9Pickup, EVENT_GEN_TITHE_STREET9_PICKUP
-	object_event 26,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet9Hermit, -1
+	object_event 22,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet9Pickup, EVENT_GEN_TITHE_STREET9_PICKUP
+	object_event 22,  7, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet9Hermit, -1
 	object_event 32, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer0, -1
 	object_event 32,  8, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer1, -1
 	object_event 26, 19, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer2, -1

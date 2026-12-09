@@ -15,11 +15,11 @@ AxiomStreet14PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet14PokecenterNpc0Text
 
 AxiomStreet14PokecenterNpc0Text:
-	text "A bot asked me for"
-	line "ID. I showed it a"
-	para "leaf. It accepted."
-	line "We are now"
-	para "partners."
+	text "I came here to be"
+	line "forgotten. The"
+	para "state never"
+	line "forgets. It just"
+	para "hesitates to file."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

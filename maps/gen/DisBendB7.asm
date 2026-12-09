@@ -13,9 +13,11 @@ DisBendB7Hermit:
 	jumptextfaceplayer DisBendB7HermitText
 
 DisBendB7HermitText:
-	text "The river is not"
-	line "water. It's"
-	para "deadlines."
+	text "Come back in a"
+	line "century. I will be"
+	para "less angry. Or the"
+	line "same. The numbers"
+	para "are close."
 	done
 
 DisBendB7_MapEvents:

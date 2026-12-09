@@ -15,13 +15,11 @@ TitheStreet14PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet14PokecenterNpc0Text
 
 TitheStreet14PokecenterNpc0Text:
-	text "They say the meek"
-	line "shall inherit the"
-	para "earth. The meek"
-	line "are still on a"
-	para "waitlist. I am"
-	line "number nine"
-	para "thousand."
+	text "I confessed to a"
+	line "cop once. He wrote"
+	para "it down and"
+	line "thanked me. Now it"
+	para "is his hobby."
 	done
 
 TitheStreet14Pokecenter_MapEvents:

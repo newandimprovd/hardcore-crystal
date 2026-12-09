@@ -16,11 +16,11 @@ DisStreet13Hermit:
 	jumptextfaceplayer DisStreet13HermitText
 
 DisStreet13HermitText:
-	text "I stopped"
-	line "screaming in the"
-	para "third century. Now"
-	line "I only sigh with a"
-	para "bit of vibrato."
+	text "I used to think"
+	line "suffering made me"
+	para "deep. The ice has"
+	line "since corrected"
+	para "me."
 	done
 
 DisStreet13AfterText:

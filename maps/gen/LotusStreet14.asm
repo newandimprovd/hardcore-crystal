@@ -16,10 +16,11 @@ LotusStreet14Hermit:
 	jumptextfaceplayer LotusStreet14HermitText
 
 LotusStreet14HermitText:
-	text "The sand is warm"
-	line "and the future is"
-	para "not. I choose the"
-	line "sand."
+	text "Everyone says the"
+	line "sea is calming."
+	para "The sea is a bully"
+	line "with good"
+	para "lighting."
 	done
 
 LotusStreet14AfterText:

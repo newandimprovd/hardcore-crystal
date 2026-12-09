@@ -16,12 +16,11 @@ LotusStreet2Hermit:
 	jumptextfaceplayer LotusStreet2HermitText
 
 LotusStreet2HermitText:
-	text "The beach is"
-	line "crowded with the"
-	para "ones who gave up"
-	line "first. It is a"
-	para "very competitive"
-	line "hobby."
+	text "Nobody here"
+	line "fights. They hire"
+	para "someone to be"
+	line "angry for them. I"
+	para "am between jobs."
 	done
 
 LotusStreet2AfterText:
@@ -164,15 +163,16 @@ LotusStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 19,  7, LOTUS_STREET2_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 23,  8, BGEVENT_ITEM, LotusStreet2Hidden
+	bg_event 24,  6, BGEVENT_ITEM, LotusStreet2Hidden
 
 	def_object_events
-	object_event 21,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet2Pickup, EVENT_GEN_LOTUS_STREET2_PICKUP
-	object_event 24,  9, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet2Hermit, -1
+	object_event 22,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet2Pickup, EVENT_GEN_LOTUS_STREET2_PICKUP
+	object_event 30, 19, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet2Hermit, -1
 	object_event 38,  9, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer0, -1
 	object_event 38,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer1, -1
 	object_event 32, 13, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer2, -1

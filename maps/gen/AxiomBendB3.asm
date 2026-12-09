@@ -10,12 +10,11 @@ AxiomBendB3Hermit:
 	jumptextfaceplayer AxiomBendB3HermitText
 
 AxiomBendB3HermitText:
-	text "I have not spoken"
-	line "to a robot in a"
-	para "month. I miss the"
-	line "arguments. They"
-	para "are always correct"
-	line "and never kind."
+	text "I escaped the"
+	line "Registry. I'm no"
+	para "longer a number."
+	line "I'm a letter. The"
+	para "letter is Q."
 	done
 
 AxiomBendB3_MapEvents:
@@ -28,5 +27,5 @@ AxiomBendB3_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 21,  6, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
+	object_event 21,  8, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
 

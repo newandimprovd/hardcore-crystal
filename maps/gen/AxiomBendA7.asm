@@ -13,10 +13,12 @@ AxiomBendA7Hermit:
 	jumptextfaceplayer AxiomBendA7HermitText
 
 AxiomBendA7HermitText:
-	text "The state says"
-	line "nobody is alone. I"
-	para "counted. The state"
-	line "is wrong by one."
+	text "The patrol bots"
+	line "like dull people."
+	para "I became dull. It"
+	line "saved my life and"
+	para "ruined my"
+	line "personality."
 	done
 
 AxiomBendA7_MapEvents:

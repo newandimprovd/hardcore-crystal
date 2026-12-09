@@ -15,12 +15,10 @@ LotusStreet6PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet6PokecenterNpc0Text
 
 LotusStreet6PokecenterNpc0Text:
-	text "The cocktails here"
-	line "have names that"
-	para "sound like"
-	line "regrets. They"
-	para "taste like"
-	line "permission."
+	text "The seagulls here"
+	line "are on a retainer."
+	para "Do not feed them."
+	line "They report."
 	done
 
 LotusStreet6Pokecenter_MapEvents:

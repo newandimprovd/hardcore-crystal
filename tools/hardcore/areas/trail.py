@@ -90,7 +90,50 @@ def put(m, x, y, b):
         m.set(x, y, b)
 
 
-def glade(m, kit, S, R, spot, force_kind=None):
+def stamp_house_turned(m, kit, R, spot, rot):
+    """A house for a glade of a lane that will be turned `rot` quarter turns clockwise (areas/turn.py rotates blocks one by one, so a house stamped in the
+    upright frame would come out with its roof beside its front).  The four blocks go where the turn makes them a roof over a front, the door is the cell the
+    turn maps to the door cell of the front block, and the block in front of the door (below it after the turn) must be open and reachable from the mouth.
+    Returns (the door warp, the cells in front of the door, in the upright frame) or None when the glade has no such place."""
+    from .turn import turn_pt
+    side, x0, x1, r0, r1, mr, lim = spot
+    hs, hr = kit.extra["house"], kit.extra["house_roof"]
+    W, H = m.w, m.h
+    inside = {(x, y) for x in range(x0, x1 + 1) for y in range(r0, r1 + 1)}
+    entry = (x1 if side == "L" else x0, mr)
+    inv_b = {turn_pt(x, y, W, H, rot)[:2]: (x, y) for x in range(W) for y in range(H)}
+    inv_c = {turn_pt(x, y, 2 * W, 2 * H, rot)[:2]: (x, y) for x in range(2 * W) for y in range(2 * H)}
+    anchors = [(ax, ay) for ax in range(x0, x1) for ay in range(r0, r1)]
+    R.shuffle(anchors)
+    for ax, ay in anchors:
+        house = [(ax, ay), (ax + 1, ay), (ax, ay + 1), (ax + 1, ay + 1)]
+        fp = {b: turn_pt(b[0], b[1], W, H, rot)[:2] for b in house}
+        fx, fy = min(p[0] for p in fp.values()), min(p[1] for p in fp.values())
+        front = inv_b.get((fx, fy + 2))  # the block below the front row's left block, after the turn
+        free = inside - set(house)
+        if front not in free or entry not in free:
+            continue
+        seen, stack = {entry}, [entry]
+        while stack:
+            bx, by = stack.pop()
+            for nb in ((bx + 1, by), (bx - 1, by), (bx, by + 1), (bx, by - 1)):
+                if nb in free and nb not in seen:
+                    seen.add(nb)
+                    stack.append(nb)
+        if front not in seen:
+            continue
+        for b in house:
+            dx, dy = fp[b][0] - fx, fp[b][1] - fy
+            m.set(b[0], b[1], hr[dx] if dy == 0 else hs[dx])
+        cx, cy = kit.door_cell(fx, fy + 1, hs[0])  # the door cell in the turned frame
+        door = m.warp(*inv_c[(cx, cy)])
+        door.front = inv_c[(cx, cy + 1)]  # the cell in front of the door after the turn (where a respawn puts the player)
+        m.huts = getattr(m, "huts", []) + [door]
+        return door, {inv_c[(cx + d, cy + 1)] for d in (-1, 0, 1) if (cx + d, cy + 1) in inv_c}
+    return None
+
+
+def glade(m, kit, S, R, spot, force_kind=None, rot=0):
     """Carve and dress one glade. Returns its floor cells (cell coordinates) for the item, the hermit and the hidden item."""
     side, x0, x1, r0, r1, mr, lim = spot
     ground = kit.extra.get("ground", kit.floor)  # what a glade or a clearing is floored with (the road kit: grass, not the path)
@@ -106,6 +149,13 @@ def glade(m, kit, S, R, spot, force_kind=None):
     if gw < 4 or gh < 4:
         kinds = [k for k in kinds if k != "pond"]
     kind = force_kind or R.choice(kinds)
+    front_cells = None
+    if kind == "hut" and rot % 4:  # a lane that is turned afterwards: the house is stamped so that the turn makes it right (stamp_house_turned)
+        res = stamp_house_turned(m, kit, R, spot, rot)
+        if res is None:
+            kind = "meadow"
+        else:
+            hut_door, front_cells = res
     # blocks that stay open for the walk: the mouth and the block beside it
     keep = {(x1 if side == "L" else x0, mr)}
     if kind == "pond":  # the pond fills the glade but for a one block ring of shore, which carries the path from the mouth
@@ -123,6 +173,8 @@ def glade(m, kit, S, R, spot, force_kind=None):
             for xx in range(x0, x1 + 1):
                 if (xx - x0) % 2 == 1 and (yy - r0) % 2 == 1 and (xx, yy) not in keep:
                     m.set(xx, yy, S["tree"])
+    elif kind == "hut" and front_cells is not None:
+        pass  # stamped above
     elif kind == "hut":  # a house in the top rows of the glade, on the side away from the mouth, its door facing the open ground (alpha 3.3: a place to enter)
         hs, hr = kit.extra["house"], kit.extra["house_roof"]
         hx = x0 if side == "L" else x1 - 1
@@ -158,7 +210,9 @@ def glade(m, kit, S, R, spot, force_kind=None):
                         cells.append((2 * xx + dx, 2 * yy + dy))
     mouth_cells = {(2 * mx + dx, 2 * mr + dy) for dx in (0, 1) for dy in (0, 1)}
     cells = [cl for cl in cells if cl not in mouth_cells and abs(cl[0] - (2 * mx + 1)) + abs(cl[1] - (2 * mr + 1)) > 2]
-    if kind == "hut":  # nothing stands in front of the door
+    if kind == "hut" and front_cells is not None:
+        cells = [cl for cl in cells if cl not in front_cells]
+    elif kind == "hut":  # nothing stands in front of the door
         dx_, dy_ = hut_door.x, hut_door.y + 1
         cells = [cl for cl in cells if not (cl[1] == dy_ and abs(cl[0] - dx_) <= 1)]
     return dict(kind=kind, cells=cells, mouth=(mx, mr), side=side, rows=(r0, r1))
@@ -307,7 +361,7 @@ def landscape(m, kit, S, R, base, protect):
         made += 1
 
 
-def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=12, north="open", rift=False, vault=False, raw=False, hollow=False):
+def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=12, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0):
     S = kit.extra["scn"]
     style = kit.extra["style"]
     rows = trainers - trainers // 3
@@ -378,9 +432,9 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
     stretches = plan_stretches(biome, style, H, random.Random("biome:" + name), lo, hi)
     used, glades = set(), []
     side_used = set()
-    want_way = not raw and not (rift or vault or hollow) and way_wanted(w, name)  # a waystation is due in this stretch (areas/waystations.py)
+    want_way = not (rift or vault or hollow) and way_wanted(w, name)  # a waystation is due in this stretch (areas/waystations.py)
     # a glade house (a waystation, a home or a hermit's room) is wanted on most lanes: the first glade is then asked to be tall enough for one
-    want_hut = not raw and not (rift or vault or hollow) and (want_way or biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.75)
+    want_hut = not (rift or vault or hollow) and (want_way or biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.75)
     for kind, side, r0, r1 in stretches:
         for r in range(r0 - 1, r1 + 2):
             for sd in ("LR" if side == "B" else side):
@@ -413,7 +467,7 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
             if hut and want_way:
                 way_mark(w, name)
                 m.way = True
-            glades.append(glade(m, kit, S, R, spot, force_kind="hut" if hut else None))
+            glades.append(glade(m, kit, S, R, spot, force_kind="hut" if hut else None, rot=rot))
         used.update(range(r0 - 1, r1 + 2))
         for yy in range(r0, r1 + 1):
             for xx in range(x0, x1 + 1):
