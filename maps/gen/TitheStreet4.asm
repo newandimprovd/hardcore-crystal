@@ -16,11 +16,10 @@ TitheStreet4Hermit:
 	jumptextfaceplayer TitheStreet4HermitText
 
 TitheStreet4HermitText:
-	text "The Mayor's statue"
-	line "has a pigeon on"
-	para "its head. It is"
-	line "the most honest"
-	para "portrait of him."
+	text "The pigeons here"
+	line "are unionised. The"
+	para "strikes are mostly"
+	line "about breadcrumbs."
 	done
 
 TitheStreet4AfterText:

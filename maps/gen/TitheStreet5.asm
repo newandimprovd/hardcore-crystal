@@ -16,11 +16,11 @@ TitheStreet5Hermit:
 	jumptextfaceplayer TitheStreet5HermitText
 
 TitheStreet5HermitText:
-	text "If you meet the"
-	line "Mayor, tell him"
-	para "the hole in my"
-	line "roof is his fault."
-	para "And the roof."
+	text "A policeman came"
+	line "by last week. I"
+	para "gave him the"
+	line "glade. He gave me"
+	para "a ticket for it."
 	done
 
 TitheStreet5AfterText:

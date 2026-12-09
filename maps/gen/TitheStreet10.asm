@@ -13,12 +13,12 @@ TitheStreet10Hermit:
 	jumptextfaceplayer TitheStreet10HermitText
 
 TitheStreet10HermitText:
-	text "Out here nobody"
-	line "asks for my"
-	para "papers. The"
-	line "squirrels ask for"
-	para "my nuts. It is a"
-	line "fair trade."
+	text "I keep an empty"
+	line "collection plate"
+	para "on my knees."
+	line "People still put"
+	para "in their guilt. It"
+	line "is a start."
 	done
 
 TitheStreet10PurgFlagScript:

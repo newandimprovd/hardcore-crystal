@@ -30,22 +30,20 @@ AxiomStreet13HutDweller:
 	end
 
 AxiomStreet13HutDwellerText:
-	text "The mayor is a"
-	line "machine with a"
-	para "smile. Smile one"
-	line "is for parades,"
-	para "smile two is for"
-	line "executions. They"
-	para "look alike."
+	text "We were not"
+	line "allowed to grieve."
+	para "I am grieving"
+	line "here, quietly. The"
+	para "leaves keep the"
+	line "minutes."
 	done
 
 AxiomStreet13HutDwellerAfterText:
-	text "The sorting hall"
-	line "has a very kind"
-	para "guard. He weeps"
-	line "each day. He is a"
-	para "robot. Do not ask"
-	line "me how."
+	text "I have proven that"
+	line "I exist. It took"
+	para "six months. The"
+	line "proof expired on"
+	para "Tuesday."
 	done
 
 AxiomStreet13HutDwellerNoRoomText:

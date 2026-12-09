@@ -55,12 +55,10 @@ GroveStreet6Hermit:
 	jumptextfaceplayer GroveStreet6HermitText
 
 GroveStreet6HermitText:
-	text "A mushroom told me"
-	line "to leave the"
-	para "tribe. I did. It"
-	line "was the same"
-	para "mushroom that told"
-	line "me to join."
+	text "I sleep outside"
+	line "because the tent"
+	para "has too many"
+	line "opinions."
 	done
 
 GroveStreet6AfterText:

@@ -16,12 +16,11 @@ TitheStreet3Hermit:
 	jumptextfaceplayer TitheStreet3HermitText
 
 TitheStreet3HermitText:
-	text "If a trainer asks,"
-	line "I was never here."
-	para "If a cop asks, I"
-	line "was never"
-	para "anywhere. It is a"
-	line "good alibi."
+	text "The Mayor's statue"
+	line "has a pigeon on"
+	para "its head. It is"
+	line "the most honest"
+	para "portrait of him."
 	done
 
 TitheStreet3AfterText:

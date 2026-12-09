@@ -13,11 +13,12 @@ GroveBendB15Hermit:
 	jumptextfaceplayer GroveBendB15HermitText
 
 GroveBendB15HermitText:
-	text "If you hear"
-	line "chanting, it isn't"
-	para "a ritual. It's"
-	line "just Greg. He's"
-	para "had a bad week."
+	text "The trainers out"
+	line "there are so"
+	para "friendly. They"
+	line "shout 'peace' and"
+	para "then try to kill"
+	line "you."
 	done
 
 GroveBendB15_MapEvents:

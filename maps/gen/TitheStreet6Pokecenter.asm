@@ -15,11 +15,11 @@ TitheStreet6PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet6PokecenterNpc0Text
 
 TitheStreet6PokecenterNpc0Text:
-	text "A policeman came"
-	line "by last week. I"
-	para "gave him the"
-	line "glade. He gave me"
-	para "a ticket for it."
+	text "I buried my"
+	line "savings here and"
+	para "forgot where. This"
+	line "is what I call a"
+	para "retirement plan."
 	done
 
 TitheStreet6Pokecenter_MapEvents:

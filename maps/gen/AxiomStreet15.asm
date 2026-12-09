@@ -16,12 +16,10 @@ AxiomStreet15Hermit:
 	jumptextfaceplayer AxiomStreet15HermitText
 
 AxiomStreet15HermitText:
-	text "My neighbour"
-	line "reported me for"
-	para "singing. I sang"
-	line "louder from a"
-	para "better angle. He"
-	line "was transferred."
+	text "Beauty here is a"
+	line "score. Mine is"
+	para "low. I have never"
+	line "been happier."
 	done
 
 AxiomStreet15AfterText:

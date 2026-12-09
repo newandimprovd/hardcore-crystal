@@ -13,10 +13,11 @@ GroveStreet7Hermit:
 	jumptextfaceplayer GroveStreet7HermitText
 
 GroveStreet7HermitText:
-	text "I gather berries,"
-	line "nuts and grudges."
-	para "Only the berries"
-	line "ferment properly."
+	text "I stopped wearing"
+	line "clothes. The cold"
+	para "has opinions. The"
+	line "bees have"
+	para "complaints."
 	done
 
 GroveStreet7AfterText:

@@ -16,12 +16,10 @@ AxiomStreet13Hermit:
 	jumptextfaceplayer AxiomStreet13HermitText
 
 AxiomStreet13HermitText:
-	text "We were not"
-	line "allowed to grieve."
-	para "I am grieving"
-	line "here, quietly. The"
-	para "leaves keep the"
-	line "minutes."
+	text "I deleted myself"
+	line "from the registry."
+	para "Now I am free. And"
+	line "also uninsured."
 	done
 
 AxiomStreet13AfterText:

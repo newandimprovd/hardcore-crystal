@@ -13,11 +13,12 @@ AxiomBendB13Hermit:
 	jumptextfaceplayer AxiomBendB13HermitText
 
 AxiomBendB13HermitText:
-	text "I have proven that"
-	line "I exist. It took"
-	para "six months. The"
-	line "proof expired on"
-	para "Tuesday."
+	text "The farm turns"
+	line "people into"
+	para "numbers. I turned"
+	line "a number back into"
+	para "a person. It is"
+	line "exhausting work."
 	done
 
 AxiomBendB13_MapEvents:

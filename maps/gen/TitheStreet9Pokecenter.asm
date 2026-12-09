@@ -15,10 +15,12 @@ TitheStreet9PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet9PokecenterNpc0Text
 
 TitheStreet9PokecenterNpc0Text:
-	text "I count my sins"
-	line "every morning. It"
-	para "is a good way to"
-	line "stay employed."
+	text "I used to be a"
+	line "priest. Now I am a"
+	para "hermit. The pay is"
+	line "identical and the"
+	para "confessions are"
+	line "shorter."
 	done
 
 TitheStreet9Pokecenter_MapEvents:

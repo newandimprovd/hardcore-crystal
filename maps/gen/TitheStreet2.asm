@@ -9,19 +9,16 @@ TitheStreet2_MapScripts:
 TitheStreet2Pickup:
 	itemball TM_DOUBLE_TEAM
 
-TitheStreet2Hidden:
-	hiddenitem ETHER, EVENT_GEN_TITHE_STREET2_HIDDEN
-
 TitheStreet2Hermit:
 	jumptextfaceplayer TitheStreet2HermitText
 
 TitheStreet2HermitText:
-	text "The Church says"
-	line "the poor shall"
-	para "inherit the earth."
-	line "I am in line. The"
-	para "earth is behind a"
-	line "lot of paperwork."
+	text "I have been"
+	line "praying for rain."
+	para "It rained. On the"
+	line "neighbor. I have"
+	para "been praying for"
+	line "him ever since."
 	done
 
 TitheStreet2AfterText:
@@ -140,15 +137,15 @@ TitheStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 17, 23, TITHE_STREET2_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 29,  6, BGEVENT_ITEM, TitheStreet2Hidden
 
 	def_object_events
-	object_event 11, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet2Pickup, EVENT_GEN_TITHE_STREET2_PICKUP
-	object_event 28,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet2Hermit, -1
+	object_event 16, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet2Pickup, EVENT_GEN_TITHE_STREET2_PICKUP
+	object_event 14, 23, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet2Hermit, -1
 	object_event  5,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer0, -1
 	object_event 11,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer1, -1
 	object_event 11, 11, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer2, -1

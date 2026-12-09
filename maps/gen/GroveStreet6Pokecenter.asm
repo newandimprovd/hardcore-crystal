@@ -15,11 +15,12 @@ GroveStreet6PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet6PokecenterNpc0Text
 
 GroveStreet6PokecenterNpc0Text:
-	text "I'm founding a"
-	line "cult of one."
-	para "Membership is"
-	line "great. The leader"
-	para "is a little tired."
+	text "A mushroom told me"
+	line "to leave the"
+	para "tribe. I did. It"
+	line "was the same"
+	para "mushroom that told"
+	line "me to join."
 	done
 
 GroveStreet6Pokecenter_MapEvents:

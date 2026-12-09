@@ -13,10 +13,11 @@ TitheBendA13Hermit:
 	jumptextfaceplayer TitheBendA13HermitText
 
 TitheBendA13HermitText:
-	text "The Mayor promised"
-	line "me a house. I am"
-	para "living in his"
-	line "promise. It leaks."
+	text "Sin is cheap now."
+	line "Forgiveness has a"
+	para "premium tier. I"
+	line "have neither. I"
+	para "have mushrooms."
 	done
 
 TitheBendA13_MapEvents:

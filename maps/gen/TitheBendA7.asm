@@ -13,11 +13,12 @@ TitheBendA7Hermit:
 	jumptextfaceplayer TitheBendA7HermitText
 
 TitheBendA7HermitText:
-	text "The bishop blessed"
-	line "this spot. Then he"
-	para "sold it. I am a"
-	line "tenant of a"
-	para "blessing."
+	text "The noise of the"
+	line "city followed me"
+	para "here and sat down."
+	line "We do not speak."
+	para "It is a mutual"
+	line "understanding."
 	done
 
 TitheBendA7_MapEvents:

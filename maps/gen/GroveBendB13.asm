@@ -13,10 +13,11 @@ GroveBendB13Hermit:
 	jumptextfaceplayer GroveBendB13HermitText
 
 GroveBendB13HermitText:
-	text "I am not lost. The"
-	line "forest is simply"
-	para "taking the long"
-	line "way around me."
+	text "Our law is simple."
+	line "Share, sing and do"
+	para "not wake the bear."
+	line "I can do two of"
+	para "those."
 	done
 
 GroveBendB13_MapEvents:

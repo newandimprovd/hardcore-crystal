@@ -30,19 +30,18 @@ GroveStreet15HutDweller:
 	end
 
 GroveStreet15HutDwellerText:
-	text "Our law is simple."
-	line "Share, sing and do"
-	para "not wake the bear."
-	line "I can do two of"
-	para "those."
+	text "We have no money."
+	line "We have favours. I"
+	para "owe the whole"
+	line "forest and it is"
+	para "collecting."
 	done
 
 GroveStreet15HutDwellerAfterText:
-	text "The commune shares"
-	line "everything. Last"
-	para "week it shared my"
-	line "cold. I call it"
-	para "the free market."
+	text "My cousin is also"
+	line "my chief and my"
+	para "cook. The soup is"
+	line "political."
 	done
 
 GroveStreet15HutDwellerNoRoomText:

@@ -53,11 +53,12 @@ GroveStreet11Hermit:
 	jumptextfaceplayer GroveStreet11HermitText
 
 GroveStreet11HermitText:
-	text "They sent me out"
-	line "to find myself. I"
-	para "looked everywhere."
-	line "I am clearly not"
-	para "that interesting."
+	text "The goat in the"
+	line "commune is smarter"
+	para "than the leader. I"
+	line "am here to say it"
+	para "where the goat"
+	line "cannot hear."
 	done
 
 GroveStreet11AfterText:
