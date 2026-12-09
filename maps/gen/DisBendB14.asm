@@ -10,12 +10,12 @@ DisBendB14Hermit:
 	jumptextfaceplayer DisBendB14HermitText
 
 DisBendB14HermitText:
-	text "Finnegan is"
-	line "asleep. When he"
-	para "turns over the"
-	line "weather changes. I"
-	para "have learned to"
-	line "sit very still."
+	text "I found a corner"
+	line "nobody has"
+	para "tortured yet. I"
+	line "call it home."
+	para "Don't tell"
+	line "management."
 	done
 
 DisBendB14_MapEvents:

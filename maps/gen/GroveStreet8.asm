@@ -13,10 +13,11 @@ GroveStreet8Hermit:
 	jumptextfaceplayer GroveStreet8HermitText
 
 GroveStreet8HermitText:
-	text "I sleep outside"
-	line "because the tent"
-	para "has too many"
-	line "opinions."
+	text "The elders say all"
+	line "things are shared."
+	para "I asked for their"
+	line "stew. They said"
+	para "not that one."
 	done
 
 GroveStreet8AfterText:

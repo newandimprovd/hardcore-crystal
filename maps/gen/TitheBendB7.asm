@@ -13,12 +13,10 @@ TitheBendB7Hermit:
 	jumptextfaceplayer TitheBendB7HermitText
 
 TitheBendB7HermitText:
-	text "The noise of the"
-	line "city followed me"
-	para "here and sat down."
-	line "We do not speak."
-	para "It is a mutual"
-	line "understanding."
+	text "I count my sins"
+	line "every morning. It"
+	para "is a good way to"
+	line "stay employed."
 	done
 
 TitheBendB7_MapEvents:

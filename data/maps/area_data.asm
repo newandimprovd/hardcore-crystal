@@ -34,6 +34,8 @@ SECTION "Area Attributes", ROMX
 	connection west, TitheBendA2, TITHE_BEND_A2, 0
 	connection east, TitheStreet3, TITHE_STREET3, 0
 
+	map_attributes TitheStreet2Pokecenter, TITHE_STREET2_POKECENTER, $00
+
 	map_attributes TitheStreet3, TITHE_STREET3, $00
 	connection west, TitheStreet2, TITHE_STREET2, 0
 	connection east, TitheBendB3, TITHE_BEND_B3, 0
@@ -41,12 +43,12 @@ SECTION "Area Attributes", ROMX
 	map_attributes TitheStreet3Hut, TITHE_STREET3_HUT, $00
 
 	map_attributes TitheBendB3, TITHE_BEND_B3, $00
-	connection north, TithePlaza2, TITHE_PLAZA2, -4
+	connection north, TithePlaza2, TITHE_PLAZA2, -2
 	connection west, TitheStreet3, TITHE_STREET3, 0
 
 	map_attributes TithePlaza2, TITHE_PLAZA2, $00
 	connection north, TitheStreet4, TITHE_STREET4, 4
-	connection south, TitheBendB3, TITHE_BEND_B3, 4
+	connection south, TitheBendB3, TITHE_BEND_B3, 2
 
 	map_attributes TithePokecenter2, TITHE_POKECENTER2, $00
 
@@ -168,6 +170,8 @@ SECTION "Area Attributes", ROMX
 	connection north, TitheBendA13, TITHE_BEND_A13, 0
 	connection south, TitheStreet11, TITHE_STREET11, 0
 
+	map_attributes TitheStreet12Pokecenter, TITHE_STREET12_POKECENTER, $00
+
 	map_attributes TitheBendA13, TITHE_BEND_A13, $00
 	connection south, TitheStreet12, TITHE_STREET12, 0
 	connection east, TitheStreet13, TITHE_STREET13, 0
@@ -254,7 +258,7 @@ SECTION "Area Attributes", ROMX
 	connection west, GroveBendA2, GROVE_BEND_A2, 0
 	connection east, GroveStreet3, GROVE_STREET3, 0
 
-	map_attributes GroveStreet2Home, GROVE_STREET2_HOME, $00
+	map_attributes GroveStreet2Pokecenter, GROVE_STREET2_POKECENTER, $00
 
 	map_attributes GroveStreet3, GROVE_STREET3, $00
 	connection west, GroveStreet2, GROVE_STREET2, 0
@@ -388,7 +392,7 @@ SECTION "Area Attributes", ROMX
 	connection west, GroveStreet13, GROVE_STREET13, 0
 	connection east, GroveBendA12, GROVE_BEND_A12, 0
 
-	map_attributes GroveStreet12Home, GROVE_STREET12_HOME, $00
+	map_attributes GroveStreet12Pokecenter, GROVE_STREET12_POKECENTER, $00
 
 	map_attributes GroveStreet13, GROVE_STREET13, $00
 	connection west, GroveBendB13, GROVE_BEND_B13, 0
@@ -470,7 +474,7 @@ SECTION "Area Attributes", ROMX
 	connection west, AxiomStreet3, AXIOM_STREET3, 0
 	connection east, AxiomBendA2, AXIOM_BEND_A2, 0
 
-	map_attributes AxiomStreet2Hut, AXIOM_STREET2_HUT, $00
+	map_attributes AxiomStreet2Pokecenter, AXIOM_STREET2_POKECENTER, $00
 
 	map_attributes AxiomStreet2Home1, AXIOM_STREET2_HOME1, $00
 
@@ -604,6 +608,8 @@ SECTION "Area Attributes", ROMX
 	connection west, AxiomBendA12, AXIOM_BEND_A12, 0
 	connection east, AxiomStreet13, AXIOM_STREET13, 0
 
+	map_attributes AxiomStreet12Pokecenter, AXIOM_STREET12_POKECENTER, $00
+
 	map_attributes AxiomStreet13, AXIOM_STREET13, $00
 	connection west, AxiomStreet12, AXIOM_STREET12, 0
 	connection east, AxiomBendB13, AXIOM_BEND_B13, 0
@@ -676,7 +682,7 @@ SECTION "Area Attributes", ROMX
 	connection west, LotusStreet3, LOTUS_STREET3, 0
 	connection east, LotusBendA2, LOTUS_BEND_A2, 0
 
-	map_attributes LotusStreet2Hut, LOTUS_STREET2_HUT, $00
+	map_attributes LotusStreet2Pokecenter, LOTUS_STREET2_POKECENTER, $00
 
 	map_attributes LotusStreet3, LOTUS_STREET3, $00
 	connection west, LotusBendB3, LOTUS_BEND_B3, 0
@@ -764,7 +770,7 @@ SECTION "Area Attributes", ROMX
 	connection west, LotusBendB9, LOTUS_BEND_B9, 0
 	connection east, LotusStreet8, LOTUS_STREET8, 0
 
-	map_attributes LotusStreet9Hut, LOTUS_STREET9_HUT, $00
+	map_attributes LotusStreet9Pokecenter, LOTUS_STREET9_POKECENTER, $00
 
 	map_attributes LotusStreet9Home1, LOTUS_STREET9_HOME1, $00
 
@@ -800,7 +806,7 @@ SECTION "Area Attributes", ROMX
 	connection north, LotusBendA13, LOTUS_BEND_A13, 0
 	connection south, LotusStreet11, LOTUS_STREET11, 0
 
-	map_attributes LotusStreet12Hut, LOTUS_STREET12_HUT, $00
+	map_attributes LotusStreet12Pokecenter, LOTUS_STREET12_POKECENTER, $00
 
 	map_attributes LotusBendA13, LOTUS_BEND_A13, $00
 	connection south, LotusStreet12, LOTUS_STREET12, 0
@@ -984,7 +990,7 @@ SECTION "Area Attributes", ROMX
 	connection west, DisStreet9, DIS_STREET9, 0
 	connection east, DisBendB10, DIS_BEND_B10, 0
 
-	map_attributes DisStreet10Home, DIS_STREET10_HOME, $00
+	map_attributes DisStreet10Pokecenter, DIS_STREET10_POKECENTER, $00
 
 	map_attributes DisBendB10, DIS_BEND_B10, $00
 	connection north, DisPlaza5, DIS_PLAZA5, 2
@@ -1149,6 +1155,9 @@ TitheBendA2_Blocks:
 TitheStreet2_Blocks:
 	INCBIN "maps/gen/TitheStreet2.blk"
 
+TitheStreet2Pokecenter_Blocks:
+	INCBIN "maps/gen/TitheStreet2Pokecenter.blk"
+
 TitheStreet3_Blocks:
 	INCBIN "maps/gen/TitheStreet3.blk"
 
@@ -1287,6 +1296,9 @@ TitheStreet11Home1_Blocks:
 TitheStreet12_Blocks:
 	INCBIN "maps/gen/TitheStreet12.blk"
 
+TitheStreet12Pokecenter_Blocks:
+	INCBIN "maps/gen/TitheStreet12Pokecenter.blk"
+
 TitheBendA13_Blocks:
 	INCBIN "maps/gen/TitheBendA13.blk"
 
@@ -1384,8 +1396,8 @@ GroveBendA2_Blocks:
 GroveStreet2_Blocks:
 	INCBIN "maps/gen/GroveStreet2.blk"
 
-GroveStreet2Home_Blocks:
-	INCBIN "maps/gen/GroveStreet2Home.blk"
+GroveStreet2Pokecenter_Blocks:
+	INCBIN "maps/gen/GroveStreet2Pokecenter.blk"
 
 GroveStreet3_Blocks:
 	INCBIN "maps/gen/GroveStreet3.blk"
@@ -1525,8 +1537,8 @@ GroveBendA12_Blocks:
 GroveStreet12_Blocks:
 	INCBIN "maps/gen/GroveStreet12.blk"
 
-GroveStreet12Home_Blocks:
-	INCBIN "maps/gen/GroveStreet12Home.blk"
+GroveStreet12Pokecenter_Blocks:
+	INCBIN "maps/gen/GroveStreet12Pokecenter.blk"
 
 GroveStreet13_Blocks:
 	INCBIN "maps/gen/GroveStreet13.blk"
@@ -1619,8 +1631,8 @@ AxiomBendA2_Blocks:
 AxiomStreet2_Blocks:
 	INCBIN "maps/gen/AxiomStreet2.blk"
 
-AxiomStreet2Hut_Blocks:
-	INCBIN "maps/gen/AxiomStreet2Hut.blk"
+AxiomStreet2Pokecenter_Blocks:
+	INCBIN "maps/gen/AxiomStreet2Pokecenter.blk"
 
 AxiomStreet2Home1_Blocks:
 	INCBIN "maps/gen/AxiomStreet2Home1.blk"
@@ -1760,6 +1772,9 @@ AxiomBendA12_Blocks:
 AxiomStreet12_Blocks:
 	INCBIN "maps/gen/AxiomStreet12.blk"
 
+AxiomStreet12Pokecenter_Blocks:
+	INCBIN "maps/gen/AxiomStreet12Pokecenter.blk"
+
 AxiomStreet13_Blocks:
 	INCBIN "maps/gen/AxiomStreet13.blk"
 
@@ -1845,8 +1860,8 @@ LotusBendA2_Blocks:
 LotusStreet2_Blocks:
 	INCBIN "maps/gen/LotusStreet2.blk"
 
-LotusStreet2Hut_Blocks:
-	INCBIN "maps/gen/LotusStreet2Hut.blk"
+LotusStreet2Pokecenter_Blocks:
+	INCBIN "maps/gen/LotusStreet2Pokecenter.blk"
 
 LotusStreet3_Blocks:
 	INCBIN "maps/gen/LotusStreet3.blk"
@@ -1935,8 +1950,8 @@ LotusStreet8Pokecenter_Blocks:
 LotusStreet9_Blocks:
 	INCBIN "maps/gen/LotusStreet9.blk"
 
-LotusStreet9Hut_Blocks:
-	INCBIN "maps/gen/LotusStreet9Hut.blk"
+LotusStreet9Pokecenter_Blocks:
+	INCBIN "maps/gen/LotusStreet9Pokecenter.blk"
 
 LotusStreet9Home1_Blocks:
 	INCBIN "maps/gen/LotusStreet9Home1.blk"
@@ -1974,8 +1989,8 @@ LotusStreet11Home1_Blocks:
 LotusStreet12_Blocks:
 	INCBIN "maps/gen/LotusStreet12.blk"
 
-LotusStreet12Hut_Blocks:
-	INCBIN "maps/gen/LotusStreet12Hut.blk"
+LotusStreet12Pokecenter_Blocks:
+	INCBIN "maps/gen/LotusStreet12Pokecenter.blk"
 
 LotusBendA13_Blocks:
 	INCBIN "maps/gen/LotusBendA13.blk"
@@ -2173,8 +2188,8 @@ DisStreet9Home1_Blocks:
 DisStreet10_Blocks:
 	INCBIN "maps/gen/DisStreet10.blk"
 
-DisStreet10Home_Blocks:
-	INCBIN "maps/gen/DisStreet10Home.blk"
+DisStreet10Pokecenter_Blocks:
+	INCBIN "maps/gen/DisStreet10Pokecenter.blk"
 
 DisBendB10_Blocks:
 	INCBIN "maps/gen/DisBendB10.blk"
@@ -2409,6 +2424,12 @@ ENDSECTION
 SECTION "TitheStreet2 Scripts", ROMX
 
 INCLUDE "maps/gen/TitheStreet2.asm"
+
+ENDSECTION
+
+SECTION "TitheStreet2Pokecenter Scripts", ROMX
+
+INCLUDE "maps/gen/TitheStreet2Pokecenter.asm"
 
 ENDSECTION
 
@@ -2688,6 +2709,12 @@ INCLUDE "maps/gen/TitheStreet12.asm"
 
 ENDSECTION
 
+SECTION "TitheStreet12Pokecenter Scripts", ROMX
+
+INCLUDE "maps/gen/TitheStreet12Pokecenter.asm"
+
+ENDSECTION
+
 SECTION "TitheBendA13 Scripts", ROMX
 
 INCLUDE "maps/gen/TitheBendA13.asm"
@@ -2874,9 +2901,9 @@ INCLUDE "maps/gen/GroveStreet2.asm"
 
 ENDSECTION
 
-SECTION "GroveStreet2Home Scripts", ROMX
+SECTION "GroveStreet2Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/GroveStreet2Home.asm"
+INCLUDE "maps/gen/GroveStreet2Pokecenter.asm"
 
 ENDSECTION
 
@@ -3156,9 +3183,9 @@ INCLUDE "maps/gen/GroveStreet12.asm"
 
 ENDSECTION
 
-SECTION "GroveStreet12Home Scripts", ROMX
+SECTION "GroveStreet12Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/GroveStreet12Home.asm"
+INCLUDE "maps/gen/GroveStreet12Pokecenter.asm"
 
 ENDSECTION
 
@@ -3336,9 +3363,9 @@ INCLUDE "maps/gen/AxiomStreet2.asm"
 
 ENDSECTION
 
-SECTION "AxiomStreet2Hut Scripts", ROMX
+SECTION "AxiomStreet2Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/AxiomStreet2Hut.asm"
+INCLUDE "maps/gen/AxiomStreet2Pokecenter.asm"
 
 ENDSECTION
 
@@ -3618,6 +3645,12 @@ INCLUDE "maps/gen/AxiomStreet12.asm"
 
 ENDSECTION
 
+SECTION "AxiomStreet12Pokecenter Scripts", ROMX
+
+INCLUDE "maps/gen/AxiomStreet12Pokecenter.asm"
+
+ENDSECTION
+
 SECTION "AxiomStreet13 Scripts", ROMX
 
 INCLUDE "maps/gen/AxiomStreet13.asm"
@@ -3780,9 +3813,9 @@ INCLUDE "maps/gen/LotusStreet2.asm"
 
 ENDSECTION
 
-SECTION "LotusStreet2Hut Scripts", ROMX
+SECTION "LotusStreet2Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/LotusStreet2Hut.asm"
+INCLUDE "maps/gen/LotusStreet2Pokecenter.asm"
 
 ENDSECTION
 
@@ -3960,9 +3993,9 @@ INCLUDE "maps/gen/LotusStreet9.asm"
 
 ENDSECTION
 
-SECTION "LotusStreet9Hut Scripts", ROMX
+SECTION "LotusStreet9Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/LotusStreet9Hut.asm"
+INCLUDE "maps/gen/LotusStreet9Pokecenter.asm"
 
 ENDSECTION
 
@@ -4038,9 +4071,9 @@ INCLUDE "maps/gen/LotusStreet12.asm"
 
 ENDSECTION
 
-SECTION "LotusStreet12Hut Scripts", ROMX
+SECTION "LotusStreet12Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/LotusStreet12Hut.asm"
+INCLUDE "maps/gen/LotusStreet12Pokecenter.asm"
 
 ENDSECTION
 
@@ -4428,9 +4461,9 @@ INCLUDE "maps/gen/DisStreet10.asm"
 
 ENDSECTION
 
-SECTION "DisStreet10Home Scripts", ROMX
+SECTION "DisStreet10Pokecenter Scripts", ROMX
 
-INCLUDE "maps/gen/DisStreet10Home.asm"
+INCLUDE "maps/gen/DisStreet10Pokecenter.asm"
 
 ENDSECTION
 

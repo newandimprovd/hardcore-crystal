@@ -13,11 +13,11 @@ TitheBendA15Hermit:
 	jumptextfaceplayer TitheBendA15HermitText
 
 TitheBendA15HermitText:
-	text "I used to be a"
-	line "loan officer. Now"
-	para "I'm a loan."
-	line "Somebody owes me"
-	para "an apology."
+	text "The pond is clean."
+	line "That is because"
+	para "I've been drinking"
+	line "all the dirty"
+	para "bits."
 	done
 
 TitheBendA15_MapEvents:

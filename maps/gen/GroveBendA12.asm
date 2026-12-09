@@ -13,11 +13,11 @@ GroveBendA12Hermit:
 	jumptextfaceplayer GroveBendA12HermitText
 
 GroveBendA12HermitText:
-	text "I am the commune's"
-	line "official loner. It"
-	para "is a rotating"
-	line "post. I have held"
-	para "it since spring."
+	text "There is a"
+	line "mushroom here that"
+	para "agrees with"
+	line "everything. I call"
+	para "it my spouse."
 	done
 
 GroveBendA12_MapEvents:

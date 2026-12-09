@@ -12,22 +12,23 @@ GroveStreet3HomeNpc0Script:
 	jumptextfaceplayer GroveStreet3HomeNpc0Text
 
 GroveStreet3HomeNpc0Text:
-	text "The elder says the"
-	line "forest forgives"
-	para "all. The forest"
-	line "has not been"
-	para "consulted. It has"
-	line "been quiet about"
-	para "it."
+	text "Take off your"
+	line "shoes at the door."
+	para "It is not a rule."
+	line "The floor has"
+	para "simply been very"
+	line "emotional lately."
 	done
 
 GroveStreet3HomeNpc1Script:
 	jumptextfaceplayer GroveStreet3HomeNpc1Text
 
 GroveStreet3HomeNpc1Text:
-	text "We are not a cult."
-	line "A cult would have"
-	para "better snacks."
+	text "Grandpa talks to"
+	line "the moss. The"
+	para "moss, I believe,"
+	line "is winning the"
+	para "argument."
 	done
 
 GroveStreet3Home_MapEvents:

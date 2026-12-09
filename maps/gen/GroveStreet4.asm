@@ -16,10 +16,11 @@ GroveStreet4Hermit:
 	jumptextfaceplayer GroveStreet4HermitText
 
 GroveStreet4HermitText:
-	text "I came for"
-	line "silence. The birds"
-	para "are very loud"
-	line "about it."
+	text "Have you tried not"
+	line "fighting? I've"
+	para "been not fighting"
+	line "for years. Nobody"
+	para "asked me to stop."
 	done
 
 GroveStreet4AfterText:

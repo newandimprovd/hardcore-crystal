@@ -16,11 +16,13 @@ DisStreet15Hermit:
 	jumptextfaceplayer DisStreet15HermitText
 
 DisStreet15HermitText:
-	text "A demon asked me"
-	line "for my soul. I"
-	para "said it was in the"
-	line "shop. He is"
-	para "waiting."
+	text "I betrayed a"
+	line "friend for a loan."
+	para "Now I am frozen to"
+	line "the waist. The"
+	para "loan is frozen"
+	line "too. Small"
+	para "comfort."
 	done
 
 DisStreet15AfterText:

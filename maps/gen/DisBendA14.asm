@@ -10,11 +10,11 @@ DisBendA14Hermit:
 	jumptextfaceplayer DisBendA14HermitText
 
 DisBendA14HermitText:
-	text "There is no fire"
-	line "here. There is"
-	para "only the absence"
-	line "of it. That is the"
-	para "cruelty."
+	text "They give us one"
+	line "hour of warmth"
+	para "every century. I"
+	line "do not use it. I"
+	para "am saving it."
 	done
 
 DisBendA14_MapEvents:

@@ -10,13 +10,11 @@ TitheBendA5Hermit:
 	jumptextfaceplayer TitheBendA5HermitText
 
 TitheBendA5HermitText:
-	text "I have a theory"
-	line "that the city is"
-	para "one large building"
-	line "with bad plumbing."
-	para "Nobody listens."
-	line "The plumbing"
-	para "agrees."
+	text "Do not look for"
+	line "the exit. The exit"
+	para "looks for you. It"
+	line "carries a"
+	para "clipboard."
 	done
 
 TitheBendA5_MapEvents:

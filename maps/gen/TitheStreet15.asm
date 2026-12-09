@@ -13,10 +13,11 @@ TitheStreet15Hermit:
 	jumptextfaceplayer TitheStreet15HermitText
 
 TitheStreet15HermitText:
-	text "The city sleeps in"
-	line "shifts. I sleep in"
-	para "the gaps. The gaps"
-	line "pay more."
+	text "A nun told me this"
+	line "glade is blessed."
+	para "It is not. She was"
+	line "just selling the"
+	para "deed."
 	done
 
 TitheStreet15AfterText:

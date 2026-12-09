@@ -13,74 +13,76 @@
 	map_const TITHE_STREET1_HOME1,                      4,  4 ; 10
 	map_const TITHE_BEND_A2,                           16, 14 ; 11
 	map_const TITHE_STREET2,                           19, 16 ; 12
-	map_const TITHE_STREET3,                           19, 16 ; 13
-	map_const TITHE_STREET3_HUT,                        4,  4 ; 14
-	map_const TITHE_BEND_B3,                           14, 16 ; 15
-	map_const TITHE_PLAZA2,                            21, 17 ; 16
-	map_const TITHE_POKECENTER2,                        5,  4 ; 17
-	map_const TITHE_MART2,                              6,  4 ; 18
-	map_const TITHE_HOUSE2,                             6,  6 ; 19
-	map_const TITHE_BOUTIQUE2,                          4,  4 ; 20
-	map_const TITHE_STREET4,                           16, 19 ; 21
-	map_const TITHE_BEND_A5,                           16, 14 ; 22
-	map_const TITHE_STREET5,                           19, 16 ; 23
-	map_const TITHE_STREET5_POKECENTER,                 5,  4 ; 24
-	map_const TITHE_BEND_B5,                           14, 16 ; 25
-	map_const TITHE_PLAZA3,                            21, 16 ; 26
-	map_const TITHE_POKECENTER3,                        5,  4 ; 27
-	map_const TITHE_MART3,                              6,  4 ; 28
-	map_const TITHE_HOUSE3,                             4,  4 ; 29
-	map_const TITHE_VESTRY,                             5,  9 ; 30
-	map_const TITHE_STREET6,                           16, 22 ; 31
-	map_const TITHE_STREET6_POKECENTER,                 5,  4 ; 32
-	map_const TITHE_STREET6_HOME1,                      4,  4 ; 33
-	map_const TITHE_BEND_A7,                           16, 14 ; 34
-	map_const TITHE_STREET7,                           19, 16 ; 35
-	map_const TITHE_STREET7_HOME,                       4,  4 ; 36
-	map_const TITHE_STREET7_HOME1,                      4,  4 ; 37
-	map_const TITHE_BEND_B7,                           14, 16 ; 38
-	map_const TITHE_PLAZA4,                            19, 15 ; 39
-	map_const TITHE_POKECENTER4,                        5,  4 ; 40
-	map_const TITHE_MART4,                              6,  4 ; 41
-	map_const TITHE_HOUSE4,                             6,  6 ; 42
-	map_const TITHE_BOUTIQUE4,                          4,  4 ; 43
-	map_const TITHE_STREET8,                           16, 19 ; 44
-	map_const TITHE_BEND_A9,                           16, 14 ; 45
-	map_const TITHE_STREET9,                           19, 16 ; 46
-	map_const TITHE_STREET9_POKECENTER,                 5,  4 ; 47
-	map_const TITHE_BEND_B9,                           14, 16 ; 48
-	map_const TITHE_STREET10,                          16, 19 ; 49
-	map_const TITHE_PLAZA5,                            19, 17 ; 50
-	map_const TITHE_POKECENTER5,                        5,  4 ; 51
-	map_const TITHE_MART5,                              6,  4 ; 52
-	map_const TITHE_HOUSE5,                             4,  4 ; 53
-	map_const TITHE_EVIDENCE_ROOM,                      5,  9 ; 54
-	map_const TITHE_STREET11,                          16, 22 ; 55
-	map_const TITHE_STREET11_POKECENTER,                5,  4 ; 56
-	map_const TITHE_STREET11_HOME1,                     4,  4 ; 57
-	map_const TITHE_STREET12,                          16, 19 ; 58
-	map_const TITHE_BEND_A13,                          16, 14 ; 59
-	map_const TITHE_STREET13,                          19, 16 ; 60
-	map_const TITHE_STREET13_HOME,                      4,  4 ; 61
-	map_const TITHE_BEND_B13,                          14, 16 ; 62
-	map_const TITHE_PLAZA6,                            21, 16 ; 63
-	map_const TITHE_POKECENTER6,                        5,  4 ; 64
-	map_const TITHE_MART6,                              6,  4 ; 65
-	map_const TITHE_HOUSE6,                             4,  4 ; 66
-	map_const TITHE_BOUTIQUE6,                          4,  4 ; 67
-	map_const TITHE_STREET14,                          16, 19 ; 68
-	map_const TITHE_STREET14_POKECENTER,                5,  4 ; 69
-	map_const TITHE_BEND_A15,                          16, 14 ; 70
-	map_const TITHE_STREET15,                          19, 16 ; 71
-	map_const TITHE_STREET15_HOME,                      4,  4 ; 72
-	map_const TITHE_BEND_B15,                          14, 16 ; 73
-	map_const TITHE_PLAZA7,                            29, 17 ; 74
-	map_const TITHE_POKECENTER7,                        5,  4 ; 75
-	map_const TITHE_MART7,                              6,  4 ; 76
-	map_const TITHE_RECTORY,                            6,  6 ; 77
-	map_const TITHE_SCHOOL,                             6,  6 ; 78
-	map_const TITHE_ALMSHOUSE,                          6,  6 ; 79
-	map_const TITHE_CATHEDRAL,                          5,  9 ; 80
+	map_const TITHE_STREET2_POKECENTER,                 5,  4 ; 13
+	map_const TITHE_STREET3,                           19, 16 ; 14
+	map_const TITHE_STREET3_HUT,                        4,  4 ; 15
+	map_const TITHE_BEND_B3,                           14, 16 ; 16
+	map_const TITHE_PLAZA2,                            21, 17 ; 17
+	map_const TITHE_POKECENTER2,                        5,  4 ; 18
+	map_const TITHE_MART2,                              6,  4 ; 19
+	map_const TITHE_HOUSE2,                             6,  6 ; 20
+	map_const TITHE_BOUTIQUE2,                          4,  4 ; 21
+	map_const TITHE_STREET4,                           16, 19 ; 22
+	map_const TITHE_BEND_A5,                           16, 14 ; 23
+	map_const TITHE_STREET5,                           19, 16 ; 24
+	map_const TITHE_STREET5_POKECENTER,                 5,  4 ; 25
+	map_const TITHE_BEND_B5,                           14, 16 ; 26
+	map_const TITHE_PLAZA3,                            21, 16 ; 27
+	map_const TITHE_POKECENTER3,                        5,  4 ; 28
+	map_const TITHE_MART3,                              6,  4 ; 29
+	map_const TITHE_HOUSE3,                             4,  4 ; 30
+	map_const TITHE_VESTRY,                             5,  9 ; 31
+	map_const TITHE_STREET6,                           16, 22 ; 32
+	map_const TITHE_STREET6_POKECENTER,                 5,  4 ; 33
+	map_const TITHE_STREET6_HOME1,                      4,  4 ; 34
+	map_const TITHE_BEND_A7,                           16, 14 ; 35
+	map_const TITHE_STREET7,                           19, 16 ; 36
+	map_const TITHE_STREET7_HOME,                       4,  4 ; 37
+	map_const TITHE_STREET7_HOME1,                      4,  4 ; 38
+	map_const TITHE_BEND_B7,                           14, 16 ; 39
+	map_const TITHE_PLAZA4,                            19, 15 ; 40
+	map_const TITHE_POKECENTER4,                        5,  4 ; 41
+	map_const TITHE_MART4,                              6,  4 ; 42
+	map_const TITHE_HOUSE4,                             6,  6 ; 43
+	map_const TITHE_BOUTIQUE4,                          4,  4 ; 44
+	map_const TITHE_STREET8,                           16, 19 ; 45
+	map_const TITHE_BEND_A9,                           16, 14 ; 46
+	map_const TITHE_STREET9,                           19, 16 ; 47
+	map_const TITHE_STREET9_POKECENTER,                 5,  4 ; 48
+	map_const TITHE_BEND_B9,                           14, 16 ; 49
+	map_const TITHE_STREET10,                          16, 19 ; 50
+	map_const TITHE_PLAZA5,                            19, 17 ; 51
+	map_const TITHE_POKECENTER5,                        5,  4 ; 52
+	map_const TITHE_MART5,                              6,  4 ; 53
+	map_const TITHE_HOUSE5,                             4,  4 ; 54
+	map_const TITHE_EVIDENCE_ROOM,                      5,  9 ; 55
+	map_const TITHE_STREET11,                          16, 22 ; 56
+	map_const TITHE_STREET11_POKECENTER,                5,  4 ; 57
+	map_const TITHE_STREET11_HOME1,                     4,  4 ; 58
+	map_const TITHE_STREET12,                          16, 19 ; 59
+	map_const TITHE_STREET12_POKECENTER,                5,  4 ; 60
+	map_const TITHE_BEND_A13,                          16, 14 ; 61
+	map_const TITHE_STREET13,                          19, 16 ; 62
+	map_const TITHE_STREET13_HOME,                      4,  4 ; 63
+	map_const TITHE_BEND_B13,                          14, 16 ; 64
+	map_const TITHE_PLAZA6,                            21, 16 ; 65
+	map_const TITHE_POKECENTER6,                        5,  4 ; 66
+	map_const TITHE_MART6,                              6,  4 ; 67
+	map_const TITHE_HOUSE6,                             4,  4 ; 68
+	map_const TITHE_BOUTIQUE6,                          4,  4 ; 69
+	map_const TITHE_STREET14,                          16, 19 ; 70
+	map_const TITHE_STREET14_POKECENTER,                5,  4 ; 71
+	map_const TITHE_BEND_A15,                          16, 14 ; 72
+	map_const TITHE_STREET15,                          19, 16 ; 73
+	map_const TITHE_STREET15_HOME,                      4,  4 ; 74
+	map_const TITHE_BEND_B15,                          14, 16 ; 75
+	map_const TITHE_PLAZA7,                            29, 17 ; 76
+	map_const TITHE_POKECENTER7,                        5,  4 ; 77
+	map_const TITHE_MART7,                              6,  4 ; 78
+	map_const TITHE_RECTORY,                            6,  6 ; 79
+	map_const TITHE_SCHOOL,                             6,  6 ; 80
+	map_const TITHE_ALMSHOUSE,                          6,  6 ; 81
+	map_const TITHE_CATHEDRAL,                          5,  9 ; 82
 	endgroup
 
 	newgroup AREA2                ; 28
@@ -93,7 +95,7 @@
 	map_const GROVE_STREET1_POKECENTER,                 5,  4 ;  7
 	map_const GROVE_BEND_A2,                           16, 14 ;  8
 	map_const GROVE_STREET2,                           19, 16 ;  9
-	map_const GROVE_STREET2_HOME,                       4,  4 ; 10
+	map_const GROVE_STREET2_POKECENTER,                 5,  4 ; 10
 	map_const GROVE_STREET3,                           22, 16 ; 11
 	map_const GROVE_STREET3_HOME,                       4,  4 ; 12
 	map_const GROVE_STREET3_HOME1,                      4,  4 ; 13
@@ -140,7 +142,7 @@
 	map_const GROVE_STREET11_HOME1,                     4,  4 ; 54
 	map_const GROVE_BEND_A12,                          16, 14 ; 55
 	map_const GROVE_STREET12,                          22, 16 ; 56
-	map_const GROVE_STREET12_HOME,                      4,  4 ; 57
+	map_const GROVE_STREET12_POKECENTER,                5,  4 ; 57
 	map_const GROVE_STREET13,                          22, 16 ; 58
 	map_const GROVE_STREET13_HUT,                       4,  4 ; 59
 	map_const GROVE_BEND_B13,                          14, 16 ; 60
@@ -173,7 +175,7 @@
 	map_const AXIOM_STREET1_POKECENTER,                 5,  4 ;  7
 	map_const AXIOM_BEND_A2,                           16, 14 ;  8
 	map_const AXIOM_STREET2,                           22, 16 ;  9
-	map_const AXIOM_STREET2_HUT,                        4,  4 ; 10
+	map_const AXIOM_STREET2_POKECENTER,                 5,  4 ; 10
 	map_const AXIOM_STREET2_HOME1,                      4,  4 ; 11
 	map_const AXIOM_STREET3,                           22, 16 ; 12
 	map_const AXIOM_STREET3_HOME,                       4,  4 ; 13
@@ -220,24 +222,25 @@
 	map_const AXIOM_STREET11_HOME1,                     4,  4 ; 54
 	map_const AXIOM_BEND_A12,                          16, 14 ; 55
 	map_const AXIOM_STREET12,                          22, 16 ; 56
-	map_const AXIOM_STREET13,                          19, 16 ; 57
-	map_const AXIOM_STREET13_HUT,                       4,  4 ; 58
-	map_const AXIOM_BEND_B13,                          14, 16 ; 59
-	map_const AXIOM_PLAZA6,                            21, 16 ; 60
-	map_const AXIOM_POKECENTER6,                        5,  4 ; 61
-	map_const AXIOM_MART6,                              6,  4 ; 62
-	map_const AXIOM_HOUSE6,                             4,  4 ; 63
-	map_const AXIOM_BOUTIQUE6,                          4,  4 ; 64
-	map_const AXIOM_STREET14,                          16, 22 ; 65
-	map_const AXIOM_STREET14_POKECENTER,                5,  4 ; 66
-	map_const AXIOM_STREET14_HOME1,                     4,  4 ; 67
-	map_const AXIOM_STREET15,                          16, 22 ; 68
-	map_const AXIOM_STREET15_HOME,                      4,  4 ; 69
-	map_const AXIOM_PLAZA7,                            21, 15 ; 70
-	map_const AXIOM_POKECENTER7,                        5,  4 ; 71
-	map_const AXIOM_MART7,                              6,  4 ; 72
-	map_const AXIOM_HOUSE7,                             6,  6 ; 73
-	map_const AXIOM_MAYORALTY,                          5,  9 ; 74
+	map_const AXIOM_STREET12_POKECENTER,                5,  4 ; 57
+	map_const AXIOM_STREET13,                          19, 16 ; 58
+	map_const AXIOM_STREET13_HUT,                       4,  4 ; 59
+	map_const AXIOM_BEND_B13,                          14, 16 ; 60
+	map_const AXIOM_PLAZA6,                            21, 16 ; 61
+	map_const AXIOM_POKECENTER6,                        5,  4 ; 62
+	map_const AXIOM_MART6,                              6,  4 ; 63
+	map_const AXIOM_HOUSE6,                             4,  4 ; 64
+	map_const AXIOM_BOUTIQUE6,                          4,  4 ; 65
+	map_const AXIOM_STREET14,                          16, 22 ; 66
+	map_const AXIOM_STREET14_POKECENTER,                5,  4 ; 67
+	map_const AXIOM_STREET14_HOME1,                     4,  4 ; 68
+	map_const AXIOM_STREET15,                          16, 22 ; 69
+	map_const AXIOM_STREET15_HOME,                      4,  4 ; 70
+	map_const AXIOM_PLAZA7,                            21, 15 ; 71
+	map_const AXIOM_POKECENTER7,                        5,  4 ; 72
+	map_const AXIOM_MART7,                              6,  4 ; 73
+	map_const AXIOM_HOUSE7,                             6,  6 ; 74
+	map_const AXIOM_MAYORALTY,                          5,  9 ; 75
 	endgroup
 
 	newgroup AREA4                ; 30
@@ -250,7 +253,7 @@
 	map_const LOTUS_STREET1_POKECENTER,                 5,  4 ;  7
 	map_const LOTUS_BEND_A2,                           16, 14 ;  8
 	map_const LOTUS_STREET2,                           22, 16 ;  9
-	map_const LOTUS_STREET2_HUT,                        4,  4 ; 10
+	map_const LOTUS_STREET2_POKECENTER,                 5,  4 ; 10
 	map_const LOTUS_STREET3,                           19, 16 ; 11
 	map_const LOTUS_BEND_B3,                           14, 16 ; 12
 	map_const LOTUS_PLAZA2,                            21, 16 ; 13
@@ -280,7 +283,7 @@
 	map_const LOTUS_STREET8,                           22, 16 ; 37
 	map_const LOTUS_STREET8_POKECENTER,                 5,  4 ; 38
 	map_const LOTUS_STREET9,                           19, 16 ; 39
-	map_const LOTUS_STREET9_HUT,                        4,  4 ; 40
+	map_const LOTUS_STREET9_POKECENTER,                 5,  4 ; 40
 	map_const LOTUS_STREET9_HOME1,                      4,  4 ; 41
 	map_const LOTUS_BEND_B9,                           14, 16 ; 42
 	map_const LOTUS_STREET10,                          16, 22 ; 43
@@ -293,7 +296,7 @@
 	map_const LOTUS_STREET11_POKECENTER,                5,  4 ; 50
 	map_const LOTUS_STREET11_HOME1,                     4,  4 ; 51
 	map_const LOTUS_STREET12,                          16, 19 ; 52
-	map_const LOTUS_STREET12_HUT,                       4,  4 ; 53
+	map_const LOTUS_STREET12_POKECENTER,                5,  4 ; 53
 	map_const LOTUS_BEND_A13,                          16, 14 ; 54
 	map_const LOTUS_STREET13,                          22, 16 ; 55
 	map_const LOTUS_STREET13_HUT,                       4,  4 ; 56
@@ -361,7 +364,7 @@
 	map_const DIS_STREET9_POKECENTER,                   5,  4 ; 40
 	map_const DIS_STREET9_HOME1,                        4,  4 ; 41
 	map_const DIS_STREET10,                            22, 16 ; 42
-	map_const DIS_STREET10_HOME,                        4,  4 ; 43
+	map_const DIS_STREET10_POKECENTER,                  5,  4 ; 43
 	map_const DIS_BEND_B10,                            14, 16 ; 44
 	map_const DIS_PLAZA5,                              19, 16 ; 45
 	map_const DIS_POKECENTER5,                          5,  4 ; 46

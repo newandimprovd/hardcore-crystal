@@ -13,11 +13,13 @@ TitheBendB9Hermit:
 	jumptextfaceplayer TitheBendB9HermitText
 
 TitheBendB9HermitText:
-	text "Everything in the"
-	line "city is for sale,"
-	para "including the"
-	line "sale. I came here"
-	para "to be unlisted."
+	text "They say the meek"
+	line "shall inherit the"
+	para "earth. The meek"
+	line "are still on a"
+	para "waitlist. I am"
+	line "number nine"
+	para "thousand."
 	done
 
 TitheBendB9_MapEvents:

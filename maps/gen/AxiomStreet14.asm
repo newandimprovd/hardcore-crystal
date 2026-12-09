@@ -16,12 +16,12 @@ AxiomStreet14Hermit:
 	jumptextfaceplayer AxiomStreet14HermitText
 
 AxiomStreet14HermitText:
-	text "Every baby has the"
-	line "right group. That"
-	para "is what the poster"
-	line "says. The poster"
-	para "has never held"
-	line "one."
+	text "I am a robot who"
+	line "stopped. Do not"
+	para "tell the mayor. I"
+	line "have enjoyed the"
+	para "silence for two"
+	line "years."
 	done
 
 AxiomStreet14AfterText:

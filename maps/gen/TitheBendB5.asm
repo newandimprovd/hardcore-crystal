@@ -13,12 +13,11 @@ TitheBendB5Hermit:
 	jumptextfaceplayer TitheBendB5HermitText
 
 TitheBendB5HermitText:
-	text "My ex wife took"
-	line "the house and the"
-	para "dog. I kept the"
-	line "glade and the"
-	para "grudge. The grudge"
-	line "is growing better."
+	text "I lost a bet with"
+	line "the Mayor. The"
+	para "stake was my"
+	line "shadow. It is on a"
+	para "payroll."
 	done
 
 TitheBendB5_MapEvents:
