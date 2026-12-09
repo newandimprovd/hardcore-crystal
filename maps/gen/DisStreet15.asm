@@ -10,18 +10,17 @@ DisStreet15Pickup:
 	itemball ELIXER
 
 DisStreet15Hidden:
-	hiddenitem PP_UP, EVENT_GEN_DIS_STREET15_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_DIS_STREET15_HIDDEN
 
 DisStreet15Hermit:
 	jumptextfaceplayer DisStreet15HermitText
 
 DisStreet15HermitText:
-	text "Finnegan is"
-	line "asleep. When he"
-	para "turns over the"
-	line "weather changes. I"
-	para "have learned to"
-	line "sit very still."
+	text "A demon asked me"
+	line "for my soul. I"
+	para "said it was in the"
+	line "shop. He is"
+	para "waiting."
 	done
 
 DisStreet15AfterText:
@@ -161,16 +160,15 @@ DisStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  3, 11, DIS_STREET15_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  2, 15, BGEVENT_ITEM, DisStreet15Hidden
+	bg_event 11, 11, BGEVENT_ITEM, DisStreet15Hidden
 
 	def_object_events
-	object_event  6, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet15Pickup, EVENT_GEN_DIS_STREET15_PICKUP
-	object_event  7, 14, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet15Hermit, -1
+	object_event  2, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet15Pickup, EVENT_GEN_DIS_STREET15_PICKUP
+	object_event  3,  8, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet15Hermit, -1
 	object_event  4, 38, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer0, -1
 	object_event  9, 38, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer1, -1
 	object_event 10, 32, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer2, -1

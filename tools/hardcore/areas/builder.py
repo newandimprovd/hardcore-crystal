@@ -145,7 +145,9 @@ def furnish_lane(w, g, m, reserve, total_lanes=75):
         if hi_ == 0 and getattr(m, "way", False):  # alpha 3.4: a waystation, a Pokecenter in the glade (areas/waystations.py)
             w.flag(f"EVENT_GEN_{m.const}_WAYGIFT")  # keeps the flag numbers of everything after it where they were
             pokecenter_interior(g, f"{m.name}Pokecenter", door, m.landmark, [Text(speech)])
-            w.spawns.append((f"{tag_.upper()}_WAY{m.name[len(tag_) + 6:]}", m, door.x, door.y + 1))
+            ref = list(getattr(door, "front", (door.x, door.y + 1)))  # turn.rotate moves it with the lane
+            m.cell_refs = getattr(m, "cell_refs", []) + [ref]
+            w.spawns.append((f"{tag_.upper()}_WAY{m.name[len(tag_) + 6:]}", m, ref))
             continue
         hut_interior(g, w, f"{m.name}Hut{hi_ or ''}", door, m.landmark, sprite_pal, speech, after, item)
     cells = [cl for gd in getattr(m, "glades", []) for cl in gd["cells"]]
@@ -380,7 +382,7 @@ def turned_run(w, g, rng, act, below, lanes_no, trainers, direction):
         H = rows * counts.GAP + 7
         a_lane = turn.arg_for(lane_side_in, prev.exit[1], cw, W, H, k)
         m, s = trail(g, name, kit, rng, trainers=trs, landmark=act.landmark, a=a_lane, music=act.music, neck=0, gate=None, w=w,
-                     pal=act.pal, raw=True)
+                     pal=act.pal, raw=True, rot=k)
         m.entry, m.exit = ("S", m.a), ("N", m.a_out)
         pickup(w, m, reserve=len(s))
         furnish_lane(w, g, m, reserve=len(s))

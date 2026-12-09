@@ -10,11 +10,12 @@ DisBendB14Hermit:
 	jumptextfaceplayer DisBendB14HermitText
 
 DisBendB14HermitText:
-	text "I am a traitor by"
-	line "profession. It is"
-	para "a respectable line"
-	line "of work down here."
-	para "We have a guild."
+	text "Finnegan is"
+	line "asleep. When he"
+	para "turns over the"
+	line "weather changes. I"
+	para "have learned to"
+	line "sit very still."
 	done
 
 DisBendB14_MapEvents:

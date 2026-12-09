@@ -11,13 +11,11 @@ AxiomStreet15HomeNpc0Script:
 	jumptextfaceplayer AxiomStreet15HomeNpc0Text
 
 AxiomStreet15HomeNpc0Text:
-	text "The city optimizes"
-	line "everything. It"
-	para "optimized my"
-	line "bedtime, my"
-	para "breakfast and,"
-	line "last month, my"
-	para "opinions."
+	text "My wife was"
+	line "reassigned to a"
+	para "better wife. I am"
+	line "told it was a"
+	para "lateral move."
 	done
 
 AxiomStreet15Home_MapEvents:

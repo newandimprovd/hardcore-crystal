@@ -30,19 +30,18 @@ LotusStreet7HutDweller:
 	end
 
 LotusStreet7HutDwellerText:
-	text "I speak with the"
-	line "gulls. They only"
-	para "ever say mine,"
-	line "mine, mine. We"
-	para "have found common"
-	line "ground."
+	text "My yacht is a deck"
+	line "chair with"
+	para "ambition."
 	done
 
 LotusStreet7HutDwellerAfterText:
-	text "The seagulls here"
-	line "are on a retainer."
-	para "Do not feed them."
-	line "They report."
+	text "The boss has maids"
+	line "and a moat. I have"
+	para "a towel and a"
+	line "conscience. The"
+	para "towel is more"
+	line "useful."
 	done
 
 LotusStreet7HutDwellerNoRoomText:

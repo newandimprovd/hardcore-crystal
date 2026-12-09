@@ -13,11 +13,10 @@ TitheBendA13Hermit:
 	jumptextfaceplayer TitheBendA13HermitText
 
 TitheBendA13HermitText:
-	text "Everything in the"
-	line "city is for sale,"
-	para "including the"
-	line "sale. I came here"
-	para "to be unlisted."
+	text "The Mayor promised"
+	line "me a house. I am"
+	para "living in his"
+	line "promise. It leaks."
 	done
 
 TitheBendA13_MapEvents:

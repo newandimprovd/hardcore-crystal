@@ -11,12 +11,12 @@ AxiomStreet15Home1Npc0Script:
 	jumptextfaceplayer AxiomStreet15Home1Npc0Text
 
 AxiomStreet15Home1Npc0Text:
-	text "Everyone here is"
-	line "the right type."
-	para "The trouble is"
-	line "that the type is"
-	para "occasionally"
-	line "wrong."
+	text "I submit a form"
+	line "each week"
+	para "confirming I am"
+	line "happy. The form is"
+	para "longer than the"
+	line "happiness."
 	done
 
 AxiomStreet15Home1_MapEvents:

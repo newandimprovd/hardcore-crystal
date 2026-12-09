@@ -15,13 +15,12 @@ DisStreet11PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet11PokecenterNpc0Text
 
 DisStreet11PokecenterNpc0Text:
-	text "I am told the"
-	line "Adversary weeps"
-	para "from three faces."
-	line "I have never"
-	para "checked. Weeping"
-	line "is not my"
-	para "department."
+	text "I am the last"
+	line "honest man down"
+	para "here. Not by"
+	line "choice. I could"
+	para "not find the other"
+	line "kind."
 	done
 
 DisStreet11Pokecenter_MapEvents:

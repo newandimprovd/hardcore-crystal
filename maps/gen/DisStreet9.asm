@@ -16,10 +16,12 @@ DisStreet9Hermit:
 	jumptextfaceplayer DisStreet9HermitText
 
 DisStreet9HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "I came to Judecca"
+	line "for the view."
+	para "There is no view."
+	line "Only a very still"
+	para "lake and a man who"
+	line "snores."
 	done
 
 DisStreet9AfterText:

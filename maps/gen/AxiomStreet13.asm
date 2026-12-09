@@ -10,18 +10,18 @@ AxiomStreet13Pickup:
 	itemball SUPER_POTION
 
 AxiomStreet13Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET13_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET13_HIDDEN
 
 AxiomStreet13Hermit:
 	jumptextfaceplayer AxiomStreet13HermitText
 
 AxiomStreet13HermitText:
-	text "Do not tell them"
-	line "where I am. They"
-	para "will say they"
-	line "already know. It"
-	para "is a bluff."
-	line "Probably."
+	text "If you are a"
+	line "human, do not hum."
+	para "Humming is"
+	line "deviant. My heart"
+	para "still does it"
+	line "every night."
 	done
 
 AxiomStreet13AfterText:
@@ -147,15 +147,17 @@ AxiomStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 21, 19, AXIOM_STREET13_HUT, 1
+	warp_event  7, 19, AXIOM_STREET13_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 11, BGEVENT_ITEM, AxiomStreet13Hidden
+	bg_event 24, 16, BGEVENT_ITEM, AxiomStreet13Hidden
 
 	def_object_events
-	object_event 17, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet13Pickup, EVENT_GEN_AXIOM_STREET13_PICKUP
-	object_event  9, 19, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet13Hermit, -1
+	object_event 16, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet13Pickup, EVENT_GEN_AXIOM_STREET13_PICKUP
+	object_event 24, 17, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet13Hermit, -1
 	object_event  5,  6, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer0, -1
 	object_event 11,  6, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer1, -1
 	object_event 11, 11, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer2, -1

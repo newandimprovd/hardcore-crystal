@@ -13,11 +13,12 @@ LotusBendB15Hermit:
 	jumptextfaceplayer LotusBendB15HermitText
 
 LotusBendB15HermitText:
-	text "I live in a shell."
-	line "I cannot remember"
-	para "who was in it"
-	line "before. We share"
-	para "the lease."
+	text "I came for the"
+	line "sun. I stayed for"
+	para "the sunburn. It is"
+	line "the only thing"
+	para "that has ever"
+	line "clung to me."
 	done
 
 LotusBendB15_MapEvents:

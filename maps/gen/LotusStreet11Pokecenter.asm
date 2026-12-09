@@ -15,11 +15,10 @@ LotusStreet11PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet11PokecenterNpc0Text
 
 LotusStreet11PokecenterNpc0Text:
-	text "I saw a trainer"
-	line "yawn mid-attack."
-	para "It was the most"
-	line "honest violence I"
-	para "have ever seen."
+	text "The sand is warm"
+	line "and the future is"
+	para "not. I choose the"
+	line "sand."
 	done
 
 LotusStreet11Pokecenter_MapEvents:

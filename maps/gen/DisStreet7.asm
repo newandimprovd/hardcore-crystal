@@ -16,10 +16,9 @@ DisStreet7Hermit:
 	jumptextfaceplayer DisStreet7HermitText
 
 DisStreet7HermitText:
-	text "The only company"
-	line "here is regret. At"
-	para "least he is"
-	line "punctual."
+	text "The river is not"
+	line "water. It's"
+	para "deadlines."
 	done
 
 DisStreet7AfterText:

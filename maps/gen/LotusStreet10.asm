@@ -16,12 +16,11 @@ LotusStreet10Hermit:
 	jumptextfaceplayer LotusStreet10HermitText
 
 LotusStreet10HermitText:
-	text "A man in a white"
-	line "suit asked if I am"
-	para "happy. I said"
-	line "relaxed. He smiled"
-	para "and left. I have"
-	line "not slept since."
+	text "I lie so still the"
+	line "seagulls file me"
+	para "as furniture. I"
+	line "have been rated"
+	para "very comfortable."
 	done
 
 LotusStreet10PurgFlagScript:

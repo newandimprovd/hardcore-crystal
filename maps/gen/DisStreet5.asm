@@ -9,6 +9,9 @@ DisStreet5_MapScripts:
 DisStreet5Pickup:
 	itemball TM_HYPER_BEAM
 
+DisStreet5Hidden:
+	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET5_HIDDEN
+
 DisStreet5GiftHermit:
 	faceplayer
 	opentext
@@ -182,14 +185,17 @@ DisStreet5_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 21,  7, DIS_STREET5_POKECENTER, 1
+	warp_event  5,  5, DIS_STREET5_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 10,  6, BGEVENT_ITEM, DisStreet5Hidden
 
 	def_object_events
-	object_event 14, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet5Pickup, EVENT_GEN_DIS_STREET5_PICKUP
-	object_event 18, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet5GiftHermit, -1
+	object_event 11,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet5Pickup, EVENT_GEN_DIS_STREET5_PICKUP
+	object_event 24,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet5GiftHermit, -1
 	object_event  5, 14, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer0, -1
 	object_event  5, 19, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer1, -1
 	object_event 11, 14, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer2, -1

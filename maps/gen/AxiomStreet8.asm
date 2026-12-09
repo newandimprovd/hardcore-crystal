@@ -10,18 +10,18 @@ AxiomStreet8Pickup:
 	itemball TM_CURSE
 
 AxiomStreet8Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET8_HIDDEN
+	hiddenitem REVIVE, EVENT_GEN_AXIOM_STREET8_HIDDEN
 
 AxiomStreet8Hermit:
 	jumptextfaceplayer AxiomStreet8HermitText
 
 AxiomStreet8HermitText:
-	text "The patrol bots"
-	line "like dull people."
-	para "I became dull. It"
-	line "saved my life and"
-	para "ruined my"
-	line "personality."
+	text "I used to be a"
+	line "gene auditor. I"
+	para "audited myself"
+	line "once. I have been"
+	para "in this glade ever"
+	line "since."
 	done
 
 AxiomStreet8AfterText:

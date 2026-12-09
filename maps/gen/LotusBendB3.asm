@@ -13,12 +13,12 @@ LotusBendB3Hermit:
 	jumptextfaceplayer LotusBendB3HermitText
 
 LotusBendB3HermitText:
-	text "A maid in the"
-	line "mansion once"
-	para "smiled at me. I"
-	line "have been in love"
-	para "with the mansion"
-	line "ever since."
+	text "Do not mention the"
+	line "mansion on the"
+	para "hill. The hill is"
+	line "listening. It is"
+	para "also paying the"
+	line "bills."
 	done
 
 LotusBendB3_MapEvents:

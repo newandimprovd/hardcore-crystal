@@ -13,12 +13,10 @@ GroveStreet8Hermit:
 	jumptextfaceplayer GroveStreet8HermitText
 
 GroveStreet8HermitText:
-	text "A mushroom told me"
-	line "to leave the"
-	para "tribe. I did. It"
-	line "was the same"
-	para "mushroom that told"
-	line "me to join."
+	text "I quit the hunt."
+	line "Now I gather. The"
+	para "salad has so far"
+	line "not fought back."
 	done
 
 GroveStreet8AfterText:

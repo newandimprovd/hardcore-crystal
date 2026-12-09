@@ -11,13 +11,12 @@ GroveStreet14Home1Npc0Script:
 	jumptextfaceplayer GroveStreet14Home1Npc0Text
 
 GroveStreet14Home1Npc0Text:
-	text "We share"
-	line "everything here."
-	para "Last week we"
-	line "shared a mushroom."
-	para "Three of us are"
-	line "still talking to"
-	para "the ceiling."
+	text "We hold no private"
+	line "property. We do"
+	para "hold a private"
+	line "grudge. It is"
+	para "communal, so it is"
+	line "fine."
 	done
 
 GroveStreet14Home1_MapEvents:

@@ -52,12 +52,11 @@ AxiomStreet6Hermit:
 	jumptextfaceplayer AxiomStreet6HermitText
 
 AxiomStreet6HermitText:
-	text "I keep a plant. It"
-	line "has not been"
-	para "assigned a group."
-	line "It is the freest"
-	para "thing in the"
-	line "country."
+	text "I broke a rule."
+	line "The punishment is"
+	para "to explain it to a"
+	line "form. The form has"
+	para "no field for it."
 	done
 
 AxiomStreet6AfterText:

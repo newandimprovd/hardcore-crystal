@@ -13,12 +13,11 @@ TitheBendB9Hermit:
 	jumptextfaceplayer TitheBendB9HermitText
 
 TitheBendB9HermitText:
-	text "My landlord is the"
-	line "church and my"
-	para "church is the"
-	line "landlord. I pray"
-	para "rent and I pay"
-	line "prayers."
+	text "Everything in the"
+	line "city is for sale,"
+	para "including the"
+	line "sale. I came here"
+	para "to be unlisted."
 	done
 
 TitheBendB9_MapEvents:
@@ -29,8 +28,8 @@ TitheBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 10, BGEVENT_ITEM, TitheBendB9Hidden
+	bg_event 17, 16, BGEVENT_ITEM, TitheBendB9Hidden
 
 	def_object_events
-	object_event 18, 12, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
+	object_event 21, 21, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
 

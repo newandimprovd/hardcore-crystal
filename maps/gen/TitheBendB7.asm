@@ -13,11 +13,12 @@ TitheBendB7Hermit:
 	jumptextfaceplayer TitheBendB7HermitText
 
 TitheBendB7HermitText:
-	text "I lost a bet with"
-	line "the Mayor. The"
-	para "stake was my"
-	line "shadow. It is on a"
-	para "payroll."
+	text "The noise of the"
+	line "city followed me"
+	para "here and sat down."
+	line "We do not speak."
+	para "It is a mutual"
+	line "understanding."
 	done
 
 TitheBendB7_MapEvents:

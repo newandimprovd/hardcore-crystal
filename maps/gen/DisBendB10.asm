@@ -13,11 +13,13 @@ DisBendB10Hermit:
 	jumptextfaceplayer DisBendB10HermitText
 
 DisBendB10HermitText:
-	text "The ice here is"
-	line "very honest. It"
-	para "never melts for"
-	line "anyone. I find it"
-	para "refreshing."
+	text "I am told the"
+	line "Adversary weeps"
+	para "from three faces."
+	line "I have never"
+	para "checked. Weeping"
+	line "is not my"
+	para "department."
 	done
 
 DisBendB10_MapEvents:

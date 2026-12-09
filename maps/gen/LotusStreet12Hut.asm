@@ -30,18 +30,19 @@ LotusStreet12HutDweller:
 	end
 
 LotusStreet12HutDwellerText:
-	text "I wanted to be"
-	line "loved. I settled"
-	para "for being tanned."
+	text "I live in a shell."
+	line "I cannot remember"
+	para "who was in it"
+	line "before. We share"
+	para "the lease."
 	done
 
 LotusStreet12HutDwellerAfterText:
-	text "Every crime here"
-	line "is paid in"
-	para "advance. It makes"
-	line "the weather"
-	para "pleasant and the"
-	line "murders polite."
+	text "They say a"
+	line "crimelord owns the"
+	para "coast. I think the"
+	line "coast owns him. He"
+	para "just signs."
 	done
 
 LotusStreet12HutDwellerNoRoomText:

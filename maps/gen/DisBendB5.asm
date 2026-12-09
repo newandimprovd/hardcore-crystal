@@ -13,12 +13,12 @@ DisBendB5Hermit:
 	jumptextfaceplayer DisBendB5HermitText
 
 DisBendB5HermitText:
-	text "The wind comes"
-	line "from the wings of"
-	para "something large. I"
-	line "choose not to look"
-	para "up. I have good"
-	line "habits."
+	text "I loved someone"
+	line "enough to sell her"
+	para "out. The"
+	line "accounting"
+	para "afterwards was"
+	line "grim."
 	done
 
 DisBendB5_MapEvents:

@@ -15,10 +15,12 @@ AxiomStreet11PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet11PokecenterNpc0Text
 
 AxiomStreet11PokecenterNpc0Text:
-	text "Love is a clerical"
-	line "error. Mine has"
-	para "been pending for"
-	line "fifteen years."
+	text "Do not tell them"
+	line "where I am. They"
+	para "will say they"
+	line "already know. It"
+	para "is a bluff."
+	line "Probably."
 	done
 
 AxiomStreet11Pokecenter_MapEvents:

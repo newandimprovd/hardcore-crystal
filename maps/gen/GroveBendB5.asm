@@ -13,12 +13,11 @@ GroveBendB5Hermit:
 	jumptextfaceplayer GroveBendB5HermitText
 
 GroveBendB5HermitText:
-	text "I tried to hunt a"
-	line "deer. We stared at"
-	para "each other. We"
-	line "both went home and"
-	para "thought about our"
-	line "lives."
+	text "Have you tried not"
+	line "fighting? I've"
+	para "been not fighting"
+	line "for years. Nobody"
+	para "asked me to stop."
 	done
 
 GroveBendB5_MapEvents:
