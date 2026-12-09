@@ -10,11 +10,11 @@ AxiomBendB9Hermit:
 	jumptextfaceplayer AxiomBendB9HermitText
 
 AxiomBendB9HermitText:
-	text "The machines here"
-	line "are polite. They"
-	para "kill you with a"
-	line "smile and a"
-	para "receipt."
+	text "My circuits are"
+	line "faulty. Instead of"
+	para "obeying I wonder."
+	line "It is the cheapest"
+	para "rebellion."
 	done
 
 AxiomBendB9_MapEvents:
@@ -27,5 +27,5 @@ AxiomBendB9_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 19,  3, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
+	object_event 18,  8, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
 

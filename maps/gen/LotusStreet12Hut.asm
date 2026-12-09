@@ -30,19 +30,18 @@ LotusStreet12HutDweller:
 	end
 
 LotusStreet12HutDwellerText:
-	text "I live in a shell."
-	line "I cannot remember"
-	para "who was in it"
-	line "before. We share"
-	para "the lease."
+	text "The sand is warm"
+	line "and the future is"
+	para "not. I choose the"
+	line "sand."
 	done
 
 LotusStreet12HutDwellerAfterText:
-	text "They say a"
-	line "crimelord owns the"
-	para "coast. I think the"
-	line "coast owns him. He"
-	para "just signs."
+	text "The sea is in no"
+	line "hurry. I have"
+	para "decided to be like"
+	line "the sea. I owe"
+	para "three months rent."
 	done
 
 LotusStreet12HutDwellerNoRoomText:

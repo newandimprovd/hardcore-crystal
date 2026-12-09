@@ -16,12 +16,12 @@ AxiomStreet13Hermit:
 	jumptextfaceplayer AxiomStreet13HermitText
 
 AxiomStreet13HermitText:
-	text "If you are a"
-	line "human, do not hum."
-	para "Humming is"
-	line "deviant. My heart"
-	para "still does it"
-	line "every night."
+	text "We were not"
+	line "allowed to grieve."
+	para "I am grieving"
+	line "here, quietly. The"
+	para "leaves keep the"
+	line "minutes."
 	done
 
 AxiomStreet13AfterText:
@@ -147,21 +147,20 @@ AxiomStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 21, 19, AXIOM_STREET13_HUT, 1
-	warp_event  7, 19, AXIOM_STREET13_HOME1, 1
+	warp_event 25, 27, AXIOM_STREET13_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 24, 16, BGEVENT_ITEM, AxiomStreet13Hidden
+	bg_event 21, 26, BGEVENT_ITEM, AxiomStreet13Hidden
 
 	def_object_events
-	object_event 16, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet13Pickup, EVENT_GEN_AXIOM_STREET13_PICKUP
-	object_event 24, 17, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet13Hermit, -1
-	object_event  5,  6, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer0, -1
-	object_event 11,  6, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer1, -1
-	object_event 11, 11, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer2, -1
-	object_event 17,  2, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer3, -1
-	object_event 17,  7, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer4, -1
-	object_event 23,  7, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer5, -1
+	object_event 24, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet13Pickup, EVENT_GEN_AXIOM_STREET13_PICKUP
+	object_event 22, 27, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet13Hermit, -1
+	object_event  5, 14, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer0, -1
+	object_event 11, 25, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer1, -1
+	object_event 17, 18, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer2, -1
+	object_event 17, 23, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer3, -1
+	object_event 23, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer4, -1
+	object_event 23, 19, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer5, -1
 

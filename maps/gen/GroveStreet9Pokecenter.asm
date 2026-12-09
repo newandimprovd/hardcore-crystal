@@ -15,10 +15,11 @@ GroveStreet9PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet9PokecenterNpc0Text
 
 GroveStreet9PokecenterNpc0Text:
-	text "I gather berries,"
-	line "nuts and grudges."
-	para "Only the berries"
-	line "ferment properly."
+	text "The elders say all"
+	line "things are shared."
+	para "I asked for their"
+	line "stew. They said"
+	para "not that one."
 	done
 
 GroveStreet9Pokecenter_MapEvents:

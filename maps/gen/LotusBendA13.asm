@@ -13,9 +13,11 @@ LotusBendA13Hermit:
 	jumptextfaceplayer LotusBendA13HermitText
 
 LotusBendA13HermitText:
-	text "Every wave is an"
-	line "apology that never"
-	para "quite arrives."
+	text "I live in a shell."
+	line "I cannot remember"
+	para "who was in it"
+	line "before. We share"
+	para "the lease."
 	done
 
 LotusBendA13_MapEvents:
@@ -26,8 +28,8 @@ LotusBendA13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 22, BGEVENT_ITEM, LotusBendA13Hidden
+	bg_event 20, 22, BGEVENT_ITEM, LotusBendA13Hidden
 
 	def_object_events
-	object_event 14, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
+	object_event 20, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
 

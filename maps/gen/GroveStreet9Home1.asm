@@ -12,14 +12,11 @@ GroveStreet9Home1Npc0Script:
 	jumptextfaceplayer GroveStreet9Home1Npc0Text
 
 GroveStreet9Home1Npc0Text:
-	text "The commune owns"
-	line "this cottage. The"
-	para "commune also owns"
-	line "me. I think I got"
-	para "the nicer end of"
-	line "the arrangement. I"
-	para "have not been"
-	line "told."
+	text "The tea is"
+	line "communal. So is"
+	para "the rash. Please"
+	line "do not look at me"
+	para "like that."
 	done
 
 GroveStreet9Home1Npc1Script:

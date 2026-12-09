@@ -13,10 +13,11 @@ DisBendA9Hermit:
 	jumptextfaceplayer DisBendA9HermitText
 
 DisBendA9HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "Everyone here"
+	line "betrayed someone."
+	para "We keep a polite"
+	line "silence. It is the"
+	para "only kind left."
 	done
 
 DisBendA9_MapEvents:
@@ -27,8 +28,8 @@ DisBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 19, BGEVENT_ITEM, DisBendA9Hidden
+	bg_event 28, 17, BGEVENT_ITEM, DisBendA9Hidden
 
 	def_object_events
-	object_event 20, 17, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
+	object_event 24, 17, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
 

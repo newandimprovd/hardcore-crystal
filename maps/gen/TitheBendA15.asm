@@ -13,11 +13,11 @@ TitheBendA15Hermit:
 	jumptextfaceplayer TitheBendA15HermitText
 
 TitheBendA15HermitText:
-	text "I traded my watch"
-	line "for a hole in the"
-	para "ground. It is a"
-	line "good hole. It has"
-	para "never been late."
+	text "I used to be a"
+	line "loan officer. Now"
+	para "I'm a loan."
+	line "Somebody owes me"
+	para "an apology."
 	done
 
 TitheBendA15_MapEvents:
@@ -28,8 +28,8 @@ TitheBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7, 19, BGEVENT_ITEM, TitheBendA15Hidden
+	bg_event 25, 21, BGEVENT_ITEM, TitheBendA15Hidden
 
 	def_object_events
-	object_event  2, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
+	object_event 27, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
 

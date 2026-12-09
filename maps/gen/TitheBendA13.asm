@@ -27,8 +27,8 @@ TitheBendA13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 20, BGEVENT_ITEM, TitheBendA13Hidden
+	bg_event  2, 19, BGEVENT_ITEM, TitheBendA13Hidden
 
 	def_object_events
-	object_event 14, 16, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA13Hermit, -1
+	object_event  6, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA13Hermit, -1
 

@@ -13,10 +13,10 @@ GroveBendA15Hermit:
 	jumptextfaceplayer GroveBendA15HermitText
 
 GroveBendA15HermitText:
-	text "I am not lost. The"
-	line "forest is simply"
-	para "taking the long"
-	line "way around me."
+	text "I am meditating."
+	line "Do not mind the"
+	para "screaming. It is a"
+	line "mantra. A bad one."
 	done
 
 GroveBendA15_MapEvents:
@@ -27,8 +27,8 @@ GroveBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 23, BGEVENT_ITEM, GroveBendA15Hidden
+	bg_event 28, 20, BGEVENT_ITEM, GroveBendA15Hidden
 
 	def_object_events
-	object_event  2, 18, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
+	object_event 20, 16, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
 

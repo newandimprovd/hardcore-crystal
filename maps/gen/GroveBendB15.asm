@@ -13,11 +13,11 @@ GroveBendB15Hermit:
 	jumptextfaceplayer GroveBendB15HermitText
 
 GroveBendB15HermitText:
-	text "Our law is simple."
-	line "Share, sing and do"
-	para "not wake the bear."
-	line "I can do two of"
-	para "those."
+	text "If you hear"
+	line "chanting, it isn't"
+	para "a ritual. It's"
+	line "just Greg. He's"
+	para "had a bad week."
 	done
 
 GroveBendB15_MapEvents:
@@ -28,8 +28,8 @@ GroveBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  4, BGEVENT_ITEM, GroveBendB15Hidden
+	bg_event 11,  8, BGEVENT_ITEM, GroveBendB15Hidden
 
 	def_object_events
-	object_event  8,  7, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB15Hermit, -1
+	object_event  8,  4, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB15Hermit, -1
 

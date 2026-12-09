@@ -12,21 +12,23 @@ TitheStreet11Home1Npc0Script:
 	jumptextfaceplayer TitheStreet11Home1Npc0Text
 
 TitheStreet11Home1Npc0Text:
-	text "The Mayor says the"
-	line "road is safe now."
-	para "He says it every"
-	line "day, to a"
-	para "different widow."
+	text "Take a biscuit. It"
+	line "is not blessed. It"
+	para "is merely stale,"
+	line "which in this"
+	para "parish is the same"
+	line "thing."
 	done
 
 TitheStreet11Home1Npc1Script:
 	jumptextfaceplayer TitheStreet11Home1Npc1Text
 
 TitheStreet11Home1Npc1Text:
-	text "I asked the saint"
-	line "if he was real. He"
-	para "sent me an"
-	line "invoice."
+	text "My dog is"
+	line "excommunicated. He"
+	para "is still the best"
+	line "member of this"
+	para "household."
 	done
 
 TitheStreet11Home1_MapEvents:

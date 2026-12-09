@@ -13,11 +13,10 @@ DisBendB7Hermit:
 	jumptextfaceplayer DisBendB7HermitText
 
 DisBendB7HermitText:
-	text "Come back in a"
-	line "century. I will be"
-	para "less angry. Or the"
-	line "same. The numbers"
-	para "are close."
+	text "I used to be a"
+	line "lawyer. Now I'm a"
+	para "rock. The pay is"
+	line "similar."
 	done
 
 DisBendB7_MapEvents:
@@ -28,8 +27,8 @@ DisBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 20, BGEVENT_ITEM, DisBendB7Hidden
+	bg_event 18,  7, BGEVENT_ITEM, DisBendB7Hidden
 
 	def_object_events
-	object_event 19, 17, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB7Hermit, -1
+	object_event 20, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB7Hermit, -1
 

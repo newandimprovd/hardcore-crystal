@@ -11,11 +11,11 @@ TitheStreet7HomeNpc0Script:
 	jumptextfaceplayer TitheStreet7HomeNpc0Text
 
 TitheStreet7HomeNpc0Text:
-	text "I was told charity"
-	line "begins at home. I"
-	para "looked. It was a"
-	line "very short"
-	para "beginning."
+	text "The Mayor says the"
+	line "road is safe now."
+	para "He says it every"
+	line "day, to a"
+	para "different widow."
 	done
 
 TitheStreet7Home_MapEvents:

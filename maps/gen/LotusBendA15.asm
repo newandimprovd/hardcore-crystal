@@ -13,10 +13,10 @@ LotusBendA15Hermit:
 	jumptextfaceplayer LotusBendA15HermitText
 
 LotusBendA15HermitText:
-	text "The rival is not a"
-	line "villain. He is a"
-	para "very organised"
-	line "mood."
+	text "I gave up ambition"
+	line "on a Tuesday. It"
+	para "was my best"
+	line "Tuesday."
 	done
 
 LotusBendA15_MapEvents:
@@ -27,8 +27,8 @@ LotusBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 20, BGEVENT_ITEM, LotusBendA15Hidden
+	bg_event 21, 21, BGEVENT_ITEM, LotusBendA15Hidden
 
 	def_object_events
-	object_event 19, 22, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
+	object_event 29, 21, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
 

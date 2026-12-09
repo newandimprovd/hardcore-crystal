@@ -13,12 +13,10 @@ LotusBendB15Hermit:
 	jumptextfaceplayer LotusBendB15HermitText
 
 LotusBendB15HermitText:
-	text "I came for the"
-	line "sun. I stayed for"
-	para "the sunburn. It is"
-	line "the only thing"
-	para "that has ever"
-	line "clung to me."
+	text "The tide took my"
+	line "watch. It also"
+	para "took my reasons. I"
+	line "miss the watch."
 	done
 
 LotusBendB15_MapEvents:
@@ -29,8 +27,8 @@ LotusBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21,  6, BGEVENT_ITEM, LotusBendB15Hidden
+	bg_event 21, 22, BGEVENT_ITEM, LotusBendB15Hidden
 
 	def_object_events
-	object_event 22,  5, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
+	object_event 14, 22, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
 

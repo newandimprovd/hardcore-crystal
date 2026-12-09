@@ -30,20 +30,22 @@ AxiomStreet13HutDweller:
 	end
 
 AxiomStreet13HutDwellerText:
-	text "I'm a robot. I'm"
-	line "not allowed to say"
-	para "that. Beep. I"
-	line "mean, 'tree'."
+	text "The mayor is a"
+	line "machine with a"
+	para "smile. Smile one"
+	line "is for parades,"
+	para "smile two is for"
+	line "executions. They"
+	para "look alike."
 	done
 
 AxiomStreet13HutDwellerAfterText:
-	text "I knit a flag from"
-	line "the trousers of"
-	para "fallen officers."
-	line "It is mostly"
-	para "pockets. It"
-	line "represents our"
-	para "dreams."
+	text "The sorting hall"
+	line "has a very kind"
+	para "guard. He weeps"
+	line "each day. He is a"
+	para "robot. Do not ask"
+	line "me how."
 	done
 
 AxiomStreet13HutDwellerNoRoomText:

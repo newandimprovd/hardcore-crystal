@@ -13,10 +13,12 @@ AxiomBendA9Hermit:
 	jumptextfaceplayer AxiomBendA9HermitText
 
 AxiomBendA9HermitText:
-	text "Every axiom here"
-	line "is true until it"
-	para "becomes"
-	line "inconvenient."
+	text "We call the"
+	line "executions a clean"
+	para "exit. I wish"
+	line "someone would"
+	para "clean up after"
+	line "them."
 	done
 
 AxiomBendA9_MapEvents:
@@ -27,8 +29,8 @@ AxiomBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 20, BGEVENT_ITEM, AxiomBendA9Hidden
+	bg_event 19, 20, BGEVENT_ITEM, AxiomBendA9Hidden
 
 	def_object_events
-	object_event  3, 18, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA9Hermit, -1
+	object_event 15, 18, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA9Hermit, -1
 

@@ -12,24 +12,21 @@ TitheStreet6Home1Npc0Script:
 	jumptextfaceplayer TitheStreet6Home1Npc0Text
 
 TitheStreet6Home1Npc0Text:
-	text "I rent the front"
-	line "room to a man who"
-	para "claims to be a"
-	line "saint. He pays"
-	para "late. I assume"
-	line "that is the"
-	para "miracle."
+	text "I was told charity"
+	line "begins at home. I"
+	para "looked. It was a"
+	line "very short"
+	para "beginning."
 	done
 
 TitheStreet6Home1Npc1Script:
 	jumptextfaceplayer TitheStreet6Home1Npc1Text
 
 TitheStreet6Home1Npc1Text:
-	text "Shh. The ledger is"
-	line "asleep. When it"
-	para "wakes it always"
-	line "finds something we"
-	para "owe."
+	text "I asked the saint"
+	line "if he was real. He"
+	para "sent me an"
+	line "invoice."
 	done
 
 TitheStreet6Home1_MapEvents:

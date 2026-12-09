@@ -15,12 +15,12 @@ GroveStreet11PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet11PokecenterNpc0Text
 
 GroveStreet11PokecenterNpc0Text:
-	text "A shaman told me"
-	line "the forest has a"
-	para "body and I am its"
-	line "appendix. I have"
-	para "felt inflamed"
-	line "since."
+	text "I tried to join"
+	line "the commune. They"
+	para "asked for my"
+	line "savings, my shoes"
+	para "and my opinions. I"
+	line "kept the opinions."
 	done
 
 GroveStreet11Pokecenter_MapEvents:

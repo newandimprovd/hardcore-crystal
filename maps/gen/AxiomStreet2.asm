@@ -10,17 +10,19 @@ AxiomStreet2Pickup:
 	itemball TM_SANDSTORM
 
 AxiomStreet2Hidden:
-	hiddenitem REVIVE, EVENT_GEN_AXIOM_STREET2_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET2_HIDDEN
 
 AxiomStreet2Hermit:
 	jumptextfaceplayer AxiomStreet2HermitText
 
 AxiomStreet2HermitText:
-	text "I live on dust,"
-	line "water and spite."
-	para "The state cannot"
-	line "tax the spite. Not"
-	para "yet."
+	text "I am a human"
+	line "hiding in a glade."
+	para "The drones assume"
+	line "I am a bush. It is"
+	para "the nicest thing"
+	line "the state has done"
+	para "for me."
 	done
 
 AxiomStreet2AfterText:
@@ -164,22 +166,22 @@ AxiomStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13, 19, AXIOM_STREET2_POKECENTER, 1
-	warp_event 29,  5, AXIOM_STREET2_HOME1, 1
+	warp_event 37, 25, AXIOM_STREET2_HUT, 1
+	warp_event 11,  7, AXIOM_STREET2_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 30,  8, BGEVENT_ITEM, AxiomStreet2Hidden
+	bg_event  8,  8, BGEVENT_ITEM, AxiomStreet2Hidden
 
 	def_object_events
-	object_event 34,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet2Pickup, EVENT_GEN_AXIOM_STREET2_PICKUP
-	object_event 33,  6, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet2Hermit, -1
+	object_event 30, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet2Pickup, EVENT_GEN_AXIOM_STREET2_PICKUP
+	object_event 32, 28, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet2Hermit, -1
 	object_event 38, 13, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer0, -1
-	object_event 32, 14, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer1, -1
+	object_event 32, 10, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer1, -1
 	object_event 26, 17, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer2, -1
 	object_event 26, 12, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer3, -1
-	object_event 20, 11, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer4, -1
-	object_event 20,  6, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer5, -1
-	object_event 14,  7, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer6, -1
+	object_event 20, 15, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer4, -1
+	object_event 20, 10, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer5, -1
+	object_event 14, 21, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer6, -1
 

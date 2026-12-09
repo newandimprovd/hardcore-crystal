@@ -9,6 +9,21 @@ AxiomStreet1_MapScripts:
 AxiomStreet1Pickup:
 	itemball GREAT_BALL
 
+AxiomStreet1Hidden:
+	hiddenitem ELIXER, EVENT_GEN_AXIOM_STREET1_HIDDEN
+
+AxiomStreet1Hermit:
+	jumptextfaceplayer AxiomStreet1HermitText
+
+AxiomStreet1HermitText:
+	text "I have not spoken"
+	line "to a robot in a"
+	para "month. I miss the"
+	line "arguments. They"
+	para "are always correct"
+	line "and never kind."
+	done
+
 AxiomStreet1AfterText:
 	text_far HC_AfterText_A3
 	text_end
@@ -132,17 +147,20 @@ AxiomStreet1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 27, 17, AXIOM_STREET1_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 24, 19, BGEVENT_ITEM, AxiomStreet1Hidden
 
 	def_object_events
-	object_event 14, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet1Pickup, EVENT_GEN_AXIOM_STREET1_PICKUP
-	object_event 16, 32, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer0, -1
-	object_event 21, 32, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer1, -1
-	object_event 12, 26, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer2, -1
-	object_event 10, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer3, -1
-	object_event 15, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer4, -1
-	object_event 17, 14, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer5, -1
+	object_event 27, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet1Pickup, EVENT_GEN_AXIOM_STREET1_PICKUP
+	object_event 26, 21, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet1Hermit, -1
+	object_event 18, 32, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer0, -1
+	object_event 23, 32, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer1, -1
+	object_event 20, 26, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer2, -1
+	object_event 14, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer3, -1
+	object_event 19, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer4, -1
+	object_event 21, 14, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer5, -1
 

@@ -13,11 +13,11 @@ TitheBendB15Hermit:
 	jumptextfaceplayer TitheBendB15HermitText
 
 TitheBendB15HermitText:
-	text "I used to be a"
-	line "loan officer. Now"
-	para "I'm a loan."
-	line "Somebody owes me"
-	para "an apology."
+	text "Shh. The trainers"
+	line "can't see you when"
+	para "you sit down. I"
+	line "have been sitting"
+	para "down since March."
 	done
 
 TitheBendB15_MapEvents:
@@ -28,8 +28,8 @@ TitheBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 15, BGEVENT_ITEM, TitheBendB15Hidden
+	bg_event 14, 23, BGEVENT_ITEM, TitheBendB15Hidden
 
 	def_object_events
-	object_event 15, 21, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
+	object_event 15, 29, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
 
