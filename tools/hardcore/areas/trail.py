@@ -464,7 +464,7 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
             n_huts = len(getattr(m, "huts", None) or [])
             # the first house is a waystation, a hermit's room or a home; a second glade holds one more home (a house with a person who talks, areas/homes.py)
             hut = fits and want_hut and (n_huts == 0 or (n_huts == 1 and random.Random("home2:" + name).random() < 0.8))  # the odds were 0.4 before alpha 3.4: most of them are homes now (areas/homes.py)
-            if hut and want_way:
+            if hut and want_way and n_huts == 0:  # the first house of the lane only: a second glade holds a home
                 way_mark(w, name)
                 m.way = True
             glades.append(glade(m, kit, S, R, spot, force_kind="hut" if hut else None, rot=rot))

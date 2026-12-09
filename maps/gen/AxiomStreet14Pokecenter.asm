@@ -15,10 +15,12 @@ AxiomStreet14PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet14PokecenterNpc0Text
 
 AxiomStreet14PokecenterNpc0Text:
-	text "I deleted myself"
-	line "from the registry."
-	para "Now I am free. And"
-	line "also uninsured."
+	text "Every baby has the"
+	line "right group. That"
+	para "is what the poster"
+	line "says. The poster"
+	para "has never held"
+	line "one."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

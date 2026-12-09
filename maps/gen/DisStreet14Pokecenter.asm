@@ -15,11 +15,9 @@ DisStreet14PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet14PokecenterNpc0Text
 
 DisStreet14PokecenterNpc0Text:
-	text "I am a traitor by"
-	line "profession. It is"
-	para "a respectable line"
-	line "of work down here."
-	para "We have a guild."
+	text "Be careful. The"
+	line "trainers are the"
+	para "nice ones."
 	done
 
 DisStreet14Pokecenter_MapEvents:

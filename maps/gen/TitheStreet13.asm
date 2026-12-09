@@ -13,11 +13,11 @@ TitheStreet13Hermit:
 	jumptextfaceplayer TitheStreet13HermitText
 
 TitheStreet13HermitText:
-	text "Take the roots."
-	line "Take the berries."
-	para "Take whatever. I'm"
-	line "not the"
-	para "government."
+	text "I traded my watch"
+	line "for a hole in the"
+	para "ground. It is a"
+	line "good hole. It has"
+	para "never been late."
 	done
 
 TitheStreet13AfterText:

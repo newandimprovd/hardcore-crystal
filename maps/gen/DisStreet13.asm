@@ -16,11 +16,11 @@ DisStreet13Hermit:
 	jumptextfaceplayer DisStreet13HermitText
 
 DisStreet13HermitText:
-	text "I used to think"
-	line "suffering made me"
-	para "deep. The ice has"
-	line "since corrected"
-	para "me."
+	text "I am a traitor by"
+	line "profession. It is"
+	para "a respectable line"
+	line "of work down here."
+	para "We have a guild."
 	done
 
 DisStreet13AfterText:

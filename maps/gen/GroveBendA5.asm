@@ -13,12 +13,12 @@ GroveBendA5Hermit:
 	jumptextfaceplayer GroveBendA5HermitText
 
 GroveBendA5HermitText:
-	text "The forest is"
-	line "generous. It gave"
-	para "me a rash, a fever"
-	line "and a vision. I am"
-	para "considering them"
-	line "for dinner."
+	text "I tried to hunt a"
+	line "deer. We stared at"
+	para "each other. We"
+	line "both went home and"
+	para "thought about our"
+	line "lives."
 	done
 
 GroveBendA5_MapEvents:

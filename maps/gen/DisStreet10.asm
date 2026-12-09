@@ -16,11 +16,12 @@ DisStreet10Hermit:
 	jumptextfaceplayer DisStreet10HermitText
 
 DisStreet10HermitText:
-	text "The ice here is"
-	line "very honest. It"
-	para "never melts for"
-	line "anyone. I find it"
-	para "refreshing."
+	text "I am the last"
+	line "honest man down"
+	para "here. Not by"
+	line "choice. I could"
+	para "not find the other"
+	line "kind."
 	done
 
 DisStreet10AfterText:
@@ -162,7 +163,7 @@ DisStreet10_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  7,  5, DIS_STREET10_HOME, 1
+	warp_event  7,  5, DIS_STREET10_POKECENTER, 1
 
 	def_coord_events
 

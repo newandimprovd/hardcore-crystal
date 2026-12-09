@@ -15,12 +15,11 @@ DisStreet12PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet12PokecenterNpc0Text
 
 DisStreet12PokecenterNpc0Text:
-	text "I am the last"
-	line "honest man down"
-	para "here. Not by"
-	line "choice. I could"
-	para "not find the other"
-	line "kind."
+	text "I used to think"
+	line "suffering made me"
+	para "deep. The ice has"
+	line "since corrected"
+	para "me."
 	done
 
 DisStreet12Pokecenter_MapEvents:

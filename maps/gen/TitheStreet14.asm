@@ -16,11 +16,12 @@ TitheStreet14Hermit:
 	jumptextfaceplayer TitheStreet14HermitText
 
 TitheStreet14HermitText:
-	text "I traded my watch"
-	line "for a hole in the"
-	para "ground. It is a"
-	line "good hole. It has"
-	para "never been late."
+	text "I left the city to"
+	line "escape the tithe."
+	para "The trees also"
+	line "want ten percent."
+	para "Of what, they"
+	line "won't say."
 	done
 
 TitheStreet14AfterText:

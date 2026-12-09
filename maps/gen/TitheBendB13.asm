@@ -13,11 +13,11 @@ TitheBendB13Hermit:
 	jumptextfaceplayer TitheBendB13HermitText
 
 TitheBendB13HermitText:
-	text "I confessed to a"
-	line "cop once. He wrote"
-	para "it down and"
-	line "thanked me. Now it"
-	para "is his hobby."
+	text "I used to be a"
+	line "loan officer. Now"
+	para "I'm a loan."
+	line "Somebody owes me"
+	para "an apology."
 	done
 
 TitheBendB13_MapEvents:

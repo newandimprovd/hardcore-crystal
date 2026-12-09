@@ -10,11 +10,12 @@ TitheBendA9Hermit:
 	jumptextfaceplayer TitheBendA9HermitText
 
 TitheBendA9HermitText:
-	text "I've lived here"
-	line "nine years. Nobody"
-	para "has come to arrest"
-	line "me. I find that"
-	para "deeply insulting."
+	text "I swept the"
+	line "cathedral steps"
+	para "for twenty years."
+	line "They never once"
+	para "swept me. I take"
+	line "that personally."
 	done
 
 TitheBendA9_MapEvents:

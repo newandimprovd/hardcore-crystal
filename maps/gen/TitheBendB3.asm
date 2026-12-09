@@ -7,17 +7,19 @@ TitheBendB3_MapScripts:
 	def_callbacks
 
 TitheBendB3Hidden:
-	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_B3_HIDDEN
+	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B3_HIDDEN
 
 TitheBendB3Hermit:
 	jumptextfaceplayer TitheBendB3HermitText
 
 TitheBendB3HermitText:
-	text "I tried to repent."
-	line "The line was long"
-	para "and the priest"
-	line "kept checking his"
-	para "watch. I left."
+	text "I have a theory"
+	line "that the city is"
+	para "one large building"
+	line "with bad plumbing."
+	para "Nobody listens."
+	line "The plumbing"
+	para "agrees."
 	done
 
 TitheBendB3_MapEvents:
@@ -28,8 +30,8 @@ TitheBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  8, BGEVENT_ITEM, TitheBendB3Hidden
+	bg_event  6, 17, BGEVENT_ITEM, TitheBendB3Hidden
 
 	def_object_events
-	object_event 11, 14, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+	object_event 10, 16, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
 

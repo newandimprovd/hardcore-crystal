@@ -16,9 +16,11 @@ DisStreet14Hermit:
 	jumptextfaceplayer DisStreet14HermitText
 
 DisStreet14HermitText:
-	text "Be careful. The"
-	line "trainers are the"
-	para "nice ones."
+	text "A demon asked me"
+	line "for my soul. I"
+	para "said it was in the"
+	line "shop. He is"
+	para "waiting."
 	done
 
 DisStreet14AfterText:

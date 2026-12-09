@@ -30,20 +30,19 @@ GroveStreet13HutDweller:
 	end
 
 GroveStreet13HutDwellerText:
-	text "There is a"
-	line "mushroom here that"
-	para "agrees with"
-	line "everything. I call"
-	para "it my spouse."
+	text "I traded my last"
+	line "shirt for a song."
+	para "The song was"
+	line "worse. I have it"
+	para "memorised."
 	done
 
 GroveStreet13HutDwellerAfterText:
-	text "Everyone here is"
-	line "beautiful and"
-	para "nobody cares. I"
-	line "wish someone would"
-	para "at least pretend"
-	line "to notice."
+	text "This tree is my"
+	line "friend. The tree"
+	para "has not said so."
+	line "It also has not"
+	para "said no."
 	done
 
 GroveStreet13HutDwellerNoRoomText:
