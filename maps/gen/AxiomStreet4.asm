@@ -9,6 +9,9 @@ AxiomStreet4_MapScripts:
 AxiomStreet4Pickup:
 	itemball TM_STEEL_WING
 
+AxiomStreet4Hidden:
+	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET4_HIDDEN
+
 AxiomStreet4GiftHermit:
 	faceplayer
 	opentext
@@ -185,15 +188,15 @@ AxiomStreet4_MapEvents:
 
 	def_warp_events
 	warp_event  2, 21, AXIOM_VAULT1, 1
-	warp_event  3, 11, AXIOM_STREET4_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  3, 29, BGEVENT_ITEM, AxiomStreet4Hidden
 
 	def_object_events
 	object_event  7, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet4Pickup, EVENT_GEN_AXIOM_STREET4_PICKUP
-	object_event  2, 27, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet4GiftHermit, -1
+	object_event  4, 29, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet4GiftHermit, -1
 	object_event  8, 32, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer0, -1
 	object_event 13, 32, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer1, -1
 	object_event 14, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer2, -1

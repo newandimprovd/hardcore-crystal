@@ -62,6 +62,12 @@ def emit_data(w):
     for g, m in w.all_maps():
         write(f"maps/gen/{m.name}.asm", HEADER + m.asm())
         write(f"maps/gen/{m.name}.blk", bytes(m.blocks), binary=True)
+    # a map that is no longer generated (a hut that became a home, a bend that was dropped) leaves no file behind: the checkers read the directory
+    names = {m.name for g, m in w.all_maps()}
+    for fn in os.listdir(os.path.join(ROOT, "maps", "gen")):
+        stem, ext = os.path.splitext(fn)
+        if ext in (".asm", ".blk") and stem not in names:
+            os.remove(os.path.join(ROOT, "maps", "gen", fn))
 
 
 def emit_flags(w):

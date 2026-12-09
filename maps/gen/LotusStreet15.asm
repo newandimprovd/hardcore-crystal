@@ -16,13 +16,11 @@ LotusStreet15Hermit:
 	jumptextfaceplayer LotusStreet15HermitText
 
 LotusStreet15HermitText:
-	text "I buried a"
-	line "treasure here. I"
-	para "have since dug it"
-	line "up and buried it"
-	para "elsewhere. I am"
-	line "hiding it from"
-	para "myself."
+	text "I tried to work."
+	line "The sand reminded"
+	para "me that everything"
+	line "is a long way back"
+	para "to dust."
 	done
 
 LotusStreet15AfterText:

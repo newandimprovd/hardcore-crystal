@@ -7,6 +7,7 @@ from .layout import (FACE, boss_room, chain, gatehouse, house_interior, townhous
 from .town import plaza2
 from .lines3 import AREA as L3
 from .lines3_hermits import HERMIT_NEW
+from . import homes, lines4_homes
 from .wayfolk import GIFT, GIFT_AFTER, GIFT_HERMITS, GIFT_ITEMS, HERMIT, TOWNIE, TOWNIE2
 from . import persona
 from .trail import trail
@@ -134,6 +135,12 @@ def furnish_lane(w, g, m, reserve, total_lanes=75):
         item = R.choice(HIDDEN[min(2, ("Tithe", "Grove", "Axiom", "Lotus", "Dis").index(tag_) // 2)])
         pool = HERMIT[tag_] + persona.HERMIT_MORE[tag_] + HERMIT_NEW[tag_]
         sprite_pal = hub(g, "house", 0, R.choice(people_sprites(g)), R.choice(NPC_PALS))
+        if hi_ >= 1 or (not getattr(m, "way", False) and homes.is_home(m.name)):  # alpha 3.4: somebody's home, lines only (areas/homes.py)
+            people = [(fresh_line(w, tag_, "home", lines4_homes.RESIDENT[tag_]), sprite_pal[0], sprite_pal[1])]
+            if homes.has_second(m.name + str(hi_)):
+                people.append((fresh_line(w, tag_, "homekin", lines4_homes.KIN[tag_]), R.choice(people_sprites(g)), R.choice(NPC_PALS)))
+            homes.home_interior(g, f"{m.name}Home{hi_ or ''}", door, m.landmark, people)
+            continue
         speech, after = fresh_line(w, tag_, "hermit", pool), fresh_line(w, tag_, "hermit", pool)
         if hi_ == 0 and getattr(m, "way", False):  # alpha 3.4: a waystation, a Pokecenter in the glade (areas/waystations.py)
             w.flag(f"EVENT_GEN_{m.const}_WAYGIFT")  # keeps the flag numbers of everything after it where they were

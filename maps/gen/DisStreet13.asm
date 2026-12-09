@@ -9,15 +9,18 @@ DisStreet13_MapScripts:
 DisStreet13Pickup:
 	itemball FULL_HEAL
 
+DisStreet13Hidden:
+	hiddenitem PP_UP, EVENT_GEN_DIS_STREET13_HIDDEN
+
 DisStreet13Hermit:
 	jumptextfaceplayer DisStreet13HermitText
 
 DisStreet13HermitText:
-	text "I am a traitor by"
-	line "profession. It is"
-	para "a respectable line"
-	line "of work down here."
-	para "We have a guild."
+	text "I stopped"
+	line "screaming in the"
+	para "third century. Now"
+	line "I only sigh with a"
+	para "bit of vibrato."
 	done
 
 DisStreet13AfterText:
@@ -155,15 +158,15 @@ DisStreet13_MapEvents:
 
 	def_warp_events
 	warp_event 20, 23, DIS_FURNACE_ROOM, 1
-	warp_event 19, 11, DIS_STREET13_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 15, 16, BGEVENT_ITEM, DisStreet13Hidden
 
 	def_object_events
 	object_event 12, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet13Pickup, EVENT_GEN_DIS_STREET13_PICKUP
-	object_event 12, 31, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet13Hermit, -1
+	object_event 13, 26, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet13Hermit, -1
 	object_event 10, 38, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer0, -1
 	object_event 15, 38, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer1, -1
 	object_event  4, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer2, -1

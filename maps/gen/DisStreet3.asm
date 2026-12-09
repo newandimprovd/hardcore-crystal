@@ -16,11 +16,12 @@ DisStreet3Hermit:
 	jumptextfaceplayer DisStreet3HermitText
 
 DisStreet3HermitText:
-	text "A trainer told me"
-	line "this is not real."
-	para "I told him that is"
-	line "exactly what real"
-	para "says."
+	text "The demons are"
+	line "very professional."
+	para "They send a"
+	line "thank-you note"
+	para "after the"
+	line "screaming."
 	done
 
 DisStreet3AfterText:

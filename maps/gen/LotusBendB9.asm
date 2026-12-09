@@ -13,11 +13,12 @@ LotusBendB9Hermit:
 	jumptextfaceplayer LotusBendB9HermitText
 
 LotusBendB9HermitText:
-	text "I sold my soul for"
-	line "a better view. The"
-	para "view is fine. The"
-	line "soul was only a"
-	para "bit worn."
+	text "The boss has maids"
+	line "and a moat. I have"
+	para "a towel and a"
+	line "conscience. The"
+	para "towel is more"
+	line "useful."
 	done
 
 LotusBendB9_MapEvents:

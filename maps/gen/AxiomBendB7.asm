@@ -13,12 +13,11 @@ AxiomBendB7Hermit:
 	jumptextfaceplayer AxiomBendB7HermitText
 
 AxiomBendB7HermitText:
-	text "I fell in love"
-	line "with someone of"
-	para "the wrong type. We"
-	line "meet here. The"
-	para "trees have not"
-	line "reported us."
+	text "I broke a rule."
+	line "The punishment is"
+	para "to explain it to a"
+	line "form. The form has"
+	para "no field for it."
 	done
 
 AxiomBendB7_MapEvents:

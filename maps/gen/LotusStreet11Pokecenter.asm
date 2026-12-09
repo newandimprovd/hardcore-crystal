@@ -15,12 +15,11 @@ LotusStreet11PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet11PokecenterNpc0Text
 
 LotusStreet11PokecenterNpc0Text:
-	text "The boss has maids"
-	line "and a moat. I have"
-	para "a towel and a"
-	line "conscience. The"
-	para "towel is more"
-	line "useful."
+	text "I saw a trainer"
+	line "yawn mid-attack."
+	para "It was the most"
+	line "honest violence I"
+	para "have ever seen."
 	done
 
 LotusStreet11Pokecenter_MapEvents:

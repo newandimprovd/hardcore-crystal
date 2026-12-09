@@ -13,11 +13,11 @@ LotusBendA15Hermit:
 	jumptextfaceplayer LotusBendA15HermitText
 
 LotusBendA15HermitText:
-	text "I've been lying on"
-	line "this beach for"
-	para "eleven years. The"
-	line "tide has asked me"
-	para "to move twice."
+	text "The sea is in no"
+	line "hurry. I have"
+	para "decided to be like"
+	line "the sea. I owe"
+	para "three months rent."
 	done
 
 LotusBendA15_MapEvents:

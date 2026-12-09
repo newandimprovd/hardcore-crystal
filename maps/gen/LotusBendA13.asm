@@ -13,12 +13,13 @@ LotusBendA13Hermit:
 	jumptextfaceplayer LotusBendA13HermitText
 
 LotusBendA13HermitText:
-	text "I have forgotten"
-	line "what day it is. It"
-	para "is wonderful."
-	line "Nobody has told"
-	para "me. I hope it"
-	line "stays that way."
+	text "I buried a"
+	line "treasure here. I"
+	para "have since dug it"
+	line "up and buried it"
+	para "elsewhere. I am"
+	line "hiding it from"
+	para "myself."
 	done
 
 LotusBendA13_MapEvents:

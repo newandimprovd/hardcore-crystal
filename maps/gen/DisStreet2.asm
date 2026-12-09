@@ -9,21 +9,6 @@ DisStreet2_MapScripts:
 DisStreet2Pickup:
 	itemball TM_RETURN
 
-DisStreet2Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET2_HIDDEN
-
-DisStreet2Hermit:
-	jumptextfaceplayer DisStreet2HermitText
-
-DisStreet2HermitText:
-	text "The demons are"
-	line "very professional."
-	para "They send a"
-	line "thank-you note"
-	para "after the"
-	line "screaming."
-	done
-
 DisStreet2AfterText:
 	text_far HC_AfterText_A5
 	text_end
@@ -146,11 +131,9 @@ DisStreet2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 13, BGEVENT_ITEM, DisStreet2Hidden
 
 	def_object_events
-	object_event 19, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet2Pickup, EVENT_GEN_DIS_STREET2_PICKUP
-	object_event 14, 11, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet2Hermit, -1
+	object_event  8, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet2Pickup, EVENT_GEN_DIS_STREET2_PICKUP
 	object_event  2, 32, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer0, -1
 	object_event  7, 32, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer1, -1
 	object_event  6, 26, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer2, -1

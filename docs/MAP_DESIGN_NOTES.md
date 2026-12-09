@@ -66,9 +66,16 @@ What the numbers say, and what a player feels from them:
   floors had room for 6 or 7, so the budget is 640 of 650 battles (500 mandatory unchanged).  `emit.py` cuts a group's block data into several ROM sections once one bank is full.
 - The generator is deterministic now: `party.item_for` iterated a set of type names, so the held items of two-type Pokemon changed with the hash seed of every run.
 
+- **Roadside homes with dialogue** (`areas/homes.py`, `areas/lines4_homes.py`): a glade house that is not a waystation is now mostly a home (`HOME_SHARE` 0.6): one resident, in 40 of 100
+  homes a second person, who only talk, in the voice of the area (the parish counts, the commune shares, the state sorts, the shore forgets, the ice remembers).  A lane may have a
+  second house in another glade.  Each area has 9 to 10 resident lines and 5 kin lines in a shuffled deck.  Only 9 homes and 2 hermit rooms came out (`<Street>Home`, `<Street>Home1`)
+  next to the 20 waystations: a house needs a glade and a glade needs an unturned lane, and about a third of the lanes are turned.  Doors per route map went from 0.3 to 0.4, Crystal has 2.1.
+  `check_variety` has a category for them (limit 10 percent repeats, now 0 of 11), `test_home.py` walks in, reads the first words of the resident from the screen and walks out.
+- `emit.py` removes generated map files that are no longer generated (50 stale ones were still in `maps/gen`, and the checkers read the directory).
+
 ### Not done (in the order it would help)
 1. Waystations for the other 10 stretches (a front for the turned streets, or a gate house on the road itself instead of a glade).
-2. Doors on the streets: a berry house, a gate house at the end of a stretch, a fenced yard, so that a street has the 2 doors of a Crystal route without adding objects.
+2. Doors on the streets: houses on the turned streets (the house front has to be chosen after the turn, `areas/turn.py`), wider streets so that every lane has two glades, a gate house at the end of a stretch.
 3. Dungeon floors: bigger floors thin the trainers out (0.87 per 100 blocks); the 1 to 2 trainers of a Crystal cave floor would need more floors (each costs ROM and a ladder pair).
 4. Street shape variety (width, one fork with an optional spur) as in Hoenn routes, 8 to 12 wide with ledges, not one cw 3 corridor with glades.
 5. More buildings you can enter in the plazas that nobody lives behind (towns have 4.7 doors against 8.3).
