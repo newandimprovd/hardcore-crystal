@@ -30,21 +30,20 @@ TitheStreet3HutDweller:
 	end
 
 TitheStreet3HutDwellerText:
-	text "I came out here to"
-	line "avoid the census."
-	para "Now I count the"
-	line "trees. They do not"
-	para "respond but they"
-	line "do not charge."
+	text "If a trainer asks,"
+	line "I was never here."
+	para "If a cop asks, I"
+	line "was never"
+	para "anywhere. It is a"
+	line "good alibi."
 	done
 
 TitheStreet3HutDwellerAfterText:
-	text "I have been"
-	line "praying for rain."
-	para "It rained. On the"
-	line "neighbor. I have"
-	para "been praying for"
-	line "him ever since."
+	text "I tried to repent."
+	line "The line was long"
+	para "and the priest"
+	line "kept checking his"
+	para "watch. I left."
 	done
 
 TitheStreet3HutDwellerNoRoomText:

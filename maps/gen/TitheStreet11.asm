@@ -21,11 +21,10 @@ TitheStreet11Hermit:
 	jumptextfaceplayer TitheStreet11HermitText
 
 TitheStreet11HermitText:
-	text "People on the road"
-	line "keep screaming and"
-	para "fainting. I think"
-	line "it's a wellness"
-	para "program."
+	text "The Mayor promised"
+	line "me a house. I am"
+	para "living in his"
+	line "promise. It leaks."
 	done
 
 TitheStreet11AfterText:

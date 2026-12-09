@@ -163,7 +163,7 @@ LotusStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 37, 21, LOTUS_STREET2_HUT, 1
+	warp_event 37, 21, LOTUS_STREET2_POKECENTER, 1
 
 	def_coord_events
 

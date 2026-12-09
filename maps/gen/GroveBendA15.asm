@@ -13,10 +13,11 @@ GroveBendA15Hermit:
 	jumptextfaceplayer GroveBendA15HermitText
 
 GroveBendA15HermitText:
-	text "I am meditating."
-	line "Do not mind the"
-	para "screaming. It is a"
-	line "mantra. A bad one."
+	text "If you hear"
+	line "chanting, it isn't"
+	para "a ritual. It's"
+	line "just Greg. He's"
+	para "had a bad week."
 	done
 
 GroveBendA15_MapEvents:

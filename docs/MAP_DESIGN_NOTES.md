@@ -58,8 +58,8 @@ What the numbers say, and what a player feels from them:
 - **Waystations** (`areas/waystations.py`): the 15 streets of an area lie in six stretches between seven plazas (`STRETCHES`); the first street of each stretch whose glade
   has room for a house and is not turned gets its hut as a Pokecenter (`<Area>Street<n>Pokecenter`, a nurse like every nurse outside Cherrygrove: 40 gold per level plus
   200).  The door is a respawn point (`SPAWN_<AREA>_WAY<n>`, `data/maps/area_spawn_points.asm`), so a whiteout brings the player back to the road, not to the last town.
-  all 30 stretches have one (turned streets too, see "Houses on turned streets" below, and 16 block wide streets).  Heal to heal, the median of the forced fights goes from 16.0 to 9.5, the
-  mean is 8.2 and the maximum 17 (Crystal: median 6).  `check_waystations.py` and `nurse_waystation` test it.
+  all 30 stretches have one and the 15 stretches of three streets (about 20 fights) get a second where a glade has room: 40 in all (turned streets too, see "Houses on turned streets"
+  below, and 16 block wide streets).  Heal to heal, the median of the forced fights goes from 16.0 to 7.0, the mean is 7.0 and the maximum 16.5 (Crystal: median 6).  `check_waystations.py` and `nurse_waystation` test it.
 - **Bigger maps, same kills** (author's rule: the 500 mandatory kills stay, the maps grow): `counts.GAP` 2 to 3 block rows between trainer rows, so a street is 22 blocks long
   where it was 17 (mean 218 blocks, Crystal's routes 231; trainers per 100 blocks 2.14 to 1.82, Crystal 1.60).  The Purgatorio floors (`purg.FLOOR_W/H/H2`) are 28 x 28 and
   28 x 30 instead of 20 x 20 and 20 x 28 (mean dungeon map 619 blocks, trainers per 100 blocks 1.42 to 0.87; Crystal 0.44); they also reach their 8 trainers now, where the small
@@ -68,7 +68,7 @@ What the numbers say, and what a player feels from them:
 
 - **Roadside homes with dialogue** (`areas/homes.py`, `areas/lines4_homes.py`): a glade house that is not a waystation is now mostly a home (`HOME_SHARE` 0.6): one resident, in 40 of 100
   homes a second person, who only talk, in the voice of the area (the parish counts, the commune shares, the state sorts, the shore forgets, the ice remembers).  A lane may have a
-  second house in another glade.  Each area has 9 to 10 resident lines and 5 kin lines in a shuffled deck.  30 homes and 9 hermit rooms came out (`<Street>Home`, `<Street>Home1`)
+  second house in another glade.  Each area has 9 to 10 resident lines and 5 kin lines in a shuffled deck.  27 homes and 5 hermit rooms came out (`<Street>Home`, `<Street>Home1`)
   next to the 30 waystations.  Doors per route map went from 0.3 to 0.7, Crystal has 2.1.
   `check_variety` has a category for them (limit 10 percent repeats, now 0 of 11), `test_home.py` walks in, reads the first words of the resident from the screen and walks out.
 - `emit.py` removes generated map files that are no longer generated (50 stale ones were still in `maps/gen`, and the checkers read the directory).

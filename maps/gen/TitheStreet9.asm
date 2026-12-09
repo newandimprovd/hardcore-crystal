@@ -13,12 +13,12 @@ TitheStreet9Hermit:
 	jumptextfaceplayer TitheStreet9HermitText
 
 TitheStreet9HermitText:
-	text "I used to be a"
-	line "priest. Now I am a"
-	para "hermit. The pay is"
-	line "identical and the"
-	para "confessions are"
-	line "shorter."
+	text "Out here nobody"
+	line "asks for my"
+	para "papers. The"
+	line "squirrels ask for"
+	para "my nuts. It is a"
+	line "fair trade."
 	done
 
 TitheStreet9AfterText:

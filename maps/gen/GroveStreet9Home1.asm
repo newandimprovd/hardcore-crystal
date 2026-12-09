@@ -12,22 +12,23 @@ GroveStreet9Home1Npc0Script:
 	jumptextfaceplayer GroveStreet9Home1Npc0Text
 
 GroveStreet9Home1Npc0Text:
-	text "The tea is"
-	line "communal. So is"
-	para "the rash. Please"
-	line "do not look at me"
-	para "like that."
+	text "The commune owns"
+	line "this cottage. The"
+	para "commune also owns"
+	line "me. I think I got"
+	para "the nicer end of"
+	line "the arrangement. I"
+	para "have not been"
+	line "told."
 	done
 
 GroveStreet9Home1Npc1Script:
 	jumptextfaceplayer GroveStreet9Home1Npc1Text
 
 GroveStreet9Home1Npc1Text:
-	text "I was born in the"
-	line "commune. I have"
-	para "never owned a"
-	line "sock. I have owned"
-	para "a feeling."
+	text "We are not a cult."
+	line "A cult would have"
+	para "better snacks."
 	done
 
 GroveStreet9Home1_MapEvents:

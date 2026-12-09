@@ -16,12 +16,11 @@ TitheStreet7Hermit:
 	jumptextfaceplayer TitheStreet7HermitText
 
 TitheStreet7HermitText:
-	text "My landlord is the"
-	line "church and my"
-	para "church is the"
-	line "landlord. I pray"
-	para "rent and I pay"
-	line "prayers."
+	text "I've lived here"
+	line "nine years. Nobody"
+	para "has come to arrest"
+	line "me. I find that"
+	para "deeply insulting."
 	done
 
 TitheStreet7AfterText:

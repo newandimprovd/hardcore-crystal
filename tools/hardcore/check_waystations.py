@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Static check of the waystations (areas/waystations.py): every Pokecenter map of a street is a real Pokecenter (the nurse), is entered by exactly
-one door of its street and leaves by it, is a respawn point whose spot is the cell below that door, and no stretch between two plazas has two.
+one door of its street and leaves by it, is a respawn point whose spot is the cell below that door, and no stretch between two plazas has more than one (two when it has three streets).
 Also prints how many forced trainers lie between two places to heal.   usage: check_waystations.py"""
 import os
 import re
@@ -47,8 +47,8 @@ per_stretch = {}
 for street in ways:
     per_stretch.setdefault(stretch_of(street), []).append(street)
 for key, lst in per_stretch.items():
-    if len(lst) > 1:
-        bad.append((key, "two waystations in one stretch", lst))
+    if len(lst) > (2 if len(STRETCHES[key[1]]) >= 3 else 1):
+        bad.append((key, "too many waystations in one stretch", lst))
 print("%d waystations in %d of %d stretches" % (len(ways), len(per_stretch), 5 * len(STRETCHES)))
 for b in bad:
     print("FAIL", *b)

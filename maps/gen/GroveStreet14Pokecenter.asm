@@ -15,11 +15,11 @@ GroveStreet14PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet14PokecenterNpc0Text
 
 GroveStreet14PokecenterNpc0Text:
-	text "I traded my last"
-	line "shirt for a song."
-	para "The song was"
-	line "worse. I have it"
-	para "memorised."
+	text "The commune shares"
+	line "everything. Last"
+	para "week it shared my"
+	line "cold. I call it"
+	para "the free market."
 	done
 
 GroveStreet14Pokecenter_MapEvents:

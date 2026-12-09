@@ -15,12 +15,10 @@ TitheStreet14PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet14PokecenterNpc0Text
 
 TitheStreet14PokecenterNpc0Text:
-	text "I used to audit"
-	line "the collection"
-	para "plate. The numbers"
-	line "were holy. They"
-	para "also did not add"
-	line "up."
+	text "The city sleeps in"
+	line "shifts. I sleep in"
+	para "the gaps. The gaps"
+	line "pay more."
 	done
 
 TitheStreet14Pokecenter_MapEvents:

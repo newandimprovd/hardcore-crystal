@@ -15,10 +15,11 @@ TitheStreet5PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet5PokecenterNpc0Text
 
 TitheStreet5PokecenterNpc0Text:
-	text "The pigeons here"
-	line "are unionised. The"
-	para "strikes are mostly"
-	line "about breadcrumbs."
+	text "If you meet the"
+	line "Mayor, tell him"
+	para "the hole in my"
+	line "roof is his fault."
+	para "And the roof."
 	done
 
 TitheStreet5Pokecenter_MapEvents:

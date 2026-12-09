@@ -16,11 +16,12 @@ GroveStreet10Hermit:
 	jumptextfaceplayer GroveStreet10HermitText
 
 GroveStreet10HermitText:
-	text "I left the commune"
-	line "because it was too"
-	para "loud. Now I live"
-	line "in a tree. The"
-	para "tree is also loud."
+	text "There is no"
+	line "jealousy here. I"
+	para "say that through"
+	line "gritted teeth and"
+	para "a very serious"
+	line "smile."
 	done
 
 GroveStreet10PurgFlagScript:

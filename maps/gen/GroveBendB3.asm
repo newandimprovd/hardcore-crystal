@@ -13,11 +13,12 @@ GroveBendB3Hermit:
 	jumptextfaceplayer GroveBendB3HermitText
 
 GroveBendB3HermitText:
-	text "I fell in love"
-	line "with a tree. It"
-	para "was mutual and it"
-	line "was rooted in"
-	para "commitment."
+	text "The forest is"
+	line "generous. It gave"
+	para "me a rash, a fever"
+	line "and a vision. I am"
+	para "considering them"
+	line "for dinner."
 	done
 
 GroveBendB3_MapEvents:

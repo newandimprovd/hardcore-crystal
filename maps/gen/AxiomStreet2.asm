@@ -166,7 +166,7 @@ AxiomStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 37, 25, AXIOM_STREET2_HUT, 1
+	warp_event 37, 25, AXIOM_STREET2_POKECENTER, 1
 	warp_event 11,  7, AXIOM_STREET2_HOME1, 1
 
 	def_coord_events

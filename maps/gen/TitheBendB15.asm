@@ -13,11 +13,12 @@ TitheBendB15Hermit:
 	jumptextfaceplayer TitheBendB15HermitText
 
 TitheBendB15HermitText:
-	text "Shh. The trainers"
-	line "can't see you when"
-	para "you sit down. I"
-	line "have been sitting"
-	para "down since March."
+	text "They offered me a"
+	line "pension if I"
+	para "stopped talking. I"
+	line "am still talking."
+	para "They are still"
+	line "offering."
 	done
 
 TitheBendB15_MapEvents:

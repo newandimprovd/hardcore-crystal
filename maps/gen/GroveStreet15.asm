@@ -13,11 +13,11 @@ GroveStreet15Hermit:
 	jumptextfaceplayer GroveStreet15HermitText
 
 GroveStreet15HermitText:
-	text "The ancestors"
-	line "speak to me on"
-	para "cloudy days. They"
-	line "mostly want"
-	para "snacks."
+	text "I counted the"
+	line "stars last night."
+	para "They were all"
+	line "there. Nobody had"
+	para "taken a share."
 	done
 
 GroveStreet15AfterText:
