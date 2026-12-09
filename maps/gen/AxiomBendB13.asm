@@ -13,13 +13,11 @@ AxiomBendB13Hermit:
 	jumptextfaceplayer AxiomBendB13HermitText
 
 AxiomBendB13HermitText:
-	text "I knit a flag from"
-	line "the trousers of"
-	para "fallen officers."
-	line "It is mostly"
-	para "pockets. It"
-	line "represents our"
-	para "dreams."
+	text "This glade is not"
+	line "on the map. I am"
+	para "not on the map. We"
+	line "are a perfect"
+	para "couple."
 	done
 
 AxiomBendB13_MapEvents:

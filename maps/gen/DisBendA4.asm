@@ -13,11 +13,11 @@ DisBendA4Hermit:
 	jumptextfaceplayer DisBendA4HermitText
 
 DisBendA4HermitText:
-	text "I forgave my"
-	line "betrayer. Now we"
-	para "share a block of"
-	line "ice. It is a small"
-	para "block."
+	text "A trainer told me"
+	line "this is not real."
+	para "I told him that is"
+	line "exactly what real"
+	para "says."
 	done
 
 DisBendA4_MapEvents:

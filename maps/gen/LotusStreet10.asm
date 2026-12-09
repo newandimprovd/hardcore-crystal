@@ -16,9 +16,12 @@ LotusStreet10Hermit:
 	jumptextfaceplayer LotusStreet10HermitText
 
 LotusStreet10HermitText:
-	text "My yacht is a deck"
-	line "chair with"
-	para "ambition."
+	text "A man in a white"
+	line "suit asked if I am"
+	para "happy. I said"
+	line "relaxed. He smiled"
+	para "and left. I have"
+	line "not slept since."
 	done
 
 LotusStreet10PurgFlagScript:

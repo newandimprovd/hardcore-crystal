@@ -9,16 +9,18 @@ LotusStreet7_MapScripts:
 LotusStreet7Pickup:
 	itemball TM_PSYCHIC_M
 
+LotusStreet7Hidden:
+	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET7_HIDDEN
+
 LotusStreet7Hermit:
 	jumptextfaceplayer LotusStreet7HermitText
 
 LotusStreet7HermitText:
-	text "I speak with the"
-	line "gulls. They only"
-	para "ever say mine,"
-	line "mine, mine. We"
-	para "have found common"
-	line "ground."
+	text "Everyone is so"
+	line "relaxed here."
+	para "That's what giving"
+	line "up looks like with"
+	para "a tan."
 	done
 
 LotusStreet7AfterText:
@@ -160,14 +162,16 @@ LotusStreet7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 19, 33, LOTUS_STREET7_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 17, 30, BGEVENT_ITEM, LotusStreet7Hidden
 
 	def_object_events
-	object_event 19, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet7Pickup, EVENT_GEN_LOTUS_STREET7_PICKUP
-	object_event 17, 35, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet7Hermit, -1
+	object_event 17, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet7Pickup, EVENT_GEN_LOTUS_STREET7_PICKUP
+	object_event 16, 39, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet7Hermit, -1
 	object_event  8, 38, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusStreet7Trainer0, -1
 	object_event 13, 38, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusStreet7Trainer1, -1
 	object_event  8, 32, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet7Trainer2, -1

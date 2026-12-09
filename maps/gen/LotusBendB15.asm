@@ -13,11 +13,11 @@ LotusBendB15Hermit:
 	jumptextfaceplayer LotusBendB15HermitText
 
 LotusBendB15HermitText:
-	text "I lie so still the"
-	line "seagulls file me"
-	para "as furniture. I"
-	line "have been rated"
-	para "very comfortable."
+	text "I live in a shell."
+	line "I cannot remember"
+	para "who was in it"
+	line "before. We share"
+	para "the lease."
 	done
 
 LotusBendB15_MapEvents:

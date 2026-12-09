@@ -13,12 +13,13 @@ AxiomStreet10Hermit:
 	jumptextfaceplayer AxiomStreet10HermitText
 
 AxiomStreet10HermitText:
-	text "We call the"
-	line "executions a clean"
-	para "exit. I wish"
-	line "someone would"
-	para "clean up after"
-	line "them."
+	text "A drone asked me"
+	line "for my purpose. I"
+	para "said bush. It"
+	line "logged me as"
+	para "flora. I am a"
+	line "protected species"
+	para "now."
 	done
 
 AxiomStreet10PurgFlagScript:
@@ -153,7 +154,6 @@ AxiomStreet10_MapEvents:
 
 	def_warp_events
 	warp_event 20, 25, PURG_THRESHOLD, 5
-	warp_event 19, 11, AXIOM_STREET10_HUT, 1
 
 	def_coord_events
 	coord_event 20, 26, -1, AxiomStreet10PurgFlagScript
@@ -161,8 +161,8 @@ AxiomStreet10_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 14, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet10Pickup, EVENT_GEN_AXIOM_STREET10_PICKUP
-	object_event 16, 25, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet10Hermit, -1
+	object_event 15, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet10Pickup, EVENT_GEN_AXIOM_STREET10_PICKUP
+	object_event 17, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet10Hermit, -1
 	object_event  4, 32, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer0, -1
 	object_event  4, 26, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer1, -1
 	object_event  9, 26, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer2, -1

@@ -13,10 +13,11 @@ LotusBendA8Hermit:
 	jumptextfaceplayer LotusBendA8HermitText
 
 LotusBendA8HermitText:
-	text "The seagulls here"
-	line "are on a retainer."
-	para "Do not feed them."
-	line "They report."
+	text "I sold my soul for"
+	line "a better view. The"
+	para "view is fine. The"
+	line "soul was only a"
+	para "bit worn."
 	done
 
 LotusBendA8_MapEvents:

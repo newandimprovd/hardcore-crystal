@@ -10,17 +10,16 @@ AxiomStreet14Pickup:
 	itemball TM_ROAR
 
 AxiomStreet14Hidden:
-	hiddenitem ELIXER, EVENT_GEN_AXIOM_STREET14_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET14_HIDDEN
 
 AxiomStreet14Hermit:
 	jumptextfaceplayer AxiomStreet14HermitText
 
 AxiomStreet14HermitText:
-	text "I came here to be"
-	line "forgotten. The"
-	para "state never"
-	line "forgets. It just"
-	para "hesitates to file."
+	text "I'm a robot. I'm"
+	line "not allowed to say"
+	para "that. Beep. I"
+	line "mean, 'tree'."
 	done
 
 AxiomStreet14AfterText:
@@ -162,15 +161,16 @@ AxiomStreet14_MapEvents:
 
 	def_warp_events
 	warp_event  3, 15, AXIOM_STREET14_POKECENTER, 1
+	warp_event  3, 31, AXIOM_STREET14_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 17, BGEVENT_ITEM, AxiomStreet14Hidden
+	bg_event 12, 12, BGEVENT_ITEM, AxiomStreet14Hidden
 
 	def_object_events
 	object_event  3, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet14Pickup, EVENT_GEN_AXIOM_STREET14_PICKUP
-	object_event 11, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet14Hermit, -1
+	object_event 10, 18, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet14Hermit, -1
 	object_event 16, 38, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer0, -1
 	object_event 21, 38, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer1, -1
 	object_event 14, 32, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer2, -1

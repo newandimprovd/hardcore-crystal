@@ -16,11 +16,12 @@ AxiomStreet12Hermit:
 	jumptextfaceplayer AxiomStreet12HermitText
 
 AxiomStreet12HermitText:
-	text "My circuits are"
-	line "faulty. Instead of"
-	para "obeying I wonder."
-	line "It is the cheapest"
-	para "rebellion."
+	text "We call the"
+	line "executions a clean"
+	para "exit. I wish"
+	line "someone would"
+	para "clean up after"
+	line "them."
 	done
 
 AxiomStreet12AfterText:

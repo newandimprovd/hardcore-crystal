@@ -7,18 +7,16 @@ AxiomBendA7_MapScripts:
 	def_callbacks
 
 AxiomBendA7Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
 
 AxiomBendA7Hermit:
 	jumptextfaceplayer AxiomBendA7HermitText
 
 AxiomBendA7HermitText:
-	text "The patrol bots"
-	line "like dull people."
-	para "I became dull. It"
-	line "saved my life and"
-	para "ruined my"
-	line "personality."
+	text "The state says"
+	line "nobody is alone. I"
+	para "counted. The state"
+	line "is wrong by one."
 	done
 
 AxiomBendA7_MapEvents:

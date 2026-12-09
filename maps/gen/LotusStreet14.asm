@@ -16,12 +16,10 @@ LotusStreet14Hermit:
 	jumptextfaceplayer LotusStreet14HermitText
 
 LotusStreet14HermitText:
-	text "Every crime here"
-	line "is paid in"
-	para "advance. It makes"
-	line "the weather"
-	para "pleasant and the"
-	line "murders polite."
+	text "The sand is warm"
+	line "and the future is"
+	para "not. I choose the"
+	line "sand."
 	done
 
 LotusStreet14AfterText:
