@@ -13,12 +13,12 @@ AxiomBendB13Hermit:
 	jumptextfaceplayer AxiomBendB13HermitText
 
 AxiomBendB13HermitText:
-	text "The farm turns"
-	line "people into"
-	para "numbers. I turned"
-	line "a number back into"
-	para "a person. It is"
-	line "exhausting work."
+	text "My neighbour"
+	line "reported me for"
+	para "singing. I sang"
+	line "louder from a"
+	para "better angle. He"
+	line "was transferred."
 	done
 
 AxiomBendB13_MapEvents:

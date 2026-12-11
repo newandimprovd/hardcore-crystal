@@ -13,13 +13,10 @@ TitheBendB3Hermit:
 	jumptextfaceplayer TitheBendB3HermitText
 
 TitheBendB3HermitText:
-	text "I have a theory"
-	line "that the city is"
-	para "one large building"
-	line "with bad plumbing."
-	para "Nobody listens."
-	line "The plumbing"
-	para "agrees."
+	text "The pigeons here"
+	line "are unionised. The"
+	para "strikes are mostly"
+	line "about breadcrumbs."
 	done
 
 TitheBendB3_MapEvents:

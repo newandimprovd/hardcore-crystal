@@ -30,20 +30,19 @@ TitheStreet3HutDweller:
 	end
 
 TitheStreet3HutDwellerText:
-	text "If a trainer asks,"
-	line "I was never here."
-	para "If a cop asks, I"
-	line "was never"
-	para "anywhere. It is a"
-	line "good alibi."
-	done
-
-TitheStreet3HutDwellerAfterText:
 	text "I tried to repent."
 	line "The line was long"
 	para "and the priest"
 	line "kept checking his"
 	para "watch. I left."
+	done
+
+TitheStreet3HutDwellerAfterText:
+	text "The Mayor's statue"
+	line "has a pigeon on"
+	para "its head. It is"
+	line "the most honest"
+	para "portrait of him."
 	done
 
 TitheStreet3HutDwellerNoRoomText:

@@ -15,11 +15,11 @@ DisStreet9PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet9PokecenterNpc0Text
 
 DisStreet9PokecenterNpc0Text:
-	text "My tears freeze on"
-	line "my face. They make"
-	para "a very elegant"
-	line "mask. Some days I"
-	para "wear it to dinner."
+	text "I stopped"
+	line "screaming in the"
+	para "third century. Now"
+	line "I only sigh with a"
+	para "bit of vibrato."
 	done
 
 DisStreet9Pokecenter_MapEvents:

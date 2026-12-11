@@ -983,4 +983,88 @@ KantoGrassWildMons:
 	db 102, GROWLITHE
 	end_grass_wildmons
 
+	def_grass_wildmons JUDECCA_CAVE1
+	db 8 percent, 8 percent, 8 percent ; encounter rates: morn/day/nite
+	; morn
+	db 99, ALLEYCAT
+	db 98, GENGAR
+	db 99, HAUNTER
+	db 98, CTHUSPAWN
+	db 97, HELLBOUND
+	db 97, HELLHOUND
+	db 99, APPARITION
+	; day
+	db 99, ALLEYCAT
+	db 98, GENGAR
+	db 99, HAUNTER
+	db 98, CTHUSPAWN
+	db 97, HELLBOUND
+	db 97, HELLHOUND
+	db 99, APPARITION
+	; nite
+	db 99, ALLEYCAT
+	db 98, GENGAR
+	db 99, HAUNTER
+	db 98, CTHUSPAWN
+	db 97, HELLBOUND
+	db 97, HELLHOUND
+	db 99, APPARITION
+	end_grass_wildmons
+
+	def_grass_wildmons JUDECCA_CAVE2
+	db 8 percent, 8 percent, 8 percent ; encounter rates: morn/day/nite
+	; morn
+	db 100, HELLHOUND
+	db 99, HOUNDOOM
+	db 100, KINGCOBRA
+	db 99, MIASMA
+	db 98, SLUDGELORD
+	db 98, ARBOK
+	db 100, RATKING
+	; day
+	db 100, HELLHOUND
+	db 99, HOUNDOOM
+	db 100, KINGCOBRA
+	db 99, MIASMA
+	db 98, SLUDGELORD
+	db 98, ARBOK
+	db 100, RATKING
+	; nite
+	db 100, HELLHOUND
+	db 99, HOUNDOOM
+	db 100, KINGCOBRA
+	db 99, MIASMA
+	db 98, SLUDGELORD
+	db 98, ARBOK
+	db 100, RATKING
+	end_grass_wildmons
+
+	def_grass_wildmons JUDECCA_CAVE3
+	db 8 percent, 8 percent, 8 percent ; encounter rates: morn/day/nite
+	; morn
+	db 100, ARBOK
+	db 99, ARCANINE
+	db 100, BONEKEEPER
+	db 99, CHARMELEON
+	db 99, CROBAT
+	db 99, DREADBEAK
+	db 100, ABYSSHELL
+	; day
+	db 100, ARBOK
+	db 99, ARCANINE
+	db 100, BONEKEEPER
+	db 99, CHARMELEON
+	db 99, CROBAT
+	db 99, DREADBEAK
+	db 100, ABYSSHELL
+	; nite
+	db 100, ARBOK
+	db 99, BONEKEEPER
+	db 100, CROBAT
+	db 99, DREADBEAK
+	db 99, ARCANINE
+	db 99, CHARMELEON
+	db 100, ABYSSHELL
+	end_grass_wildmons
+
 	db -1 ; end

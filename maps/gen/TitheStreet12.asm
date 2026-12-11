@@ -9,21 +9,6 @@ TitheStreet12_MapScripts:
 TitheStreet12Pickup:
 	itemball TM_DETECT
 
-TitheStreet12Hidden:
-	hiddenitem AWAKENING, EVENT_GEN_TITHE_STREET12_HIDDEN
-
-TitheStreet12Hermit:
-	jumptextfaceplayer TitheStreet12HermitText
-
-TitheStreet12HermitText:
-	text "I used to audit"
-	line "the collection"
-	para "plate. The numbers"
-	line "were holy. They"
-	para "also did not add"
-	line "up."
-	done
-
 TitheStreet12AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -141,16 +126,13 @@ TitheStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 23, TITHE_STREET12_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 21, BGEVENT_ITEM, TitheStreet12Hidden
 
 	def_object_events
-	object_event 23, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet12Pickup, EVENT_GEN_TITHE_STREET12_PICKUP
-	object_event 18, 25, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet12Hermit, -1
+	object_event  8, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet12Pickup, EVENT_GEN_TITHE_STREET12_PICKUP
 	object_event 14, 32, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer0, -1
 	object_event 19, 32, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer1, -1
 	object_event  8, 26, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer2, -1

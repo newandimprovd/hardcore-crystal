@@ -13,11 +13,10 @@ GroveBendA12Hermit:
 	jumptextfaceplayer GroveBendA12HermitText
 
 GroveBendA12HermitText:
-	text "There is a"
-	line "mushroom here that"
-	para "agrees with"
-	line "everything. I call"
-	para "it my spouse."
+	text "I am meditating."
+	line "Do not mind the"
+	para "screaming. It is a"
+	line "mantra. A bad one."
 	done
 
 GroveBendA12_MapEvents:

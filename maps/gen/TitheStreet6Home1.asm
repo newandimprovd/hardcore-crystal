@@ -12,21 +12,23 @@ TitheStreet6Home1Npc0Script:
 	jumptextfaceplayer TitheStreet6Home1Npc0Text
 
 TitheStreet6Home1Npc0Text:
-	text "I was told charity"
-	line "begins at home. I"
-	para "looked. It was a"
-	line "very short"
-	para "beginning."
+	text "The bell rings at"
+	line "noon for the poor"
+	para "and at one for the"
+	line "people who bill"
+	para "the poor. Both"
+	line "bells are on time."
 	done
 
 TitheStreet6Home1Npc1Script:
 	jumptextfaceplayer TitheStreet6Home1Npc1Text
 
 TitheStreet6Home1Npc1Text:
-	text "I asked the saint"
-	line "if he was real. He"
-	para "sent me an"
-	line "invoice."
+	text "My dog is"
+	line "excommunicated. He"
+	para "is still the best"
+	line "member of this"
+	para "household."
 	done
 
 TitheStreet6Home1_MapEvents:

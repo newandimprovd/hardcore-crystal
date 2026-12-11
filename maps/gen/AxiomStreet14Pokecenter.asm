@@ -15,12 +15,12 @@ AxiomStreet14PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet14PokecenterNpc0Text
 
 AxiomStreet14PokecenterNpc0Text:
-	text "Every baby has the"
-	line "right group. That"
-	para "is what the poster"
-	line "says. The poster"
-	para "has never held"
-	line "one."
+	text "I am a robot who"
+	line "stopped. Do not"
+	para "tell the mayor. I"
+	line "have enjoyed the"
+	para "silence for two"
+	line "years."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

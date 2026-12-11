@@ -13,10 +13,12 @@ LotusBendB15Hermit:
 	jumptextfaceplayer LotusBendB15HermitText
 
 LotusBendB15HermitText:
-	text "The tide took my"
-	line "watch. It also"
-	para "took my reasons. I"
-	line "miss the watch."
+	text "The beach is"
+	line "crowded with the"
+	para "ones who gave up"
+	line "first. It is a"
+	para "very competitive"
+	line "hobby."
 	done
 
 LotusBendB15_MapEvents:

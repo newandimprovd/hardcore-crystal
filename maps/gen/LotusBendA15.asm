@@ -13,10 +13,10 @@ LotusBendA15Hermit:
 	jumptextfaceplayer LotusBendA15HermitText
 
 LotusBendA15HermitText:
-	text "I gave up ambition"
-	line "on a Tuesday. It"
-	para "was my best"
-	line "Tuesday."
+	text "The tide keeps"
+	line "bringing me things"
+	para "I lost. It never"
+	line "brings the people."
 	done
 
 LotusBendA15_MapEvents:

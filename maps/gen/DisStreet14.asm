@@ -9,20 +9,6 @@ DisStreet14_MapScripts:
 DisStreet14Pickup:
 	itemball HYPER_POTION
 
-DisStreet14Hidden:
-	hiddenitem ELIXER, EVENT_GEN_DIS_STREET14_HIDDEN
-
-DisStreet14Hermit:
-	jumptextfaceplayer DisStreet14HermitText
-
-DisStreet14HermitText:
-	text "A demon asked me"
-	line "for my soul. I"
-	para "said it was in the"
-	line "shop. He is"
-	para "waiting."
-	done
-
 DisStreet14AfterText:
 	text_far HC_AfterText_A5
 	text_end
@@ -144,16 +130,13 @@ DisStreet14_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 23,  5, DIS_STREET14_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 28,  2, BGEVENT_ITEM, DisStreet14Hidden
 
 	def_object_events
-	object_event 20,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet14Pickup, EVENT_GEN_DIS_STREET14_PICKUP
-	object_event 20,  3, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet14Hermit, -1
+	object_event 31,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet14Pickup, EVENT_GEN_DIS_STREET14_PICKUP
 	object_event 32, 11, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet14Trainer0, -1
 	object_event 32,  6, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet14Trainer1, -1
 	object_event 26, 17, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet14Trainer2, -1

@@ -12,15 +12,52 @@ DisStreet13Pickup:
 DisStreet13Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_STREET13_HIDDEN
 
-DisStreet13Hermit:
-	jumptextfaceplayer DisStreet13HermitText
+DisStreet13GiftHermit:
+	faceplayer
+	opentext
+	checkevent EVENT_GEN_DIS_STREET13_HGIFT
+	iftrue .Done
+	writetext DisStreet13GiftHermitText
+	waitbutton
+	verbosegiveitem HEAL_CHARM
+	iffalse .NoRoom
+	setevent EVENT_GEN_DIS_STREET13_HGIFT
+.Done:
+	writetext DisStreet13GiftHermitAfterText
+	waitbutton
+	closetext
+	end
 
-DisStreet13HermitText:
-	text "I am a traitor by"
-	line "profession. It is"
-	para "a respectable line"
-	line "of work down here."
-	para "We have a guild."
+.NoRoom:
+	writetext DisStreet13GiftHermitNoRoomText
+	waitbutton
+	closetext
+	end
+
+DisStreet13GiftHermitText:
+	text "I'm a monk of the"
+	line "long walk. Take"
+	para "this HEAL CHARM."
+	line "Your party mends a"
+	para "little with every"
+	line "step. Not the"
+	para "dead, though."
+	line "Never the dead."
+	done
+
+DisStreet13GiftHermitAfterText:
+	text "Keep walking. It's"
+	line "the only thing"
+	para "down here that's"
+	line "free."
+	done
+
+DisStreet13GiftHermitNoRoomText:
+	text "Your bag is full."
+	line "The gift will"
+	para "wait. So will I. I"
+	line "have nothing else"
+	para "on."
 	done
 
 DisStreet13AfterText:
@@ -166,7 +203,7 @@ DisStreet13_MapEvents:
 
 	def_object_events
 	object_event  8, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet13Pickup, EVENT_GEN_DIS_STREET13_PICKUP
-	object_event  8, 25, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet13Hermit, -1
+	object_event  8, 25, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet13GiftHermit, -1
 	object_event 12, 38, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer0, -1
 	object_event 17, 38, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer1, -1
 	object_event 18, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer2, -1

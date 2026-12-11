@@ -16,10 +16,11 @@ DisStreet6Hermit:
 	jumptextfaceplayer DisStreet6HermitText
 
 DisStreet6HermitText:
-	text "The only company"
-	line "here is regret. At"
-	para "least he is"
-	line "punctual."
+	text "Everyone here"
+	line "betrayed someone."
+	para "We keep a polite"
+	line "silence. It is the"
+	para "only kind left."
 	done
 
 DisStreet6AfterText:

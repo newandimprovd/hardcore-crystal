@@ -298,3 +298,8 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 - Bigger maps, same kills (the author's rule): streets 22 blocks long instead of 17 (GAP 3), Purgatorio floors 28 x 28 instead of 20 x 20, trainer density 2.14 to 1.82 per 100 blocks on streets and 1.42 to 0.87 in dungeons; budget 640 of 650, 500 mandatory unchanged.
 - Roadside homes with dialogue: 9 homes with 1 or 2 residents each (71 new lines, 5 area voices), `test_home.py` and a variety category; verify_all is 71 steps, all pass. Houses on turned streets (blocks stamped so that the turn makes them a house) and streets 16 blocks wide instead of 12: all 30 stretches have a waystation and 10 of the 15 three-street stretches a second (40 in all), about 27 homes, doors per route map 0.3 to 0.7, fights between heals median 16 to 7 and maximum 16.5.
 - Not done: the other 10 stretches, doors and buildings along the streets, fewer trainers per dungeon floor, street shape variety, more enterable buildings in plazas.
+
+## Alpha 3.5 (12 December 2026)
+- Judecca is a dungeon: three big cave floors (JudeccaCave1 to 3, wild stage 2 to 4 forms at 97 to 100, no trainers) between the last Dis camp and Finnegan; the act 3 streets are Ptolomea; verify steps `climb`.
+- Side paths: 31 streets branch east, west, north or south into small maps with a sign, an item ball and sometimes a house (`areas/spur.py`, `check_spurs.py`, four walks); 40 sign lines. Kills 500, battles 640 of 650, 445 maps, 82 verify steps pass.
+- Not done: the overworld sprites, doors along the streets, loops that rejoin the road, the 3.4 list of engine deviations. See `docs/ALPHA3_5_NOTES.md`.

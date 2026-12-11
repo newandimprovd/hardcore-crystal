@@ -16,11 +16,12 @@ LotusStreet5Hermit:
 	jumptextfaceplayer LotusStreet5HermitText
 
 LotusStreet5HermitText:
-	text "I eat lotus seeds."
-	line "They do not make"
-	para "me forget. They"
-	line "make me not mind."
-	para "It is an upgrade."
+	text "I speak with the"
+	line "gulls. They only"
+	para "ever say mine,"
+	line "mine, mine. We"
+	para "have found common"
+	line "ground."
 	done
 
 LotusStreet5AfterText:

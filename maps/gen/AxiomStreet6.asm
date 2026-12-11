@@ -46,16 +46,16 @@ AxiomStreet6Pickup:
 	itemball TM_DRAGONBREATH
 
 AxiomStreet6Hidden:
-	hiddenitem ETHER, EVENT_GEN_AXIOM_STREET6_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET6_HIDDEN
 
 AxiomStreet6Hermit:
 	jumptextfaceplayer AxiomStreet6HermitText
 
 AxiomStreet6HermitText:
-	text "Every axiom here"
-	line "is true until it"
-	para "becomes"
-	line "inconvenient."
+	text "Love is a clerical"
+	line "error. Mine has"
+	para "been pending for"
+	line "fifteen years."
 	done
 
 AxiomStreet6AfterText:

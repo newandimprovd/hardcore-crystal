@@ -15,12 +15,11 @@ AxiomStreet9PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet9PokecenterNpc0Text
 
 AxiomStreet9PokecenterNpc0Text:
-	text "Do not tell them"
-	line "where I am. They"
-	para "will say they"
-	line "already know. It"
-	para "is a bluff."
-	line "Probably."
+	text "My circuits are"
+	line "faulty. Instead of"
+	para "obeying I wonder."
+	line "It is the cheapest"
+	para "rebellion."
 	done
 
 AxiomStreet9Pokecenter_MapEvents:

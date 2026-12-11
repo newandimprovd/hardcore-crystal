@@ -166,17 +166,17 @@ AxiomStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 37, 25, AXIOM_STREET2_POKECENTER, 1
-	warp_event 11,  7, AXIOM_STREET2_HOME1, 1
+	warp_event 31, 25, AXIOM_STREET2_POKECENTER, 1
+	warp_event 21, 25, AXIOM_STREET2_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  8,  8, BGEVENT_ITEM, AxiomStreet2Hidden
+	bg_event 18, 26, BGEVENT_ITEM, AxiomStreet2Hidden
 
 	def_object_events
-	object_event 30, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet2Pickup, EVENT_GEN_AXIOM_STREET2_PICKUP
-	object_event 32, 28, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet2Hermit, -1
+	object_event 30, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet2Pickup, EVENT_GEN_AXIOM_STREET2_PICKUP
+	object_event 35, 29, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet2Hermit, -1
 	object_event 38, 13, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer0, -1
 	object_event 32, 10, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer1, -1
 	object_event 26, 17, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer2, -1

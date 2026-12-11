@@ -11,13 +11,11 @@ GroveStreet6Home1Npc0Script:
 	jumptextfaceplayer GroveStreet6Home1Npc0Text
 
 GroveStreet6Home1Npc0Text:
-	text "We share"
-	line "everything here."
-	para "Last week we"
-	line "shared a mushroom."
-	para "Three of us are"
-	line "still talking to"
-	para "the ceiling."
+	text "I came to find"
+	line "myself. I found a"
+	para "goat. We have"
+	line "agreed to share"
+	para "the credit."
 	done
 
 GroveStreet6Home1_MapEvents:

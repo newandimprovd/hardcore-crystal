@@ -16,11 +16,12 @@ GroveStreet4Hermit:
 	jumptextfaceplayer GroveStreet4HermitText
 
 GroveStreet4HermitText:
-	text "Have you tried not"
-	line "fighting? I've"
-	para "been not fighting"
-	line "for years. Nobody"
-	para "asked me to stop."
+	text "I tried to hunt a"
+	line "deer. We stared at"
+	para "each other. We"
+	line "both went home and"
+	para "thought about our"
+	line "lives."
 	done
 
 GroveStreet4AfterText:

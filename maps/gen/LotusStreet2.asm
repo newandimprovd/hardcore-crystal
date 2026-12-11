@@ -163,7 +163,7 @@ LotusStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 37, 21, LOTUS_STREET2_POKECENTER, 1
+	warp_event 35, 23, LOTUS_STREET2_POKECENTER, 1
 
 	def_coord_events
 
@@ -171,7 +171,7 @@ LotusStreet2_MapEvents:
 	bg_event 38, 17, BGEVENT_ITEM, LotusStreet2Hidden
 
 	def_object_events
-	object_event 34, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet2Pickup, EVENT_GEN_LOTUS_STREET2_PICKUP
+	object_event 34, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet2Pickup, EVENT_GEN_LOTUS_STREET2_PICKUP
 	object_event 10,  2, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet2Hermit, -1
 	object_event 38,  9, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer0, -1
 	object_event 38,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer1, -1

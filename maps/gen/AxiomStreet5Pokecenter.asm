@@ -15,10 +15,11 @@ AxiomStreet5PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet5PokecenterNpc0Text
 
 AxiomStreet5PokecenterNpc0Text:
-	text "The state says"
-	line "nobody is alone. I"
-	para "counted. The state"
-	line "is wrong by one."
+	text "I broke a rule."
+	line "The punishment is"
+	para "to explain it to a"
+	line "form. The form has"
+	para "no field for it."
 	done
 
 AxiomStreet5Pokecenter_MapEvents:

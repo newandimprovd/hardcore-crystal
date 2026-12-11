@@ -6,7 +6,7 @@ usage: check_wild.py [ROM]   (default pokecrystal11.gbc next to the sources; nee
 Checks
   1. The wild table in the ROM (KantoGrassWildMons) is exactly what areas/wild.py generated (tools/hardcore/wild_out.json): same
      maps, rates, slots, levels and species, for all three times of day.
-  2. Every plaza with an entry has tall-grass cells (collision TALL_GRASS) that the area model can walk to from the plaza floor.
+  2. Every plaza with an entry has tall-grass cells (a Judecca cave floor needs a roomy walkable floor instead) (collision TALL_GRASS) that the area model can walk to from the plaza floor.
   3. Every one of the 62 base forms has a slot of at least 10 percent in one map or more and shows up in two maps or more.
   4. Levels stay in the level range of the area.
 Exit status 1 and a list of problems if anything fails."""
@@ -92,6 +92,12 @@ def main():
         if mp is None:
             problems.append(f"{e['map']}: not in the area model")
             continue
+        if e.get("cave"):
+            # the Judecca climb: a cave triggers encounters on any floor cell, so what counts is a roomy walkable floor
+            floor = [(x, y) for y in range(2 * mp.h) for x in range(2 * mp.w) if world.walkable(mp, x, y) and mp.cell(x, y) not in WARPTILE]
+            if len(floor) < 400:
+                problems.append(f"{e['map']}: only {len(floor)} walkable floor cells in the cave")
+            continue
         cells = [(x, y) for y in range(2 * mp.h) for x in range(2 * mp.w) if mp.cell(x, y) in GRASS]
         if len(cells) < 20:
             problems.append(f"{e['map']}: only {len(cells)} tall-grass cells")
@@ -130,7 +136,7 @@ def main():
                     problems.append(f"{e['map']}: level {lv} outside {l0}..{l1}")
     counts = sorted(len([1 for p in seen[b].values() if p >= MIN_PERCENT]) for b in base)
     best = sorted(max(seen[b].values()) if seen[b] else 0 for b in base)
-    print(f"{len(entries)} plaza tables, {len(base)} base forms, likely slot (10+%) in {counts[0]}..{counts[-1]} maps each, best chance {best[0]}..{best[-1]} percent")
+    print(f"{len(entries)} tables ({sum(1 for e in entries if e.get('cave'))} cave floors), {len(base)} base forms, likely slot (10+%) in {counts[0]}..{counts[-1]} maps each, best chance {best[0]}..{best[-1]} percent")
     if problems:
         print(f"problems: {len(problems)}")
         for p in problems[:40]:

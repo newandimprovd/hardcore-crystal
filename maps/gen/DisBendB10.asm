@@ -13,11 +13,12 @@ DisBendB10Hermit:
 	jumptextfaceplayer DisBendB10HermitText
 
 DisBendB10HermitText:
-	text "I stopped"
-	line "screaming in the"
-	para "third century. Now"
-	line "I only sigh with a"
-	para "bit of vibrato."
+	text "Finnegan is"
+	line "asleep. When he"
+	para "turns over the"
+	line "weather changes. I"
+	para "have learned to"
+	line "sit very still."
 	done
 
 DisBendB10_MapEvents:

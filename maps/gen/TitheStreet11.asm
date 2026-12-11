@@ -21,10 +21,12 @@ TitheStreet11Hermit:
 	jumptextfaceplayer TitheStreet11HermitText
 
 TitheStreet11HermitText:
-	text "The Mayor promised"
-	line "me a house. I am"
-	para "living in his"
-	line "promise. It leaks."
+	text "I used to audit"
+	line "the collection"
+	para "plate. The numbers"
+	line "were holy. They"
+	para "also did not add"
+	line "up."
 	done
 
 TitheStreet11AfterText:

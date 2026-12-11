@@ -32,10 +32,11 @@ def build(w, roster, rng, entry_doors):
                  T.CAGE_BEATEN, T.CAGE_AFTER, template="will"),
         BossSpec("JudeccaCentre", "FINNEGAN", "D_FINNEGAN", "SPRITE_HC_FINNEGAN", "PAL_NPC_BLUE", 99, 6, T.SLEEPER_SEEN,
                  T.SLEEPER_BEATEN, T.SLEEPER_AFTER, template="summit", landmark="LANDMARK_DIS_JUDECCA",
-                 music="MUSIC_ROCKET_HIDEOUT", story=3)]
+                 music="MUSIC_ROCKET_HIDEOUT", story=3, climb=True)]
     cfg = AreaCfg("AREA5", "Dis", Spec(), kits.dis(), "PALETTE_DAY",
                   [("DIS_CITY", 24, 50, "THE<BSP>CITY<BSP>OF<BSP>DIS"), ("DIS_COCYTUS", 20, 46, "LAKE<BSP>COCYTUS"),
-                   ("DIS_JUDECCA", 16, 42, "JUDECCA")],
+                   ("DIS_PTOLOMEA", 16, 42, "PTOLOMEA"),
+                   ("DIS_JUDECCA", 16, 42, "JUDECCA")],  # the third act is the frozen field of Ptolomea, JUDECCA is the climb and the summit
                   "MUSIC_HC_DIS", texts, TIERS, bosses, [None, None, None], [3, 2, 3], "DisGate",
                   T.GATE[0], trainers=counts.lanes_of(5), stock_ix=(2, 2, 2, 2, 2, 2, 2), purg=False)
     return build_area(w, roster, rng, cfg, entry_doors)

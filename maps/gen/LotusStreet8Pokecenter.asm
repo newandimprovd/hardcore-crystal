@@ -15,12 +15,9 @@ LotusStreet8PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet8PokecenterNpc0Text
 
 LotusStreet8PokecenterNpc0Text:
-	text "The boss has maids"
-	line "and a moat. I have"
-	para "a towel and a"
-	line "conscience. The"
-	para "towel is more"
-	line "useful."
+	text "I wanted to be"
+	line "loved. I settled"
+	para "for being tanned."
 	done
 
 LotusStreet8Pokecenter_MapEvents:

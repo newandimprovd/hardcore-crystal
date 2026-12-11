@@ -15,12 +15,11 @@ DisStreet6PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet6PokecenterNpc0Text
 
 DisStreet6PokecenterNpc0Text:
-	text "The walls whisper"
-	line "my name in the"
-	para "voice of everyone"
-	line "I let down. It is"
-	para "a chorus. They"
-	line "harmonise."
+	text "Come back in a"
+	line "century. I will be"
+	para "less angry. Or the"
+	line "same. The numbers"
+	para "are close."
 	done
 
 DisStreet6Pokecenter_MapEvents:

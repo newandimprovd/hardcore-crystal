@@ -36,7 +36,8 @@ ORDER = [
     ("LOTUS_MANSION", 16, 7, "sq"),
     ("DIS_CITY", 16, 9, "sq"),
     ("DIS_COCYTUS", 16, 11, "dot"),
-    ("DIS_JUDECCA", 14, 12, "sq"),
+    ("DIS_PTOLOMEA", 14, 12, "sq"),
+    ("DIS_JUDECCA", 14, 13, "dot"),  # a dungeon, not a town: the road ends in a dot
     ("THE_ABYSS", 10, 11, "dot"),
     ("PURGATORIO", 10, 8, "dot"),
     ("NICKS_LANDING", 10, 5, "sq"),
@@ -47,7 +48,7 @@ START = [("NewBarkTownName", 16, 14, "sq"), ("Route29Name", 14, 14, "dot"), ("Ch
 
 # the ring road (list of waypoints, drawn with straight Manhattan legs) and the spurs
 RING = [(16, 14), (3, 14), (3, 3), (16, 3), (16, 14)]
-SPURS = [[(10, 14), (10, 5)], [(16, 11), (14, 11), (14, 12)]]
+SPURS = [[(10, 14), (10, 5)], [(16, 11), (14, 11), (14, 13)]]
 LAKE = [(14, 9), (15, 9), (14, 10), (15, 10)]
 
 # tiles
