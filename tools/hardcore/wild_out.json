@@ -3403,6 +3403,300 @@
     ]
    ],
    "rate": 10
+  },
+  {
+   "area": 5,
+   "map": "JudeccaCave1",
+   "const": "JUDECCA_CAVE1",
+   "level": 98.1,
+   "cave": true,
+   "morn": [
+    [
+     99,
+     "ALLEYCAT"
+    ],
+    [
+     98,
+     "GENGAR"
+    ],
+    [
+     99,
+     "HAUNTER"
+    ],
+    [
+     98,
+     "CTHUSPAWN"
+    ],
+    [
+     97,
+     "HELLBOUND"
+    ],
+    [
+     97,
+     "HELLHOUND"
+    ],
+    [
+     99,
+     "APPARITION"
+    ]
+   ],
+   "day": [
+    [
+     99,
+     "ALLEYCAT"
+    ],
+    [
+     98,
+     "GENGAR"
+    ],
+    [
+     99,
+     "HAUNTER"
+    ],
+    [
+     98,
+     "CTHUSPAWN"
+    ],
+    [
+     97,
+     "HELLBOUND"
+    ],
+    [
+     97,
+     "HELLHOUND"
+    ],
+    [
+     99,
+     "APPARITION"
+    ]
+   ],
+   "nite": [
+    [
+     99,
+     "ALLEYCAT"
+    ],
+    [
+     98,
+     "GENGAR"
+    ],
+    [
+     99,
+     "HAUNTER"
+    ],
+    [
+     98,
+     "CTHUSPAWN"
+    ],
+    [
+     97,
+     "HELLBOUND"
+    ],
+    [
+     97,
+     "HELLHOUND"
+    ],
+    [
+     99,
+     "APPARITION"
+    ]
+   ],
+   "rate": 8
+  },
+  {
+   "area": 5,
+   "map": "JudeccaCave2",
+   "const": "JUDECCA_CAVE2",
+   "level": 99.1,
+   "cave": true,
+   "morn": [
+    [
+     100,
+     "HELLHOUND"
+    ],
+    [
+     99,
+     "HOUNDOOM"
+    ],
+    [
+     100,
+     "KINGCOBRA"
+    ],
+    [
+     99,
+     "MIASMA"
+    ],
+    [
+     98,
+     "SLUDGELORD"
+    ],
+    [
+     98,
+     "ARBOK"
+    ],
+    [
+     100,
+     "RATKING"
+    ]
+   ],
+   "day": [
+    [
+     100,
+     "HELLHOUND"
+    ],
+    [
+     99,
+     "HOUNDOOM"
+    ],
+    [
+     100,
+     "KINGCOBRA"
+    ],
+    [
+     99,
+     "MIASMA"
+    ],
+    [
+     98,
+     "SLUDGELORD"
+    ],
+    [
+     98,
+     "ARBOK"
+    ],
+    [
+     100,
+     "RATKING"
+    ]
+   ],
+   "nite": [
+    [
+     100,
+     "HELLHOUND"
+    ],
+    [
+     99,
+     "HOUNDOOM"
+    ],
+    [
+     100,
+     "KINGCOBRA"
+    ],
+    [
+     99,
+     "MIASMA"
+    ],
+    [
+     98,
+     "SLUDGELORD"
+    ],
+    [
+     98,
+     "ARBOK"
+    ],
+    [
+     100,
+     "RATKING"
+    ]
+   ],
+   "rate": 8
+  },
+  {
+   "area": 5,
+   "map": "JudeccaCave3",
+   "const": "JUDECCA_CAVE3",
+   "level": 99.4,
+   "cave": true,
+   "morn": [
+    [
+     100,
+     "ARBOK"
+    ],
+    [
+     99,
+     "ARCANINE"
+    ],
+    [
+     100,
+     "BONEKEEPER"
+    ],
+    [
+     99,
+     "CHARMELEON"
+    ],
+    [
+     99,
+     "CROBAT"
+    ],
+    [
+     99,
+     "DREADBEAK"
+    ],
+    [
+     100,
+     "ABYSSHELL"
+    ]
+   ],
+   "day": [
+    [
+     100,
+     "ARBOK"
+    ],
+    [
+     99,
+     "ARCANINE"
+    ],
+    [
+     100,
+     "BONEKEEPER"
+    ],
+    [
+     99,
+     "CHARMELEON"
+    ],
+    [
+     99,
+     "CROBAT"
+    ],
+    [
+     99,
+     "DREADBEAK"
+    ],
+    [
+     100,
+     "ABYSSHELL"
+    ]
+   ],
+   "nite": [
+    [
+     100,
+     "ARBOK"
+    ],
+    [
+     99,
+     "BONEKEEPER"
+    ],
+    [
+     100,
+     "CROBAT"
+    ],
+    [
+     99,
+     "DREADBEAK"
+    ],
+    [
+     99,
+     "ARCANINE"
+    ],
+    [
+     99,
+     "CHARMELEON"
+    ],
+    [
+     100,
+     "ABYSSHELL"
+    ]
+   ],
+   "rate": 8
   }
  ],
  "forms": [

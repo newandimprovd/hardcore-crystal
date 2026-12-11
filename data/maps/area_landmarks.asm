@@ -16,7 +16,8 @@
 	landmark 132,  60, LotusMansionName
 	landmark 132,  76, DisCityName
 	landmark 132,  92, DisCocytusName
-	landmark 116, 100, DisJudeccaName
+	landmark 116, 100, DisPtolomeaName
+	landmark 116, 108, DisJudeccaName
 	landmark  84,  92, TheAbyssName
 	landmark  84,  68, PurgatorioName
 	landmark  84,  44, NicksLandingName

@@ -1061,6 +1061,12 @@ SECTION "Area Attributes", ROMX
 
 	map_attributes DisHouse7, DIS_HOUSE7, $00
 
+	map_attributes JudeccaCave1, JUDECCA_CAVE1, $00
+
+	map_attributes JudeccaCave2, JUDECCA_CAVE2, $00
+
+	map_attributes JudeccaCave3, JUDECCA_CAVE3, $00
+
 	map_attributes JudeccaCentre, JUDECCA_CENTRE, $00
 
 	map_attributes TitheJunction, TITHE_JUNCTION, $05
@@ -2262,6 +2268,15 @@ DisMart7_Blocks:
 
 DisHouse7_Blocks:
 	INCBIN "maps/gen/DisHouse7.blk"
+
+JudeccaCave1_Blocks:
+	INCBIN "maps/gen/JudeccaCave1.blk"
+
+JudeccaCave2_Blocks:
+	INCBIN "maps/gen/JudeccaCave2.blk"
+
+JudeccaCave3_Blocks:
+	INCBIN "maps/gen/JudeccaCave3.blk"
 
 JudeccaCentre_Blocks:
 	INCBIN "maps/gen/JudeccaCentre.blk"
@@ -4608,6 +4623,24 @@ ENDSECTION
 SECTION "DisHouse7 Scripts", ROMX
 
 INCLUDE "maps/gen/DisHouse7.asm"
+
+ENDSECTION
+
+SECTION "JudeccaCave1 Scripts", ROMX
+
+INCLUDE "maps/gen/JudeccaCave1.asm"
+
+ENDSECTION
+
+SECTION "JudeccaCave2 Scripts", ROMX
+
+INCLUDE "maps/gen/JudeccaCave2.asm"
+
+ENDSECTION
+
+SECTION "JudeccaCave3 Scripts", ROMX
+
+INCLUDE "maps/gen/JudeccaCave3.asm"
 
 ENDSECTION
 
