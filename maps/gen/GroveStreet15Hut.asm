@@ -30,18 +30,19 @@ GroveStreet15HutDweller:
 	end
 
 GroveStreet15HutDwellerText:
-	text "We have no money."
-	line "We have favours. I"
-	para "owe the whole"
-	line "forest and it is"
-	para "collecting."
+	text "I came for"
+	line "silence. The birds"
+	para "are very loud"
+	line "about it."
 	done
 
 GroveStreet15HutDwellerAfterText:
-	text "My cousin is also"
-	line "my chief and my"
-	para "cook. The soup is"
-	line "political."
+	text "The forest is"
+	line "generous. It gave"
+	para "me a rash, a fever"
+	line "and a vision. I am"
+	para "considering them"
+	line "for dinner."
 	done
 
 GroveStreet15HutDwellerNoRoomText:

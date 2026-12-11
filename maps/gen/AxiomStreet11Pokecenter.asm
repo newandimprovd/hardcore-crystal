@@ -15,13 +15,13 @@ AxiomStreet11PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet11PokecenterNpc0Text
 
 AxiomStreet11PokecenterNpc0Text:
-	text "I knit a flag from"
-	line "the trousers of"
-	para "fallen officers."
-	line "It is mostly"
-	para "pockets. It"
-	line "represents our"
-	para "dreams."
+	text "The mayor is a"
+	line "machine with a"
+	para "smile. Smile one"
+	line "is for parades,"
+	para "smile two is for"
+	line "executions. They"
+	para "look alike."
 	done
 
 AxiomStreet11Pokecenter_MapEvents:

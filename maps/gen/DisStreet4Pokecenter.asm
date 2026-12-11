@@ -15,11 +15,12 @@ DisStreet4PokecenterNpc0Script:
 	jumptextfaceplayer DisStreet4PokecenterNpc0Text
 
 DisStreet4PokecenterNpc0Text:
-	text "I forgave my"
-	line "betrayer. Now we"
-	para "share a block of"
-	line "ice. It is a small"
-	para "block."
+	text "The wind comes"
+	line "from the wings of"
+	para "something large. I"
+	line "choose not to look"
+	para "up. I have good"
+	line "habits."
 	done
 
 DisStreet4Pokecenter_MapEvents:

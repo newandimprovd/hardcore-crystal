@@ -13,12 +13,9 @@ LotusBendB5Hermit:
 	jumptextfaceplayer LotusBendB5HermitText
 
 LotusBendB5HermitText:
-	text "I speak with the"
-	line "gulls. They only"
-	para "ever say mine,"
-	line "mine, mine. We"
-	para "have found common"
-	line "ground."
+	text "My yacht is a deck"
+	line "chair with"
+	para "ambition."
 	done
 
 LotusBendB5_MapEvents:
@@ -29,8 +26,8 @@ LotusBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 19, BGEVENT_ITEM, LotusBendB5Hidden
+	bg_event 11, 19, BGEVENT_ITEM, LotusBendB5Hidden
 
 	def_object_events
-	object_event  6, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
+	object_event  4, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
 

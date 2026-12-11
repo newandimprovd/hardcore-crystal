@@ -13,12 +13,11 @@ GroveBendB3Hermit:
 	jumptextfaceplayer GroveBendB3HermitText
 
 GroveBendB3HermitText:
-	text "The forest is"
-	line "generous. It gave"
-	para "me a rash, a fever"
-	line "and a vision. I am"
-	para "considering them"
-	line "for dinner."
+	text "Have you tried not"
+	line "fighting? I've"
+	para "been not fighting"
+	line "for years. Nobody"
+	para "asked me to stop."
 	done
 
 GroveBendB3_MapEvents:

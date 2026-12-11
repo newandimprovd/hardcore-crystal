@@ -52,11 +52,12 @@ LotusStreet11Hermit:
 	jumptextfaceplayer LotusStreet11HermitText
 
 LotusStreet11HermitText:
-	text "I lie so still the"
-	line "seagulls file me"
-	para "as furniture. I"
-	line "have been rated"
-	para "very comfortable."
+	text "I used to be a"
+	line "hitman. Now I am a"
+	para "beach chair"
+	line "attendant. The"
+	para "targets are much"
+	line "quieter."
 	done
 
 LotusStreet11AfterText:

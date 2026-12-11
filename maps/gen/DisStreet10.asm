@@ -9,21 +9,6 @@ DisStreet10_MapScripts:
 DisStreet10Pickup:
 	itemball MAX_REPEL
 
-DisStreet10Hidden:
-	hiddenitem ELIXER, EVENT_GEN_DIS_STREET10_HIDDEN
-
-DisStreet10Hermit:
-	jumptextfaceplayer DisStreet10HermitText
-
-DisStreet10HermitText:
-	text "I am the last"
-	line "honest man down"
-	para "here. Not by"
-	line "choice. I could"
-	para "not find the other"
-	line "kind."
-	done
-
 DisStreet10AfterText:
 	text_far HC_AfterText_A5
 	text_end
@@ -163,16 +148,13 @@ DisStreet10_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  7,  5, DIS_STREET10_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 12,  2, BGEVENT_ITEM, DisStreet10Hidden
 
 	def_object_events
-	object_event 13,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet10Pickup, EVENT_GEN_DIS_STREET10_PICKUP
-	object_event 14,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet10Hermit, -1
+	object_event 19, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet10Pickup, EVENT_GEN_DIS_STREET10_PICKUP
 	object_event  5, 10, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet10Trainer0, -1
 	object_event 11, 16, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet10Trainer1, -1
 	object_event 11, 21, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet10Trainer2, -1

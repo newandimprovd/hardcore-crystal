@@ -15,10 +15,12 @@ LotusStreet15PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet15PokecenterNpc0Text
 
 LotusStreet15PokecenterNpc0Text:
-	text "The sunset here is"
-	line "wonderful. It"
-	para "reminds me of the"
-	line "end of everything."
+	text "I came for the"
+	line "sun. I stayed for"
+	para "the sunburn. It is"
+	line "the only thing"
+	para "that has ever"
+	line "clung to me."
 	done
 
 LotusStreet15Pokecenter_MapEvents:

@@ -11,13 +11,13 @@ AxiomStreet14Home1Npc0Script:
 	jumptextfaceplayer AxiomStreet14Home1Npc0Text
 
 AxiomStreet14Home1Npc0Text:
-	text "The road is"
-	line "monitored. If you"
-	para "fall, a drone logs"
-	line "the fall. It does"
-	para "not help you up."
-	line "It does log it"
-	para "very well."
+	text "We had a dispute"
+	line "with the"
+	para "neighbour. The"
+	line "system resolved"
+	para "it. The neighbour"
+	line "has been resolved"
+	para "too."
 	done
 
 AxiomStreet14Home1_MapEvents:

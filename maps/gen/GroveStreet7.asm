@@ -13,11 +13,11 @@ GroveStreet7Hermit:
 	jumptextfaceplayer GroveStreet7HermitText
 
 GroveStreet7HermitText:
-	text "I stopped wearing"
-	line "clothes. The cold"
-	para "has opinions. The"
-	line "bees have"
-	para "complaints."
+	text "I left the commune"
+	line "because it was too"
+	para "loud. Now I live"
+	line "in a tree. The"
+	para "tree is also loud."
 	done
 
 GroveStreet7AfterText:

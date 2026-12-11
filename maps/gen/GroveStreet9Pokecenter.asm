@@ -15,10 +15,11 @@ GroveStreet9PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet9PokecenterNpc0Text
 
 GroveStreet9PokecenterNpc0Text:
-	text "I grow my own"
-	line "food. I also grow"
-	para "my own problems."
-	line "Both are organic."
+	text "I am the commune's"
+	line "official loner. It"
+	para "is a rotating"
+	line "post. I have held"
+	para "it since spring."
 	done
 
 GroveStreet9Pokecenter_MapEvents:

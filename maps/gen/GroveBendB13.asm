@@ -13,11 +13,13 @@ GroveBendB13Hermit:
 	jumptextfaceplayer GroveBendB13HermitText
 
 GroveBendB13HermitText:
-	text "Our law is simple."
-	line "Share, sing and do"
-	para "not wake the bear."
-	line "I can do two of"
-	para "those."
+	text "A trainer came to"
+	line "take my berries. I"
+	para "offered him the"
+	line "whole bush. He"
+	para "felt awkward and"
+	line "left. That is"
+	para "communism."
 	done
 
 GroveBendB13_MapEvents:

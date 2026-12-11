@@ -30,19 +30,20 @@ GroveStreet13HutDweller:
 	end
 
 GroveStreet13HutDwellerText:
-	text "I traded my last"
-	line "shirt for a song."
-	para "The song was"
-	line "worse. I have it"
-	para "memorised."
+	text "I counted the"
+	line "stars last night."
+	para "They were all"
+	line "there. Nobody had"
+	para "taken a share."
 	done
 
 GroveStreet13HutDwellerAfterText:
-	text "This tree is my"
-	line "friend. The tree"
-	para "has not said so."
-	line "It also has not"
-	para "said no."
+	text "The trainers out"
+	line "there are so"
+	para "friendly. They"
+	line "shout 'peace' and"
+	para "then try to kill"
+	line "you."
 	done
 
 GroveStreet13HutDwellerNoRoomText:

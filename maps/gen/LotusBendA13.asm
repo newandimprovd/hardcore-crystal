@@ -13,11 +13,10 @@ LotusBendA13Hermit:
 	jumptextfaceplayer LotusBendA13HermitText
 
 LotusBendA13HermitText:
-	text "I live in a shell."
-	line "I cannot remember"
-	para "who was in it"
-	line "before. We share"
-	para "the lease."
+	text "The sunset here is"
+	line "wonderful. It"
+	para "reminds me of the"
+	line "end of everything."
 	done
 
 LotusBendA13_MapEvents:

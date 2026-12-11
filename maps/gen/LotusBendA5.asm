@@ -13,12 +13,12 @@ LotusBendA5Hermit:
 	jumptextfaceplayer LotusBendA5HermitText
 
 LotusBendA5HermitText:
-	text "The lotus does not"
-	line "heal. It just"
-	para "turns the volume"
-	line "down. Sometimes"
-	para "that is all you"
-	line "can afford."
+	text "The cocktails here"
+	line "have names that"
+	para "sound like"
+	line "regrets. They"
+	para "taste like"
+	line "permission."
 	done
 
 LotusBendA5_MapEvents:

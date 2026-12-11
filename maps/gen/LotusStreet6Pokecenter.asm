@@ -15,10 +15,12 @@ LotusStreet6PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet6PokecenterNpc0Text
 
 LotusStreet6PokecenterNpc0Text:
-	text "The seagulls here"
-	line "are on a retainer."
-	para "Do not feed them."
-	line "They report."
+	text "The boss has maids"
+	line "and a moat. I have"
+	para "a towel and a"
+	line "conscience. The"
+	para "towel is more"
+	line "useful."
 	done
 
 LotusStreet6Pokecenter_MapEvents:

@@ -129,7 +129,7 @@ def near_any(p, pts, d):
 
 # ---------------------------------------------------------------------------------------------------- floors
 
-def carve_floor(rng, bw, bh, nneck, nher):
+def carve_floor(rng, bw, bh, nneck, nher, rooms=2, rmax=3):
     """Entry region, nneck necks (two tile wide, four rows long, block aligned) and the regions between them.  Returns the grid and
     a dict: entry/exit tiles (even, the 2x2 brush there becomes the ladder block), neck columns and rows, hermit tiles, regions."""
     G = Grid(bw, bh)
@@ -157,10 +157,10 @@ def carve_floor(rng, bw, bh, nneck, nher):
         W = (even(rng.randint(8, tw - 10)), even(rng.randint(lo + 2, hi - 2)))
         G.tunnel(rng, S, W)
         G.tunnel(rng, W, E)
-        for _ in range(2):
+        for _ in range(rooms):
             bx_ = even(rng.randint(8, tw - 10))
             by_ = even(rng.randint(lo + 2, hi - 2))
-            G.room(bx_, by_, rng.randint(2, 3), rng.randint(2, 3))
+            G.room(bx_, by_, rng.randint(2, rmax), rng.randint(2, rmax))
             G.tunnel(rng, (bx_, by_), W)
     # hermit pockets: far from every floor tile, tied in by a tunnel to the nearest one
     hermits = []
@@ -272,10 +272,10 @@ FLOOR_W, FLOOR_H, FLOOR_H2 = 28, 28, 30  # blocks; (w + 6) * (h + 6) stays under
 
 
 def build_floor(g, w, roster, rng, spec_table, idx, name, direction, lv, necks, balls, gifts, lm, music, tr_target=8,
-                extra_objs=0, last=False, spec_cls=None):
+                extra_objs=0, last=False, spec_cls=None, nher=2, rooms=2, rmax=3):
     for attempt in range(120):
         r = random.Random(f"{name}:{attempt}:{rng.random()}")
-        res = carve_floor(r, FLOOR_W, FLOOR_H if len(necks) < 2 else FLOOR_H2, len(necks), 2)  # alpha 3.4: 20 x 20 floors held 8 trainers, Crystal caves 0 or 1
+        res = carve_floor(r, FLOOR_W, FLOOR_H if len(necks) < 2 else FLOOR_H2, len(necks), nher, rooms, rmax)  # alpha 3.4: 20 x 20 floors held 8 trainers, Crystal caves 0 or 1
         if not res:
             continue
         G, info = res
@@ -317,8 +317,9 @@ def build_floor(g, w, roster, rng, spec_table, idx, name, direction, lv, necks, 
     items = list(balls)
     n_obj = 2 * len(necks) + 2 + len(balls) + extra_objs
     count = min(tr_target, 15 - n_obj)
-    slots = trainer_slots_for(G, r, count, avoid + her + ball_spots, avoid_zone)
-    populate(w, m, slots, spec, r, roster, 0.0, 1.0)
+    slots = trainer_slots_for(G, r, count, avoid + her + ball_spots, avoid_zone) if count > 0 else []
+    if slots:
+        populate(w, m, slots, spec, r, roster, 0.0, 1.0)
     for i, (hx, hy) in enumerate(her):
         hermit(w, m, roster, r, hx, hy, i, lv0 + (lv1 - lv0) * (i + 1) // 3, gifts[i], idx * 2 + i)
     # place balls: for floors with a neck the first listed ball goes beyond the neck (the later region)
@@ -569,3 +570,29 @@ def build(w, roster, rng, plaza_doors, junction_warp):
     link(prevs["U"], lentry)
     # the last D ladder (below the Abyss) does not exist: the Abyss exit ladder is replaced by a plain floor
     return g
+
+
+# ---------------------------------------------------------------------------------------------------- the climb to Judecca
+# alpha 3.4 (playtest): the last plaza of Dis led straight into FINNEGAN's room.  Like Mt. Silver in front of Red there are now big caves between them with wild
+# Pokemon of the top level and a few items on the floor and no trainers, so that the walk to the end is a climb and not a door.
+JUDECCA_FLOORS = [
+    ("JudeccaCave1", (97, 99), ["FULL_RESTORE", "MAX_REVIVE"]),
+    ("JudeccaCave2", (98, 100), ["MAX_ELIXER", "RARE_CANDY", "PP_UP"]),
+    ("JudeccaCave3", (99, 100), ["MAX_REVIVE", "FULL_RESTORE", "PP_UP"]),
+]
+
+
+def climb(g, w, roster, door, landmark, music):
+    """Cave floors from `door` (the unlinked door of the last plaza) up to the summit; returns the unlinked exit warp of the last floor.  Every floor is
+    entered in w.cave_wild so that areas/wild.py gives it a wild table."""
+    rng = random.Random("judecca-climb")
+    table = class_table()
+    prev = door
+    for i, (name, lv, balls) in enumerate(JUDECCA_FLOORS):
+        m, G, info = build_floor(g, w, roster, rng, table, 30 + i, name, "U", lv, [], balls, [], landmark, music, tr_target=0, nher=0, rooms=9, rmax=6)  # big chambers, like the caves of Mt. Silver
+        link(prev, m.warps_in)
+        prev = m.warps_out
+        g.add(m)
+        verify(m, (info["entry"][0] + 1, info["entry"][1]))
+        w.cave_wild = getattr(w, "cave_wild", []) + [(m, lv)]
+    return prev

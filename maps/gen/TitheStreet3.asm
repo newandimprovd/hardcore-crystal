@@ -16,11 +16,13 @@ TitheStreet3Hermit:
 	jumptextfaceplayer TitheStreet3HermitText
 
 TitheStreet3HermitText:
-	text "The Mayor's statue"
-	line "has a pigeon on"
-	para "its head. It is"
-	line "the most honest"
-	para "portrait of him."
+	text "I have a theory"
+	line "that the city is"
+	para "one large building"
+	line "with bad plumbing."
+	para "Nobody listens."
+	line "The plumbing"
+	para "agrees."
 	done
 
 TitheStreet3AfterText:

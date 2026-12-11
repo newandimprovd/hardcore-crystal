@@ -13,12 +13,11 @@ AxiomBendA9Hermit:
 	jumptextfaceplayer AxiomBendA9HermitText
 
 AxiomBendA9HermitText:
-	text "We call the"
-	line "executions a clean"
-	para "exit. I wish"
-	line "someone would"
-	para "clean up after"
-	line "them."
+	text "A bot asked me for"
+	line "ID. I showed it a"
+	para "leaf. It accepted."
+	line "We are now"
+	para "partners."
 	done
 
 AxiomBendA9_MapEvents:

@@ -13,12 +13,12 @@ AxiomBendB7Hermit:
 	jumptextfaceplayer AxiomBendB7HermitText
 
 AxiomBendB7HermitText:
-	text "Form 27-B:"
-	line "'Request to leave"
-	para "Form 27-A'. I"
-	line "filed it. Nobody"
-	para "replied. This is"
-	line "freedom."
+	text "Do not tell them"
+	line "where I am. They"
+	para "will say they"
+	line "already know. It"
+	para "is a bluff."
+	line "Probably."
 	done
 
 AxiomBendB7_MapEvents:

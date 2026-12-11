@@ -13,12 +13,12 @@ TitheBendB15Hermit:
 	jumptextfaceplayer TitheBendB15HermitText
 
 TitheBendB15HermitText:
-	text "They offered me a"
-	line "pension if I"
-	para "stopped talking. I"
-	line "am still talking."
-	para "They are still"
-	line "offering."
+	text "If a trainer asks,"
+	line "I was never here."
+	para "If a cop asks, I"
+	line "was never"
+	para "anywhere. It is a"
+	line "good alibi."
 	done
 
 TitheBendB15_MapEvents:

@@ -11,13 +11,13 @@ GroveStreet3Home1Npc0Script:
 	jumptextfaceplayer GroveStreet3Home1Npc0Text
 
 GroveStreet3Home1Npc0Text:
-	text "The elder says the"
-	line "forest forgives"
-	para "all. The forest"
-	line "has not been"
-	para "consulted. It has"
-	line "been quiet about"
-	para "it."
+	text "We share"
+	line "everything here."
+	para "Last week we"
+	line "shared a mushroom."
+	para "Three of us are"
+	line "still talking to"
+	para "the ceiling."
 	done
 
 GroveStreet3Home1_MapEvents:

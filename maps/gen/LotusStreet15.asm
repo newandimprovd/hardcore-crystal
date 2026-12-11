@@ -13,10 +13,9 @@ LotusStreet15Hermit:
 	jumptextfaceplayer LotusStreet15HermitText
 
 LotusStreet15HermitText:
-	text "The rival is not a"
-	line "villain. He is a"
-	para "very organised"
-	line "mood."
+	text "The cocktails are"
+	line "free. Meaning is"
+	para "extra."
 	done
 
 LotusStreet15AfterText:
@@ -135,7 +134,7 @@ LotusStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 31, 21, LOTUS_STREET15_POKECENTER, 1
+	warp_event 29, 21, LOTUS_STREET15_POKECENTER, 1
 
 	def_coord_events
 

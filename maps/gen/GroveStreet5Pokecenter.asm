@@ -15,11 +15,11 @@ GroveStreet5PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet5PokecenterNpc0Text
 
 GroveStreet5PokecenterNpc0Text:
-	text "The mushrooms here"
-	line "talk. Mostly they"
-	para "say 'sell'. I"
-	line "don't know what."
-	para "I'm scared."
+	text "My hut is communal"
+	line "property. My"
+	para "thoughts are not."
+	line "I have put a fence"
+	para "around them."
 	done
 
 GroveStreet5Pokecenter_MapEvents:

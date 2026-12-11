@@ -15,12 +15,11 @@ GroveStreet12PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet12PokecenterNpc0Text
 
 GroveStreet12PokecenterNpc0Text:
-	text "Everyone here is"
-	line "beautiful and"
-	para "nobody cares. I"
-	line "wish someone would"
-	para "at least pretend"
-	line "to notice."
+	text "Our law is simple."
+	line "Share, sing and do"
+	para "not wake the bear."
+	line "I can do two of"
+	para "those."
 	done
 
 GroveStreet12Pokecenter_MapEvents:
