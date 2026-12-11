@@ -11,11 +11,14 @@ GroveStreet7HomeNpc0Script:
 	jumptextfaceplayer GroveStreet7HomeNpc0Text
 
 GroveStreet7HomeNpc0Text:
-	text "I came to find"
-	line "myself. I found a"
-	para "goat. We have"
-	line "agreed to share"
-	para "the credit."
+	text "The commune owns"
+	line "this cottage. The"
+	para "commune also owns"
+	line "me. I think I got"
+	para "the nicer end of"
+	line "the arrangement. I"
+	para "have not been"
+	line "told."
 	done
 
 GroveStreet7Home_MapEvents:

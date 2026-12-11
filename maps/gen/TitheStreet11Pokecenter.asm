@@ -15,11 +15,11 @@ TitheStreet11PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet11PokecenterNpc0Text
 
 TitheStreet11PokecenterNpc0Text:
-	text "People on the road"
-	line "keep screaming and"
-	para "fainting. I think"
-	line "it's a wellness"
-	para "program."
+	text "Take the roots."
+	line "Take the berries."
+	para "Take whatever. I'm"
+	line "not the"
+	para "government."
 	done
 
 TitheStreet11Pokecenter_MapEvents:

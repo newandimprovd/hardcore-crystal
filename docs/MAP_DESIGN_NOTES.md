@@ -85,7 +85,7 @@ What the numbers say, and what a player feels from them:
 1. (done in 3.4: every stretch has a waystation)
 2. More doors on the streets (0.7 per route map, Crystal 2.1): classic gate houses on the road (`trail` can draw one, `north="door"`, but no lane uses it and a lane would need a door at its south end too).
 3. Dungeon floors: bigger floors thin the trainers out (0.87 per 100 blocks); the 1 to 2 trainers of a Crystal cave floor would need more floors (each costs ROM and a ladder pair).
-4. Street shape variety (width, one fork with an optional spur) as in Hoenn routes, 8 to 12 wide with ledges, not one cw 3 corridor with glades.
+4. (partly done in 3.5: 31 side paths branch off streets, `areas/spur.py`) Street shape variety (width, ledges, a fork that rejoins the road) as in Hoenn routes, not one cw 3 corridor with glades.
 5. More buildings you can enter in the plazas that nobody lives behind (towns have 4.7 doors against 8.3).
 
 ## Open

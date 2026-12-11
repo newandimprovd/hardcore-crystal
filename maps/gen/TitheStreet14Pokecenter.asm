@@ -15,10 +15,11 @@ TitheStreet14PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet14PokecenterNpc0Text
 
 TitheStreet14PokecenterNpc0Text:
-	text "The city sleeps in"
-	line "shifts. I sleep in"
-	para "the gaps. The gaps"
-	line "pay more."
+	text "The pond is clean."
+	line "That is because"
+	para "I've been drinking"
+	line "all the dirty"
+	para "bits."
 	done
 
 TitheStreet14Pokecenter_MapEvents:

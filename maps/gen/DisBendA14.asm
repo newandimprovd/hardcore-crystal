@@ -10,11 +10,13 @@ DisBendA14Hermit:
 	jumptextfaceplayer DisBendA14HermitText
 
 DisBendA14HermitText:
-	text "They give us one"
-	line "hour of warmth"
-	para "every century. I"
-	line "do not use it. I"
-	para "am saving it."
+	text "The lake rings"
+	line "when someone turns"
+	para "in their sleep. I"
+	line "think it is"
+	para "Finnegan dreaming"
+	line "of us. It is"
+	para "flattering."
 	done
 
 DisBendA14_MapEvents:

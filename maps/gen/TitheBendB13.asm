@@ -13,11 +13,12 @@ TitheBendB13Hermit:
 	jumptextfaceplayer TitheBendB13HermitText
 
 TitheBendB13HermitText:
-	text "I used to be a"
-	line "loan officer. Now"
-	para "I'm a loan."
-	line "Somebody owes me"
-	para "an apology."
+	text "I left the city to"
+	line "escape the tithe."
+	para "The trees also"
+	line "want ten percent."
+	para "Of what, they"
+	line "won't say."
 	done
 
 TitheBendB13_MapEvents:

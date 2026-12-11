@@ -15,12 +15,11 @@ GroveStreet6PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet6PokecenterNpc0Text
 
 GroveStreet6PokecenterNpc0Text:
-	text "A mushroom told me"
-	line "to leave the"
-	para "tribe. I did. It"
-	line "was the same"
-	para "mushroom that told"
-	line "me to join."
+	text "The elders say all"
+	line "things are shared."
+	para "I asked for their"
+	line "stew. They said"
+	para "not that one."
 	done
 
 GroveStreet6Pokecenter_MapEvents:

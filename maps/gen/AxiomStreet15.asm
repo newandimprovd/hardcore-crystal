@@ -16,10 +16,12 @@ AxiomStreet15Hermit:
 	jumptextfaceplayer AxiomStreet15HermitText
 
 AxiomStreet15HermitText:
-	text "Beauty here is a"
-	line "score. Mine is"
-	para "low. I have never"
-	line "been happier."
+	text "The sensors here"
+	line "are down. The"
+	para "sensors are always"
+	line "down. It is how"
+	para "the sensors"
+	line "survive."
 	done
 
 AxiomStreet15AfterText:

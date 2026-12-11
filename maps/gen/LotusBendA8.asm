@@ -13,9 +13,12 @@ LotusBendA8Hermit:
 	jumptextfaceplayer LotusBendA8HermitText
 
 LotusBendA8HermitText:
-	text "My yacht is a deck"
-	line "chair with"
-	para "ambition."
+	text "I have forgotten"
+	line "what day it is. It"
+	para "is wonderful."
+	line "Nobody has told"
+	para "me. I hope it"
+	line "stays that way."
 	done
 
 LotusBendA8_MapEvents:

@@ -13,12 +13,11 @@ GroveBendA5Hermit:
 	jumptextfaceplayer GroveBendA5HermitText
 
 GroveBendA5HermitText:
-	text "I tried to hunt a"
-	line "deer. We stared at"
-	para "each other. We"
-	line "both went home and"
-	para "thought about our"
-	line "lives."
+	text "The mushrooms here"
+	line "talk. Mostly they"
+	para "say 'sell'. I"
+	line "don't know what."
+	para "I'm scared."
 	done
 
 GroveBendA5_MapEvents:

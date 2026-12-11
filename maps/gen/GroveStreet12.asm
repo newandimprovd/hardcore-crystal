@@ -16,10 +16,11 @@ GroveStreet12Hermit:
 	jumptextfaceplayer GroveStreet12HermitText
 
 GroveStreet12HermitText:
-	text "I am not lost. The"
-	line "forest is simply"
-	para "taking the long"
-	line "way around me."
+	text "The ancestors"
+	line "speak to me on"
+	para "cloudy days. They"
+	line "mostly want"
+	para "snacks."
 	done
 
 GroveStreet12AfterText:
@@ -154,16 +155,16 @@ GroveStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13, 19, GROVE_STREET12_POKECENTER, 1
+	warp_event 31, 27, GROVE_STREET12_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 36, 23, BGEVENT_ITEM, GroveStreet12Hidden
+	bg_event 35, 22, BGEVENT_ITEM, GroveStreet12Hidden
 
 	def_object_events
-	object_event 38, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet12Pickup, EVENT_GEN_GROVE_STREET12_PICKUP
-	object_event 35, 20, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet12Hermit, -1
+	object_event 37, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet12Pickup, EVENT_GEN_GROVE_STREET12_PICKUP
+	object_event 36, 23, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet12Hermit, -1
 	object_event 38, 11, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer0, -1
 	object_event 32, 17, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer1, -1
 	object_event 32, 12, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer2, -1

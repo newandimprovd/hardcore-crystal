@@ -55,10 +55,10 @@ GroveStreet6Hermit:
 	jumptextfaceplayer GroveStreet6HermitText
 
 GroveStreet6HermitText:
-	text "I sleep outside"
-	line "because the tent"
-	para "has too many"
-	line "opinions."
+	text "I grow my own"
+	line "food. I also grow"
+	para "my own problems."
+	line "Both are organic."
 	done
 
 GroveStreet6AfterText:

@@ -13,11 +13,12 @@ DisBendA9Hermit:
 	jumptextfaceplayer DisBendA9HermitText
 
 DisBendA9HermitText:
-	text "Everyone here"
-	line "betrayed someone."
-	para "We keep a polite"
-	line "silence. It is the"
-	para "only kind left."
+	text "I am the last"
+	line "honest man down"
+	para "here. Not by"
+	line "choice. I could"
+	para "not find the other"
+	line "kind."
 	done
 
 DisBendA9_MapEvents:

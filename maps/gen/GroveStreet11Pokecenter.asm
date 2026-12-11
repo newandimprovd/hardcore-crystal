@@ -15,11 +15,10 @@ GroveStreet11PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet11PokecenterNpc0Text
 
 GroveStreet11PokecenterNpc0Text:
-	text "They sent me out"
-	line "to find myself. I"
-	para "looked everywhere."
-	line "I am clearly not"
-	para "that interesting."
+	text "I am not lost. The"
+	line "forest is simply"
+	para "taking the long"
+	line "way around me."
 	done
 
 GroveStreet11Pokecenter_MapEvents:

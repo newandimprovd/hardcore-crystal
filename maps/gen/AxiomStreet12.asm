@@ -9,18 +9,6 @@ AxiomStreet12_MapScripts:
 AxiomStreet12Pickup:
 	itemball TM_DREAM_EATER
 
-AxiomStreet12Hermit:
-	jumptextfaceplayer AxiomStreet12HermitText
-
-AxiomStreet12HermitText:
-	text "The sorting hall"
-	line "has a very kind"
-	para "guard. He weeps"
-	line "each day. He is a"
-	para "robot. Do not ask"
-	line "me how."
-	done
-
 AxiomStreet12AfterText:
 	text_far HC_AfterText_A3
 	text_end
@@ -159,15 +147,13 @@ AxiomStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 29, 27, AXIOM_STREET12_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event 28, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet12Pickup, EVENT_GEN_AXIOM_STREET12_PICKUP
-	object_event 31, 29, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet12Hermit, -1
+	object_event 13, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet12Pickup, EVENT_GEN_AXIOM_STREET12_PICKUP
 	object_event  5,  4, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer0, -1
 	object_event  5,  9, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer1, -1
 	object_event 11, 10, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet12Trainer2, -1

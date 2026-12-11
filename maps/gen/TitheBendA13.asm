@@ -13,11 +13,11 @@ TitheBendA13Hermit:
 	jumptextfaceplayer TitheBendA13HermitText
 
 TitheBendA13HermitText:
-	text "Sin is cheap now."
-	line "Forgiveness has a"
-	para "premium tier. I"
-	line "have neither. I"
-	para "have mushrooms."
+	text "I traded my watch"
+	line "for a hole in the"
+	para "ground. It is a"
+	line "good hole. It has"
+	para "never been late."
 	done
 
 TitheBendA13_MapEvents:

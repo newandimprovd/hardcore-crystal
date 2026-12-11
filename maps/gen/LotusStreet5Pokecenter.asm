@@ -15,12 +15,10 @@ LotusStreet5PokecenterNpc0Script:
 	jumptextfaceplayer LotusStreet5PokecenterNpc0Text
 
 LotusStreet5PokecenterNpc0Text:
-	text "The cocktails here"
-	line "have names that"
-	para "sound like"
-	line "regrets. They"
-	para "taste like"
-	line "permission."
+	text "They sell sunsets"
+	line "by the hour. I"
+	para "bought one. It was"
+	line "recycled."
 	done
 
 LotusStreet5Pokecenter_MapEvents:

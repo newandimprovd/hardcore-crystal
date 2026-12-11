@@ -10,11 +10,11 @@ TitheBendA5Hermit:
 	jumptextfaceplayer TitheBendA5HermitText
 
 TitheBendA5HermitText:
-	text "Do not look for"
-	line "the exit. The exit"
-	para "looks for you. It"
-	line "carries a"
-	para "clipboard."
+	text "If you meet the"
+	line "Mayor, tell him"
+	para "the hole in my"
+	line "roof is his fault."
+	para "And the roof."
 	done
 
 TitheBendA5_MapEvents:

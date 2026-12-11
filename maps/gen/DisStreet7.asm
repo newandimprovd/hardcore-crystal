@@ -16,11 +16,12 @@ DisStreet7Hermit:
 	jumptextfaceplayer DisStreet7HermitText
 
 DisStreet7HermitText:
-	text "Come back in a"
-	line "century. I will be"
-	para "less angry. Or the"
-	line "same. The numbers"
-	para "are close."
+	text "I came to Judecca"
+	line "for the view."
+	para "There is no view."
+	line "Only a very still"
+	para "lake and a man who"
+	line "snores."
 	done
 
 DisStreet7AfterText:

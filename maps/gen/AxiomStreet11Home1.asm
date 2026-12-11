@@ -11,12 +11,13 @@ AxiomStreet11Home1Npc0Script:
 	jumptextfaceplayer AxiomStreet11Home1Npc0Text
 
 AxiomStreet11Home1Npc0Text:
-	text "A man in a grey"
-	line "coat asked if I"
-	para "felt observed. I"
-	line "said yes. He"
-	para "seemed relieved."
-	line "He wrote it down."
+	text "The road is"
+	line "monitored. If you"
+	para "fall, a drone logs"
+	line "the fall. It does"
+	para "not help you up."
+	line "It does log it"
+	para "very well."
 	done
 
 AxiomStreet11Home1_MapEvents:

@@ -13,11 +13,11 @@ TitheStreet13Hermit:
 	jumptextfaceplayer TitheStreet13HermitText
 
 TitheStreet13HermitText:
-	text "I traded my watch"
-	line "for a hole in the"
-	para "ground. It is a"
-	line "good hole. It has"
-	para "never been late."
+	text "Shh. The trainers"
+	line "can't see you when"
+	para "you sit down. I"
+	line "have been sitting"
+	para "down since March."
 	done
 
 TitheStreet13AfterText:
@@ -137,7 +137,7 @@ TitheStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 17, TITHE_STREET13_HOME, 1
+	warp_event 19, 17, TITHE_STREET13_POKECENTER, 1
 
 	def_coord_events
 

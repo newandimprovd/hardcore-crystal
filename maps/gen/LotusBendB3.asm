@@ -13,12 +13,12 @@ LotusBendB3Hermit:
 	jumptextfaceplayer LotusBendB3HermitText
 
 LotusBendB3HermitText:
-	text "Do not mention the"
-	line "mansion on the"
-	para "hill. The hill is"
-	line "listening. It is"
-	para "also paying the"
-	line "bills."
+	text "The lotus does not"
+	line "heal. It just"
+	para "turns the volume"
+	line "down. Sometimes"
+	para "that is all you"
+	line "can afford."
 	done
 
 LotusBendB3_MapEvents:

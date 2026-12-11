@@ -10,17 +10,18 @@ AxiomStreet3Pickup:
 	itemball TM_IRON_TAIL
 
 AxiomStreet3Hidden:
-	hiddenitem ETHER, EVENT_GEN_AXIOM_STREET3_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET3_HIDDEN
 
 AxiomStreet3Hermit:
 	jumptextfaceplayer AxiomStreet3HermitText
 
 AxiomStreet3HermitText:
-	text "I read a banned"
-	line "book once. It was"
-	para "about a garden. I"
-	line "am planting its"
-	para "sequel."
+	text "I keep a plant. It"
+	line "has not been"
+	para "assigned a group."
+	line "It is the freest"
+	para "thing in the"
+	line "country."
 	done
 
 AxiomStreet3AfterText:

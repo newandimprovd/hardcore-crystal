@@ -16,12 +16,11 @@ LotusStreet14Hermit:
 	jumptextfaceplayer LotusStreet14HermitText
 
 LotusStreet14HermitText:
-	text "I used to be a"
-	line "hitman. Now I am a"
-	para "beach chair"
-	line "attendant. The"
-	para "targets are much"
-	line "quieter."
+	text "The waves keep"
+	line "saying 'shh'. I"
+	para "think they're"
+	line "embarrassed for"
+	para "us."
 	done
 
 LotusStreet14AfterText:

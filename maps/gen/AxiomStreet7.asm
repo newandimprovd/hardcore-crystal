@@ -16,10 +16,11 @@ AxiomStreet7Hermit:
 	jumptextfaceplayer AxiomStreet7HermitText
 
 AxiomStreet7HermitText:
-	text "Love is a clerical"
-	line "error. Mine has"
-	para "been pending for"
-	line "fifteen years."
+	text "The machines here"
+	line "are polite. They"
+	para "kill you with a"
+	line "smile and a"
+	para "receipt."
 	done
 
 AxiomStreet7AfterText:
@@ -143,16 +144,16 @@ AxiomStreet7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 15,  5, AXIOM_STREET7_HOME, 1
+	warp_event 27,  7, AXIOM_STREET7_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 23, 13, BGEVENT_ITEM, AxiomStreet7Hidden
+	bg_event 27,  9, BGEVENT_ITEM, AxiomStreet7Hidden
 
 	def_object_events
-	object_event 19,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet7Pickup, EVENT_GEN_AXIOM_STREET7_PICKUP
-	object_event 19,  4, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet7Hermit, -1
+	object_event 23,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet7Pickup, EVENT_GEN_AXIOM_STREET7_PICKUP
+	object_event 25,  9, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet7Hermit, -1
 	object_event  5,  6, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet7Trainer0, -1
 	object_event 11, 12, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet7Trainer1, -1
 	object_event 11, 17, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet7Trainer2, -1

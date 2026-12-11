@@ -50,11 +50,11 @@ LotusStreet6Hermit:
 	jumptextfaceplayer LotusStreet6HermitText
 
 LotusStreet6HermitText:
-	text "I sold my soul for"
-	line "a better view. The"
-	para "view is fine. The"
-	line "soul was only a"
-	para "bit worn."
+	text "I saw a trainer"
+	line "yawn mid-attack."
+	para "It was the most"
+	line "honest violence I"
+	para "have ever seen."
 	done
 
 LotusStreet6AfterText:

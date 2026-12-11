@@ -13,9 +13,10 @@ LotusBendB13Hermit:
 	jumptextfaceplayer LotusBendB13HermitText
 
 LotusBendB13HermitText:
-	text "Every wave is an"
-	line "apology that never"
-	para "quite arrives."
+	text "The tide took my"
+	line "watch. It also"
+	para "took my reasons. I"
+	line "miss the watch."
 	done
 
 LotusBendB13_MapEvents:

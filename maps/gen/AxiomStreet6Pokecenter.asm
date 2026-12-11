@@ -15,12 +15,10 @@ AxiomStreet6PokecenterNpc0Script:
 	jumptextfaceplayer AxiomStreet6PokecenterNpc0Text
 
 AxiomStreet6PokecenterNpc0Text:
-	text "I fell in love"
-	line "with someone of"
-	para "the wrong type. We"
-	line "meet here. The"
-	para "trees have not"
-	line "reported us."
+	text "Every axiom here"
+	line "is true until it"
+	para "becomes"
+	line "inconvenient."
 	done
 
 AxiomStreet6Pokecenter_MapEvents:

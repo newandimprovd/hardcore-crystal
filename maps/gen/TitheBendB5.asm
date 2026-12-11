@@ -13,11 +13,11 @@ TitheBendB5Hermit:
 	jumptextfaceplayer TitheBendB5HermitText
 
 TitheBendB5HermitText:
-	text "I lost a bet with"
-	line "the Mayor. The"
-	para "stake was my"
-	line "shadow. It is on a"
-	para "payroll."
+	text "The bishop blessed"
+	line "this spot. Then he"
+	para "sold it. I am a"
+	line "tenant of a"
+	para "blessing."
 	done
 
 TitheBendB5_MapEvents:
@@ -28,8 +28,8 @@ TitheBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17, 26, BGEVENT_ITEM, TitheBendB5Hidden
+	bg_event 15, 26, BGEVENT_ITEM, TitheBendB5Hidden
 
 	def_object_events
-	object_event 22, 25, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
+	object_event 22, 23, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
 

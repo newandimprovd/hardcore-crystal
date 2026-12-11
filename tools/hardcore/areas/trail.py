@@ -85,6 +85,24 @@ def find_spot(lo, hi, W, H, used, R, side_used=(), min_h=3):
     return best[1:] if best else None
 
 
+def pick_fork(R, lo, hi, W, H, used, side_used, ys, tunnel=3):
+    """A side exit for a lane (alpha 3.5, areas/spur.py): two block rows where the wall between the corridor and the map edge is at least `tunnel` blocks
+    long, clear of the glades (used), the stretches that line the road (side_used) and the trainers' rows (ys).  Returns (side E or W, first row) or None."""
+    found = []
+    for r in range(4, H - 5):
+        rows = (r, r + 1)
+        if any(q in used for q in rows) or any(q == y for q in rows for y in ys):
+            continue
+        for side in ("E", "W"):
+            sd = "R" if side == "E" else "L"
+            if any((q, sd) in side_used for q in rows):
+                continue
+            room = min(W - 1 - hi[q] for q in rows) if side == "E" else min(lo[q] for q in rows)
+            if room >= tunnel:
+                found.append((side, r))
+    return R.choice(found) if found else None
+
+
 def put(m, x, y, b):
     if 0 <= x < m.w and 0 <= y < m.h:
         m.set(x, y, b)
@@ -361,7 +379,7 @@ def landscape(m, kit, S, R, base, protect):
         made += 1
 
 
-def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=counts.STREET_W, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0):
+def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=counts.STREET_W, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0, fork=False):
     S = kit.extra["scn"]
     style = kit.extra["style"]
     rows = trainers - trainers // 3
@@ -439,6 +457,17 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
         for r in range(r0 - 1, r1 + 2):
             for sd in ("LR" if side == "B" else side):
                 side_used.add((r, sd))
+    fork_at = None
+    if fork:  # a side exit: a two block gap from the corridor to the map edge, planned before the glades so that they keep clear of it (own random generators)
+        fork_at = pick_fork(random.Random("fork:" + name), lo, hi, W, H, used, side_used, ys)
+        if fork_at:
+            fside, fr = fork_at
+            FR = random.Random("forkfloor:" + name)
+            for yy in (fr, fr + 1):
+                for xx in (range(hi[yy] + 1, W) if fside == "E" else range(0, lo[yy])):
+                    m.set(xx, yy, FR.choice(kit.floor))
+                    carved.add((xx, yy))
+            used.update(range(fr - 1, fr + 3))
     rift_door = None
     for k in range(3):
         spot = find_spot(lo, hi, W, H, used, R, side_used, min_h=4 if want_hut else 3)
@@ -507,4 +536,5 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
         assert rift_door is not None and (rift_door.x, rift_door.y + 1) in r, (name, "the hidden portal cannot be reached")
     m.corridor = c
     m.biome = biome
+    m.fork = fork_at  # (E or W, first of the two block rows) in the frame of the lane; turn.rotate turns it
     return m, slots

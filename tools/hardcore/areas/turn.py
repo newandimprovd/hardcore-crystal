@@ -103,6 +103,8 @@ def rotate(m, slots, kit, k, R=None):
     side_out, pos_out = m.exit
     m.entry = edge_turn(side_in, pos_in, cw, w, h, k)
     m.exit = edge_turn(side_out, pos_out, cw, w, h, k)
+    if getattr(m, "fork", None):
+        m.fork = edge_turn(m.fork[0], m.fork[1], 2, w, h, k)
     m.blocks, m.w, m.h = nb, h if k % 2 else w, w if k % 2 else h
 
     def cell(x, y):

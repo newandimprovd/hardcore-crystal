@@ -13,10 +13,11 @@ GroveBendB5Hermit:
 	jumptextfaceplayer GroveBendB5HermitText
 
 GroveBendB5HermitText:
-	text "I quit the hunt."
-	line "Now I gather. The"
-	para "salad has so far"
-	line "not fought back."
+	text "I stopped wearing"
+	line "clothes. The cold"
+	para "has opinions. The"
+	line "bees have"
+	para "complaints."
 	done
 
 GroveBendB5_MapEvents:
@@ -27,8 +28,8 @@ GroveBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 23, 24, BGEVENT_ITEM, GroveBendB5Hidden
+	bg_event 19, 18, BGEVENT_ITEM, GroveBendB5Hidden
 
 	def_object_events
-	object_event 21, 14, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
+	object_event 18, 21, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
 

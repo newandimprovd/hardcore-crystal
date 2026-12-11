@@ -13,11 +13,11 @@ GroveBendA15Hermit:
 	jumptextfaceplayer GroveBendA15HermitText
 
 GroveBendA15HermitText:
-	text "If you hear"
-	line "chanting, it isn't"
-	para "a ritual. It's"
-	line "just Greg. He's"
-	para "had a bad week."
+	text "I fell in love"
+	line "with a tree. It"
+	para "was mutual and it"
+	line "was rooted in"
+	para "commitment."
 	done
 
 GroveBendA15_MapEvents:

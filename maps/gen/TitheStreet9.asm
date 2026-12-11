@@ -9,18 +9,6 @@ TitheStreet9_MapScripts:
 TitheStreet9Pickup:
 	itemball TM_DEFENSE_CURL
 
-TitheStreet9Hermit:
-	jumptextfaceplayer TitheStreet9HermitText
-
-TitheStreet9HermitText:
-	text "Out here nobody"
-	line "asks for my"
-	para "papers. The"
-	line "squirrels ask for"
-	para "my nuts. It is a"
-	line "fair trade."
-	done
-
 TitheStreet9AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -139,15 +127,13 @@ TitheStreet9_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13,  7, TITHE_STREET9_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event  8,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet9Pickup, EVENT_GEN_TITHE_STREET9_PICKUP
-	object_event  8,  7, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet9Hermit, -1
+	object_event 29,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet9Pickup, EVENT_GEN_TITHE_STREET9_PICKUP
 	object_event 32, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer0, -1
 	object_event 26,  2, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer1, -1
 	object_event 20, 11, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer2, -1
