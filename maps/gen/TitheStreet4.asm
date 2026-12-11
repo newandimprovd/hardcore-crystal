@@ -16,10 +16,11 @@ TitheStreet4Hermit:
 	jumptextfaceplayer TitheStreet4HermitText
 
 TitheStreet4HermitText:
-	text "The pigeons here"
-	line "are unionised. The"
-	para "strikes are mostly"
-	line "about breadcrumbs."
+	text "Do not look for"
+	line "the exit. The exit"
+	para "looks for you. It"
+	line "carries a"
+	para "clipboard."
 	done
 
 TitheStreet4AfterText:

@@ -22,10 +22,11 @@ LotusStreet13Home1Npc1Script:
 	jumptextfaceplayer LotusStreet13Home1Npc1Text
 
 LotusStreet13Home1Npc1Text:
-	text "I am not lazy. I"
-	line "am conserving a"
-	para "very large amount"
-	line "of ambition."
+	text "The maid brought"
+	line "me a drink I did"
+	para "not order. It was"
+	line "exactly what I did"
+	para "not know I wanted."
 	done
 
 LotusStreet13Home1_MapEvents:

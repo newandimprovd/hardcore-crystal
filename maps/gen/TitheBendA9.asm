@@ -10,12 +10,12 @@ TitheBendA9Hermit:
 	jumptextfaceplayer TitheBendA9HermitText
 
 TitheBendA9HermitText:
-	text "I swept the"
-	line "cathedral steps"
-	para "for twenty years."
-	line "They never once"
-	para "swept me. I take"
-	line "that personally."
+	text "I keep an empty"
+	line "collection plate"
+	para "on my knees."
+	line "People still put"
+	para "in their guilt. It"
+	line "is a start."
 	done
 
 TitheBendA9_MapEvents:

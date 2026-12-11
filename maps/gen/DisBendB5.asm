@@ -13,10 +13,9 @@ DisBendB5Hermit:
 	jumptextfaceplayer DisBendB5HermitText
 
 DisBendB5HermitText:
-	text "Hell is not other"
-	line "people. It is"
-	para "other people with"
-	line "long memories."
+	text "The river is not"
+	line "water. It's"
+	para "deadlines."
 	done
 
 DisBendB5_MapEvents:

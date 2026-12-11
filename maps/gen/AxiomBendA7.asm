@@ -7,19 +7,18 @@ AxiomBendA7_MapScripts:
 	def_callbacks
 
 AxiomBendA7Hidden:
-	hiddenitem ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
 
 AxiomBendA7Hermit:
 	jumptextfaceplayer AxiomBendA7HermitText
 
 AxiomBendA7HermitText:
-	text "A drone asked me"
-	line "for my purpose. I"
-	para "said bush. It"
-	line "logged me as"
-	para "flora. I am a"
-	line "protected species"
-	para "now."
+	text "Form 27-B:"
+	line "'Request to leave"
+	para "Form 27-A'. I"
+	line "filed it. Nobody"
+	para "replied. This is"
+	line "freedom."
 	done
 
 AxiomBendA7_MapEvents:

@@ -13,13 +13,9 @@ TitheBendB9Hermit:
 	jumptextfaceplayer TitheBendB9HermitText
 
 TitheBendB9HermitText:
-	text "They say the meek"
-	line "shall inherit the"
-	para "earth. The meek"
-	line "are still on a"
-	para "waitlist. I am"
-	line "number nine"
-	para "thousand."
+	text "Do not drink from"
+	line "the stream. It has"
+	para "been taxed."
 	done
 
 TitheBendB9_MapEvents:
@@ -30,8 +26,8 @@ TitheBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 10, BGEVENT_ITEM, TitheBendB9Hidden
+	bg_event 14, 10, BGEVENT_ITEM, TitheBendB9Hidden
 
 	def_object_events
-	object_event 22,  8, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
+	object_event 20,  8, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
 

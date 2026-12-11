@@ -13,10 +13,11 @@ DisBendB7Hermit:
 	jumptextfaceplayer DisBendB7HermitText
 
 DisBendB7HermitText:
-	text "I used to be a"
-	line "lawyer. Now I'm a"
-	para "rock. The pay is"
-	line "similar."
+	text "The ice here is"
+	line "very honest. It"
+	para "never melts for"
+	line "anyone. I find it"
+	para "refreshing."
 	done
 
 DisBendB7_MapEvents:

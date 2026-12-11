@@ -66,6 +66,15 @@ step b_pg $TB pg TEST_MAP=TITHE_JUNCTION TEST_X=19 TEST_Y=20 TEST_MON=CTHULUDON 
 step purg python3 tools/hardcore/test_purg.py /home/claude/scratch/pg.gbc
 step b_jw $TB jw TEST_MAP=DIS_PLAZA7 TEST_X=19 TEST_Y=10 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
 step climb env WALK_GOD=1 SHOTS=/home/claude/scratch/jwalk python3 tools/hardcore/test_walk.py /home/claude/scratch/jw.gbc JudeccaCave1,JudeccaCave2,JudeccaCave3,JudeccaCentre
+step spurs python3 tools/hardcore/check_spurs.py
+step b_spn $TB spn TEST_MAP=TITHE_STREET2 TEST_X=1 TEST_Y=6 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step spn env WALK_GOD=1 SHOTS=/home/claude/scratch/walk_spn python3 tools/hardcore/test_walk.py /home/claude/scratch/spn.gbc TitheSpur2,TitheStreet2
+step b_sps $TB sps TEST_MAP=TITHE_STREET7 TEST_X=10 TEST_Y=30 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step sps env WALK_GOD=1 SHOTS=/home/claude/scratch/walk_sps python3 tools/hardcore/test_walk.py /home/claude/scratch/sps.gbc TitheSpur7,TitheStreet7
+step b_spe $TB spe TEST_MAP=TITHE_STREET12 TEST_X=14 TEST_Y=36 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step spe env WALK_GOD=1 SHOTS=/home/claude/scratch/walk_spe python3 tools/hardcore/test_walk.py /home/claude/scratch/spe.gbc TitheSpur12,TitheStreet12
+step b_spw $TB spw TEST_MAP=GROVE_STREET7 TEST_X=16 TEST_Y=42 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step spw env WALK_GOD=1 SHOTS=/home/claude/scratch/walk_spw python3 tools/hardcore/test_walk.py /home/claude/scratch/spw.gbc GroveSpur7,GroveStreet7
 step b_stF $TB stF TEST_MAP=JUDECCA_CENTRE TEST_X=4 TEST_Y=17 TEST_MON=DEATHROLL TEST_LEVEL=100 TEST_REVEALED=1 TEST_STORY=2
 step ending python3 tools/hardcore/test_story.py ending /home/claude/scratch/stF.gbc
 read -r HC HX HY <<< "$(python3 tools/hardcore/hut_spawn.py)"

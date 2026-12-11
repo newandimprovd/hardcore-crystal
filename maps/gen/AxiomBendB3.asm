@@ -10,12 +10,10 @@ AxiomBendB3Hermit:
 	jumptextfaceplayer AxiomBendB3HermitText
 
 AxiomBendB3HermitText:
-	text "I keep a plant. It"
-	line "has not been"
-	para "assigned a group."
-	line "It is the freest"
-	para "thing in the"
-	line "country."
+	text "The state says"
+	line "nobody is alone. I"
+	para "counted. The state"
+	line "is wrong by one."
 	done
 
 AxiomBendB3_MapEvents:
@@ -28,5 +26,5 @@ AxiomBendB3_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 21,  2, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
+	object_event 23, 10, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
 

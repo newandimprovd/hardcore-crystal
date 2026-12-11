@@ -12,23 +12,24 @@ TitheStreet11Home1Npc0Script:
 	jumptextfaceplayer TitheStreet11Home1Npc0Text
 
 TitheStreet11Home1Npc0Text:
-	text "Take a biscuit. It"
-	line "is not blessed. It"
-	para "is merely stale,"
-	line "which in this"
-	para "parish is the same"
-	line "thing."
+	text "Trainers pass"
+	line "every day. Fewer"
+	para "of them every"
+	line "week. The census"
+	para "office is"
+	line "delighted. It"
+	para "likes a short"
+	line "list."
 	done
 
 TitheStreet11Home1Npc1Script:
 	jumptextfaceplayer TitheStreet11Home1Npc1Text
 
 TitheStreet11Home1Npc1Text:
-	text "My dog is"
-	line "excommunicated. He"
-	para "is still the best"
-	line "member of this"
-	para "household."
+	text "I collect"
+	line "indulgences. I"
+	para "have enough to sin"
+	line "until Thursday."
 	done
 
 TitheStreet11Home1_MapEvents:

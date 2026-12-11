@@ -9,20 +9,6 @@ LotusStreet12_MapScripts:
 LotusStreet12Pickup:
 	itemball TM_EARTHQUAKE
 
-LotusStreet12Hidden:
-	hiddenitem PP_UP, EVENT_GEN_LOTUS_STREET12_HIDDEN
-
-LotusStreet12Hermit:
-	jumptextfaceplayer LotusStreet12HermitText
-
-LotusStreet12HermitText:
-	text "I tried to work."
-	line "The sand reminded"
-	para "me that everything"
-	line "is a long way back"
-	para "to dust."
-	done
-
 LotusStreet12AfterText:
 	text_far HC_AfterText_A4
 	text_end
@@ -150,16 +136,13 @@ LotusStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 11, LOTUS_STREET12_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 25,  9, BGEVENT_ITEM, LotusStreet12Hidden
 
 	def_object_events
-	object_event 21,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet12Pickup, EVENT_GEN_LOTUS_STREET12_PICKUP
-	object_event 22, 12, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet12Hermit, -1
+	object_event  8,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet12Pickup, EVENT_GEN_LOTUS_STREET12_PICKUP
 	object_event 12, 32, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer0, -1
 	object_event 17, 32, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer1, -1
 	object_event 18, 26, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer2, -1

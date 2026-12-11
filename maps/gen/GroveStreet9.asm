@@ -10,7 +10,7 @@ GroveStreet9Pickup:
 	itemball TM_ICE_PUNCH
 
 GroveStreet9Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET9_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_GROVE_STREET9_HIDDEN
 
 GroveStreet9GiftHermit:
 	faceplayer
@@ -200,17 +200,16 @@ GroveStreet9_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11, 19, GROVE_STREET9_POKECENTER, 1
-	warp_event 27,  5, GROVE_STREET9_HOME1, 1
+	warp_event 31,  5, GROVE_STREET9_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 18, BGEVENT_ITEM, GroveStreet9Hidden
+	bg_event 29,  6, BGEVENT_ITEM, GroveStreet9Hidden
 
 	def_object_events
-	object_event 11, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet9Pickup, EVENT_GEN_GROVE_STREET9_PICKUP
-	object_event 35,  3, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet9GiftHermit, -1
+	object_event 35,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet9Pickup, EVENT_GEN_GROVE_STREET9_PICKUP
+	object_event 29,  2, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet9GiftHermit, -1
 	object_event  5,  6, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet9Trainer0, -1
 	object_event 11,  7, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet9Trainer1, -1
 	object_event 17,  2, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet9Trainer2, -1

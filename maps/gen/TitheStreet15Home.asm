@@ -11,14 +11,13 @@ TitheStreet15HomeNpc0Script:
 	jumptextfaceplayer TitheStreet15HomeNpc0Text
 
 TitheStreet15HomeNpc0Text:
-	text "Trainers pass"
-	line "every day. Fewer"
-	para "of them every"
-	line "week. The census"
-	para "office is"
-	line "delighted. It"
-	para "likes a short"
-	line "list."
+	text "My husband went to"
+	line "confess in"
+	para "Lowtown. The queue"
+	line "is eleven years"
+	para "long. He sends"
+	line "postcards from the"
+	para "middle."
 	done
 
 TitheStreet15Home_MapEvents:

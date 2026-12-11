@@ -10,18 +10,16 @@ DisStreet4Pickup:
 	itemball TM_DYNAMICPUNCH
 
 DisStreet4Hidden:
-	hiddenitem PP_UP, EVENT_GEN_DIS_STREET4_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET4_HIDDEN
 
 DisStreet4Hermit:
 	jumptextfaceplayer DisStreet4HermitText
 
 DisStreet4HermitText:
-	text "I loved someone"
-	line "enough to sell her"
-	para "out. The"
-	line "accounting"
-	para "afterwards was"
-	line "grim."
+	text "Hell is not other"
+	line "people. It is"
+	para "other people with"
+	line "long memories."
 	done
 
 DisStreet4AfterText:
@@ -165,17 +163,16 @@ DisStreet4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13, 25, DIS_STREET4_POKECENTER, 1
-	warp_event 27, 27, DIS_STREET4_HOME1, 1
+	warp_event  7, 27, DIS_STREET4_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 28, 22, BGEVENT_ITEM, DisStreet4Hidden
+	bg_event  7, 23, BGEVENT_ITEM, DisStreet4Hidden
 
 	def_object_events
-	object_event 13, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet4Pickup, EVENT_GEN_DIS_STREET4_PICKUP
-	object_event 35, 24, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet4Hermit, -1
+	object_event 11, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet4Pickup, EVENT_GEN_DIS_STREET4_PICKUP
+	object_event  9, 28, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet4Hermit, -1
 	object_event  5,  4, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer0, -1
 	object_event  5,  9, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer1, -1
 	object_event 11, 10, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer2, -1

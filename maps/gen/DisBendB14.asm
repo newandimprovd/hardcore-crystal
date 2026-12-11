@@ -10,12 +10,12 @@ DisBendB14Hermit:
 	jumptextfaceplayer DisBendB14HermitText
 
 DisBendB14HermitText:
-	text "I found a corner"
-	line "nobody has"
-	para "tortured yet. I"
-	line "call it home."
-	para "Don't tell"
-	line "management."
+	text "The cold teaches"
+	line "patience. I have"
+	para "been learning for"
+	line "a thousand years."
+	para "I am still"
+	line "impatient."
 	done
 
 DisBendB14_MapEvents:

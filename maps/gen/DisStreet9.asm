@@ -16,12 +16,11 @@ DisStreet9Hermit:
 	jumptextfaceplayer DisStreet9HermitText
 
 DisStreet9HermitText:
-	text "I came to Judecca"
-	line "for the view."
-	para "There is no view."
-	line "Only a very still"
-	para "lake and a man who"
-	line "snores."
+	text "There is no fire"
+	line "here. There is"
+	para "only the absence"
+	line "of it. That is the"
+	para "cruelty."
 	done
 
 DisStreet9AfterText:

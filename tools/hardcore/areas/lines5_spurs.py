@@ -1,0 +1,55 @@
+"""The signs at the mouths of the side paths (alpha 3.5, areas/spur.py): one per side path, drawn from a shuffled deck per area (builder.fresh_line), so no sign is read
+twice in an area before the deck is used up.  Each area has its own voice: the parish bills, the commune shares, the state files, the shore forgets, the ice keeps."""
+
+SIGNS = {
+    "Tithe": [
+        "SIDE PATH. Leads to nothing the parish can tax. Yet.",
+        "TO THE CONFESSIONAL ANNEX. Sins accepted until five. Late sins incur a fee.",
+        "PRIVATE ALMS. Not private. Not alms. The sign was cheaper than the truth.",
+        "DEAD END. The tithe collector says so. He has walked it twice and counted.",
+        "BLESSED SHORTCUT. The blessing has expired. So has the shortcut.",
+        "NO LOITERING. Loitering is a sin. Sins are billed. Please loiter elsewhere.",
+        "This path was consecrated by a priest who never came back. Not an omen. A clerical matter.",
+        "NOTICE: the parish accepts donations of any kind. Including yours. Right now.",
+    ],
+    "Grove": [
+        "COMMUNAL PATH. Share it. Do not share the mushrooms by the stump.",
+        "The elder asks you to leave one stone here, so the path remembers you.",
+        "NO MAP. The commune forbids the ownership of directions.",
+        "Please do not feed the grief. It follows you home and eats from the shared pot.",
+        "THIS WAY TO THE QUIET PLACE. Bring your own quiet. Ours is spoken for.",
+        "Step lightly. The moss is in a relationship with the ground and it is going badly.",
+        "FOUND: one boot. Claim it at the shared pile. The pile is the forest.",
+        "Everyone who went down this path is fine. We vote on it every week.",
+    ],
+    "Axiom": [
+        "SIDE ROAD 7B. Approved for foot traffic, thought and nothing else.",
+        "FORM 14 REQUIRED TO ENTER. FORM 14 IS AVAILABLE AT THE END OF THIS ROAD.",
+        "This path has been rated adequate. Further rating is pending. Further adequacy is not.",
+        "CLOSED FOR AUDIT. OPEN FOR AUDITORS.",
+        "Authorized personnel only. You are authorized. Please do not feel special.",
+        "PATH MAINTENANCE: SCHEDULED. LAST MAINTENANCE: ALSO SCHEDULED.",
+        "By entering you agree to be counted. Counting is not optional. Neither is agreeing.",
+        "WARNING: unreported exits may be reported.",
+    ],
+    "Lotus": [
+        "The path forgets where it goes. You may find out first.",
+        "Someone wrote a name here. The tide took it. It may have been yours.",
+        "SHORTCUT TO WHERE YOU ARE GOING. You were going there. You forgot.",
+        "Please leave the shells. Each one is somebody's memory and somebody is asking.",
+        "No swimming. No remembering. Both are hazardous and both are unsupervised.",
+        "This sign used to say something. It has made its peace with that.",
+        "Take only photographs. Leave only the memory of having taken them.",
+        "The way out is the way in. The way in is a rumor.",
+    ],
+    "Dis": [
+        "LOWER CITY ANNEX. The cold keeps accounts. It has your name.",
+        "NO EXIT. Not this one. Another one, probably. Do not ask the ice.",
+        "Frozen here: one clerk, mid-sentence. Please do not finish it for him.",
+        "THE ICE REMEMBERS EVERYTHING. PLEASE STOP GIVING IT MORE.",
+        "A side street for those who changed their minds. It is not a long street.",
+        "Rated seven hundred circles. This one is among the rest.",
+        "Do not apologize to the walls. They have heard all of it already.",
+        "He who goes in alone comes back remembering the door. Not the face.",
+    ],
+}

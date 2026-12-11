@@ -11,11 +11,12 @@ GroveStreet11Home1Npc0Script:
 	jumptextfaceplayer GroveStreet11Home1Npc0Text
 
 GroveStreet11Home1Npc0Text:
-	text "The tea is"
-	line "communal. So is"
-	para "the rash. Please"
-	line "do not look at me"
-	para "like that."
+	text "We hold no private"
+	line "property. We do"
+	para "hold a private"
+	line "grudge. It is"
+	para "communal, so it is"
+	line "fine."
 	done
 
 GroveStreet11Home1_MapEvents:

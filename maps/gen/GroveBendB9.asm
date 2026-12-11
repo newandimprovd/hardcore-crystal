@@ -13,12 +13,12 @@ GroveBendB9Hermit:
 	jumptextfaceplayer GroveBendB9HermitText
 
 GroveBendB9HermitText:
-	text "I tried to join"
-	line "the commune. They"
-	para "asked for my"
-	line "savings, my shoes"
-	para "and my opinions. I"
-	line "kept the opinions."
+	text "Everyone here is"
+	line "beautiful and"
+	para "nobody cares. I"
+	line "wish someone would"
+	para "at least pretend"
+	line "to notice."
 	done
 
 GroveBendB9_MapEvents:
@@ -29,8 +29,8 @@ GroveBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 26, BGEVENT_ITEM, GroveBendB9Hidden
+	bg_event 13, 28, BGEVENT_ITEM, GroveBendB9Hidden
 
 	def_object_events
-	object_event 14, 22, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
+	object_event 12, 24, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
 

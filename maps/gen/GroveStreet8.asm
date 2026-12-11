@@ -13,11 +13,12 @@ GroveStreet8Hermit:
 	jumptextfaceplayer GroveStreet8HermitText
 
 GroveStreet8HermitText:
-	text "The elders say all"
-	line "things are shared."
-	para "I asked for their"
-	line "stew. They said"
-	para "not that one."
+	text "There is no"
+	line "jealousy here. I"
+	para "say that through"
+	line "gritted teeth and"
+	para "a very serious"
+	line "smile."
 	done
 
 GroveStreet8AfterText:

@@ -13,11 +13,11 @@ GroveStreet15Hermit:
 	jumptextfaceplayer GroveStreet15HermitText
 
 GroveStreet15HermitText:
-	text "I counted the"
-	line "stars last night."
-	para "They were all"
-	line "there. Nobody had"
-	para "taken a share."
+	text "Have you tried not"
+	line "fighting? I've"
+	para "been not fighting"
+	line "for years. Nobody"
+	para "asked me to stop."
 	done
 
 GroveStreet15AfterText:

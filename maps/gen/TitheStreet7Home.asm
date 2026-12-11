@@ -11,11 +11,12 @@ TitheStreet7HomeNpc0Script:
 	jumptextfaceplayer TitheStreet7HomeNpc0Text
 
 TitheStreet7HomeNpc0Text:
-	text "The Mayor says the"
-	line "road is safe now."
-	para "He says it every"
-	line "day, to a"
-	para "different widow."
+	text "Take a biscuit. It"
+	line "is not blessed. It"
+	para "is merely stale,"
+	line "which in this"
+	para "parish is the same"
+	line "thing."
 	done
 
 TitheStreet7Home_MapEvents:

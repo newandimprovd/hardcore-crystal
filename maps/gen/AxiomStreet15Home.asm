@@ -11,13 +11,13 @@ AxiomStreet15HomeNpc0Script:
 	jumptextfaceplayer AxiomStreet15HomeNpc0Text
 
 AxiomStreet15HomeNpc0Text:
-	text "We had a dispute"
-	line "with the"
-	para "neighbour. The"
-	line "system resolved"
-	para "it. The neighbour"
-	line "has been resolved"
-	para "too."
+	text "The drone scans"
+	line "the window every"
+	para "dawn. If you wave,"
+	line "the score"
+	para "improves. I wave."
+	line "I do not know what"
+	para "for."
 	done
 
 AxiomStreet15Home_MapEvents:

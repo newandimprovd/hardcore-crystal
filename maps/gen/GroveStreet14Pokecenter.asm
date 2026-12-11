@@ -15,11 +15,12 @@ GroveStreet14PokecenterNpc0Script:
 	jumptextfaceplayer GroveStreet14PokecenterNpc0Text
 
 GroveStreet14PokecenterNpc0Text:
-	text "The commune shares"
-	line "everything. Last"
-	para "week it shared my"
-	line "cold. I call it"
-	para "the free market."
+	text "I walk around"
+	line "naked because the"
+	para "bears do not"
+	line "judge. The"
+	para "mosquitoes do."
+	line "They are critics."
 	done
 
 GroveStreet14Pokecenter_MapEvents:

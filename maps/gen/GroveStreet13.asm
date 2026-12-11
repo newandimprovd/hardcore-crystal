@@ -16,10 +16,12 @@ GroveStreet13Hermit:
 	jumptextfaceplayer GroveStreet13HermitText
 
 GroveStreet13HermitText:
-	text "I am meditating."
-	line "Do not mind the"
-	para "screaming. It is a"
-	line "mantra. A bad one."
+	text "The commune holds"
+	line "a meeting for"
+	para "everything. I came"
+	line "here for the one"
+	para "place without a"
+	line "quorum."
 	done
 
 GroveStreet13AfterText:

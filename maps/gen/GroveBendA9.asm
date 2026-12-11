@@ -13,12 +13,11 @@ GroveBendA9Hermit:
 	jumptextfaceplayer GroveBendA9HermitText
 
 GroveBendA9HermitText:
-	text "A shaman told me"
-	line "the forest has a"
-	para "body and I am its"
-	line "appendix. I have"
-	para "felt inflamed"
-	line "since."
+	text "They sent me out"
+	line "to find myself. I"
+	para "looked everywhere."
+	line "I am clearly not"
+	para "that interesting."
 	done
 
 GroveBendA9_MapEvents:

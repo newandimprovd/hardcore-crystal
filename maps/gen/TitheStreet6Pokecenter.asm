@@ -15,11 +15,12 @@ TitheStreet6PokecenterNpc0Script:
 	jumptextfaceplayer TitheStreet6PokecenterNpc0Text
 
 TitheStreet6PokecenterNpc0Text:
-	text "I buried my"
-	line "savings here and"
-	para "forgot where. This"
-	line "is what I call a"
-	para "retirement plan."
+	text "My landlord is the"
+	line "church and my"
+	para "church is the"
+	line "landlord. I pray"
+	para "rent and I pay"
+	line "prayers."
 	done
 
 TitheStreet6Pokecenter_MapEvents:

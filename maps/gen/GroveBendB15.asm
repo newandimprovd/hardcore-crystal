@@ -13,12 +13,12 @@ GroveBendB15Hermit:
 	jumptextfaceplayer GroveBendB15HermitText
 
 GroveBendB15HermitText:
-	text "The trainers out"
-	line "there are so"
-	para "friendly. They"
-	line "shout 'peace' and"
-	para "then try to kill"
-	line "you."
+	text "I tried to hunt a"
+	line "deer. We stared at"
+	para "each other. We"
+	line "both went home and"
+	para "thought about our"
+	line "lives."
 	done
 
 GroveBendB15_MapEvents:

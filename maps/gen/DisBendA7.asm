@@ -13,9 +13,10 @@ DisBendA7Hermit:
 	jumptextfaceplayer DisBendA7HermitText
 
 DisBendA7HermitText:
-	text "The river is not"
-	line "water. It's"
-	para "deadlines."
+	text "I have a theory"
+	line "that the fire is"
+	para "only paperwork. It"
+	line "burns the same."
 	done
 
 DisBendA7_MapEvents:

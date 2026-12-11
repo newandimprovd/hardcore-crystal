@@ -13,12 +13,12 @@ AxiomBendA12Hermit:
 	jumptextfaceplayer AxiomBendA12HermitText
 
 AxiomBendA12HermitText:
-	text "The state counts"
-	line "my steps and my"
-	para "sins. Here I take"
-	line "them off the"
-	para "books. The books"
-	line "are still angry."
+	text "We were not"
+	line "allowed to grieve."
+	para "I am grieving"
+	line "here, quietly. The"
+	para "leaves keep the"
+	line "minutes."
 	done
 
 AxiomBendA12_MapEvents:

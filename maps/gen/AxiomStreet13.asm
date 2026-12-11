@@ -16,10 +16,12 @@ AxiomStreet13Hermit:
 	jumptextfaceplayer AxiomStreet13HermitText
 
 AxiomStreet13HermitText:
-	text "I deleted myself"
-	line "from the registry."
-	para "Now I am free. And"
-	line "also uninsured."
+	text "Every baby has the"
+	line "right group. That"
+	para "is what the poster"
+	line "says. The poster"
+	para "has never held"
+	line "one."
 	done
 
 AxiomStreet13AfterText:
@@ -145,7 +147,7 @@ AxiomStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 25, 27, AXIOM_STREET13_HUT, 1
+	warp_event 25, 27, AXIOM_STREET13_POKECENTER, 1
 
 	def_coord_events
 

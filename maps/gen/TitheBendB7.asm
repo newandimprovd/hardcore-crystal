@@ -13,10 +13,13 @@ TitheBendB7Hermit:
 	jumptextfaceplayer TitheBendB7HermitText
 
 TitheBendB7HermitText:
-	text "I count my sins"
-	line "every morning. It"
-	para "is a good way to"
-	line "stay employed."
+	text "They say the meek"
+	line "shall inherit the"
+	para "earth. The meek"
+	line "are still on a"
+	para "waitlist. I am"
+	line "number nine"
+	para "thousand."
 	done
 
 TitheBendB7_MapEvents:
@@ -27,8 +30,8 @@ TitheBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4,  4, BGEVENT_ITEM, TitheBendB7Hidden
+	bg_event  7,  5, BGEVENT_ITEM, TitheBendB7Hidden
 
 	def_object_events
-	object_event  8,  3, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
+	object_event  6,  7, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
 

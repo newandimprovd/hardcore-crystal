@@ -16,11 +16,11 @@ TitheStreet5Hermit:
 	jumptextfaceplayer TitheStreet5HermitText
 
 TitheStreet5HermitText:
-	text "A policeman came"
-	line "by last week. I"
-	para "gave him the"
-	line "glade. He gave me"
-	para "a ticket for it."
+	text "I lost a bet with"
+	line "the Mayor. The"
+	para "stake was my"
+	line "shadow. It is on a"
+	para "payroll."
 	done
 
 TitheStreet5AfterText:
@@ -144,16 +144,16 @@ TitheStreet5_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13, 27, TITHE_STREET5_POKECENTER, 1
+	warp_event 27,  7, TITHE_STREET5_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 22, BGEVENT_ITEM, TitheStreet5Hidden
+	bg_event 24,  4, BGEVENT_ITEM, TitheStreet5Hidden
 
 	def_object_events
-	object_event 13, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet5Pickup, EVENT_GEN_TITHE_STREET5_PICKUP
-	object_event 14, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet5Hermit, -1
+	object_event 21,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet5Pickup, EVENT_GEN_TITHE_STREET5_PICKUP
+	object_event 28,  9, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet5Hermit, -1
 	object_event 32, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer0, -1
 	object_event 32,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer1, -1
 	object_event 26, 19, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer2, -1

@@ -12,7 +12,7 @@ from .wayfolk import GIFT, GIFT_AFTER, GIFT_HERMITS, GIFT_ITEMS, HERMIT, TOWNIE,
 from . import persona
 from .trail import trail
 from . import hollows
-from . import turn
+from . import turn, spur
 from .party import make_party
 from .text import Text
 
@@ -357,6 +357,12 @@ def turn_plan(w, act):
     return plan
 
 
+def spur_for(w, g, m, kit, tag, no):
+    """The side path behind the side exit of lane m, if it has one (areas/spur.py)."""
+    if getattr(m, "fork", None):
+        spur.build(w, g, m, tag, no, kit, lambda kind, pool: fresh_line(w, tag, kind, pool), furnish_lane)
+
+
 def turned_run(w, g, rng, act, below, lanes_no, trainers, direction):
     """A run of lanes (lanes_no: their numbers, trainers: their fighter counts) that all run east ('E') or west ('W'), with a bend map before the
     first and one after the last that join it to the vertical road.  Returns ([(lane, trainer slots)], the last bend), all connected."""
@@ -383,13 +389,14 @@ def turned_run(w, g, rng, act, below, lanes_no, trainers, direction):
         H = rows * counts.GAP + 7
         a_lane = turn.arg_for(lane_side_in, prev.exit[1], cw, W, H, k)
         m, s = trail(g, name, kit, rng, trainers=trs, landmark=act.landmark, a=a_lane, music=act.music, neck=0, gate=None, w=w,
-                     pal=act.pal, raw=True, rot=k)
+                     pal=act.pal, raw=True, rot=k, fork=spur.wanted(w, tag, no))
         m.entry, m.exit = ("S", m.a), ("N", m.a_out)
         pickup(w, m, reserve=len(s))
         furnish_lane(w, g, m, reserve=len(s))
         turn.rotate(m, s, kit, k, R)
         assert m.entry[0] == lane_side_in, (name, m.entry)
         turn.join(prev, m)
+        spur_for(w, g, m, kit, tag, no)
         out.append((m, s))
         prev = m
     # the bend after: from the last lane's far side back to the vertical road
@@ -434,7 +441,10 @@ def build_act(w, g, rng, roster, act, prev, plaza_no, lane_no, area_theme, stock
                              music=act.music, neck=2 if gate else 0, gate=gate, w=w, pal=act.pal,
                              rift=bool(act.rift) and i == act.lanes - 1,
                              vault=(tag == "Axiom" and not act.rift and i == act.lanes - 2 and not hasattr(w, "vault_door")),
-                             hollow=i in hollow)
+                             hollow=i in hollow,
+                             fork=spur.wanted(w, tag, lane_no, rift=bool(act.rift) and i == act.lanes - 1,
+                                              vault=(tag == "Axiom" and not act.rift and i == act.lanes - 2 and not hasattr(w, "vault_door")),
+                                              hollow=i in hollow, gate=bool(gate)))
             else:
                 la = rng.choice((1, 2, 3, 4))  # the road drifts sideways from lane to lane, so it winds instead of running straight north
                 m, s = lane(g, f"{tag}Street{lane_no}", kit, rng, trainers=tr, landmark=act.landmark, a=la, right=6 - la,
@@ -446,6 +456,7 @@ def build_act(w, g, rng, roster, act, prev, plaza_no, lane_no, area_theme, stock
             pickup(w, m, reserve=len(s))
             furnish_lane(w, g, m, reserve=len(s))
             turn.join(below, m)
+            spur_for(w, g, m, kit, tag, lane_no)
             lanes.append((m, s))
             below = m
             lane_no += 1
