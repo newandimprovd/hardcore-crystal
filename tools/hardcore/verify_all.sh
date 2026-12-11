@@ -64,6 +64,8 @@ step named_block python3 tools/hardcore/test_named.py /home/claude/scratch/stA.g
 step named_rival python3 tools/hardcore/test_named.py /home/claude/scratch/gt1.gbc rival
 step b_pg $TB pg TEST_MAP=TITHE_JUNCTION TEST_X=19 TEST_Y=20 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=1
 step purg python3 tools/hardcore/test_purg.py /home/claude/scratch/pg.gbc
+step b_jw $TB jw TEST_MAP=DIS_PLAZA7 TEST_X=19 TEST_Y=10 TEST_MON=CTHULUDON TEST_LEVEL=100 TEST_REVEALED=1 TEST_ITEMS=0
+step climb env WALK_GOD=1 SHOTS=/home/claude/scratch/jwalk python3 tools/hardcore/test_walk.py /home/claude/scratch/jw.gbc JudeccaCave1,JudeccaCave2,JudeccaCave3,JudeccaCentre
 step b_stF $TB stF TEST_MAP=JUDECCA_CENTRE TEST_X=4 TEST_Y=17 TEST_MON=DEATHROLL TEST_LEVEL=100 TEST_REVEALED=1 TEST_STORY=2
 step ending python3 tools/hardcore/test_story.py ending /home/claude/scratch/stF.gbc
 read -r HC HX HY <<< "$(python3 tools/hardcore/hut_spawn.py)"

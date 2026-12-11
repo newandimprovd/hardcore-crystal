@@ -18,6 +18,7 @@ from .model import ROOT, write
 SLOT_PERCENT = [30, 30, 20, 10, 5, 4, 1]  # engine's GrassMonProbTable (data/wild/probabilities.asm)
 CAPACITY = [16, 16, 12, 10, 8]  # base forms per area (62 in all): the early areas are where the player builds a team
 RATE = 10  # percent per step in tall grass (alpha 1 feedback: half of the first value)
+CAVE_RATE = 8  # percent per step on the floors of the climb to Judecca (Mt. Silver style: every step of the cave)
 NOCTURNAL = {"DARK", "GHOST", "POISON"}
 LEVEL_OFFSETS = [0, 1, -1, 2, 0, 1, 3]
 
@@ -121,6 +122,26 @@ def build(w, roster):
                     out_asm.append(f"\tdb {lv[j]}, {bases[seq[j]]['const']}")
             out_asm.append("\tend_grass_wildmons")
             out_asm.append("")
+    # the cave floors of the climb to Judecca (purg.climb): Pokemon of the last two evolution stages that fit Dis, fourth stages in the rare slot
+    strong = sorted((m for m in roster.mons if m["stage"] in (2, 3)), key=lambda m: (-affinity(m["types"], theme_list[4]), m["const"]))[:24]
+    fourth = sorted((m for m in roster.mons if m["stage"] == 4), key=lambda m: (-affinity(m["types"], theme_list[4]), m["const"]))
+    for k, (m, (la, lb)) in enumerate(getattr(w, "cave_wild", [])):
+        main = [strong[(5 * k + j) % len(strong)] for j in range(6)]
+        rare = fourth[k % len(fourth)] if fourth else strong[(5 * k + 6) % len(strong)]
+        day = main + [rare]
+        nite = sorted(main, key=lambda x: 0 if NOCTURNAL & set(x["types"]) else 1) + [rare]
+        lv = [max(la, lb - off) for off in (0, 1, 0, 1, 2, 2, 0)]
+        entries.append(dict(area=5, map=m.name, const=m.const, level=round(sum(lv) / 7, 1), cave=True,
+                            morn=[[lv[j], day[j]["const"]] for j in range(7)], day=[[lv[j], day[j]["const"]] for j in range(7)],
+                            nite=[[lv[j], nite[j]["const"]] for j in range(7)], rate=CAVE_RATE))
+        out_asm.append(f"\tdef_grass_wildmons {m.const}")
+        out_asm.append(f"\tdb {CAVE_RATE} percent, {CAVE_RATE} percent, {CAVE_RATE} percent ; encounter rates: morn/day/nite")
+        for label, seq in (("morn", day), ("day", day), ("nite", nite)):
+            out_asm.append(f"\t; {label}")
+            for j in range(7):
+                out_asm.append(f"\tdb {lv[j]}, {seq[j]['const']}")
+        out_asm.append("\tend_grass_wildmons")
+        out_asm.append("")
     out_asm.append("\tdb -1 ; end")
     write("data/hardcore/gen_wild_grass.asm", "\n".join(out_asm) + "\n")
     write("tools/hardcore/wild_out.json", json.dumps(dict(slots=SLOT_PERCENT, entries=entries,

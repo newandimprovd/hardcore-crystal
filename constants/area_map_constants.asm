@@ -389,7 +389,10 @@
 	map_const DIS_POKECENTER7,                          5,  4 ; 65
 	map_const DIS_MART7,                                6,  4 ; 66
 	map_const DIS_HOUSE7,                               6,  6 ; 67
-	map_const JUDECCA_CENTRE,                           5,  9 ; 68
+	map_const JUDECCA_CAVE1,                           28, 28 ; 68
+	map_const JUDECCA_CAVE2,                           28, 28 ; 69
+	map_const JUDECCA_CAVE3,                           28, 28 ; 70
+	map_const JUDECCA_CENTRE,                           5,  9 ; 71
 	endgroup
 
 	newgroup OPEN                 ; 32

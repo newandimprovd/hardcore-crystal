@@ -172,7 +172,7 @@ DisPlaza7_MapEvents:
 	warp_event 11, 17, DIS_MART7, 1
 	warp_event 27, 21, DIS_HOUSE7, 1
 	warp_event 28, 21, DIS_HOUSE7, 1
-	warp_event 13, 23, JUDECCA_CENTRE, 1
+	warp_event 13, 23, JUDECCA_CAVE1, 1
 
 	def_coord_events
 

@@ -21,12 +21,13 @@ class BossSpec:
     """A boss at the end of an act. level is the highest level of the party, size the party size."""
 
     def __init__(self, room, name, cls, sprite, pal, level, size, seen, beaten, after, template="karen",
-                 item=None, theme=None, landmark=None, music="MUSIC_GYM", open_exit=False, story=0):
+                 item=None, theme=None, landmark=None, music="MUSIC_GYM", open_exit=False, story=0, climb=False):
         self.room, self.name, self.cls, self.sprite, self.pal = room, name, cls, sprite, pal
         self.level, self.size = level, size
         self.seen, self.beaten, self.after = seen, beaten, after
         self.template, self.item, self.theme = template, item, theme
         self.landmark, self.music, self.open_exit = landmark, music, open_exit
+        self.climb = climb  # cave floors between the plaza door and the boss room (purg.climb)
         self.story = story  # 2 = the rival (the crater), 3 = the final boss: scripts in engine/hardcore/story.asm
 
 
@@ -483,7 +484,11 @@ def build_act(w, g, rng, roster, act, prev, plaza_no, lane_no, area_theme, stock
         party = boss_party(roster, rng, b, area_theme)
         boss = dict(cls=b.cls, sprite=b.sprite, pal=b.pal, name=b.name, party=party, seen=Text(b.seen),
                     beaten=Text(b.beaten), after=Text(b.after))
-        room, exits = boss_room(g, w, b.room, doors["extra"][0], b.landmark or act.landmark, b.music, b.template,
+        door = doors["extra"][0]
+        if b.climb:
+            from . import purg
+            door = purg.climb(g, w, roster, door, b.landmark or act.landmark, "MUSIC_HC_DIS")
+        room, exits = boss_room(g, w, b.room, door, b.landmark or act.landmark, b.music, b.template,
                                 boss, item=b.item, open_exit=b.open_exit, story=b.story, kit=kit)
         info = (room, boss, exits)
     return lanes, p, doors, info, lane_no, plaza_no
