@@ -32,5 +32,5 @@ TitheBendB13_MapEvents:
 	bg_event 12,  6, BGEVENT_ITEM, TitheBendB13Hidden
 
 	def_object_events
-	object_event  5,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
+	object_event  5,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
 

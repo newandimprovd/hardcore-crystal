@@ -43,6 +43,6 @@ TitheStreet6Home1_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet6Home1Npc0Script, -1
+	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet6Home1Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet6Home1Npc1Script, -1
 

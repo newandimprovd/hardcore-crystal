@@ -44,6 +44,6 @@ GroveStreet3Home_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  2,  3, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet3HomeNpc0Script, -1
+	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet3HomeNpc0Script, -1
 	object_event  5,  5, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet3HomeNpc1Script, -1
 

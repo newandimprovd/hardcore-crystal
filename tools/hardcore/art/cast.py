@@ -93,3 +93,9 @@ add("bruno", hair="bald", hat="hood", hatc="C", torso="robe", legs="robe", face=
 add("cioran", hair="bushy", torso="coat", legsc="D", face="tired", extra=("tie",))
 add("sabbah", hat="hood", hatc="C", torso="robe", legs="robe", face="angry", extra=("whisker_hair", "staff"), beardc="C")
 add("crowley", hair="bald", torso="coat", legsc="D", face="grin", extra=("sunglasses", "collar"))
+
+
+# look-alike variants of the common figures (appended last so no existing id moves); their drawings come from chibi_cast
+import chibi_cast  # noqa: E402
+for _v, _b in chibi_cast.VARIANT_BASE.items():
+    CAST[_v] = CAST[_b]

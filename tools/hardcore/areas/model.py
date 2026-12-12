@@ -129,6 +129,30 @@ class MapDef:
         self.warps.append(w)
         return w
 
+    GENERIC = re.compile(r"(Trainer\d|Npc\dScript|Persona\d|Townie\d|Hermit|HutDweller)")
+
+    def sprite_variants(self):
+        """Look-alike variants for the common figures, so one role does not look the same on every map.  A map swaps a figure only when
+        every object using it is an ordinary townsperson or trainer (a named character keeps his face) and all of them take the same
+        variant, so the number of different figures on a map never grows.  The choice is a hash of the map name, not a random draw."""
+        import sys
+        art = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "art")
+        if art not in sys.path:
+            sys.path.insert(0, art)
+        import chibi_cast
+        use = defaultdict(list)
+        for ob in self.objects:
+            use[ob["sprite"]].append(ob)
+        out = {}
+        for sprite, obs in use.items():
+            if not sprite.startswith("SPRITE_HC_") or not all(self.GENERIC.search(ob["script"]) for ob in obs):
+                continue
+            base = sprite[len("SPRITE_HC_"):].lower()
+            v = chibi_cast.variant_of(base, self.name)
+            if v != base:
+                out[sprite] = "SPRITE_HC_" + v.upper()
+        return out
+
     def obj(self, x, y, sprite, move, script, pal="0", otype="OBJECTTYPE_SCRIPT", sight=0, flag="-1", rad=(0, 0)):
         self.objects.append(dict(x=x, y=y, sprite=sprite, move=move, pal=pal, otype=otype, sight=sight,
                                  script=script, flag=flag, rad=rad))
@@ -158,9 +182,10 @@ class MapDef:
         for (x, y, func, script) in self.bgs:
             o.append(f"\tbg_event {x:2d}, {y:2d}, {func}, {script}")
         o += ["", "\tdef_object_events"]
+        look = self.sprite_variants()
         for ob in self.objects:
             o.append("\tobject_event %2d, %2d, %s, %s, %d, %d, -1, -1, %s, %s, %d, %s, %s" % (
-                ob["x"], ob["y"], ob["sprite"], ob["move"], ob["rad"][0], ob["rad"][1], ob["pal"],
+                ob["x"], ob["y"], look.get(ob["sprite"], ob["sprite"]), ob["move"], ob["rad"][0], ob["rad"][1], ob["pal"],
                 ob["otype"], ob["sight"], ob["script"], ob["flag"]))
         return "\n".join(o) + "\n"
 

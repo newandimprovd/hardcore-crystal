@@ -1,79 +1,99 @@
 # Overworld sprites of trainers and NPCs
 
-Every trainer and townsperson in the generated areas uses one of these figures (Chris and Kris have their own sheets). Each is a 16 by 16 picture in three views, front, back and left (the engine mirrors left for right). Colours are 1 skin or light, 2 cloth, 3 dark; the real colours come from the palette slot of the object, so the same figure looks different in every area.
+Every trainer and townsperson in the generated areas is one of 83 figures (Chris and Kris have their own sheets). Each is a 16 by 16 picture in three views, front, back and left (the engine mirrors left for right). Colours are 1 skin or light, 2 cloth, 3 dark; the real colours come from the palette slot of the object, so the same figure looks different in every area.
+
+## How they are drawn
+
+75 figures come from the chibi kit (`tools/hardcore/art/chibi.py`, recipes in `chibi_cast.py`): a head about 12 pixels wide on a small body, hair in its own colour, one pixel eyes, visible hands, and details such as glasses, beards, badges, horns and staffs laid over the base. The kit is original work. It was shaped by looking at how the best Game Boy Color RPG sprites use their 16 by 16 pixels, and no picture from another game is copied or stored in the repo. The bots, the shade and Finnegan keep the older generated drawing (`npcs.py`).
+
+Fourteen figures have a look-alike variant (`elder_m2`, `beggar2`, `imp2` and so on). `areas/model.py` swaps a figure for its variant on a map only when every object using it is an ordinary townsperson or trainer, and all of them take the same variant, chosen by a hash of the map name. That keeps the number of different figures on a map, which is limited by video memory, exactly as it was, and it does not touch the random sequence of the generator.
 
 ## How to hand over a picture
 
-Put the pictures in `tools/hardcore/art/ow_imports/` named after the slug: `<slug>.png` (front), `<slug>_back.png`, `<slug>_left.png`, or one `<slug>_sheet.png` with three or four equal panels side by side in the order front, back, left, right (the right one is ignored). Any size, transparent or plain white background. The importer shrinks the figure to fit 14 by 16, feet on the bottom line, classifies each pixel as dark (outline, hair, shoes), skin or light, or cloth, and makes every edge pixel dark. Flat colours with a clear dark outline, a skin tone that is clearly peach and one clothing colour convert best. A view you do not send keeps the generated drawing. `python3 tools/hardcore/art/owimport.py preview SLUG` shows before and after.
+Put the pictures in `tools/hardcore/art/ow_imports/` named after the slug: `<slug>.png` (front), `<slug>_back.png`, `<slug>_left.png`, or one `<slug>_sheet.png` with three or four equal panels side by side in the order front, back, left, right (the right one is ignored). Any size, transparent or plain white background. The importer shrinks the figure to fit 14 by 16, feet on the bottom line, classifies each pixel as dark (outline, hair, shoes), skin or light, or cloth, and makes every edge pixel dark. Flat colours with a clear dark outline, a skin tone that is clearly peach and one clothing colour convert best. A view you do not send keeps the drawing described above. `python3 tools/hardcore/art/owimport.py preview SLUG` shows before and after. Run `python3 tools/hardcore/gen_sprites.py` and then `python3 tools/hardcore/gen_areas.py` afterwards.
 
-| slug | uses on the maps | what it should look like |
+| slug | uses on the maps | drawn from |
 |---|---|---|
-| cop | 49 | hat cap; with badge, belt |
-| cop_chief | 1 | hat cap; with badge, belt |
-| priest | 27 | hat zuc; torso robe; legs robe; with collar, buttons, hem |
-| bishop | 0 | bald; hat mitre; torso robe; legs robe; with staff, cross, hem |
-| monsignor | 1 | bald; hat mitre; torso robe; legs robe; with chain, cross, hem |
-| suit | 48 | hat bowler; torso coat; with tie, monocle |
-| suit_f | 16 | hair bun; torso dress; legs robe; with glasses |
-| hoodie | 15 | hat hood; with bag |
-| nun | 51 | hat wimple; torso habit; legs robe; with cross, hem |
-| punk | 17 | hair mohawk; with spikes |
-| beggar | 66 | hat hood; with bag |
-| choir | 33 | torso robe; legs robe; with sash |
-| thug | 15 | hat bandana; with chain |
-| hippie_m | 34 | hair long; hat crown; torso bare; legs shorts; with beard |
-| hippie_f | 20 | hair long; hat crown; torso dress; legs robe |
-| elder_m | 69 | bald; torso robe; legs robe; with whisker_hair, staff |
-| elder_f | 54 | hair bun; torso dress; legs robe; with glasses |
-| shaman | 36 | hair long; hat antlers; torso bare; legs shorts; with staff, sash |
-| forager | 24 | hair bushy; torso bare; legs shorts; with bag |
-| fisher | 26 | hat sunhat; with rod |
-| hiker | 21 | hat cap; with bag |
-| kid_f | 17 | hair pigtails; torso dress; legs robe |
-| kid_m | 40 | hat bandana; legs shorts |
-| birder | 20 | hat visor; with glasses, bag |
-| matriarch | 1 | hair long; hat crownk; torso dress; legs robe; with staff |
-| bather_m | 20 | torso bare; legs shorts |
-| bather_f | 16 | hair long; torso swim; legs shorts |
-| bot | 30 | bald; hat helmet; torso armor; legs treads; with visor, antenna |
-| bot_cop | 30 | bald; hat cap; torso armor; legs treads; with visor, badge |
-| bot_exec | 11 | bald; hat tophat; torso coat; legs treads; with visor, tie |
-| bot_drone | 37 | bald; hat antenna; legs hover; with visor |
-| bot_mayor | 1 | bald; hat tophat; torso coat; legs treads; with visor, tie, chain |
-| bot_warden | 21 | bald; hat helmet+horns; torso armor; legs treads; with visor, spikes |
-| serf | 53 | bald; with number |
-| serf_f | 27 | hair bun; torso dress; legs robe; with number |
-| doc | 43 | torso coat; with glasses |
-| doc_mad | 25 | hair bushy; torso coat; with goggles |
-| guard | 28 | hat helmet; torso armor; with belt |
-| matchmaker | 27 | hair bun; torso dress; legs robe; with glasses, chain |
-| tourist_m | 23 | hat visor; legs shorts; with sunglasses, aloha |
-| tourist_f | 22 | hair long; hat sunhat; torso dress; legs robe; with sunglasses |
-| swimmer_m | 24 | hat swimcap; torso swim; legs shorts; with goggles |
-| swimmer_f | 23 | hat swimcap; torso swim; legs shorts |
-| lifeguard | 38 | hat visor; torso swim; legs shorts; with sash |
-| sailor | 41 | hat cap; with pocket_stripes, beard |
-| waiter | 25 | with tray, tie |
-| clinician | 28 | hair bun; torso coat; with mask, glasses |
-| forgotten | 19 | torso robe; legs robe |
-| resort_boss | 13 | hat tophat; torso coat; with sunglasses, tie, aloha |
-| beach_bum | 26 | hair afro; torso bare; legs shorts; with sunglasses |
-| sunbather | 33 | hair long; torso swim; legs shorts; with sunglasses |
-| imp | 49 | bald; hat horns; torso bare; with tail, wings, fangs |
-| brute | 32 | bald; hat horns; torso bare; legs shorts; with spikes, tail |
-| shade | 30 | bald; hat hood; torso robe; legs hover; with hem |
-| damned | 53 | bald; torso bare; legs shorts; with ribs, chain |
-| warden | 21 | hat helmet+horns; torso armor; with belt |
-| jester | 26 | hat jester; with pocket_stripes |
-| judge | 30 | hair bushy; torso robe; legs robe; with collar, staff |
-| witch | 34 | hair long; hat witch; torso dress; legs robe; with glasses |
-| firebreather | 16 | hair mohawk; torso bare; legs shorts; with fangs |
-| demon_lord | 1 | bald; hat horns; torso robe; legs robe; with fangs, chain, tail |
-| finnegan | 1 | bald; torso robe; legs robe; with whisker_hair |
-| joyce | 2 | hat tophat; torso coat; with glasses, tie |
-| mr_pokemon | 0 | torso coat; with glasses, tie |
-| steiner | 8 | hair bushy; torso coat; with glasses, tie |
-| bruno | 2 | bald; hat hood; torso robe; legs robe; with hem, sash |
-| cioran | 3 | hair bushy; torso coat; with tie |
-| sabbah | 3 | hat hood; torso robe; legs robe; with whisker_hair, staff |
-| crowley | 4 | bald; torso coat; with sunglasses, collar |
+| cop | 32 | chibi: cap head, suit body, badge, belt |
+| cop_chief | 1 | chibi: cap head, suit body, badge, belt, tired |
+| priest | 26 | chibi: short head, robe body, collar, buttons, hem |
+| bishop | 0 | chibi: mitre head, robe body, staff, cross, hem |
+| monsignor | 1 | chibi: mitre head, robe body, chain, cross, hem |
+| suit | 40 | chibi: short head, coat body, tie, monocle |
+| suit_f | 15 | chibi: bun head, dress body, glasses |
+| hoodie | 14 | chibi: hood head, suit body, bag, tired |
+| nun | 29 | chibi: hood head, robe body, cross, collar |
+| punk | 16 | chibi: mohawk head, suit body, spikes, angry |
+| beggar | 28 | chibi: hood head, suit body, tired, bag |
+| choir | 24 | chibi: short head, robe body, sash, collar |
+| thug | 14 | chibi: bandana head, suit body, chain, angry |
+| hippie_m | 33 | chibi: long head, bare body, beard, crown |
+| hippie_f | 19 | chibi: long head, dress body, crown |
+| elder_m | 32 | chibi: bald head, robe body, beard, staff |
+| elder_f | 40 | chibi: long head, dress body, glasses, blush |
+| shaman | 35 | chibi: long head, bare body, antlers, staff, sash |
+| forager | 23 | chibi: afro head, bare body, bag |
+| fisher | 25 | chibi: sunhat head, suit body |
+| hiker | 20 | chibi: cap head, suit body, bag |
+| kid_f | 16 | chibi: long head, dress body, blush |
+| kid_m | 28 | chibi: short head, suit body, blush |
+| birder | 19 | chibi: visor head, suit body, glasses, bag |
+| matriarch | 1 | chibi: long head, robe body, crown, staff |
+| bather_m | 19 | chibi: short head, bare body |
+| bather_f | 15 | chibi: long head, bare body, blush |
+| bot | 29 | generated (older style) |
+| bot_cop | 29 | generated (older style) |
+| bot_exec | 10 | generated (older style) |
+| bot_drone | 36 | generated (older style) |
+| bot_mayor | 1 | generated (older style) |
+| bot_warden | 20 | generated (older style) |
+| serf | 31 | chibi: bald head, suit body, number, tired |
+| serf_f | 26 | chibi: bunlong head, dress body, number, tired |
+| doc | 27 | chibi: short head, coat body, glasses, buttons |
+| doc_mad | 24 | chibi: afro head, coat body, glasses, angry |
+| guard | 27 | chibi: helmet head, suit body, belt, angry |
+| matchmaker | 26 | chibi: bun head, dress body, glasses, chain |
+| tourist_m | 22 | chibi: visor head, suit body, sunglasses, stripes |
+| tourist_f | 21 | chibi: sunhat head, dress body, sunglasses |
+| swimmer_m | 23 | chibi: helmet head, bare body, glasses |
+| swimmer_f | 22 | chibi: helmet head, bare body, blush |
+| lifeguard | 23 | chibi: cap head, bare body, sash |
+| sailor | 29 | chibi: cap head, suit body, stripes, beard |
+| waiter | 24 | chibi: short head, suit body, tie |
+| clinician | 27 | chibi: bun head, coat body, glasses, buttons |
+| forgotten | 17 | chibi: short head, robe body |
+| resort_boss | 12 | chibi: tophat head, coat body, sunglasses, tie |
+| beach_bum | 25 | chibi: afro head, bare body, sunglasses, grin |
+| sunbather | 32 | chibi: long head, bare body, sunglasses |
+| imp | 15 | chibi: bald head, bare body, horns, wings, tail, grin |
+| brute | 31 | chibi: bald head, bare body, horns, spikes, tail, angry |
+| shade | 28 | generated (older style) |
+| damned | 21 | chibi: bald head, bare body, ribs, chain, tired |
+| warden | 20 | chibi: helmet head, suit body, horns, belt, angry |
+| jester | 25 | chibi: cap head, suit body, antlers, stripes, grin |
+| judge | 28 | chibi: short head, robe body, collar, staff, angry |
+| witch | 33 | chibi: cap head, dress body, glasses |
+| firebreather | 15 | chibi: mohawk head, bare body, grin |
+| demon_lord | 1 | chibi: bald head, robe body, horns, chain, tail, angry |
+| finnegan | 1 | generated (older style) |
+| joyce | 1 | chibi: tophat head, coat body, glasses, tie, tired |
+| mr_pokemon | 0 | chibi: short head, coat body, glasses, tie, grin |
+| steiner | 4 | chibi: afro head, coat body, glasses, tie |
+| bruno | 1 | chibi: hood head, robe body, hem, sash, angry |
+| cioran | 2 | chibi: afro head, coat body, tie, tired |
+| sabbah | 2 | chibi: hood head, robe body, staff, angry |
+| crowley | 2 | chibi: bald head, coat body, sunglasses, collar, grin |
+| elder_m2 | 34 | chibi: short head, robe body, glasses, beard, staff |
+| beggar2 | 37 | chibi: sunhat head, suit body, tired, bag |
+| elder_f2 | 13 | chibi: bun head, dress body, glasses |
+| serf2 | 21 | chibi: short head, suit body, number, tired |
+| damned2 | 30 | chibi: short head, bare body, ribs, tired |
+| nun2 | 21 | chibi: hood head, robe body, cross, collar |
+| imp2 | 33 | chibi: bald head, bare body, horns, wings, tail, grin |
+| cop2 | 16 | chibi: bald head, suit body, sunglasses, badge, belt |
+| suit2 | 7 | chibi: bald head, coat body, sunglasses, tie |
+| doc2 | 15 | chibi: cap head, coat body, glasses, buttons |
+| sailor2 | 11 | chibi: cap head, suit body, stripes |
+| kid_m2 | 11 | chibi: cap head, suit body, blush |
+| lifeguard2 | 14 | chibi: visor head, bare body, sash |
+| choir2 | 8 | chibi: bandana head, robe body, sash, collar |
