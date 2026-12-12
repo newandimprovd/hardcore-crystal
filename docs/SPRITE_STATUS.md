@@ -59,7 +59,7 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 175 | HELLHOUND | 3 | DARK/FIRE | IMPORTED front, mirrored back placeholder | ARCANINE |
 | 176 | GATEHOUND | 4 | DARK/FIRE | IMPORTED front, mirrored back placeholder | ARCANINE |
 | 177 | KITSUNE | 3 | FAIRY/FIRE | IMPORTED front, mirrored back placeholder | NINETALES |
-| 178 | FOXFIRE | 4 | FAIRY/FIRE | IMPORTED front, mirrored back placeholder | NINETALES |
+| 178 | FOXFIRE | 4 | FAIRY/FIRE | IMPORTED front and back | NINETALES |
 | 185 | UNICORN | 3 | FAIRY/FIRE | IMPORTED front, mirrored back placeholder | RAPIDASH |
 | 186 | DREADSTEED | 4 | FAIRY/FIRE | IMPORTED front, mirrored back placeholder | RAPIDASH |
 | 190 | HELLBOUND | 3 | DARK/FIRE | IMPORTED front, mirrored back placeholder | HOUNDOOM |
