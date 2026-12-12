@@ -404,8 +404,22 @@ def one_hat(f, view, rec, k):
                 f.r(5, 4, 10, 8, S)
                 f.px(5, 4, hc)
                 f.px(10, 4, hc)
+                f.r(6, 4, 9, 4, D)  # the hood throws a shadow over the brow
+                if rec.get("skinc") == 3:  # a shade: an empty hood with two lit eyes
+                    f.r(5, 4, 10, 8, D)
+                    f.r(5, 6, 6, 6, S)
+                    f.r(9, 6, 10, 6, S)
+                if rec.get("skinc") is None and rec["face"] not in ("none", "glow", "hollow"):
+                    f.px(6, 6, D)  # the hood face used to be a blank patch
+                    f.px(9, 6, D)
+                    if rec["face"] == "angry":
+                        f.r(7, 8, 8, 8, D)
             elif view == "L":
                 f.r(4, 5, 5, 8, S)
+                f.px(4, 5, D)
+                if rec.get("skinc") == 3:
+                    f.r(4, 5, 5, 8, D)
+                    f.px(4, 6, S)
     elif k == "wimple":
         f.r(5, 1, 10, 1, hc)
         f.r(4, 2, 11, 3, hc)
