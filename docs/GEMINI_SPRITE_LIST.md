@@ -8,6 +8,10 @@ Pictures imported so far from the three contact sheets and the single images: Pl
 
 Every line of the list now has a picture of yours. Ratking, Cordyceps and Sporeking have palette overrides (imports/*.json) because their dark fur, white eyes and pink caps turned to mud at 56 px. Kitsune and Foxfire are pale yellow foxes whose body is the same colour as their nine tails, so their thin outline was thickened first with `tools/hardcore/sprites/outlineboost.py` (radius 5 and 3 source pixels, once, on a fresh import) and then given a palette override; without that the fox and its tails merged into one blob.
 
+## Status (12 December)
+
+Poliwraith (Poliwag line, stage 4): your front and your painted back view imported (`imports/poliwraith.png`, `imports/poliwraith_back.png`, 44 tiles). It is the first fourth stage whose back is your own picture and not a derived one. 17 species are still generated placeholders (`docs/SPRITE_STATUS.md`).
+
 ## What to send back
 
 For each form send a front picture and, if you can, a back picture. Any size works, with a transparent or plain white background. The importer undoes integer upscaling, takes the two main colours of the picture, shrinks it to the 56 by 56 front canvas (48 by 48 for the back) and keeps the black outline, so a clean pixel art look with a thick dark outline, flat colours and one accent colour converts best. Gradients, soft shading, glow effects and thin details turn to mush at 56 pixels. The creature is scaled to fill the canvas whatever size you draw it, and the game then shrinks the earlier forms of the line so that every evolution is bigger than the one before it, so you do not need to worry about relative size, only about proportions. Name the files with the species name in lower case, for example kingpin.png and kingpin_back.png, and attach them to the chat. A picture sent for a form replaces the generated one, and a form with no back picture gets a mirrored front as its back until one arrives.
