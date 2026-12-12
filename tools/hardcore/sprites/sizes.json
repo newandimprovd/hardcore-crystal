@@ -28,7 +28,7 @@
   "scale": 1.0
  },
  "APPARITION": {
-  "area": 1153,
+  "area": 1453,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -41,7 +41,7 @@
   "scale": 1.0
  },
  "BEEHEMOTH": {
-  "area": 1649,
+  "area": 1055,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -50,7 +50,7 @@
   "scale": 1.0
  },
  "BELLADONNA": {
-  "area": 1329,
+  "area": 1395,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -59,7 +59,7 @@
   "scale": 0.962
  },
  "BLACKSHEEP": {
-  "area": 1861,
+  "area": 1412,
   "bulk": 1.353,
   "scale": 1.0
  },
@@ -84,7 +84,7 @@
   "scale": 1.0
  },
  "CINDERWING": {
-  "area": 1162,
+  "area": 1465,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -109,7 +109,7 @@
   "scale": 1.0
  },
  "DANDELION": {
-  "area": 1210,
+  "area": 928,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -194,7 +194,7 @@
   "scale": 1.0
  },
  "MAELDRA": {
-  "area": 1209,
+  "area": 1495,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -211,17 +211,17 @@
   "scale": 1.0
  },
  "MATRIARCH": {
-  "area": 1906,
+  "area": 1427,
   "bulk": 1.11,
   "scale": 1.0
  },
  "MAWBLOOM": {
-  "area": 1475,
+  "area": 1822,
   "bulk": 1.4,
   "scale": 1.0
  },
  "MEGAWATT": {
-  "area": 1137,
+  "area": 1286,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -234,12 +234,12 @@
   "scale": 0.921
  },
  "MONOLITH": {
-  "area": 1437,
+  "area": 1748,
   "bulk": 1.4,
   "scale": 1.0
  },
  "MOONQUEEN": {
-  "area": 1221,
+  "area": 1858,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -260,7 +260,7 @@
   "scale": 1.0
  },
  "OMNISCIENT": {
-  "area": 1344,
+  "area": 1191,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -314,7 +314,7 @@
   "scale": 1.0
  },
  "RAVENOUS": {
-  "area": 995,
+  "area": 1233,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -347,7 +347,7 @@
   "scale": 1.0
  },
  "SOPORIFIC": {
-  "area": 1490,
+  "area": 1353,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -368,7 +368,7 @@
   "scale": 0.797
  },
  "TITANFIST": {
-  "area": 1177,
+  "area": 1517,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -381,7 +381,7 @@
   "scale": 1.0
  },
  "TYRANT": {
-  "area": 1457,
+  "area": 1504,
   "bulk": 1.4,
   "scale": 1.0
  },

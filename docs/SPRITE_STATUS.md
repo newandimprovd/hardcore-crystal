@@ -1,6 +1,6 @@
 # Sprite status of the new species
 
-97 new species: 78 imported from author sprites, 17 generated placeholders, 2 hand coded, 0 still reusing a vanilla sprite.
+97 new species: 95 imported from author sprites, 0 generated placeholders, 2 hand coded, 0 still reusing a vanilla sprite.
 
 ## How to hand over a sprite
 
@@ -23,22 +23,22 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 101 | EMERITUS | 4 | FLYING/PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | NOCTOWL |
 | 102 | PLAGUERAT | 3 | DARK/NORMAL | IMPORTED front, mirrored back placeholder | RATICATE |
 | 103 | RATKING | 4 | DARK | IMPORTED front, mirrored back placeholder | RATICATE |
-| 106 | RAVENOUS | 4 | DARK/FLYING | generated placeholder | PIDGEOT |
-| 107 | CINDERWING | 4 | BUG/FIRE | generated placeholder | BUTTERFREE |
-| 108 | BEEHEMOTH | 4 | BUG/POISON | generated placeholder | BEEDRILL |
-| 114 | DANDELION | 4 | FAIRY/GRASS | generated placeholder | JUMPLUFF |
+| 106 | RAVENOUS | 4 | DARK/FLYING | IMPORTED front and back | PIDGEOT |
+| 107 | CINDERWING | 4 | BUG/FIRE | IMPORTED front and back | BUTTERFREE |
+| 108 | BEEHEMOTH | 4 | BUG/POISON | IMPORTED front and back | BEEDRILL |
+| 114 | DANDELION | 4 | FAIRY/GRASS | IMPORTED front and back | JUMPLUFF |
 | 115 | DREADBEAK | 3 | DARK/FLYING | IMPORTED front, mirrored back placeholder | FEAROW |
 | 118 | DOOMTALON | 4 | DARK/FLYING | IMPORTED front, mirrored back placeholder | FEAROW |
 | 119 | KINGCOBRA | 3 | DARK/POISON | IMPORTED front, mirrored back placeholder | ARBOK |
 | 122 | BASILISK | 4 | DRAGON/POISON | IMPORTED front, mirrored back placeholder | ARBOK |
-| 125 | MEGAWATT | 4 | ELECTRIC | generated placeholder | RAICHU |
-| 126 | MOONQUEEN | 4 | FAIRY/PSYCHIC_TYPE | generated placeholder | CLEFABLE |
-| 127 | SOPORIFIC | 4 | FAIRY/NORMAL | generated placeholder | WIGGLYTUFF |
-| 128 | MATRIARCH | 4 | FAIRY/GROUND | generated placeholder | NIDOQUEEN |
-| 131 | TYRANT | 4 | DARK/GROUND | generated placeholder | NIDOKING |
+| 125 | MEGAWATT | 4 | ELECTRIC | IMPORTED front and back | RAICHU |
+| 126 | MOONQUEEN | 4 | FAIRY/PSYCHIC_TYPE | IMPORTED front and back | CLEFABLE |
+| 127 | SOPORIFIC | 4 | FAIRY/NORMAL | IMPORTED front and back | WIGGLYTUFF |
+| 128 | MATRIARCH | 4 | FAIRY/GROUND | IMPORTED front and back | NIDOQUEEN |
+| 131 | TYRANT | 4 | DARK/GROUND | IMPORTED front and back | NIDOKING |
 | 132 | NOSFERATU | 4 | DARK/FLYING | IMPORTED front, mirrored back placeholder | CROBAT |
-| 133 | BELLADONNA | 4 | GRASS/POISON | generated placeholder | BELLOSSOM |
-| 134 | MAWBLOOM | 4 | DARK/GRASS | generated placeholder | VICTREEBEL |
+| 133 | BELLADONNA | 4 | GRASS/POISON | IMPORTED front and back | BELLOSSOM |
+| 134 | MAWBLOOM | 4 | DARK/GRASS | IMPORTED front and back | VICTREEBEL |
 | 135 | CORDYCEPS | 3 | BUG/GHOST | IMPORTED front, mirrored back placeholder | PARASECT |
 | 136 | SPOREKING | 4 | BUG/GHOST | IMPORTED front, mirrored back placeholder | PARASECT |
 | 138 | CANDLEMOTH | 3 | BUG/FIRE | IMPORTED front, mirrored back placeholder | VENOMOTH |
@@ -51,9 +51,9 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 145 | ANEURYSM | 4 | PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | GOLDUCK |
 | 146 | BERSERKER | 3 | FIGHTING | IMPORTED front, mirrored back placeholder | PRIMEAPE |
 | 150 | ANGERILLA | 4 | DARK/FIGHTING | IMPORTED front, mirrored back placeholder | PRIMEAPE |
-| 151 | TITANFIST | 4 | FIGHTING/STEEL | generated placeholder | MACHAMP |
-| 165 | OMNISCIENT | 4 | PSYCHIC_TYPE | generated placeholder | ALAKAZAM |
-| 166 | MONOLITH | 4 | GROUND/ROCK | generated placeholder | GOLEM |
+| 151 | TITANFIST | 4 | FIGHTING/STEEL | IMPORTED front and back | MACHAMP |
+| 165 | OMNISCIENT | 4 | PSYCHIC_TYPE | IMPORTED front and back | ALAKAZAM |
+| 166 | MONOLITH | 4 | GROUND/ROCK | IMPORTED front and back | GOLEM |
 | 170 | ADAMANTIX | 3 | GROUND/STEEL | IMPORTED front, mirrored back placeholder | STEELIX |
 | 171 | SKYSCRAPER | 4 | DRAGON/STEEL | IMPORTED front, mirrored back placeholder | STEELIX |
 | 175 | HELLHOUND | 3 | DARK/FIRE | IMPORTED front, mirrored back placeholder | ARCANINE |
@@ -64,12 +64,12 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 186 | DREADSTEED | 4 | FAIRY/FIRE | IMPORTED front, mirrored back placeholder | RAPIDASH |
 | 190 | HELLBOUND | 3 | DARK/FIRE | IMPORTED front, mirrored back placeholder | HOUNDOOM |
 | 191 | PERDITION | 4 | DARK/FIRE | IMPORTED front, mirrored back placeholder | HOUNDOOM |
-| 192 | BLACKSHEEP | 4 | DARK/ELECTRIC | generated placeholder | AMPHAROS |
+| 192 | BLACKSHEEP | 4 | DARK/ELECTRIC | IMPORTED front and back | AMPHAROS |
 | 193 | MAGNETRON | 3 | ELECTRIC/STEEL | IMPORTED front, mirrored back placeholder | MAGNETON |
 | 194 | SOLENOID | 4 | ELECTRIC/STEEL | IMPORTED front, mirrored back placeholder | MAGNETON |
 | 195 | MAINFRAME | 3 | NORMAL/STEEL | IMPORTED front, mirrored back placeholder | PORYGON2 |
 | 196 | ALGORITHM | 4 | PSYCHIC_TYPE/STEEL | IMPORTED front, mirrored back placeholder | PORYGON2 |
-| 197 | APPARITION | 4 | DARK/GHOST | generated placeholder | GENGAR |
+| 197 | APPARITION | 4 | DARK/GHOST | IMPORTED front and back | GENGAR |
 | 198 | BONEKEEPER | 3 | GHOST/GROUND | IMPORTED front, mirrored back placeholder | MAROWAK |
 | 199 | OSSUARY | 4 | GHOST/GROUND | IMPORTED front, mirrored back placeholder | MAROWAK |
 | 200 | SLUDGELORD | 3 | DARK/POISON | IMPORTED front, mirrored back placeholder | MUK |
@@ -93,7 +93,7 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 222 | CARCINIZE | 4 | STEEL/WATER | IMPORTED front, mirrored back placeholder | KINGLER |
 | 223 | NEBULON | 3 | PSYCHIC_TYPE/WATER | IMPORTED front, mirrored back placeholder | STARMIE |
 | 224 | SUPERNOVA | 4 | FIRE/PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | STARMIE |
-| 225 | MAELDRA | 4 | DRAGON/WATER | generated placeholder | KINGDRA |
+| 225 | MAELDRA | 4 | DRAGON/WATER | IMPORTED front and back | KINGDRA |
 | 226 | RAGECARP | 3 | DRAGON/WATER | IMPORTED front, mirrored back placeholder | GYARADOS |
 | 227 | WORLDEATER | 4 | DRAGON/WATER | IMPORTED front, mirrored back placeholder | GYARADOS |
 | 231 | TIDEBELLY | 3 | FAIRY/WATER | IMPORTED front, mirrored back placeholder | AZUMARILL |
