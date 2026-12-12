@@ -30,5 +30,5 @@ TitheBendA7_MapEvents:
 	bg_event 14, 18, BGEVENT_ITEM, TitheBendA7Hidden
 
 	def_object_events
-	object_event  9, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
+	object_event  9, 14, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
 

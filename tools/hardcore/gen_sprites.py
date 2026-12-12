@@ -16,7 +16,7 @@ import npcs  # noqa: E402
 from cast import CAST  # noqa: E402
 
 MARK = "; HC-ART"
-FIRST_MON_SPRITE = 0xB0
+FIRST_MON_SPRITE = 0xBB
 
 
 def camel(slug):
@@ -58,7 +58,7 @@ def main():
     inc = f'INCLUDE "constants/hc_sprite_constants.asm" {MARK}\n'
     if inc not in s:
         s = s.replace("DEF NUM_OVERWORLD_SPRITES EQU const_value - 1", inc + "DEF NUM_OVERWORLD_SPRITES EQU const_value - 1")
-    s = re.sub(r"\tconst_next \$80\nDEF SPRITE_POKEMON", f"\tconst_next ${FIRST_MON_SPRITE:02x} {MARK}\nDEF SPRITE_POKEMON", s)
+    s = re.sub(r"\tconst_next \$[0-9a-fA-F]{2}[^\n]*\nDEF SPRITE_POKEMON", f"\tconst_next ${FIRST_MON_SPRITE:02x} {MARK}\nDEF SPRITE_POKEMON", s)
     assert f"const_next ${FIRST_MON_SPRITE:02x}" in s
     wr("constants/sprite_constants.asm", s)
 

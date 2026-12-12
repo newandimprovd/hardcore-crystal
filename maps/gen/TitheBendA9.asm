@@ -28,5 +28,5 @@ TitheBendA9_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event  5, 23, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
+	object_event  5, 23, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
 

@@ -68,3 +68,17 @@
 	overworld_sprite HcCioranSpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
 	overworld_sprite HcSabbahSpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
 	overworld_sprite HcCrowleySpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcElderM2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcBeggar2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcElderF2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcSerf2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcDamned2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcNun2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcImp2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcCop2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcSuit2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcDoc2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcSailor2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcKidM2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcLifeguard2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE
+	overworld_sprite HcChoir2SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE

@@ -30,5 +30,5 @@ TitheBendB3_MapEvents:
 	bg_event  6, 17, BGEVENT_ITEM, TitheBendB3Hidden
 
 	def_object_events
-	object_event 10, 16, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+	object_event 10, 16, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
 

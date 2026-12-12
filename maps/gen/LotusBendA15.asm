@@ -30,5 +30,5 @@ LotusBendA15_MapEvents:
 	bg_event 21, 21, BGEVENT_ITEM, LotusBendA15Hidden
 
 	def_object_events
-	object_event 29, 21, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
+	object_event 29, 21, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
 

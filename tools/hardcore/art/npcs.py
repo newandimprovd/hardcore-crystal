@@ -947,6 +947,9 @@ PNG_SHADES = {0: 255, 1: 170, 2: 85, 3: 0}
 def write_png(rec, path, slug=None):
     rows = sheet_rows(rec)
     if slug:
+        import chibi_cast  # figures drawn from the chibi kit replace the generated drawing
+        if slug in chibi_cast.CHIBI:
+            rows = chibi_cast.rows(slug)
         import owimport  # the author's own pictures replace the generated views (art/ow_imports/)
         rows = owimport.override(slug, rows)
     im = Image.new("L", (16, 96), 255)

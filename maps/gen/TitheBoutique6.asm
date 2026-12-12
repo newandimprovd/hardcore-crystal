@@ -51,5 +51,5 @@ TitheBoutique6_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBoutique6ClerkScript, -1
-	object_event  5,  5, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBoutique6Npc0Script, -1
+	object_event  5,  5, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBoutique6Npc0Script, -1
 
