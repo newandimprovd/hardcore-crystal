@@ -10,7 +10,7 @@ Every line of the list now has a picture of yours. Ratking, Cordyceps and Sporek
 
 ## Status (12 December)
 
-Poliwraith (Poliwag line, stage 4): your front and your painted back view imported (`imports/poliwraith.png`, `imports/poliwraith_back.png`, 44 tiles). It is the first fourth stage whose back is your own picture and not a derived one. 17 species are still generated placeholders (`docs/SPRITE_STATUS.md`).
+Poliwraith (Poliwag line, stage 4): your front and your painted back view imported (`imports/poliwraith.png`, `imports/poliwraith_back.png`, 44 tiles). It is the first fourth stage whose back is your own picture and not a derived one. Later the same day the zip of 17 fourth stages arrived (Apparition, Beehemoth, Belladonna, Blacksheep, Cinderwing, Dandelion, Maeldra, Matriarch, Mawbloom, Megawatt, Monolith, Moonqueen, Omniscient, Ravenous, Soporific, Titanfist, Tyrant), each with a front and a `_back`, and all are imported (42 to 49 tiles each). The zip also held a different `poliwraith.png` (a blue Poliwrath with cyan ghost flames, no back). It was not used, the axolotl pair above stays. To fit the size ladder the earlier forms of 17 lines were shrunk (for example Raichu, Machoke, Machamp and the Hoppip line). No generated placeholders remain (`docs/SPRITE_STATUS.md`).
 
 ## What to send back
 
