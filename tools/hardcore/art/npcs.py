@@ -930,8 +930,11 @@ def sheet_rows(rec):
 PNG_SHADES = {0: 255, 1: 170, 2: 85, 3: 0}
 
 
-def write_png(rec, path):
+def write_png(rec, path, slug=None):
     rows = sheet_rows(rec)
+    if slug:
+        import owimport  # the author's own pictures replace the generated views (art/ow_imports/)
+        rows = owimport.override(slug, rows)
     im = Image.new("L", (16, 96), 255)
     for y, row in enumerate(rows):
         for x, v in enumerate(row):
