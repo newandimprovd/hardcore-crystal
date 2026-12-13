@@ -41,8 +41,8 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 134 | MAWBLOOM | 4 | DARK/GRASS | IMPORTED front and back | VICTREEBEL |
 | 135 | CORDYCEPS | 3 | BUG/GHOST | IMPORTED front and back | PARASECT |
 | 136 | SPOREKING | 4 | BUG/GHOST | IMPORTED front and back | PARASECT |
-| 138 | CANDLEMOTH | 3 | BUG/FIRE | IMPORTED front, mirrored back placeholder | VENOMOTH |
-| 139 | PYREMOTH | 4 | BUG/FIRE | IMPORTED front, mirrored back placeholder | VENOMOTH |
+| 138 | CANDLEMOTH | 3 | BUG/FIRE | IMPORTED front and back | VENOMOTH |
+| 139 | PYREMOTH | 4 | BUG/FIRE | IMPORTED front and back | VENOMOTH |
 | 140 | SILKFANG | 3 | BUG/DARK | IMPORTED front and back | ARIADOS |
 | 141 | WEBWEAVER | 4 | BUG/DARK | IMPORTED front and back | ARIADOS |
 | 142 | ALLEYCAT | 3 | DARK | IMPORTED front and back | PERSIAN |

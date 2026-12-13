@@ -14,13 +14,15 @@ Poliwraith (Poliwag line, stage 4): your front and your painted back view import
 
 ## Still missing a back picture (13 December)
 
-17 species have your front picture but no back picture yet, so the game shows a derived view from behind (the front, mirrored, with the face removed). Every other species has its own back picture or the vanilla one. Send these as `<species>_back.png`.
+15 species have your front picture but no back picture yet, so the game shows a derived view from behind (the front, mirrored, with the face removed). Every other species has its own back picture or the vanilla one. Send these as `<species>_back.png`.
 
-Stage 3 (8): Professowl (Noctowl line), Dreadbeak (Fearow line), Kingcobra (Arbok line), Candlemoth (Venomoth line), Hellhound (Arcanine line), Magnetron (Magneton line), Sludgelord (Muk line), Narcolept (Hypno line).
+Stage 3 (7): Professowl (Noctowl line), Dreadbeak (Fearow line), Kingcobra (Arbok line), Hellhound (Arcanine line), Magnetron (Magneton line), Sludgelord (Muk line), Narcolept (Hypno line).
 
-Stage 4 (9): Emeritus (Noctowl line), Doomtalon (Fearow line), Basilisk (Arbok line), Nosferatu (Crobat line), Pyremoth (Venomoth line), Gatehound (Arcanine line), Solenoid (Magneton line), Superfund (Muk line), Sandman (Hypno line).
+Stage 4 (8): Emeritus (Noctowl line), Doomtalon (Fearow line), Basilisk (Arbok line), Nosferatu (Crobat line), Gatehound (Arcanine line), Solenoid (Magneton line), Superfund (Muk line), Sandman (Hypno line).
 
 One more picture has no species yet: the six-winged haloed figure with long silver hair that you called the Togepi line at level 75 (the roster has no Togepi line, Togetic is folded into the Cleffa line, whose last stage Moonqueen already has its own back). It is saved as `imports/unassigned/togepi_line_lvl75_back.png` until you say which species it is for.
+
+The Venomoth line (Candlemoth and Pyremoth) was redone from your four pictures on 13 December, fronts and backs, in purple with crimson.
 
 ## What to send back
 
