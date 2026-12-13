@@ -11,7 +11,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def prep(src, name, tol=38, pocket=0):
+def prep(src, name, tol=38, pocket=0, thin=0):
     im = Image.open(src).convert("RGBA")
     a = np.array(im).astype(int)
     h, w, _ = a.shape
@@ -60,11 +60,20 @@ def prep(src, name, tol=38, pocket=0):
                             for y, x in comp:
                                 bg[y, x] = True
         out = np.dstack([a[..., :3].astype(np.uint8), np.where(bg, 0, 255).astype(np.uint8)])
+    if thin:
+        # sparks and lightning thinner than `thin` pixels turn to noise at 56 pixels: an opening of the opaque mask (shrink, then grow) removes them
+        from PIL import ImageFilter
+        al = Image.fromarray(out[..., 3], "L")
+        k = thin | 1
+        al = al.filter(ImageFilter.MinFilter(k)).filter(ImageFilter.MaxFilter(k))
+        keep = np.array(al) > 128
+        out = out.copy()
+        out[..., 3] = np.where(keep & (out[..., 3] > 128), 255, 0).astype(np.uint8)
     dst = os.path.join(HERE, "imports", name + ".png")
     Image.fromarray(out, "RGBA").save(dst)
     return dst
 
 
 if __name__ == "__main__":
-    # usage: importprep.py SOURCE NAME [POCKET_PIXELS]   (the optional number also clears enclosed white gaps of at least that many pixels)
-    print(prep(sys.argv[1], sys.argv[2], pocket=int(sys.argv[3]) if len(sys.argv) > 3 else 0))
+    # usage: importprep.py SOURCE NAME [POCKET_PIXELS [THIN_PIXELS]]   (the optional numbers also clear enclosed white gaps of at least that many pixels and sparks thinner than THIN_PIXELS)
+    print(prep(sys.argv[1], sys.argv[2], pocket=int(sys.argv[3]) if len(sys.argv) > 3 else 0, thin=int(sys.argv[4]) if len(sys.argv) > 4 else 0))

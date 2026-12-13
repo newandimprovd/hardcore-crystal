@@ -66,7 +66,7 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 191 | PERDITION | 4 | DARK/FIRE | IMPORTED front and back | HOUNDOOM |
 | 192 | BLACKSHEEP | 4 | DARK/ELECTRIC | IMPORTED front and back | AMPHAROS |
 | 193 | MAGNETRON | 3 | ELECTRIC/STEEL | IMPORTED front, mirrored back placeholder | MAGNETON |
-| 194 | SOLENOID | 4 | ELECTRIC/STEEL | IMPORTED front, mirrored back placeholder | MAGNETON |
+| 194 | SOLENOID | 4 | ELECTRIC/STEEL | IMPORTED front and back | MAGNETON |
 | 195 | MAINFRAME | 3 | NORMAL/STEEL | IMPORTED front and back | PORYGON2 |
 | 196 | ALGORITHM | 4 | PSYCHIC_TYPE/STEEL | IMPORTED front and back | PORYGON2 |
 | 197 | APPARITION | 4 | DARK/GHOST | IMPORTED front and back | GENGAR |
@@ -98,8 +98,8 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 227 | WORLDEATER | 4 | DRAGON/WATER | IMPORTED front and back | GYARADOS |
 | 231 | TIDEBELLY | 3 | FAIRY/WATER | IMPORTED front and back | AZUMARILL |
 | 232 | BEACHBALL | 4 | FAIRY/WATER | IMPORTED front and back | AZUMARILL |
-| 234 | NARCOLEPT | 3 | PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | HYPNO |
-| 235 | SANDMAN | 4 | DARK/PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | HYPNO |
+| 234 | NARCOLEPT | 3 | PSYCHIC_TYPE | IMPORTED front and back | HYPNO |
+| 235 | SANDMAN | 4 | DARK/PSYCHIC_TYPE | IMPORTED front and back | HYPNO |
 | 236 | PLACEBO | 3 | FAIRY | IMPORTED front and back | BLISSEY |
 | 237 | HOSPICE | 4 | FAIRY/GHOST | IMPORTED front and back | BLISSEY |
 | 239 | MAMMOTH | 3 | GROUND/ICE | IMPORTED front and back | PILOSWINE |
