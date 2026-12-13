@@ -72,8 +72,8 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 197 | APPARITION | 4 | DARK/GHOST | IMPORTED front and back | GENGAR |
 | 198 | BONEKEEPER | 3 | GHOST/GROUND | IMPORTED front and back | MAROWAK |
 | 199 | OSSUARY | 4 | GHOST/GROUND | IMPORTED front and back | MAROWAK |
-| 200 | SLUDGELORD | 3 | DARK/POISON | IMPORTED front, mirrored back placeholder | MUK |
-| 201 | SUPERFUND | 4 | POISON | IMPORTED front, mirrored back placeholder | MUK |
+| 200 | SLUDGELORD | 3 | DARK/POISON | IMPORTED front and back | MUK |
+| 201 | SUPERFUND | 4 | POISON | IMPORTED front and back | MUK |
 | 202 | MIASMA | 3 | GHOST/POISON | IMPORTED front and back | WEEZING |
 | 203 | PANDEMIC | 4 | DARK/POISON | IMPORTED front and back | WEEZING |
 | 204 | WARHORN | 3 | GROUND/ROCK | IMPORTED front and back | RHYDON |
