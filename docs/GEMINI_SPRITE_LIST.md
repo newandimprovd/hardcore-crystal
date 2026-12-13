@@ -14,15 +14,15 @@ Poliwraith (Poliwag line, stage 4): your front and your painted back view import
 
 ## Still missing a back picture (13 December)
 
-10 species have your front picture but no back picture yet, so the game shows a derived view from behind (the front, mirrored, with the face removed). Every other species has its own back picture or the vanilla one. Send these as `<species>_back.png`.
+6 species have your front picture but no back picture yet, so the game shows a derived view from behind (the front, mirrored, with the face removed). Every other species has its own back picture or the vanilla one. Send these as `<species>_back.png`.
 
-Stage 3 (5): Professowl (Noctowl line), Dreadbeak (Fearow line), Kingcobra (Arbok line), Hellhound (Arcanine line), Magnetron (Magneton line).
+Stage 3 (3): Professowl (Noctowl line), Dreadbeak (Fearow line), Magnetron (Magneton line).
 
-Stage 4 (5): Emeritus (Noctowl line), Doomtalon (Fearow line), Basilisk (Arbok line), Nosferatu (Crobat line), Gatehound (Arcanine line).
+Stage 4 (3): Emeritus (Noctowl line), Doomtalon (Fearow line), Nosferatu (Crobat line).
 
 One more picture has no species yet: the six-winged haloed figure with long silver hair that you called the Togepi line at level 75 (the roster has no Togepi line, Togetic is folded into the Cleffa line, whose last stage Moonqueen already has its own back). It is saved as `imports/unassigned/togepi_line_lvl75_back.png` until you say which species it is for.
 
-The Venomoth line (Candlemoth and Pyremoth) and the Muk line (Sludgelord and Superfund) were redone from your pictures on 13 December, fronts and backs. Solenoid (the UFO), Narcolept and Sandman followed on 14 December. Venomoth is purple with crimson, Muk is two purples (Superfund keeps a lime accent).
+The Venomoth line (Candlemoth and Pyremoth) and the Muk line (Sludgelord and Superfund) were redone from your pictures on 13 December, fronts and backs. Solenoid (the UFO), Narcolept and Sandman followed on 14 December, then Kingcobra, Basilisk, Hellhound and Gatehound. Venomoth is purple with crimson, Muk is two purples (Superfund keeps a lime accent).
 
 ## What to send back
 

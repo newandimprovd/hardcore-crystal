@@ -29,8 +29,8 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 114 | DANDELION | 4 | FAIRY/GRASS | IMPORTED front and back | JUMPLUFF |
 | 115 | DREADBEAK | 3 | DARK/FLYING | IMPORTED front, mirrored back placeholder | FEAROW |
 | 118 | DOOMTALON | 4 | DARK/FLYING | IMPORTED front, mirrored back placeholder | FEAROW |
-| 119 | KINGCOBRA | 3 | DARK/POISON | IMPORTED front, mirrored back placeholder | ARBOK |
-| 122 | BASILISK | 4 | DRAGON/POISON | IMPORTED front, mirrored back placeholder | ARBOK |
+| 119 | KINGCOBRA | 3 | DARK/POISON | IMPORTED front and back | ARBOK |
+| 122 | BASILISK | 4 | DRAGON/POISON | IMPORTED front and back | ARBOK |
 | 125 | MEGAWATT | 4 | ELECTRIC | IMPORTED front and back | RAICHU |
 | 126 | MOONQUEEN | 4 | FAIRY/PSYCHIC_TYPE | IMPORTED front and back | CLEFABLE |
 | 127 | SOPORIFIC | 4 | FAIRY/NORMAL | IMPORTED front and back | WIGGLYTUFF |
@@ -56,8 +56,8 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 166 | MONOLITH | 4 | GROUND/ROCK | IMPORTED front and back | GOLEM |
 | 170 | ADAMANTIX | 3 | GROUND/STEEL | IMPORTED front and back | STEELIX |
 | 171 | SKYSCRAPER | 4 | DRAGON/STEEL | IMPORTED front and back | STEELIX |
-| 175 | HELLHOUND | 3 | DARK/FIRE | IMPORTED front, mirrored back placeholder | ARCANINE |
-| 176 | GATEHOUND | 4 | DARK/FIRE | IMPORTED front, mirrored back placeholder | ARCANINE |
+| 175 | HELLHOUND | 3 | DARK/FIRE | IMPORTED front and back | ARCANINE |
+| 176 | GATEHOUND | 4 | DARK/FIRE | IMPORTED front and back | ARCANINE |
 | 177 | KITSUNE | 3 | FAIRY/FIRE | IMPORTED front and back | NINETALES |
 | 178 | FOXFIRE | 4 | FAIRY/FIRE | IMPORTED front and back | NINETALES |
 | 185 | UNICORN | 3 | FAIRY/FIRE | IMPORTED front and back | RAPIDASH |

@@ -27,7 +27,7 @@ R("EMBERWYRM", "biped",
 R("HELLHOUND", "quad",
   dict(bulk=1.15, head="beast", head_s=1.65, head_kw=dict(fangs=1.0, cheek=1.0, ears="point"), mane=1.2, back=("spikes", 7, 0.55),
        tail={"kind": "flame", "length": 1.5, "thick": 0.28}),
-  ((21, 18, 19), (11, 9, 10)), ((14, 18, 24), (6, 8, 14)), front=dict(yaw=48), back=dict(yaw=-140), import_front="imports/hellhound.png", back_mirror="keep")
+  ((21, 18, 19), (11, 9, 10)), ((14, 18, 24), (6, 8, 14)), front=dict(yaw=48), back=dict(yaw=-140))
 R("KINGCOBRA", "serpent",
   dict(head="dragon", head_s=1.8, hood=1.1, head_kw=dict(fangs=1.0, horns_=("back", 1.0))),
   ((17, 8, 22), (6, 3, 12)), ((28, 24, 6), (14, 8, 3)), front=dict(yaw=20), back=dict(yaw=-160))
