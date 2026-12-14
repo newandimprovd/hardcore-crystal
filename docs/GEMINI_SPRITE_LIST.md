@@ -14,15 +14,11 @@ Poliwraith (Poliwag line, stage 4): your front and your painted back view import
 
 ## Still missing a back picture (13 December)
 
-2 species have your front picture but no back picture yet, so the game shows a derived view from behind (the front, mirrored, with the face removed). Every other species has its own back picture or the vanilla one. Send these as `<species>_back.png`.
-
-Stage 3 (1): Magnetron (Magneton line), whose front is now your six-magnet pixel picture.
-
-Stage 4 (1): Nosferatu (Crobat line).
+Every species now has its own back picture. (Magnetron's front is your older six-magnet picture with three large eyes painted on by `tools/hardcore/sprites/edit_magnetron_eyes.py`; the six-magnet pixel picture you sent last is its back. Nosferatu is the new purple bat pair, replacing the older front.)
 
 One more picture has no species yet: the six-winged haloed figure with long silver hair that you called the Togepi line at level 75 (the roster has no Togepi line, Togetic is folded into the Cleffa line, whose last stage Moonqueen already has its own back). It is saved as `imports/unassigned/togepi_line_lvl75_back.png` until you say which species it is for.
 
-The Venomoth line (Candlemoth and Pyremoth) and the Muk line (Sludgelord and Superfund) were redone from your pictures on 13 December, fronts and backs. Solenoid (the UFO), Narcolept and Sandman followed on 14 December, then Kingcobra, Basilisk, Hellhound and Gatehound, then Professowl, Emeritus, Dreadbeak and Doomtalon. Venomoth is purple with crimson, Muk is two purples (Superfund keeps a lime accent).
+The Venomoth line (Candlemoth and Pyremoth) and the Muk line (Sludgelord and Superfund) were redone from your pictures on 13 December, fronts and backs. Solenoid (the UFO), Narcolept and Sandman followed on 14 December, then Kingcobra, Basilisk, Hellhound and Gatehound, then Professowl, Emeritus, Dreadbeak and Doomtalon, then Nosferatu. Venomoth is purple with crimson, Muk is two purples (Superfund keeps a lime accent).
 
 ## What to send back
 

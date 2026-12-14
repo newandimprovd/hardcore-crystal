@@ -36,7 +36,7 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 127 | SOPORIFIC | 4 | FAIRY/NORMAL | IMPORTED front and back | WIGGLYTUFF |
 | 128 | MATRIARCH | 4 | FAIRY/GROUND | IMPORTED front and back | NIDOQUEEN |
 | 131 | TYRANT | 4 | DARK/GROUND | IMPORTED front and back | NIDOKING |
-| 132 | NOSFERATU | 4 | DARK/FLYING | IMPORTED front, mirrored back placeholder | CROBAT |
+| 132 | NOSFERATU | 4 | DARK/FLYING | IMPORTED front and back | CROBAT |
 | 133 | BELLADONNA | 4 | GRASS/POISON | IMPORTED front and back | BELLOSSOM |
 | 134 | MAWBLOOM | 4 | DARK/GRASS | IMPORTED front and back | VICTREEBEL |
 | 135 | CORDYCEPS | 3 | BUG/GHOST | IMPORTED front and back | PARASECT |
@@ -65,7 +65,7 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 190 | HELLBOUND | 3 | DARK/FIRE | IMPORTED front and back | HOUNDOOM |
 | 191 | PERDITION | 4 | DARK/FIRE | IMPORTED front and back | HOUNDOOM |
 | 192 | BLACKSHEEP | 4 | DARK/ELECTRIC | IMPORTED front and back | AMPHAROS |
-| 193 | MAGNETRON | 3 | ELECTRIC/STEEL | IMPORTED front, mirrored back placeholder | MAGNETON |
+| 193 | MAGNETRON | 3 | ELECTRIC/STEEL | IMPORTED front and back | MAGNETON |
 | 194 | SOLENOID | 4 | ELECTRIC/STEEL | IMPORTED front and back | MAGNETON |
 | 195 | MAINFRAME | 3 | NORMAL/STEEL | IMPORTED front and back | PORYGON2 |
 | 196 | ALGORITHM | 4 | PSYCHIC_TYPE/STEEL | IMPORTED front and back | PORYGON2 |
