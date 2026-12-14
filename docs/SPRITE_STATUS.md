@@ -19,16 +19,16 @@ of the Game Boy Color.  Without a back sprite the front is mirrored as a stand-i
 | 83 | IRONCLAD | 4 | STEEL/WATER | IMPORTED front and back | BLASTOISE |
 | 84 | SENTINEL | 3 | NORMAL | IMPORTED front and back | FURRET |
 | 85 | PANOPTICON | 4 | DARK/NORMAL | IMPORTED front and back | FURRET |
-| 100 | PROFESSOWL | 3 | FLYING/PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | NOCTOWL |
-| 101 | EMERITUS | 4 | FLYING/PSYCHIC_TYPE | IMPORTED front, mirrored back placeholder | NOCTOWL |
+| 100 | PROFESSOWL | 3 | FLYING/PSYCHIC_TYPE | IMPORTED front and back | NOCTOWL |
+| 101 | EMERITUS | 4 | FLYING/PSYCHIC_TYPE | IMPORTED front and back | NOCTOWL |
 | 102 | PLAGUERAT | 3 | DARK/NORMAL | IMPORTED front and back | RATICATE |
 | 103 | RATKING | 4 | DARK | IMPORTED front and back | RATICATE |
 | 106 | RAVENOUS | 4 | DARK/FLYING | IMPORTED front and back | PIDGEOT |
 | 107 | CINDERWING | 4 | BUG/FIRE | IMPORTED front and back | BUTTERFREE |
 | 108 | BEEHEMOTH | 4 | BUG/POISON | IMPORTED front and back | BEEDRILL |
 | 114 | DANDELION | 4 | FAIRY/GRASS | IMPORTED front and back | JUMPLUFF |
-| 115 | DREADBEAK | 3 | DARK/FLYING | IMPORTED front, mirrored back placeholder | FEAROW |
-| 118 | DOOMTALON | 4 | DARK/FLYING | IMPORTED front, mirrored back placeholder | FEAROW |
+| 115 | DREADBEAK | 3 | DARK/FLYING | IMPORTED front and back | FEAROW |
+| 118 | DOOMTALON | 4 | DARK/FLYING | IMPORTED front and back | FEAROW |
 | 119 | KINGCOBRA | 3 | DARK/POISON | IMPORTED front and back | ARBOK |
 | 122 | BASILISK | 4 | DRAGON/POISON | IMPORTED front and back | ARBOK |
 | 125 | MEGAWATT | 4 | ELECTRIC | IMPORTED front and back | RAICHU |

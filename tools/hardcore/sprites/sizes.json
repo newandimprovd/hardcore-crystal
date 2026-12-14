@@ -120,10 +120,12 @@
   "scale": 1.0
  },
  "DOOMTALON": {
+  "area": 1309,
   "bulk": 1.4,
   "scale": 1.0
  },
  "DREADBEAK": {
+  "area": 1016,
   "bulk": 1.3,
   "scale": 1.0
  },
@@ -140,6 +142,7 @@
   "scale": 1.0
  },
  "EMERITUS": {
+  "area": 1386,
   "bulk": 1.4,
   "scale": 1.0
  },
@@ -203,8 +206,9 @@
   "scale": 1.0
  },
  "MAGNETRON": {
+  "area": 1021,
   "bulk": 1.3,
-  "scale": 0.923
+  "scale": 0.957
  },
  "MAINFRAME": {
   "bulk": 1.0,
@@ -303,8 +307,9 @@
   "scale": 1.0
  },
  "PROFESSOWL": {
+  "area": 1298,
   "bulk": 1.3,
-  "scale": 0.747
+  "scale": 0.964
  },
  "PYREMOTH": {
   "area": 1418,
