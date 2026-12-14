@@ -25,4 +25,5 @@ ROMs: `HardcoreCrystal_alpha3_5.gbc` (the game), `_sampler.gbc` (Tithe Plaza 1, 
 - Branching is side paths only: no fork that rejoins the road (a loop could skip a trainer) and no map with a real second exit onward. A spur dead-ends.
 - A side path has no wild grass or trainers by design.
 - Doors and buildings along the streets (0.6 against 2.1), fewer trainers per dungeon floor, the engine deviations of 3.4 (8 bit damage scaling, rounding order, recoil cap, Struggle recoil, one ply AI) and Grimer's third stage size are still open.
-- The 18 fourth stage pictures and the back views are waiting for your Gemini sprites.
+- Every new species now has your front and back picture (14 December). The graphics the sprite audit found still vanilla were the title screen (Pokémon logo, Suicune, the 2001 copyright line) and the 39 battle animation sheets.
+- Title screen (14 December): the vanilla Pokémon logo, the running Suicune (a legendary, which the game removed) and the copyright line are replaced by an original HARDCORE CRYSTAL logo, an ADULTS ONLY plate, a hooded figure running with red eyes and the line MADE WITH CLAUDE. `tools/hardcore/title/gen_title.py` draws them into `gfx/title/logo.png` and `suicune.png` (the file keeps its old name because the code loads it by that name). The purple crystal behind the logo is still vanilla Crystal's.
