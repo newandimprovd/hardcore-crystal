@@ -38,14 +38,17 @@ TitheStreet13Trainer0SeenText:
 	para "I'm trying. The"
 	line "boulder is rent"
 	para "and the hill is"
-	line "this block."
+	line "this block. The"
+	para "hill moves every"
+	line "Overlap."
 	done
 
 TitheStreet13Trainer0BeatenText:
 	text "It's not so bad"
 	line "down here. About"
 	para "the same as up"
-	line "there. Quieter."
+	line "there in the"
+	para "Overlap. Quieter."
 	done
 
 TitheStreet13Trainer0:
@@ -59,7 +62,8 @@ TitheStreet13Trainer1SeenText:
 	para "violence. I'm a"
 	line "subsidiary. The"
 	para "franchise fee is"
-	line "reasonable."
+	line "reasonable in any"
+	para "zone."
 	done
 
 TitheStreet13Trainer1BeatenText:
@@ -71,10 +75,11 @@ TitheStreet13Trainer1AfterText:
 	text "The thing about"
 	line "debt is the"
 	para "interest outlives"
-	line "the debtor. It's"
-	para "the closest thing"
-	line "I've seen to an"
-	para "immortal soul."
+	line "the debtor across"
+	para "centuries. It's"
+	line "the closest thing"
+	para "I've seen to an"
+	line "immortal soul."
 	done
 
 TitheStreet13Trainer1AfterScript:
@@ -107,20 +112,24 @@ TitheStreet13Trainer2:
 	trainer T_COP, 143, EVENT_GEN_TITHE_STREET13_2, TitheStreet13Trainer2SeenText, TitheStreet13Trainer2BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer3SeenText:
-	text "I know all the"
-	line "hymns by heart. I"
-	para "know none of the"
-	line "reasons. That's"
-	para "what faith is, I"
-	line "think. A good"
-	para "memory."
+	text "I know the hymns"
+	line "from before and"
+	para "the hymns from"
+	line "after. They're the"
+	para "same hymn. Nobody"
+	line "changed a word of"
+	para "the hopelessness."
 	done
 
 TitheStreet13Trainer3BeatenText:
 	text "Can you sing"
 	line "something? I've"
-	para "only ever heard"
-	line "the loud ones."
+	para "only heard the"
+	line "loud ones. A man"
+	para "from after says"
+	line "there are quiet"
+	para "ones. He wouldn't"
+	line "hum any."
 	done
 
 TitheStreet13Trainer3AfterText:
@@ -128,7 +137,8 @@ TitheStreet13Trainer3AfterText:
 	line "wants to be good."
 	para "I'd settle for"
 	line "being able to"
-	para "leave."
+	para "leave. In any"
+	line "century."
 	done
 
 TitheStreet13Trainer3AfterScript:
@@ -143,12 +153,13 @@ TitheStreet13Trainer3:
 	trainer T_CHOIR, 131, EVENT_GEN_TITHE_STREET13_3, TitheStreet13Trainer3SeenText, TitheStreet13Trainer3BeatenText, 0, TitheStreet13Trainer3AfterScript
 
 TitheStreet13Trainer4SeenText:
-	text "Everyone dreams of"
-	line "being free. Nobody"
-	para "dreams of being"
-	line "solvent. I make a"
-	para "living from the"
-	line "gap."
+	text "I was audited by a"
+	line "man from after. He"
+	para "read the books off"
+	line "the glass and said"
+	para "the books were"
+	line "clean and the man"
+	para "was not."
 	done
 
 TitheStreet13Trainer4BeatenText:
@@ -160,12 +171,14 @@ TitheStreet13Trainer4:
 	trainer T_BANKER, 134, EVENT_GEN_TITHE_STREET13_4, TitheStreet13Trainer4SeenText, TitheStreet13Trainer4BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer5SeenText:
-	text "Spare change?"
-	line "Spare anything."
-	para "I'm not proud."
-	line "Pride was the"
-	para "first thing they"
-	line "repossessed."
+	text "I was a clerk in a"
+	line "tram office from"
+	para "1911. I counted"
+	line "other people's"
+	para "money for thirty"
+	line "years. My own was"
+	para "always one digit"
+	line "short."
 	done
 
 TitheStreet13Trainer5BeatenText:

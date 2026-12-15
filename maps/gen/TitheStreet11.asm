@@ -59,32 +59,35 @@ TitheStreet11Trainer0:
 	trainer T_COP, 142, EVENT_GEN_TITHE_STREET11_0, TitheStreet11Trainer0SeenText, TitheStreet11Trainer0BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer1SeenText:
-	text "If there is no"
-	line "God, who counts"
-	para "the collection? I"
-	line "do. I count it"
-	para "nightly. That is"
-	line "the proof."
+	text "I used to believe."
+	line "It was exhausting."
+	para "This is better."
+	line "It's a job with"
+	para "candles and a very"
+	line "good alarm clock."
 	done
 
 TitheStreet11Trainer1BeatenText:
-	text "So the sermon ends"
-	line "the way every"
-	para "sermon does. With"
-	line "someone looking at"
-	para "the ceiling and"
-	line "waiting."
+	text "Last rites, last"
+	line "rites. Somebody"
+	para "fetch a priest. A"
+	line "priest from"
+	para "before, if"
+	line "possible. They"
+	para "actually mean it."
 	done
 
 TitheStreet11Trainer1:
 	trainer T_PRIEST, 135, EVENT_GEN_TITHE_STREET11_1, TitheStreet11Trainer1SeenText, TitheStreet11Trainer1BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer2SeenText:
-	text "Philanthropy is"
-	line "rent paid to your"
-	para "conscience. Mine"
-	line "is current through"
-	para "March."
+	text "A recession is"
+	line "when the poor get"
+	para "noticed. In the"
+	line "Parish it runs"
+	para "thirty hours a"
+	line "day, so it feels"
+	para "longer."
 	done
 
 TitheStreet11Trainer2BeatenText:
@@ -100,28 +103,31 @@ TitheStreet11Trainer3SeenText:
 	text "Debt is the only"
 	line "sacrament that"
 	para "compounds. Baptism"
-	line "fades. Communion"
-	para "fades. A good"
-	line "mortgage grows in"
-	para "the dark."
+	line "fades. A good"
+	para "mortgage grows in"
+	line "the dark, under a"
+	para "glass tower from"
+	line "next year."
 	done
 
 TitheStreet11Trainer3BeatenText:
-	text "I accept the loss."
-	line "Please note that"
-	para "the loss is"
-	line "accepted at the"
-	para "prevailing rate."
+	text "I accept the loss"
+	line "at the prevailing"
+	para "rate. Which zone's"
+	line "rate, I couldn't"
+	para "tell you."
 	done
 
 TitheStreet11Trainer3AfterText:
 	text "The vault is"
-	line "empty. I know"
-	para "because I'm the"
-	line "one who emptied"
-	para "it. Nobody ever"
-	line "asks the banker"
-	para "where it went."
+	line "empty. I emptied"
+	para "it in the eighteen"
+	line "hours between"
+	para "Lowtown midnight"
+	line "and Parish"
+	para "midnight. Nobody"
+	line "audits that"
+	para "window."
 	done
 
 TitheStreet11Trainer3AfterScript:
@@ -137,12 +143,12 @@ TitheStreet11Trainer3:
 
 TitheStreet11Trainer4SeenText:
 	text "I own the building"
-	line "you were born in,"
-	para "the building"
-	line "you'll be buried"
-	para "from, and the"
-	line "lease on the"
-	para "grave. Synergy."
+	line "you were born in."
+	para "I owned it in 1890"
+	line "too. The deed"
+	para "doesn't care which"
+	line "year I'm standing"
+	para "in."
 	done
 
 TitheStreet11Trainer4BeatenText:
@@ -158,29 +164,32 @@ TitheStreet11Trainer4:
 TitheStreet11Trainer5SeenText:
 	text "Capital has no"
 	line "loyalty and no"
-	para "skin. I am its"
-	line "representative, so"
-	para "naturally I am"
-	line "very proud of the"
-	para "arrangement."
+	para "calendar. I move"
+	line "it between the"
+	para "three zones every"
+	line "night and by"
+	para "morning it has"
+	line "interest. Nobody"
+	para "asks whose."
 	done
 
 TitheStreet11Trainer5BeatenText:
 	text "That wasn't a fair"
-	line "fight. It was a"
+	line "fight. That was a"
 	para "hostile"
 	line "liquidation, and I"
-	para "regret not seeing"
+	para "should have read"
 	line "the signs."
 	done
 
 TitheStreet11Trainer5AfterText:
-	text "I loved a woman"
-	line "once. She asked me"
-	para "to value her. I"
-	line "returned a number."
-	para "She didn't take"
-	line "the offer."
+	text "Trust is a"
+	line "currency. I've"
+	para "counterfeited it"
+	line "for thirty years"
+	para "across three zones"
+	line "and nobody noticed"
+	para "the difference."
 	done
 
 TitheStreet11Trainer5AfterScript:
@@ -195,14 +204,14 @@ TitheStreet11Trainer5:
 	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11Trainer5AfterScript
 
 TitheStreet11Trainer6SeenText:
-	text "Simone Weil said"
-	line "attention is the"
-	para "rarest form of"
-	line "generosity. I am"
-	para "paying you the"
-	line "most attention"
-	para "anyone ever has."
-	line "Do not waste it."
+	text "I was a nun in the"
+	line "1950s block for"
+	para "nineteen years."
+	line "Then the Overlap"
+	para "moved me forward."
+	line "The new neighbors"
+	para "think my habit is"
+	line "a costume."
 	done
 
 TitheStreet11Trainer6BeatenText:

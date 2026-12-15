@@ -36,38 +36,37 @@ TitheStreet4AfterScript:
 	end
 
 TitheStreet4Trainer0SeenText:
-	text "Foucault wrote"
-	line "that the prison"
-	para "manufactures the"
-	line "criminals it"
-	para "claims to cure. We"
-	line "keep the book at"
-	para "the front desk as"
-	line "a mission"
-	para "statement."
+	text "Don't mind the"
+	line "horse. The eleven"
+	para "o'clock horse has"
+	line "right of way. It's"
+	para "older than the"
+	line "traffic law and"
+	para "has better"
+	line "lawyers."
 	done
 
 TitheStreet4Trainer0BeatenText:
-	text "You hit like"
-	line "you're on"
-	para "commission. Don't"
-	line "worry. I've been"
-	para "dead on the inside"
-	line "longer than I've"
-	para "been a cop."
+	text "I believed in"
+	line "order once. It"
+	para "lasted until the"
+	line "first shift"
+	para "change, which was"
+	line "Thursday, which"
+	para "came twice."
 	done
 
 TitheStreet4Trainer0:
 	trainer T_COP, 136, EVENT_GEN_TITHE_STREET4_0, TitheStreet4Trainer0SeenText, TitheStreet4Trainer0BeatenText, 0, TitheStreet4AfterScript
 
 TitheStreet4Trainer1SeenText:
-	text "The parish rolls"
-	line "were burned in a"
-	para "fire last spring."
-	line "We were very"
-	para "sorry. We are also"
-	line "now owed by"
-	para "everyone."
+	text "Why does God allow"
+	line "suffering? A free"
+	para "market in grief. I"
+	line "bought the pews"
+	para "early, back when"
+	line "this street still"
+	para "held one century."
 	done
 
 TitheStreet4Trainer1BeatenText:
@@ -81,9 +80,12 @@ TitheStreet4Trainer1AfterText:
 	text "The collection box"
 	line "is warm because"
 	para "the guilt is warm."
-	line "Take what you"
-	para "want. It will not"
-	line "make you lighter."
+	line "A man from after"
+	para "took the lot and"
+	line "left a coin from"
+	para "his year. It"
+	line "didn't make me"
+	para "lighter."
 	done
 
 TitheStreet4Trainer1AfterScript:
@@ -98,29 +100,31 @@ TitheStreet4Trainer1:
 	trainer T_PRIEST, 128, EVENT_GEN_TITHE_STREET4_1, TitheStreet4Trainer1SeenText, TitheStreet4Trainer1BeatenText, 0, TitheStreet4Trainer1AfterScript
 
 TitheStreet4Trainer2SeenText:
-	text "Give me what's in"
-	line "your bag. Then"
-	para "I'll tell you"
-	line "what's in mine."
-	para "It's a better"
-	line "story than yours."
+	text "You walked onto my"
+	line "corner. That's a"
+	para "sin around here."
+	line "The penance is a"
+	para "hospital. The"
+	line "hospital's from"
+	para "1940 so bring"
+	line "cash."
 	done
 
 TitheStreet4Trainer2BeatenText:
 	text "I'm not scared."
-	line "I'm just very,"
-	para "very surprised at"
-	line "how it ends. It"
-	para "doesn't even"
-	line "rhyme."
+	line "I'm very surprised"
+	para "at how it ends. It"
+	line "doesn't even"
+	para "rhyme."
 	done
 
 TitheStreet4Trainer2AfterText:
 	text "I'm not a bad guy."
 	line "I'm a guy in a bad"
 	para "economy. The"
-	line "economy is more"
-	para "violent than I am."
+	line "economy is from"
+	para "after and more"
+	line "violent than I am."
 	done
 
 TitheStreet4Trainer2AfterScript:
@@ -135,30 +139,30 @@ TitheStreet4Trainer2:
 	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4Trainer2AfterScript
 
 TitheStreet4Trainer3SeenText:
-	text "The meek shall"
-	line "inherit the earth."
-	para "I've been in that"
-	line "queue eleven"
-	para "years. The queue"
-	line "is a damp"
-	para "pavement."
+	text "Poverty is the"
+	line "only thing that"
+	para "costs the same in"
+	line "all three zones. I"
+	para "find that a"
+	line "comfort."
 	done
 
 TitheStreet4Trainer3BeatenText:
-	text "Tell them I died"
-	line "in the open. It's"
-	para "cheaper than"
-	line "indoors."
+	text "I forgive you."
+	line "It's a luxury I"
+	para "never had to pay"
+	line "for."
 	done
 
 TitheStreet4Trainer3AfterText:
-	text "I was a clerk. I"
-	line "counted other"
-	para "people's money for"
-	line "thirty years. My"
-	para "own was always"
-	line "short by one"
-	para "digit."
+	text "The rich have"
+	line "lawyers. The poor"
+	para "have each other. I"
+	line "have a pigeon who"
+	para "remembers the"
+	line "1880s, is loyal"
+	para "and eats more than"
+	line "he should."
 	done
 
 TitheStreet4Trainer3AfterScript:
@@ -175,23 +179,32 @@ TitheStreet4Trainer3:
 TitheStreet4Trainer4SeenText:
 	text "I don't evict"
 	line "anyone. The market"
-	para "does. I merely"
-	line "hold its coat and"
-	para "send the invoice."
+	para "does. I hold its"
+	line "coat and send the"
+	para "invoice. The"
+	line "invoice is dated"
+	para "tomorrow, so it's"
+	line "already late."
 	done
 
 TitheStreet4Trainer4BeatenText:
-	text "You're fired. No"
-	line "wait, that's me."
-	para "I've been doing it"
-	line "backwards."
+	text "What a waste. I"
+	line "had a corner"
+	para "office. I could"
+	line "see all three"
+	para "zones and none of"
+	line "them were mine, it"
+	para "turns out."
 	done
 
 TitheStreet4Trainer4AfterText:
-	text "The city sold me"
-	line "the air rights. I"
-	para "never found a way"
-	line "to breathe them."
+	text "My father held a"
+	line "block in 1920 and"
+	para "it leaked forward"
+	line "through three"
+	para "centuries. I only"
+	line "inherited the"
+	para "damp."
 	done
 
 TitheStreet4Trainer4AfterScript:
@@ -213,14 +226,17 @@ TitheStreet4Trainer5SeenText:
 	para "stepped in the"
 	line "same puddle eleven"
 	para "years running."
-	line "Different river,"
+	line "Different century,"
 	para "same wet."
 	done
 
 TitheStreet4Trainer5BeatenText:
 	text "Don't bury me in"
 	line "this city. Feed me"
-	para "to the road."
+	para "to the road. It's"
+	line "the one thing"
+	para "that's the same"
+	line "age everywhere."
 	done
 
 TitheStreet4Trainer5:

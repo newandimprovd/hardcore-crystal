@@ -55,15 +55,18 @@ TitheStreet15Trainer1SeenText:
 	line "parish. Not the"
 	para "tithes. The"
 	line "interest on the"
-	para "tithes."
+	para "tithes. Parish"
+	line "interest runs"
+	para "thirty hours a"
+	line "day."
 	done
 
 TitheStreet15Trainer1BeatenText:
 	text "Tell them the"
-	line "account is"
-	para "settled. Tell them"
-	line "I closed it"
-	para "myself."
+	line "account is settled"
+	para "in all three"
+	line "zones. Tell them I"
+	para "closed it myself."
 	done
 
 TitheStreet15Trainer1:
@@ -71,12 +74,12 @@ TitheStreet15Trainer1:
 
 TitheStreet15Trainer2SeenText:
 	text "Nobody sees my"
-	line "face. It's the one"
-	para "thing I own in"
-	line "this city that"
-	para "depreciates slower"
-	line "than everything"
-	para "else."
+	line "face. The ones"
+	para "from before think"
+	line "it's a monk's"
+	para "hood. The ones"
+	line "from after think"
+	para "it's a brand."
 	done
 
 TitheStreet15Trainer2BeatenText:
@@ -106,12 +109,15 @@ TitheStreet15Trainer3:
 	trainer T_SUIT, 140, EVENT_GEN_TITHE_STREET15_3, TitheStreet15Trainer3SeenText, TitheStreet15Trainer3BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer4SeenText:
-	text "The convent was"
-	line "closed for"
-	para "repairs. The"
-	line "repairs are me. I"
-	para "am applying them"
-	line "to you now."
+	text "I teach the"
+	line "children"
+	para "arithmetic and the"
+	line "catechism. The"
+	para "catechism is"
+	line "easier to pass."
+	para "The arithmetic"
+	line "changes with the"
+	para "zone."
 	done
 
 TitheStreet15Trainer4BeatenText:
@@ -124,19 +130,24 @@ TitheStreet15Trainer4:
 	trainer T_NUN, 135, EVENT_GEN_TITHE_STREET15_4, TitheStreet15Trainer4SeenText, TitheStreet15Trainer4BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer5SeenText:
-	text "In thirty years"
-	line "I've heard three"
-	para "real confessions."
-	line "The rest was"
-	para "gossip with a"
-	line "sorry on the end."
+	text "The bells ring"
+	line "noon three times."
+	para "Lowtown noon,"
+	line "Midtown noon,"
+	para "Parish noon."
+	line "Nobody complains."
+	para "It triples the"
+	line "donations."
 	done
 
 TitheStreet15Trainer5BeatenText:
-	text "Last rites, last"
-	line "rites. Somebody"
-	para "fetch me a priest."
-	line "Oh. Right."
+	text "So the sermon ends"
+	line "the way every"
+	para "sermon does in"
+	line "every century."
+	para "Someone looking at"
+	line "the ceiling,"
+	para "waiting."
 	done
 
 TitheStreet15Trainer5:

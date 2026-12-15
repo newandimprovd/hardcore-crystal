@@ -39,26 +39,31 @@ TitheStreet3AfterScript:
 
 TitheStreet3Trainer0SeenText:
 	text "Look at that"
-	line "skyline. Every"
-	para "light is a family"
-	line "I could ruin"
-	para "before breakfast."
-	line "I say so with"
-	para "great respect."
+	line "skyline. Glass"
+	para "tower, cathedral,"
+	line "gas lamp, glass"
+	para "tower. Every light"
+	line "is a family I"
+	para "could ruin before"
+	line "breakfast."
 	done
 
 TitheStreet3Trainer0BeatenText:
-	text "Tell the board I"
-	line "fought. Tell them"
-	para "I made it"
-	line "quarterly."
+	text "You're fired. No"
+	line "wait, that's me."
+	para "I've been doing it"
+	line "backwards."
 	done
 
 TitheStreet3Trainer0AfterText:
-	text "I never met the"
-	line "man who owns me."
-	para "His secretary says"
-	line "he's thrilled."
+	text "The city sold me"
+	line "the air rights"
+	para "above Midtown. In"
+	line "Lowtown time the"
+	para "air is somebody"
+	line "else's. I never"
+	para "found a way to"
+	line "breathe either."
 	done
 
 TitheStreet3Trainer0AfterScript:
@@ -73,31 +78,32 @@ TitheStreet3Trainer0:
 	trainer T_SUIT, 130, EVENT_GEN_TITHE_STREET3_0, TitheStreet3Trainer0SeenText, TitheStreet3Trainer0BeatenText, 0, TitheStreet3Trainer0AfterScript
 
 TitheStreet3Trainer1SeenText:
-	text "Every window in"
-	line "this tower is a"
-	para "slot I could fill"
-	line "with a person or a"
-	para "plant. Plants"
-	line "never complain."
-	para "I'm lobbying the"
-	line "board."
+	text "Philanthropy is"
+	line "rent paid to your"
+	para "conscience. Mine's"
+	line "current through"
+	para "March. Which"
+	line "March, nobody has"
+	para "checked."
 	done
 
 TitheStreet3Trainer1BeatenText:
-	text "I feel cheated."
-	line "I'd like to speak"
-	para "to a manager. Oh,"
-	line "that was me."
+	text "My lawyers will"
+	line "call yours. Yours"
+	para "is dead. Mine is"
+	line "from after and"
+	para "calling from"
+	line "there, so it'll"
+	para "take a while."
 	done
 
 TitheStreet3Trainer1AfterText:
-	text "Every contract I"
-	line "signed had a"
-	para "clause about"
-	line "happiness. I"
-	para "assumed it was"
-	line "boilerplate. It"
-	para "was a trapdoor."
+	text "The thing about"
+	line "owning everything"
+	para "is nobody stops to"
+	line "ask if you're all"
+	para "right, in any"
+	line "zone."
 	done
 
 TitheStreet3Trainer1AfterScript:
@@ -112,23 +118,23 @@ TitheStreet3Trainer1:
 	trainer T_SUIT, 131, EVENT_GEN_TITHE_STREET3_1, TitheStreet3Trainer1SeenText, TitheStreet3Trainer1BeatenText, 0, TitheStreet3Trainer1AfterScript
 
 TitheStreet3Trainer2SeenText:
-	text "My quota is eleven"
-	line "arrests a week and"
-	para "the city has one"
-	line "decent person"
-	para "left. You look"
-	line "like a decent"
-	para "person. Sorry."
-	line "It's arithmetic."
+	text "Foucault says the"
+	line "prison makes the"
+	para "criminals it"
+	line "claims to cure. We"
+	para "keep his book on"
+	line "the desk as a"
+	para "mission statement,"
+	line "next to the horse."
 	done
 
 TitheStreet3Trainer2BeatenText:
-	text "Put me down as"
-	line "resisting. I want"
-	para "it on record that"
-	line "it was the only"
-	para "thing I ever did"
-	line "right."
+	text "Tell my wife the"
+	line "car's in the"
+	para "impound. It was"
+	line "always going to"
+	para "be, in one zone or"
+	line "another."
 	done
 
 TitheStreet3Trainer2AfterText:
@@ -136,7 +142,9 @@ TitheStreet3Trainer2AfterText:
 	line "captain I lost. He"
 	para "bets against us"
 	line "and he's losing"
-	para "the bet."
+	para "the bet in two"
+	line "timelines out of"
+	para "three."
 	done
 
 TitheStreet3Trainer2AfterScript:
@@ -151,28 +159,29 @@ TitheStreet3Trainer2:
 	trainer T_COP, 134, EVENT_GEN_TITHE_STREET3_2, TitheStreet3Trainer2SeenText, TitheStreet3Trainer2BeatenText, 0, TitheStreet3Trainer2AfterScript
 
 TitheStreet3Trainer3SeenText:
-	text "Everyone says"
-	line "they'd give if"
-	para "they could. I've"
-	line "never met anyone"
-	para "who could."
+	text "A man from after"
+	line "gave me a coin"
+	para "once. It said a"
+	line "year I haven't"
+	para "reached. I'm"
+	line "saving it for the"
+	para "day I do."
 	done
 
 TitheStreet3Trainer3BeatenText:
-	text "I forgive you."
-	line "It's a luxury I"
-	para "never had to pay"
-	line "for."
+	text "I'll take the"
+	line "blow. Free things"
+	para "are scarce."
 	done
 
 TitheStreet3Trainer3AfterText:
-	text "The rich have"
-	line "lawyers. The poor"
-	para "have each other. I"
-	line "have a pigeon,"
-	para "who's loyal and"
-	line "eats more than he"
-	para "should."
+	text "I was somebody's"
+	line "neighbor in 1920."
+	para "Everyone's gone."
+	line "The building's"
+	para "still here, only"
+	line "now it's on a"
+	para "different street."
 	done
 
 TitheStreet3Trainer3AfterScript:
@@ -189,12 +198,13 @@ TitheStreet3Trainer3:
 TitheStreet3Trainer4SeenText:
 	text "I counted every"
 	line "person in this"
-	para "district. The"
-	line "number falls every"
-	para "year and the"
-	line "budget stays the"
-	para "same. That's"
-	line "efficiency."
+	para "district in all"
+	line "three zones. The"
+	para "totals never"
+	line "agree. I was told"
+	para "to average them."
+	line "The average is"
+	para "nobody."
 	done
 
 TitheStreet3Trainer4BeatenText:
@@ -208,30 +218,31 @@ TitheStreet3Trainer4:
 	trainer T_ACCOUNTANT, 129, EVENT_GEN_TITHE_STREET3_4, TitheStreet3Trainer4SeenText, TitheStreet3Trainer4BeatenText, 0, TitheStreet3AfterScript
 
 TitheStreet3Trainer5SeenText:
-	text "I once arrested a"
-	line "man for loitering"
-	para "in his own cell."
-	line "The paperwork was"
-	para "lovely. We framed"
-	line "it."
+	text "My partner's from"
+	line "after. He knows"
+	para "how every case"
+	line "ends and files the"
+	para "report anyway."
+	line "That's"
+	para "professionalism."
 	done
 
 TitheStreet3Trainer5BeatenText:
-	text "The strange thing"
-	line "is I feel nothing."
-	para "I assumed the"
-	line "pension would be"
-	para "in there"
-	line "somewhere."
+	text "Write it up."
+	line "Nobody will read"
+	para "it, but it has to"
+	line "exist in at least"
+	para "one timeline."
 	done
 
 TitheStreet3Trainer5AfterText:
-	text "You're not the"
-	line "first thing that's"
-	para "gone wrong here."
-	line "You're just the"
-	para "first that told me"
-	line "before it did."
+	text "We have a saying"
+	line "on the force."
+	para "Nothing happened."
+	line "It works in all"
+	para "three zones and in"
+	line "the 1974 files"
+	para "too."
 	done
 
 TitheStreet3Trainer5AfterScript:

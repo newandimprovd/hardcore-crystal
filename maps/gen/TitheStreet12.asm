@@ -22,10 +22,13 @@ TitheStreet12AfterScript:
 	end
 
 TitheStreet12Trainer0SeenText:
-	text "Rebellion is a"
-	line "market. I'm just"
-	para "the brand with the"
-	line "worst margins."
+	text "I got a tattoo"
+	line "that says NO"
+	para "FUTURE. A guy from"
+	line "after told me I'm"
+	para "technically wrong."
+	line "I told him to get"
+	para "out."
 	done
 
 TitheStreet12Trainer0BeatenText:
@@ -43,8 +46,11 @@ TitheStreet12Trainer0AfterText:
 	line "second was"
 	para "Eviction. We"
 	line "peaked at the"
-	para "third, which was"
-	line "called Condo."
+	para "third, Condo. The"
+	line "fourth is from"
+	para "after and we"
+	line "haven't written"
+	para "it."
 	done
 
 TitheStreet12Trainer0AfterScript:
@@ -64,7 +70,8 @@ TitheStreet12Trainer1SeenText:
 	para "costs money. Same"
 	line "reason I stay"
 	para "quiet. Quiet is"
-	line "free."
+	line "free in every"
+	para "zone."
 	done
 
 TitheStreet12Trainer1BeatenText:
@@ -75,12 +82,14 @@ TitheStreet12Trainer1BeatenText:
 	done
 
 TitheStreet12Trainer1AfterText:
-	text "People say a"
-	line "hoodie is scary."
-	para "It's a cheap coat"
-	line "that says please"
-	para "don't ask. You"
-	line "asked."
+	text "People from before"
+	line "say a hoodie is"
+	para "scary. People from"
+	line "after say it's"
+	para "retro. It's a"
+	line "cheap coat that"
+	para "says please don't"
+	line "ask. You asked."
 	done
 
 TitheStreet12Trainer1AfterScript:
@@ -95,12 +104,15 @@ TitheStreet12Trainer1:
 	trainer T_HOODIE, 129, EVENT_GEN_TITHE_STREET12_1, TitheStreet12Trainer1SeenText, TitheStreet12Trainer1BeatenText, 0, TitheStreet12Trainer1AfterScript
 
 TitheStreet12Trainer2SeenText:
-	text "I hold their hands"
-	line "at the end. It's"
-	para "the one part of"
-	line "the job they can't"
-	para "overcharge for, so"
-	line "I do it quickly."
+	text "Some Thursdays the"
+	line "Overlap opens a"
+	para "window on a plague"
+	line "year. Same smell,"
+	para "different century."
+	line "I keep the"
+	para "curtains drawn. It"
+	line "spares the"
+	para "patients."
 	done
 
 TitheStreet12Trainer2BeatenText:
@@ -113,34 +125,36 @@ TitheStreet12Trainer2:
 	trainer T_SISTER, 132, EVENT_GEN_TITHE_STREET12_2, TitheStreet12Trainer2SeenText, TitheStreet12Trainer2BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer3SeenText:
-	text "I don't lend"
-	line "money. I lend hope"
-	para "and invoice the"
-	line "difference. It"
-	para "sells better than"
-	line "gold."
+	text "The vault was dug"
+	line "in 1890 and has a"
+	para "door from 2040."
+	line "Nobody has ever"
+	para "found the middle."
+	line "I keep the key to"
+	para "both ends."
 	done
 
 TitheStreet12Trainer3BeatenText:
-	text "Write it off."
-	line "Everything gets"
-	para "written off"
-	line "eventually. That's"
-	para "the one thing the"
-	line "bank and the grave"
-	para "agree on."
+	text "I've always"
+	line "believed in"
+	para "diversification."
+	line "Please check my"
+	para "other bodies."
 	done
 
 TitheStreet12Trainer3:
 	trainer T_BANKER, 133, EVENT_GEN_TITHE_STREET12_3, TitheStreet12Trainer3SeenText, TitheStreet12Trainer3BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer4SeenText:
-	text "A home is a place"
-	line "you can't afford"
-	para "yet. Once you can"
-	line "afford it, it's an"
-	para "asset. Either way"
-	line "it isn't a home."
+	text "I rent one flat to"
+	line "a man from before"
+	para "and a woman from"
+	line "after. Different"
+	para "decades, same"
+	line "rent. They've"
+	para "never met. It's"
+	line "the perfect"
+	para "tenancy."
 	done
 
 TitheStreet12Trainer4BeatenText:
@@ -154,27 +168,27 @@ TitheStreet12Trainer4:
 	trainer T_SUIT, 139, EVENT_GEN_TITHE_STREET12_4, TitheStreet12Trainer4SeenText, TitheStreet12Trainer4BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer5SeenText:
-	text "You walked into my"
-	line "corner. That's a"
-	para "sin around here."
-	line "The penance is a"
-	para "hospital. Maybe a"
-	line "mortuary."
+	text "Give me what's in"
+	line "your bag. Then"
+	para "I'll tell you"
+	line "what's in mine."
+	para "It's a better"
+	line "story, and it's"
+	para "from before."
 	done
 
 TitheStreet12Trainer5BeatenText:
 	text "Don't tell the"
 	line "boss I went easy."
 	para "I did not go easy."
-	line "It's just that you"
-	para "were not."
+	line "You just didn't."
 	done
 
 TitheStreet12Trainer5AfterText:
 	text "They say crime"
-	line "pays. They never"
-	para "say how long the"
-	line "payments take."
+	line "pays. Nobody says"
+	para "in which zone the"
+	line "payments clear."
 	done
 
 TitheStreet12Trainer5AfterScript:

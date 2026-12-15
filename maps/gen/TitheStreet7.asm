@@ -34,32 +34,33 @@ TitheStreet7AfterScript:
 	end
 
 TitheStreet7Trainer0SeenText:
-	text "Confession is the"
-	line "oldest database on"
-	para "earth. You tell me"
-	line "your sins and I"
-	para "tell the district"
-	line "who owes whom. We"
-	para "call it"
-	line "forgiveness. It"
-	para "balances."
+	text "Confession is a"
+	line "database. I used"
+	para "to write it in a"
+	line "ledger. Now the"
+	para "glass writes it"
+	line "and tells the"
+	para "district who owes"
+	line "whom. Same"
+	para "sacrament, faster."
 	done
 
 TitheStreet7Trainer0BeatenText:
 	text "I stand here"
 	line "shriven, absolved"
 	para "and slightly"
-	line "overdrawn."
+	line "overdrawn in three"
+	para "currencies."
 	done
 
 TitheStreet7Trainer0AfterText:
-	text "There's a rumour"
-	line "that the bells"
-	para "ring themselves"
-	line "when someone dies."
-	para "They do. I've been"
-	line "oiling the ropes"
-	para "since morning."
+	text "The bells ring"
+	line "themselves when"
+	para "someone dies, in"
+	line "whichever zone"
+	para "they die in. The"
+	line "dead keep the best"
+	para "time in the city."
 	done
 
 TitheStreet7Trainer0AfterScript:
@@ -74,13 +75,15 @@ TitheStreet7Trainer0:
 	trainer T_PRIEST, 129, EVENT_GEN_TITHE_STREET7_0, TitheStreet7Trainer0SeenText, TitheStreet7Trainer0BeatenText, 0, TitheStreet7Trainer0AfterScript
 
 TitheStreet7Trainer1SeenText:
-	text "Bakunin said the"
-	line "passion for"
-	para "destruction is a"
-	line "creative passion."
-	para "Fine. Watch me get"
-	line "creative with your"
-	para "face."
+	text "Burn it down, I"
+	line "say. The city"
+	para "never stays burnt."
+	line "It comes back in a"
+	para "different century"
+	line "with a worse"
+	para "landlord. Watch me"
+	line "get creative with"
+	para "your face."
 	done
 
 TitheStreet7Trainer1BeatenText:
@@ -95,7 +98,9 @@ TitheStreet7Trainer1AfterText:
 	text "The cops love us."
 	line "We play the same"
 	para "three chords as"
-	line "their sirens."
+	line "their sirens, from"
+	para "two different"
+	line "decades."
 	done
 
 TitheStreet7Trainer1AfterScript:
@@ -132,7 +137,9 @@ TitheStreet7Trainer3SeenText:
 	line "Okay, a small"
 	para "cover charge. The"
 	line "amps are on a"
-	para "payment plan."
+	para "payment plan from"
+	line "a bank that"
+	para "doesn't exist yet."
 	done
 
 TitheStreet7Trainer3BeatenText:
@@ -143,8 +150,13 @@ TitheStreet7Trainer3BeatenText:
 
 TitheStreet7Trainer3AfterText:
 	text "Selling out would"
-	line "be nice. Nobody's"
-	para "offered."
+	line "be nice. A man"
+	para "from after offered"
+	line "me a deal in a"
+	para "currency that"
+	line "doesn't exist yet."
+	para "I took the"
+	line "exposure."
 	done
 
 TitheStreet7Trainer3AfterScript:
@@ -159,12 +171,12 @@ TitheStreet7Trainer3:
 	trainer T_PUNK, 129, EVENT_GEN_TITHE_STREET7_3, TitheStreet7Trainer3SeenText, TitheStreet7Trainer3BeatenText, 0, TitheStreet7Trainer3AfterScript
 
 TitheStreet7Trainer4SeenText:
-	text "I was audited by"
-	line "God once. It went"
-	para "badly. He said the"
-	line "books were clean"
-	para "and the man was"
-	line "not."
+	text "Our cash machine"
+	line "on Fourth speaks"
+	para "Latin on Sundays."
+	line "Withdrawals are"
+	para "up. People feel"
+	line "absolved."
 	done
 
 TitheStreet7Trainer4BeatenText:
@@ -177,13 +189,13 @@ TitheStreet7Trainer4BeatenText:
 	done
 
 TitheStreet7Trainer4AfterText:
-	text "I used to dream I"
-	line "was rich. Now I"
-	para "dream I'm audited."
-	line "It's a nicer"
-	para "dream, it ends"
-	line "with someone"
-	para "caring."
+	text "I loved a woman"
+	line "once. She came"
+	para "from after. She"
+	line "asked me to value"
+	para "her. I returned a"
+	line "number. She"
+	para "already knew it."
 	done
 
 TitheStreet7Trainer4AfterScript:
@@ -198,21 +210,23 @@ TitheStreet7Trainer4:
 	trainer T_BANKER, 129, EVENT_GEN_TITHE_STREET7_4, TitheStreet7Trainer4SeenText, TitheStreet7Trainer4BeatenText, 0, TitheStreet7Trainer4AfterScript
 
 TitheStreet7Trainer5SeenText:
-	text "Camus wrote that a"
-	line "plague shows there"
-	para "is more to admire"
-	line "in people than"
-	para "despise. Camus"
-	line "never had to bill"
-	para "the families."
+	text "Half my patients"
+	line "are from before."
+	para "They can't believe"
+	line "we have"
+	para "antibiotics. The"
+	line "other half are"
+	para "from after. They"
+	line "can't believe we"
+	para "don't have better."
 	done
 
 TitheStreet7Trainer5BeatenText:
-	text "Sister is the"
-	line "wrong word. They"
-	para "should have called"
-	line "me Clerk of the"
-	para "Last Hour."
+	text "Sister's the wrong"
+	line "word. They should"
+	para "have called me"
+	line "Clerk of the Last"
+	para "Hour."
 	done
 
 TitheStreet7Trainer5:

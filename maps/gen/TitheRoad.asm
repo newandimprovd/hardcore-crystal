@@ -123,25 +123,33 @@ TitheRoadAfterScript:
 	end
 
 TitheRoadTrainer0SeenText:
-	text "Justice is blind,"
-	line "so I keep the body"
-	para "camera off. Call"
-	line "it solidarity."
+	text "I don't hit"
+	line "people. I escort"
+	para "them into pain."
+	line "This way. Mind the"
+	para "tram, it's from"
+	line "1911 and won't"
+	para "stop for you."
 	done
 
 TitheRoadTrainer0BeatenText:
-	text "I'm dying in the"
-	line "line of duty."
-	para "Which duty? The"
-	line "one with overtime."
+	text "The strange thing"
+	line "is I feel nothing."
+	para "I assumed the"
+	line "pension would be"
+	para "in there"
+	line "somewhere, in 1974"
+	para "or 2031."
 	done
 
 TitheRoadTrainer0AfterText:
-	text "My partner says"
-	line "the city runs on"
-	para "trust. He says it"
-	line "while checking my"
-	para "pockets."
+	text "Evidence has a"
+	line "half life. Ours is"
+	para "about forty"
+	line "minutes, usually"
+	para "by the river."
+	line "Parish minutes, so"
+	para "longer."
 	done
 
 TitheRoadTrainer0AfterScript:
@@ -156,32 +164,34 @@ TitheRoadTrainer0:
 	trainer T_COP, 128, EVENT_GEN_TITHE_ROAD_0, TitheRoadTrainer0SeenText, TitheRoadTrainer0BeatenText, 0, TitheRoadTrainer0AfterScript
 
 TitheRoadTrainer1SeenText:
-	text "People ask what I"
-	line "do for the ones"
-	para "who won't get"
-	line "better. I give"
-	para "them a pillow and"
-	line "a blessing."
-	para "Sometimes the"
-	line "order differs."
+	text "The ones from"
+	line "before ask for a"
+	para "priest. The ones"
+	line "from after ask the"
+	para "glass to hold"
+	line "their hand. I give"
+	para "them a pillow"
+	line "either way."
 	done
 
 TitheRoadTrainer1BeatenText:
 	text "A pillow, please."
 	line "It's the only"
 	para "mercy in the"
-	line "building that"
-	para "doesn't have a"
-	line "fee."
+	line "building that's"
+	para "the same in every"
+	line "century and has no"
+	para "fee."
 	done
 
 TitheRoadTrainer1AfterText:
 	text "I washed the"
 	line "bodies for twenty"
-	para "years. Nobody"
-	line "washes mine."
-	para "That's the"
-	line "contract."
+	para "years, of every"
+	line "century. Nobody"
+	para "washes mine."
+	line "That's the"
+	para "contract."
 	done
 
 TitheRoadTrainer1AfterScript:
@@ -196,33 +206,31 @@ TitheRoadTrainer1:
 	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadTrainer1AfterScript
 
 TitheRoadTrainer2SeenText:
-	text "Civil forfeiture"
-	line "is a sacrament in"
-	para "this city. You"
-	line "hand me your"
-	para "property and I"
-	line "give you a"
-	para "receipt. Mostly"
-	line "the receipt is a"
-	para "bruise."
+	text "I seize your"
+	line "property in"
+	para "Lowtown time and"
+	line "write the receipt"
+	para "in Midtown time."
+	line "The receipt is"
+	para "dated before I met"
+	line "you. Very clean."
 	done
 
 TitheRoadTrainer2BeatenText:
-	text "Tell my wife the"
-	line "car is in the"
-	para "impound. Tell her"
-	line "it always was"
-	para "going to be."
+	text "I always wondered"
+	line "who would arrest"
+	para "me. It's a relief"
+	line "to find out it's"
+	para "weather."
 	done
 
 TitheRoadTrainer2AfterText:
-	text "We have a saying"
-	line "on the force."
-	para "Nothing happened."
-	line "We say it before."
-	para "We say it after."
-	line "We say it in our"
-	para "sleep."
+	text "My badge is real"
+	line "and my gun is"
+	para "real. My reasons"
+	line "are from after."
+	para "I'm told I'll have"
+	line "them by Thursday."
 	done
 
 TitheRoadTrainer2AfterScript:
@@ -237,12 +245,14 @@ TitheRoadTrainer2:
 	trainer T_COP, 129, EVENT_GEN_TITHE_ROAD_2, TitheRoadTrainer2SeenText, TitheRoadTrainer2BeatenText, 0, TitheRoadTrainer2AfterScript
 
 TitheRoadTrainer3SeenText:
-	text "I teach the"
-	line "children"
-	para "arithmetic and the"
-	line "catechism. The"
-	para "catechism is"
-	line "easier to pass."
+	text "The nuns from"
+	line "before wear the"
+	para "long habit. The"
+	line "nuns from after"
+	para "wear the short one"
+	line "and carry a taser."
+	para "We share the"
+	line "chapel."
 	done
 
 TitheRoadTrainer3BeatenText:
@@ -255,12 +265,13 @@ TitheRoadTrainer3BeatenText:
 
 TitheRoadTrainer3AfterText:
 	text "You hit a nun."
-	line "That's one of the"
+	line "It's one of the"
 	para "three sins even"
 	line "the sinners won't"
-	para "forgive. The other"
-	line "two are tax and"
-	para "decency."
+	para "forgive in any"
+	line "century. The other"
+	para "two are tax and"
+	line "decency."
 	done
 
 TitheRoadTrainer3AfterScript:
@@ -275,10 +286,15 @@ TitheRoadTrainer3:
 	trainer T_NUN, 128, EVENT_GEN_TITHE_ROAD_3, TitheRoadTrainer3SeenText, TitheRoadTrainer3BeatenText, 0, TitheRoadTrainer3AfterScript
 
 TitheRoadTrainer4SeenText:
-	text "Hobbes said life"
-	line "is nasty, brutish"
-	para "and short. I just"
-	line "supply the short."
+	text "Life here is"
+	line "nasty, brutish and"
+	para "short. The ones"
+	line "from before say it"
+	para "was worse. The"
+	line "ones from after"
+	para "say it gets"
+	line "shorter. I supply"
+	para "the short."
 	done
 
 TitheRoadTrainer4BeatenText:
@@ -294,8 +310,10 @@ TitheRoadTrainer4AfterText:
 	line "money on the"
 	para "corner and the"
 	line "church takes it on"
-	para "Sundays. I'm the"
-	line "only honest tax in"
+	para "Sundays. Thirty"
+	line "hours of Sunday."
+	para "I'm the only"
+	line "honest tax in"
 	para "town."
 	done
 
@@ -315,10 +333,10 @@ TitheRoadTrainer5SeenText:
 	line "standing still is"
 	para "where they get"
 	line "you. I've been"
-	para "walking since the"
-	line "war. The war is"
-	para "still where I left"
-	line "it."
+	para "walking since"
+	line "before the Turn."
+	para "The Turn's still"
+	line "where I left it."
 	done
 
 TitheRoadTrainer5BeatenText:
@@ -331,11 +349,12 @@ TitheRoadTrainer5BeatenText:
 
 TitheRoadTrainer5AfterText:
 	text "The road goes on."
-	line "I'm told it ends"
-	para "at the sea. I'm"
-	line "told a lot of"
-	para "things by people"
-	line "who don't walk."
+	line "It's the one thing"
+	para "in the city that's"
+	line "the same age at"
+	para "both ends. I'm"
+	line "told it ends at"
+	para "the sea."
 	done
 
 TitheRoadTrainer5AfterScript:

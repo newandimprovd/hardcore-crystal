@@ -42,16 +42,19 @@ TitheStreet14Trainer0SeenText:
 	para "only job where the"
 	line "manager doesn't"
 	para "pretend to like"
-	line "me."
+	line "me. Same wage in"
+	para "every zone, mostly"
+	line "teeth."
 	done
 
 TitheStreet14Trainer0BeatenText:
 	text "My mother wanted"
 	line "me to be a priest."
-	para "She's going to be"
-	line "so pleased. It's a"
-	para "clean death."
-	line "Almost clerical."
+	para "She's from before"
+	line "and she'll be so"
+	para "pleased. It's a"
+	line "clean death."
+	para "Almost clerical."
 	done
 
 TitheStreet14Trainer0:
@@ -76,13 +79,12 @@ TitheStreet14Trainer1:
 TitheStreet14Trainer2SeenText:
 	text "Interest is"
 	line "original sin,"
-	para "friend. You owe"
-	line "more than you"
-	para "borrowed because"
-	line "borrowing is a"
-	para "kind of sin and"
-	line "time is the"
-	para "priest."
+	para "friend. Borrow at"
+	line "Lowtown noon,"
+	para "repay at Parish"
+	line "noon, and the"
+	para "hours between are"
+	line "the sin."
 	done
 
 TitheStreet14Trainer2BeatenText:
@@ -101,8 +103,10 @@ TitheStreet14Trainer3SeenText:
 	line "pretends not to"
 	para "count and I"
 	line "pretend not to"
-	para "drink. It's called"
-	line "ritual."
+	para "drink. It's the"
+	line "one thing all"
+	para "three zones agree"
+	line "on."
 	done
 
 TitheStreet14Trainer3BeatenText:
@@ -117,9 +121,10 @@ TitheStreet14Trainer3AfterText:
 	line "the sacrament"
 	para "costs. It's less"
 	line "than the wine."
-	para "It's a scandal and"
-	line "nobody reads the"
-	para "books."
+	para "Nobody reads the"
+	line "books. The books"
+	para "are in three"
+	line "calendars."
 	done
 
 TitheStreet14Trainer3AfterScript:
@@ -134,20 +139,21 @@ TitheStreet14Trainer3:
 	trainer T_ALTARBOY, 129, EVENT_GEN_TITHE_STREET14_3, TitheStreet14Trainer3SeenText, TitheStreet14Trainer3BeatenText, 0, TitheStreet14Trainer3AfterScript
 
 TitheStreet14Trainer4SeenText:
-	text "Kierkegaard said"
-	line "anxiety is the"
-	para "dizziness of"
-	line "freedom. I'm"
-	para "eleven and I feel"
-	line "it every time I"
-	para "look at the"
-	line "ceiling."
+	text "I'm eleven in the"
+	line "Parish and eleven"
+	para "in Midtown but"
+	line "nobody agrees how"
+	para "old that makes me"
+	line "in Lowtown. I feel"
+	para "dizzy every time I"
+	line "look at the"
+	para "ceiling."
 	done
 
 TitheStreet14Trainer4BeatenText:
 	text "Oh. So that's the"
 	line "part nobody"
-	para "practises."
+	para "rehearses."
 	done
 
 TitheStreet14Trainer4:
@@ -155,13 +161,12 @@ TitheStreet14Trainer4:
 
 TitheStreet14Trainer5SeenText:
 	text "Anarchy means no"
-	line "rulers. I'm the"
-	para "only one in the"
-	line "band who"
-	para "understands that,"
-	line "and also the"
-	para "drummer's"
-	line "landlord."
+	line "rulers. In this"
+	para "city I get rulers"
+	line "from every century"
+	para "at once. It's a"
+	line "very crowded"
+	para "anarchy."
 	done
 
 TitheStreet14Trainer5BeatenText:

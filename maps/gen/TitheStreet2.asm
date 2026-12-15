@@ -34,30 +34,30 @@ TitheStreet2AfterScript:
 	end
 
 TitheStreet2Trainer0SeenText:
-	text "I took vows of"
-	line "poverty, chastity"
-	para "and obedience. I"
-	line "kept two. Guess"
-	para "which one the"
-	line "diocese noticed."
+	text "The convent keeps"
+	line "Parish time. A day"
+	para "is thirty hours so"
+	line "we pray extra."
+	para "It's the only"
+	line "overtime God has"
+	para "ever audited."
 	done
 
 TitheStreet2Trainer0BeatenText:
-	text "Kneel for me, if"
-	line "you must. The"
-	para "floor in here is"
-	line "cold and I won't"
-	para "be needing it."
+	text "I won't ask for"
+	line "mercy. It's been"
+	para "rationed since my"
+	line "vows."
 	done
 
 TitheStreet2Trainer0AfterText:
 	text "I kept a ledger of"
 	line "every sin I saw."
-	para "It's three"
-	line "volumes. Yours is"
-	para "on the first page"
-	line "and the first page"
-	para "is on fire."
+	para "Three volumes, one"
+	line "for each zone."
+	para "Yours is on page"
+	line "one and it's on"
+	para "fire."
 	done
 
 TitheStreet2Trainer0AfterScript:
@@ -72,21 +72,24 @@ TitheStreet2Trainer0:
 	trainer T_NUN, 129, EVENT_GEN_TITHE_STREET2_0, TitheStreet2Trainer0SeenText, TitheStreet2Trainer0BeatenText, 0, TitheStreet2Trainer0AfterScript
 
 TitheStreet2Trainer1SeenText:
-	text "Pascal bet on God"
-	line "because the odds"
-	para "were good. I bet"
-	line "on the Church"
-	para "because the odds"
-	line "were fixed. Both"
-	para "of us are still"
-	line "here."
+	text "I took my vows in"
+	line "1951 and they"
+	para "still count in"
+	line "this century,"
+	para "which is the"
+	line "century's mistake."
+	para "I kept two. Guess"
+	line "which one the"
+	para "diocese audits."
 	done
 
 TitheStreet2Trainer1BeatenText:
-	text "I won't ask for"
-	line "mercy. It has been"
-	para "rationed since my"
-	line "vows."
+	text "My last prayer is"
+	line "for a short"
+	para "purgatory with a"
+	line "good view of you,"
+	para "in a century of my"
+	line "choosing."
 	done
 
 TitheStreet2Trainer1AfterText:
@@ -95,8 +98,9 @@ TitheStreet2Trainer1AfterText:
 	para "hard one was the"
 	line "silence. Everyone"
 	para "I wanted to tell"
-	line "is dead or"
-	para "ordained."
+	line "is dead, ordained"
+	para "or from a century"
+	line "that won't answer."
 	done
 
 TitheStreet2Trainer1AfterScript:
@@ -111,30 +115,32 @@ TitheStreet2Trainer1:
 	trainer T_NUN, 130, EVENT_GEN_TITHE_STREET2_1, TitheStreet2Trainer1SeenText, TitheStreet2Trainer1BeatenText, 0, TitheStreet2Trainer1AfterScript
 
 TitheStreet2Trainer2SeenText:
-	text "I'm the only"
-	line "honest accountant"
-	para "in this district."
-	line "I put exactly what"
-	para "I own on the"
-	line "pavement in front"
-	para "of me."
+	text "Stand out of my"
+	line "shade. It belongs"
+	para "to a tower from"
+	line "after. They built"
+	para "it over my pitch"
+	line "and charged me for"
+	para "the darkness."
 	done
 
 TitheStreet2Trainer2BeatenText:
 	text "Ah. Now I own"
 	line "nothing and you've"
 	para "taken that too."
-	line "Your efficiency is"
-	para "a credit to the"
-	line "city."
+	line "Efficient. A man"
+	para "from after would"
+	line "have charged me."
 	done
 
 TitheStreet2Trainer2AfterText:
 	text "I keep a blanket"
-	line "for the dead."
-	para "There's no use for"
-	line "it but someone"
-	para "should have it."
+	line "for the dead. They"
+	para "turn up from every"
+	line "century. They"
+	para "never ask where"
+	line "they are. They ask"
+	para "for the blanket."
 	done
 
 TitheStreet2Trainer2AfterScript:
@@ -149,31 +155,32 @@ TitheStreet2Trainer2:
 	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2Trainer2AfterScript
 
 TitheStreet2Trainer3SeenText:
-	text "They say a cop who"
-	line "takes nothing is"
-	para "dangerous. I'm"
-	line "very safe. I take"
-	para "everything, then a"
-	line "little more for"
-	para "the walk home."
+	text "I patrol three"
+	line "zones in a shift."
+	para "By Parish time I'm"
+	line "on day two and my"
+	para "feet were not"
+	line "consulted."
 	done
 
 TitheStreet2Trainer3BeatenText:
 	text "That's assault on"
 	line "an officer."
-	para "Congratulations,"
-	line "you finally have"
-	para "something to be"
-	line "proud of."
+	para "Congratulations."
+	line "It's the one"
+	para "charge that"
+	line "carries over"
+	para "between centuries."
 	done
 
 TitheStreet2Trainer3AfterText:
 	text "Every cop in Tithe"
 	line "pays the same"
-	para "tithe upward. I"
-	line "just wanted to be"
-	para "paid downward"
-	line "once."
+	para "tithe upward. Even"
+	line "the ones from"
+	para "after. Especially"
+	line "them, they know"
+	para "the rate."
 	done
 
 TitheStreet2Trainer3AfterScript:
@@ -191,11 +198,10 @@ TitheStreet2Trainer4SeenText:
 	text "I nurse the dying"
 	line "for the parish."
 	para "Fourteen this"
-	line "month. It's a nice"
-	para "number. It means"
-	line "the ward is full"
-	para "and the fund is"
-	line "healthy."
+	line "month. It means"
+	para "the ward's full"
+	line "and the fund is"
+	para "healthy."
 	done
 
 TitheStreet2Trainer4BeatenText:
@@ -209,10 +215,12 @@ TitheStreet2Trainer4BeatenText:
 TitheStreet2Trainer4AfterText:
 	text "The ward has nine"
 	line "beds and eleven"
-	para "patients. We solve"
-	line "that with a slow,"
-	para "regular"
-	line "arithmetic."
+	para "patients. The two"
+	line "extra are from"
+	para "before and won't"
+	line "mind the floor. We"
+	para "solve the rest"
+	line "with arithmetic."
 	done
 
 TitheStreet2Trainer4AfterScript:
@@ -227,30 +235,30 @@ TitheStreet2Trainer4:
 	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2Trainer4AfterScript
 
 TitheStreet2Trainer5SeenText:
-	text "I watch because"
-	line "watching is the"
-	para "job. Whether"
-	line "anything happens"
-	para "is a separate"
-	line "department and"
-	para "I've never met"
-	line "them."
+	text "Justice is blind,"
+	line "so the body camera"
+	para "stays off. We have"
+	line "three timelines of"
+	para "footage and they"
+	line "never agree. Call"
+	para "it solidarity."
 	done
 
 TitheStreet2Trainer5BeatenText:
-	text "I always wondered"
-	line "who'd arrest me."
-	para "It's a quiet kind"
-	line "of relief to find"
-	para "out it's weather."
+	text "My partner from"
+	line "after said I'd"
+	para "lose today. He was"
+	line "kind enough not to"
+	para "say how."
 	done
 
 TitheStreet2Trainer5AfterText:
-	text "My badge is real"
-	line "and my gun is"
-	para "real. My reasons"
-	line "are a rumor I"
-	para "started myself."
+	text "My partner says"
+	line "the city runs on"
+	para "trust. He says it"
+	line "while checking my"
+	para "pockets and three"
+	line "clocks at once."
 	done
 
 TitheStreet2Trainer5AfterScript:

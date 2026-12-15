@@ -36,22 +36,21 @@ TitheStreet5AfterScript:
 	end
 
 TitheStreet5Trainer0SeenText:
-	text "Sister Agnes says"
-	line "the soul is a long"
-	para "hallway with one"
-	line "door at the end."
-	para "She never says"
-	line "what the hallway"
-	para "is for."
+	text "Half my parish is"
+	line "from before and"
+	para "bets on heaven."
+	line "Half is from after"
+	para "and has seen the"
+	line "odds. Both pay the"
+	para "same tithe."
 	done
 
 TitheStreet5Trainer0BeatenText:
-	text "I forgive you, and"
-	line "I will not forget."
-	para "These are"
-	line "different muscles"
-	para "and I've trained"
-	line "both."
+	text "I forgive you and"
+	line "I won't forget."
+	para "They're different"
+	line "muscles and I've"
+	para "trained both."
 	done
 
 TitheStreet5Trainer0AfterText:
@@ -60,7 +59,9 @@ TitheStreet5Trainer0AfterText:
 	para "purifying. He says"
 	line "it from a heated"
 	para "room, with a"
-	line "little hand bell."
+	line "little hand bell"
+	para "and a view of"
+	line "three skylines."
 	done
 
 TitheStreet5Trainer0AfterScript:
@@ -75,28 +76,32 @@ TitheStreet5Trainer0:
 	trainer T_NUN, 131, EVENT_GEN_TITHE_STREET5_0, TitheStreet5Trainer0SeenText, TitheStreet5Trainer0BeatenText, 0, TitheStreet5Trainer0AfterScript
 
 TitheStreet5Trainer1SeenText:
-	text "You can't be"
-	line "evicted from the"
-	para "soul. Mine's paid"
-	line "off. Sadly it's in"
-	para "a district I don't"
-	line "own yet."
+	text "A home is a place"
+	line "you can't afford"
+	para "yet. The ones from"
+	line "before could, for"
+	para "a nickel. I keep"
+	line "them out of the"
+	para "market. For their"
+	line "protection."
 	done
 
 TitheStreet5Trainer1BeatenText:
-	text "Take the keys."
-	line "They open a door"
-	para "you can't afford,"
-	line "in a city you"
-	para "shouldn't live in."
+	text "Tell the board I"
+	line "fought. Tell them"
+	para "I made it"
+	line "quarterly."
+	para "Whichever quarter."
 	done
 
 TitheStreet5Trainer1AfterText:
-	text "My father said a"
-	line "man's worth is"
-	para "what he can hold."
-	line "I held too much."
-	para "It leaked."
+	text "I never met the"
+	line "man who owns me."
+	para "His secretary says"
+	line "he's thrilled. His"
+	para "secretary is from"
+	line "after and has seen"
+	para "the ending."
 	done
 
 TitheStreet5Trainer1AfterScript:
@@ -111,28 +116,33 @@ TitheStreet5Trainer1:
 	trainer T_SUIT, 133, EVENT_GEN_TITHE_STREET5_1, TitheStreet5Trainer1SeenText, TitheStreet5Trainer1BeatenText, 0, TitheStreet5Trainer1AfterScript
 
 TitheStreet5Trainer2SeenText:
-	text "Poverty is a"
-	line "lesson. The"
-	para "tuition is the"
-	line "lesson. The"
-	para "teacher is hunger"
-	line "and he's very bad"
-	para "at marking."
+	text "The meek shall"
+	line "inherit the earth."
+	para "I've been in that"
+	line "line eleven years."
+	para "A man from after"
+	line "says the line is"
+	para "still there in his"
+	line "time."
 	done
 
 TitheStreet5Trainer2BeatenText:
 	text "Tell the cold I'll"
-	line "be a while."
+	line "be a while. It's"
+	para "the same cold in"
+	line "every century."
+	para "It'll wait."
 	done
 
 TitheStreet5Trainer2AfterText:
 	text "The priest gives"
 	line "me a coin on"
 	para "Sundays. I give it"
-	line "back on Mondays."
-	para "We both feel"
-	line "generous and"
-	para "nothing changes."
+	line "back Monday. We"
+	para "both feel generous"
+	line "and nothing"
+	para "changes in any"
+	line "zone."
 	done
 
 TitheStreet5Trainer2AfterScript:
@@ -147,33 +157,38 @@ TitheStreet5Trainer2:
 	trainer T_BEGGAR, 132, EVENT_GEN_TITHE_STREET5_2, TitheStreet5Trainer2SeenText, TitheStreet5Trainer2BeatenText, 0, TitheStreet5Trainer2AfterScript
 
 TitheStreet5Trainer3SeenText:
-	text "Do you know why"
-	line "the lights in a"
-	para "precinct never go"
-	line "off? Nobody trusts"
-	para "what they'd see."
-	line "Come here, I'll"
-	para "show you the dark."
+	text "I once arrested a"
+	line "man for loitering"
+	para "in his own cell."
+	line "The cell was from"
+	para "1952 and the"
+	line "paperwork from"
+	para "2040. We framed"
+	line "it."
 	done
 
 TitheStreet5Trainer3BeatenText:
-	text "Don't worry about"
-	line "the paperwork. It"
-	para "never worked"
-	line "before either."
+	text "You hit like"
+	line "you're on"
+	para "commission. Don't"
+	line "worry. I've been"
+	para "dead inside longer"
+	line "than I've been on"
+	para "the force."
 	done
 
 TitheStreet5Trainer3:
 	trainer T_COP, 137, EVENT_GEN_TITHE_STREET5_3, TitheStreet5Trainer3SeenText, TitheStreet5Trainer3BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer4SeenText:
-	text "I'm not here to"
-	line "catch criminals. A"
-	para "caught criminal is"
-	line "a closed file. I'm"
-	para "here to keep the"
-	line "file open and the"
-	para "overtime coming."
+	text "Precinct Nine runs"
+	line "on 1974 rules"
+	para "until noon and"
+	line "2031 rules after."
+	para "Same suspect,"
+	line "different rights."
+	para "The overtime is"
+	line "gorgeous."
 	done
 
 TitheStreet5Trainer4BeatenText:
@@ -187,12 +202,13 @@ TitheStreet5Trainer4:
 	trainer T_COP, 138, EVENT_GEN_TITHE_STREET5_4, TitheStreet5Trainer4SeenText, TitheStreet5Trainer4BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer5SeenText:
-	text "I don't hit"
-	line "people. I escort"
-	para "them into the"
-	line "concept of pain."
-	para "Please, the door's"
-	line "this way."
+	text "I'd say I'm"
+	line "corrupt, but that"
+	para "implies I was"
+	line "honest once."
+	para "That's a rumor"
+	line "from before the"
+	para "Turn."
 	done
 
 TitheStreet5Trainer5BeatenText:

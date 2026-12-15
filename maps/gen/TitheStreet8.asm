@@ -76,7 +76,9 @@ TitheStreet8Trainer0SeenText:
 	line "plan. Plans are"
 	para "for people with a"
 	line "future. I have"
-	para "Tuesday. Tuesday's"
+	para "Tuesday. Up in the"
+	line "Parish it's thirty"
+	para "hours long. That's"
 	line "plenty."
 	done
 
@@ -92,10 +94,11 @@ TitheStreet8Trainer0AfterText:
 	line "wall in the"
 	para "district. They"
 	line "paint over it by"
-	para "morning. We have"
-	line "an arrangement."
-	para "They need me to"
-	line "keep painting."
+	para "morning, in"
+	line "whichever decade"
+	para "they're painting."
+	line "We have an"
+	para "arrangement."
 	done
 
 TitheStreet8Trainer0AfterScript:
@@ -115,25 +118,29 @@ TitheStreet8Trainer1SeenText:
 	para "You can see your"
 	line "god, he has an"
 	para "address, and he"
-	line "comes on the first"
-	para "of the month."
+	line "comes on the"
+	para "first. Lowtown"
+	line "first, Midtown"
+	para "first, Parish"
+	line "first."
 	done
 
 TitheStreet8Trainer1BeatenText:
-	text "My lawyers will"
-	line "call yours. Yours,"
-	para "I mean. Your"
-	line "lawyer is dead."
-	para "That's their"
-	line "problem."
+	text "Well. That's a"
+	line "hostile takeover."
+	para "I respect the"
+	line "form, if not the"
+	para "execution."
 	done
 
 TitheStreet8Trainer1AfterText:
-	text "The thing about"
-	line "owning everything"
-	para "is nobody ever"
-	line "stops to ask if"
-	para "you're all right."
+	text "At the top there's"
+	line "a view of three"
+	para "skylines and a"
+	line "very small room. I"
+	para "thought I was"
+	line "lonely. It was"
+	para "just altitude."
 	done
 
 TitheStreet8Trainer1AfterScript:
@@ -148,36 +155,16 @@ TitheStreet8Trainer1:
 	trainer T_SUIT, 134, EVENT_GEN_TITHE_STREET8_1, TitheStreet8Trainer1SeenText, TitheStreet8Trainer1BeatenText, 0, TitheStreet8Trainer1AfterScript
 
 TitheStreet8Trainer2SeenText:
-	text "A recession is"
-	line "when the poor get"
-	para "noticed. The rest"
-	line "of the time it's"
-	para "just economics."
+	text "Every window in"
+	line "this tower is a"
+	para "slot for a person"
+	line "or a plant. The"
+	para "plants are from"
+	line "after. They never"
+	para "complain."
 	done
 
 TitheStreet8Trainer2BeatenText:
-	text "My bonus is"
-	line "cancelled. I"
-	para "understand. It's"
-	line "an unusual way to"
-	para "read a performance"
-	line "review."
-	done
-
-TitheStreet8Trainer2:
-	trainer T_SUIT, 135, EVENT_GEN_TITHE_STREET8_2, TitheStreet8Trainer2SeenText, TitheStreet8Trainer2BeatenText, 0, TitheStreet8AfterScript
-
-TitheStreet8Trainer3SeenText:
-	text "Gentrification is"
-	line "just compound"
-	para "interest wearing"
-	line "an apron. I'd love"
-	para "to give you the"
-	line "tour. The tour is"
-	para "a fight."
-	done
-
-TitheStreet8Trainer3BeatenText:
 	text "Nothing personal."
 	line "That's what I say"
 	para "before I ruin"
@@ -186,15 +173,38 @@ TitheStreet8Trainer3BeatenText:
 	line "this side."
 	done
 
+TitheStreet8Trainer2:
+	trainer T_SUIT, 135, EVENT_GEN_TITHE_STREET8_2, TitheStreet8Trainer2SeenText, TitheStreet8Trainer2BeatenText, 0, TitheStreet8AfterScript
+
+TitheStreet8Trainer3SeenText:
+	text "Gentrification is"
+	line "compound interest"
+	para "in an apron. We're"
+	line "doing the 1880s"
+	para "block next."
+	line "They've been"
+	para "warned, by"
+	line "telegram."
+	done
+
+TitheStreet8Trainer3BeatenText:
+	text "Take the keys."
+	line "They open a door"
+	para "you can't afford"
+	line "in a city you"
+	para "shouldn't live in."
+	done
+
 TitheStreet8Trainer3:
 	trainer T_SUIT, 136, EVENT_GEN_TITHE_STREET8_3, TitheStreet8Trainer3SeenText, TitheStreet8Trainer3BeatenText, 0, TitheStreet8AfterScript
 
 TitheStreet8Trainer4SeenText:
-	text "I busk outside the"
-	line "cathedral because"
-	para "the acoustics are"
-	line "holy and the"
-	para "bishops are deaf."
+	text "Everybody walks"
+	line "past. It's a kind"
+	para "of applause if you"
+	line "squint. Fast"
+	para "applause, in"
+	line "whichever zone."
 	done
 
 TitheStreet8Trainer4BeatenText:
@@ -210,7 +220,10 @@ TitheStreet8Trainer4AfterText:
 	para "The clergy loved"
 	line "it and asked for a"
 	para "version without"
-	line "the words."
+	line "the words. The"
+	para "glass played it"
+	line "back to me in"
+	para "2050."
 	done
 
 TitheStreet8Trainer4AfterScript:
@@ -225,14 +238,11 @@ TitheStreet8Trainer4:
 	trainer T_BUSKER, 129, EVENT_GEN_TITHE_STREET8_4, TitheStreet8Trainer4SeenText, TitheStreet8Trainer4BeatenText, 0, TitheStreet8Trainer4AfterScript
 
 TitheStreet8Trainer5SeenText:
-	text "Augustine said the"
-	line "city of God and"
-	para "the city of man"
-	line "are tangled"
-	para "together until the"
-	line "end. I run the"
-	para "tangle. The fee is"
-	line "modest."
+	text "The Old Build is"
+	line "eight centuries"
+	para "old and the lift"
+	line "is brand new. I"
+	para "charge for both."
 	done
 
 TitheStreet8Trainer5BeatenText:
@@ -245,12 +255,15 @@ TitheStreet8Trainer5BeatenText:
 	done
 
 TitheStreet8Trainer5AfterText:
-	text "Mercy comes from"
-	line "the Latin for"
-	para "wages, you know. I"
-	line "have always found"
-	para "that very honest"
-	line "of it."
+	text "I've buried more"
+	line "people than I've"
+	para "baptised. The"
+	line "Overlap sends me"
+	para "the dead of three"
+	line "centuries. The"
+	para "numbers are the"
+	line "only thing here I"
+	para "don't make up."
 	done
 
 TitheStreet8Trainer5AfterScript:

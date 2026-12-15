@@ -36,20 +36,21 @@ TitheStreet10AfterScript:
 	end
 
 TitheStreet10Trainer0SeenText:
-	text "Why does God allow"
-	line "suffering? A free"
-	para "market in grief. I"
-	line "merely arrived"
-	para "early and bought"
-	line "up the pews."
+	text "The Cathars rent"
+	line "our basement and"
+	para "the Lutherans our"
+	line "roof. We share one"
+	para "boiler and one"
+	line "grudge. It's"
+	para "ecumenism."
 	done
 
 TitheStreet10Trainer0BeatenText:
-	text "It was God's will."
-	line "I like saying"
-	para "that. It means the"
-	line "blame has left the"
-	para "building."
+	text "Bury me by the old"
+	line "wall. It's the"
+	para "only place in the"
+	line "city that stays"
+	para "the same age."
 	done
 
 TitheStreet10Trainer0:
@@ -60,29 +61,33 @@ TitheStreet10Trainer1SeenText:
 	line "spreadsheet on"
 	para "everyone in this"
 	line "district. Yours"
-	para "has a cell that"
-	line "says unlikely to"
-	para "survive Q2. A tidy"
-	line "forecast, I think."
+	para "says unlikely to"
+	line "survive Q2."
+	para "Whichever Q2 that"
+	line "is."
 	done
 
 TitheStreet10Trainer1BeatenText:
-	text "I always imagined"
-	line "someone would"
-	para "eventually"
-	line "collect. I didn't"
-	para "think it would be"
-	line "so personal."
+	text "Write it off."
+	line "Everything gets"
+	para "written off"
+	line "eventually, in"
+	para "every zone. It's"
+	line "the one thing the"
+	para "bank and the grave"
+	line "agree on."
 	done
 
 TitheStreet10Trainer1AfterText:
 	text "I told them every"
 	line "portfolio is a"
 	para "prayer. They"
-	line "laughed. I've been"
-	para "right for thirty"
-	line "years and nobody"
-	para "pays for correct."
+	line "laughed. A man"
+	para "from after saw the"
+	line "returns and"
+	para "wouldn't tell me"
+	line "which way they"
+	para "went."
 	done
 
 TitheStreet10Trainer1AfterScript:
@@ -97,13 +102,14 @@ TitheStreet10Trainer1:
 	trainer T_BANKER, 130, EVENT_GEN_TITHE_STREET10_1, TitheStreet10Trainer1SeenText, TitheStreet10Trainer1BeatenText, 0, TitheStreet10Trainer1AfterScript
 
 TitheStreet10Trainer2SeenText:
-	text "Nietzsche said"
-	line "without music life"
-	para "would be a"
-	line "mistake. He never"
-	para "played for tips or"
-	line "he'd have found"
-	para "other mistakes."
+	text "I busk outside the"
+	line "cathedral. The"
+	para "acoustics are holy"
+	line "and the bishops"
+	para "are deaf. The bell"
+	line "goes three times a"
+	para "day so I play in"
+	line "the gaps."
 	done
 
 TitheStreet10Trainer2BeatenText:
@@ -117,22 +123,21 @@ TitheStreet10Trainer2:
 	trainer T_BUSKER, 130, EVENT_GEN_TITHE_STREET10_2, TitheStreet10Trainer2SeenText, TitheStreet10Trainer2BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer3SeenText:
-	text "Mother Superior"
-	line "says every sin is"
-	para "the same sin in"
-	line "different shoes."
-	para "I've been"
-	line "collecting the"
-	para "shoes."
+	text "Sister Agnes says"
+	line "the soul is a"
+	para "hallway with one"
+	line "door at the end."
+	para "She never says"
+	line "which century the"
+	para "door opens in."
 	done
 
 TitheStreet10Trainer3BeatenText:
-	text "Put me in the"
-	line "chapel. It's the"
-	para "only warm room in"
-	line "the city and God"
-	para "hates a cold"
-	line "corpse."
+	text "Kneel for me, if"
+	line "you must. The"
+	para "floor in here is"
+	line "cold and I won't"
+	para "be needing it."
 	done
 
 TitheStreet10Trainer3:
@@ -141,31 +146,32 @@ TitheStreet10Trainer3:
 TitheStreet10Trainer4SeenText:
 	text "Everybody here is"
 	line "afraid of"
-	para "somebody. I work"
-	line "out who, then I"
-	para "sell them"
+	para "somebody. The ones"
+	line "from before fear"
+	para "God and the ones"
+	line "from after fear"
+	para "the glass. I sell"
 	line "protection from"
-	para "the somebody. It's"
-	line "the only honest"
-	para "supply chain."
+	para "both."
 	done
 
 TitheStreet10Trainer4BeatenText:
 	text "Take the knife."
-	line "It's just a knife."
-	para "It was never going"
-	line "to open anything I"
-	para "wanted."
+	line "It's from 1890 and"
+	para "it never opened"
+	line "anything I wanted."
 	done
 
 TitheStreet10Trainer4AfterText:
 	text "I wanted to be a"
 	line "carpenter. They"
 	para "asked for a"
-	line "deposit. I asked"
-	para "for a different"
-	line "life. We settled"
-	para "on a knife."
+	line "deposit in a"
+	para "currency from"
+	line "2060. I asked for"
+	para "a different life."
+	line "We settled on a"
+	para "knife."
 	done
 
 TitheStreet10Trainer4AfterScript:
@@ -180,28 +186,31 @@ TitheStreet10Trainer4:
 	trainer T_THUG, 130, EVENT_GEN_TITHE_STREET10_4, TitheStreet10Trainer4SeenText, TitheStreet10Trainer4BeatenText, 0, TitheStreet10Trainer4AfterScript
 
 TitheStreet10Trainer5SeenText:
-	text "Nietzsche said God"
-	line "is dead. I said so"
-	para "to Father and he"
-	line "asked who then was"
-	para "paying me. I've"
-	line "been quiet since."
+	text "I told Father God"
+	line "is dead. He said"
+	para "ask a man from"
+	line "after. I did. The"
+	para "man wouldn't say,"
+	line "which I think is"
+	para "worse."
 	done
 
 TitheStreet10Trainer5BeatenText:
 	text "I sold the"
 	line "collection plate"
-	para "yesterday. Don't"
-	line "let them look"
-	para "under the pulpit."
+	para "yesterday to a man"
+	line "from after. Don't"
+	para "let them look"
+	line "under the pulpit."
 	done
 
 TitheStreet10Trainer5AfterText:
 	text "Father says I'll"
 	line "make a fine"
 	para "priest. He says it"
-	line "like a threat and"
-	para "he's right."
+	line "like a threat."
+	para "He's from before."
+	line "He's right."
 	done
 
 TitheStreet10Trainer5AfterScript:

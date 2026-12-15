@@ -38,28 +38,34 @@ TitheStreet1AfterScript:
 TitheStreet1Trainer0SeenText:
 	text "Marx said the"
 	line "bourgeoisie tore"
-	para "asunder the motley"
-	line "feudal ties"
-	para "without pity. I"
-	line "read it on the"
-	para "plane and found it"
-	line "very encouraging."
+	para "the old feudal"
+	line "ties apart. Here"
+	para "we left them up."
+	line "The serfs from"
+	para "before pay a"
+	line "premium for"
+	para "nostalgia."
 	done
 
 TitheStreet1Trainer0BeatenText:
-	text "Well. That's a"
-	line "hostile takeover."
-	para "I respect the"
-	line "form, if not the"
-	para "execution."
+	text "My bonus is"
+	line "cancelled. I"
+	para "understand. It's"
+	line "an unusual way to"
+	para "read a performance"
+	line "review."
 	done
 
 TitheStreet1Trainer0AfterText:
-	text "I was a nice"
-	line "person once. It"
-	para "was a three-year"
-	line "contract. They"
-	para "didn't renew."
+	text "Every contract I"
+	line "signed had a"
+	para "clause about"
+	line "happiness. I"
+	para "assumed it was"
+	line "boilerplate. It"
+	para "was a trapdoor and"
+	line "the other end is"
+	para "in 2040."
 	done
 
 TitheStreet1Trainer0AfterScript:
@@ -74,28 +80,33 @@ TitheStreet1Trainer0:
 	trainer T_SUIT, 128, EVENT_GEN_TITHE_STREET1_0, TitheStreet1Trainer0SeenText, TitheStreet1Trainer0BeatenText, 0, TitheStreet1Trainer0AfterScript
 
 TitheStreet1Trainer1SeenText:
-	text "I'd love to say"
-	line "I'm corrupt. That"
-	para "implies I was"
-	line "honest once, and"
-	para "that's a rumor"
-	line "from my academy"
-	para "days."
+	text "Corruption is"
+	line "tradition. My"
+	para "grandfather took"
+	line "envelopes from the"
+	para "gas company. My"
+	line "son takes them"
+	para "from the glass. We"
+	line "call it"
+	para "continuity."
 	done
 
 TitheStreet1Trainer1BeatenText:
-	text "I believed in"
-	line "order once. It"
-	para "lasted until the"
-	line "first shift."
+	text "Put me down as"
+	line "resisting. It's"
+	para "the only thing I"
+	line "did right in two"
+	para "eras."
 	done
 
 TitheStreet1Trainer1AfterText:
-	text "Evidence has a"
-	line "half life. Ours is"
-	para "about forty"
-	line "minutes, usually"
-	para "by the river."
+	text "The new recruits"
+	line "are all from"
+	para "after. They keep"
+	line "asking why we"
+	para "bother. They're"
+	line "right, and they"
+	para "keep filing."
 	done
 
 TitheStreet1Trainer1AfterScript:
@@ -116,13 +127,16 @@ TitheStreet1Trainer2SeenText:
 	line "word that sounds"
 	para "like family and"
 	line "charges like a"
-	para "hospital."
+	para "hospital. Billing"
+	line "runs on three"
+	para "clocks, so it's"
+	line "always overdue."
 	done
 
 TitheStreet1Trainer2BeatenText:
 	text "Don't pity me."
-	line "I've spent forty"
-	para "years rationing it"
+	line "I've rationed it"
+	para "for forty years"
 	line "and there isn't"
 	para "any left."
 	done
@@ -130,7 +144,10 @@ TitheStreet1Trainer2BeatenText:
 TitheStreet1Trainer2AfterText:
 	text "We say passed away"
 	line "because dumped"
-	para "needs a licence."
+	para "needs a licence"
+	line "and the licence"
+	para "office is on the"
+	line "1923 floor."
 	done
 
 TitheStreet1Trainer2AfterScript:
@@ -146,31 +163,28 @@ TitheStreet1Trainer2:
 
 TitheStreet1Trainer3SeenText:
 	text "I love the poor."
-	line "Honestly. They"
-	para "keep the numbers"
-	line "honest and they"
-	para "are the only"
-	line "people who always"
-	para "show up."
+	line "They keep the"
+	para "numbers honest and"
+	line "they're the only"
+	para "people who show up"
+	line "on time in every"
+	para "zone."
 	done
 
 TitheStreet1Trainer3BeatenText:
-	text "What a waste. I"
-	line "had a corner"
-	para "office. I could"
-	line "see the whole city"
-	para "and none of it was"
-	line "mine, it turns"
-	para "out."
+	text "I'd like to speak"
+	line "to a manager. Oh."
+	para "That was me."
 	done
 
 TitheStreet1Trainer3AfterText:
-	text "At the top there's"
-	line "a view and a very"
-	para "small room. I"
-	line "thought I was"
-	para "lonely. It was"
-	line "just altitude."
+	text "I was a nice"
+	line "person once. It"
+	para "was a three year"
+	line "contract and the"
+	para "year I signed it"
+	line "in doesn't exist"
+	para "any more."
 	done
 
 TitheStreet1Trainer3AfterScript:
@@ -185,12 +199,13 @@ TitheStreet1Trainer3:
 	trainer T_SUIT, 129, EVENT_GEN_TITHE_STREET1_3, TitheStreet1Trainer3SeenText, TitheStreet1Trainer3BeatenText, 0, TitheStreet1Trainer3AfterScript
 
 TitheStreet1Trainer4SeenText:
-	text "You can look away"
-	line "if you like."
-	para "Everyone does."
-	line "It's the only"
-	para "exercise this"
-	line "block gets."
+	text "I'm the only"
+	line "honest accountant"
+	para "in the district. I"
+	line "count in all three"
+	para "zones and I still"
+	line "come out at"
+	para "nothing."
 	done
 
 TitheStreet1Trainer4BeatenText:
@@ -202,11 +217,13 @@ TitheStreet1Trainer4BeatenText:
 	done
 
 TitheStreet1Trainer4AfterText:
-	text "Hunger is honest."
-	line "The only liar on"
-	para "this street is the"
-	line "man giving you a"
-	para "tract."
+	text "Hunger is honest"
+	line "and it's the same"
+	para "in every zone. The"
+	line "only liar on this"
+	para "street is the man"
+	line "handing you a"
+	para "tract from 1840."
 	done
 
 TitheStreet1Trainer4AfterScript:
@@ -221,11 +238,14 @@ TitheStreet1Trainer4:
 	trainer T_BEGGAR, 128, EVENT_GEN_TITHE_STREET1_4, TitheStreet1Trainer4SeenText, TitheStreet1Trainer4BeatenText, 0, TitheStreet1Trainer4AfterScript
 
 TitheStreet1Trainer5SeenText:
-	text "Kafka understood"
-	line "the system. He"
-	para "just filed it"
-	line "under fiction. I"
-	para "file it under Q3."
+	text "I work in a"
+	line "government office"
+	para "from 1923 with a"
+	line "computer from"
+	para "2041. The forms"
+	line "still take six"
+	para "weeks. I find that"
+	line "very reassuring."
 	done
 
 TitheStreet1Trainer5BeatenText:
@@ -234,14 +254,16 @@ TitheStreet1Trainer5BeatenText:
 	para "body. For next of"
 	line "kin or the next"
 	para "audit, whichever"
-	line "comes first."
+	line "comes first, in"
+	para "whichever zone."
 	done
 
 TitheStreet1Trainer5AfterText:
 	text "Death is the final"
 	line "write off. It's"
 	para "the only line item"
-	line "nobody disputes."
+	line "that balances in"
+	para "all three zones."
 	done
 
 TitheStreet1Trainer5AfterScript:
@@ -256,31 +278,32 @@ TitheStreet1Trainer5:
 	trainer T_ACCOUNTANT, 128, EVENT_GEN_TITHE_STREET1_5, TitheStreet1Trainer5SeenText, TitheStreet1Trainer5BeatenText, 0, TitheStreet1Trainer5AfterScript
 
 TitheStreet1Trainer6SeenText:
-	text "They taught us"
-	line "that a badge is a"
-	para "promise to the"
-	line "public. The public"
-	para "is a rumor. The"
-	line "badge is real."
-	para "Guess which one I"
-	line "protect."
+	text "Quota is eleven"
+	line "arrests a week."
+	para "Thursdays the"
+	line "Overlap brings a"
+	para "few extras from"
+	line "the old century,"
+	para "so don't feel"
+	line "special."
 	done
 
 TitheStreet1Trainer6BeatenText:
-	text "Fine. Write it up."
-	line "Nobody will read"
-	para "it, but it's"
-	line "important that it"
-	para "exists."
+	text "Line of duty."
+	line "Which one? The one"
+	para "with overtime."
+	line "Which clock was I"
+	para "on? Put me down"
+	line "for all three."
 	done
 
 TitheStreet1Trainer6AfterText:
-	text "I'll write this as"
-	line "a fall down some"
-	para "stairs. The city"
-	line "has plenty of"
-	para "stairs and no"
-	line "witnesses."
+	text "I'll write this up"
+	line "as a fall down"
+	para "some stairs. The"
+	line "city has plenty"
+	para "and none of them"
+	line "are the same age."
 	done
 
 TitheStreet1Trainer6AfterScript:

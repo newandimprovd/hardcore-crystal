@@ -72,11 +72,12 @@ TitheStreet6Trainer0SeenText:
 	text "I sing about"
 	line "heaven because"
 	para "earth has no"
-	line "vacancies. The"
-	para "landlord says it's"
-	line "a metaphor. The"
-	para "landlord also sits"
-	line "in the front pew."
+	line "vacancies, in any"
+	para "century. The"
+	line "landlord says it's"
+	para "a metaphor. He"
+	line "sits in the front"
+	para "pew."
 	done
 
 TitheStreet6Trainer0BeatenText:
@@ -106,50 +107,50 @@ TitheStreet6Trainer0:
 	trainer T_CHOIR, 128, EVENT_GEN_TITHE_STREET6_0, TitheStreet6Trainer0SeenText, TitheStreet6Trainer0BeatenText, 0, TitheStreet6Trainer0AfterScript
 
 TitheStreet6Trainer1SeenText:
-	text "Diogenes told"
-	line "Alexander the"
-	para "Great to stand out"
-	line "of his sun. I'm"
-	para "asking you to"
-	line "stand out of my"
-	para "shade. Same"
-	line "dignity. Smaller"
-	para "empire."
+	text "Spare change?"
+	line "Spare a century."
+	para "I'll take either."
+	line "Right now I've got"
+	para "neither and a very"
+	line "good view of both."
 	done
 
 TitheStreet6Trainer1BeatenText:
 	text "I'm warm. Isn't"
-	line "that funny. I"
-	para "haven't been warm"
-	line "since the war."
+	line "that funny. First"
+	para "time since the"
+	line "Turn."
 	done
 
 TitheStreet6Trainer1:
 	trainer T_BEGGAR, 133, EVENT_GEN_TITHE_STREET6_1, TitheStreet6Trainer1SeenText, TitheStreet6Trainer1BeatenText, 0, TitheStreet6AfterScript
 
 TitheStreet6Trainer2SeenText:
-	text "Father says I have"
-	line "the voice of an"
-	para "angel. The angels,"
-	line "from what I can"
-	para "tell, are not"
-	line "being paid either."
+	text "Father says I've"
+	line "got the voice of"
+	para "an angel. A man"
+	line "from after told me"
+	para "the angels' pay is"
+	line "just as bad in his"
+	para "time."
 	done
 
 TitheStreet6Trainer2BeatenText:
 	text "I'm not sorry. I'm"
-	line "very, very tired"
-	para "of being sorry."
+	line "very tired of"
+	para "being sorry."
 	done
 
 TitheStreet6Trainer2AfterText:
 	text "The altar boy next"
 	line "to me sold his"
-	para "candles for"
-	line "sweets. He's the"
+	para "candles to a man"
+	line "from after for a"
+	para "coin of his own"
+	line "year. He's the"
 	para "only one who's"
-	line "actually learned"
-	para "how God works."
+	line "learned how God"
+	para "works."
 	done
 
 TitheStreet6Trainer2AfterScript:
@@ -180,12 +181,12 @@ TitheStreet6Trainer3:
 	trainer T_COP, 140, EVENT_GEN_TITHE_STREET6_3, TitheStreet6Trainer3SeenText, TitheStreet6Trainer3BeatenText, 0, TitheStreet6AfterScript
 
 TitheStreet6Trainer4SeenText:
-	text "My whole life is a"
-	line "rehearsal. The"
-	para "performance is"
-	line "always next week."
-	para "Next week is a"
-	line "rumour."
+	text "We rehearse for"
+	line "Sunday. Sunday's"
+	para "thirty hours long"
+	line "in the Parish. We"
+	para "rehearse the whole"
+	line "time."
 	done
 
 TitheStreet6Trainer4BeatenText:
@@ -200,10 +201,12 @@ TitheStreet6Trainer4BeatenText:
 TitheStreet6Trainer4AfterText:
 	text "The priest says"
 	line "the voice breaks"
-	para "at fourteen. I"
-	line "think it's the"
-	para "only honest thing"
-	line "a body does."
+	para "at fourteen. In"
+	line "the Parish it"
+	para "breaks at nineteen"
+	line "because the years"
+	para "run longer. I'm"
+	line "moving."
 	done
 
 TitheStreet6Trainer4AfterScript:
@@ -218,30 +221,31 @@ TitheStreet6Trainer4:
 	trainer T_CHOIR, 130, EVENT_GEN_TITHE_STREET6_4, TitheStreet6Trainer4SeenText, TitheStreet6Trainer4BeatenText, 0, TitheStreet6Trainer4AfterScript
 
 TitheStreet6Trainer5SeenText:
-	text "Max Weber said the"
-	line "Protestant ethic"
-	para "built capitalism."
-	line "I said it made the"
-	para "vault. We're both"
-	line "proud of the"
-	para "paperwork."
+	text "I lend in Lowtown"
+	line "time and collect"
+	para "in Parish time."
+	line "The extra eighteen"
+	para "hours are called"
+	line "interest."
 	done
 
 TitheStreet6Trainer5BeatenText:
-	text "I've always"
-	line "believed in"
-	para "diversification."
-	line "Please check my"
-	para "other bodies."
+	text "I always imagined"
+	line "someone would"
+	para "collect. I didn't"
+	line "think it would be"
+	para "so personal."
 	done
 
 TitheStreet6Trainer5AfterText:
-	text "Trust is a"
-	line "currency. I've"
-	para "counterfeited it"
-	line "for thirty years"
-	para "and nobody noticed"
-	line "the difference."
+	text "I used to dream I"
+	line "was rich. Now I"
+	para "dream I'm audited"
+	line "by a man from"
+	para "after. It's a"
+	line "nicer dream. It"
+	para "ends with someone"
+	line "caring."
 	done
 
 TitheStreet6Trainer5AfterScript:
@@ -257,26 +261,31 @@ TitheStreet6Trainer5:
 
 TitheStreet6Trainer6SeenText:
 	text "I play for tips."
-	line "Last month I made"
-	para "eleven dollars and"
-	line "a button. The"
-	para "button was the"
-	line "most sincere thing"
-	para "anyone gave me."
+	line "Last month I got"
+	para "eleven dollars, a"
+	line "button and a coin"
+	para "from the year"
+	line "2080. The coin was"
+	para "the most sincere"
+	line "thing anyone gave"
+	para "me."
 	done
 
 TitheStreet6Trainer6BeatenText:
 	text "Play it at my"
 	line "funeral. Don't"
 	para "play it well."
-	line "Nobody ever did."
+	line "Nobody ever has,"
+	para "in any century."
 	done
 
 TitheStreet6Trainer6AfterText:
 	text "Somebody dropped a"
 	line "button in my case"
-	para "again. I'm keeping"
-	line "the button."
+	para "again. It's from"
+	line "the year 2080. I'm"
+	para "keeping the"
+	line "button."
 	done
 
 TitheStreet6Trainer6AfterScript:
