@@ -72,100 +72,167 @@ TitheStreet8AfterScript:
 	end
 
 TitheStreet8Trainer0SeenText:
-	text "I pay six thousand"
-	line "a month for a"
-	para "closet. I need"
-	line "this win."
+	text "I don't have a"
+	line "plan. Plans are"
+	para "for people with a"
+	line "future. I have"
+	para "Tuesday. Tuesday's"
+	line "plenty."
 	done
 
 TitheStreet8Trainer0BeatenText:
-	text "Every loss is a"
-	line "lesson. I've"
-	para "learned nothing."
-	line "It's very"
-	para "consistent."
+	text "Tell nobody."
+	line "Nobody's the only"
+	para "one who'd listen"
+	line "anyway."
 	done
 
+TitheStreet8Trainer0AfterText:
+	text "I tagged every"
+	line "wall in the"
+	para "district. They"
+	line "paint over it by"
+	para "morning. We have"
+	line "an arrangement."
+	para "They need me to"
+	line "keep painting."
+	done
+
+TitheStreet8Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer0:
-	trainer T_HOODIE, 128, EVENT_GEN_TITHE_STREET8_0, TitheStreet8Trainer0SeenText, TitheStreet8Trainer0BeatenText, 0, TitheStreet8AfterScript
+	trainer T_HOODIE, 128, EVENT_GEN_TITHE_STREET8_0, TitheStreet8Trainer0SeenText, TitheStreet8Trainer0BeatenText, 0, TitheStreet8Trainer0AfterScript
 
 TitheStreet8Trainer1SeenText:
-	text "Do you have a"
-	line "permit for that"
-	para "face? No? That's a"
-	line "fine."
+	text "Rent is the only"
+	line "honest religion."
+	para "You can see your"
+	line "god, he has an"
+	para "address, and he"
+	line "comes on the first"
+	para "of the month."
 	done
 
 TitheStreet8Trainer1BeatenText:
-	text "Oh. It's quieter"
-	line "than I expected."
-	para "Hello."
+	text "My lawyers will"
+	line "call yours. Yours,"
+	para "I mean. Your"
+	line "lawyer is dead."
+	para "That's their"
+	line "problem."
 	done
 
+TitheStreet8Trainer1AfterText:
+	text "The thing about"
+	line "owning everything"
+	para "is nobody ever"
+	line "stops to ask if"
+	para "you're all right."
+	done
+
+TitheStreet8Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer1:
-	trainer T_SUIT, 134, EVENT_GEN_TITHE_STREET8_1, TitheStreet8Trainer1SeenText, TitheStreet8Trainer1BeatenText, 0, TitheStreet8AfterScript
+	trainer T_SUIT, 134, EVENT_GEN_TITHE_STREET8_1, TitheStreet8Trainer1SeenText, TitheStreet8Trainer1BeatenText, 0, TitheStreet8Trainer1AfterScript
 
 TitheStreet8Trainer2SeenText:
-	text "You have the right"
-	line "to remain broke."
-	para "Everything you say"
-	line "may be billed."
+	text "A recession is"
+	line "when the poor get"
+	para "noticed. The rest"
+	line "of the time it's"
+	para "just economics."
 	done
 
 TitheStreet8Trainer2BeatenText:
-	text "I smelled like a"
-	line "victory and now I"
-	para "smell like the"
-	line "gutter. It was a"
-	para "short trip."
+	text "My bonus is"
+	line "cancelled. I"
+	para "understand. It's"
+	line "an unusual way to"
+	para "read a performance"
+	line "review."
 	done
 
 TitheStreet8Trainer2:
 	trainer T_SUIT, 135, EVENT_GEN_TITHE_STREET8_2, TitheStreet8Trainer2SeenText, TitheStreet8Trainer2BeatenText, 0, TitheStreet8AfterScript
 
 TitheStreet8Trainer3SeenText:
-	text "Another traveller."
-	line "Another lost soul."
-	para "Another fight I'm"
-	line "going to enjoy"
-	para "more than I"
-	line "should."
+	text "Gentrification is"
+	line "just compound"
+	para "interest wearing"
+	line "an apron. I'd love"
+	para "to give you the"
+	line "tour. The tour is"
+	para "a fight."
 	done
 
 TitheStreet8Trainer3BeatenText:
-	text "The cathedral will"
-	line "stand and I won't."
-	para "Seems about right."
+	text "Nothing personal."
+	line "That's what I say"
+	para "before I ruin"
+	line "people. It sounds"
+	para "different from"
+	line "this side."
 	done
 
 TitheStreet8Trainer3:
 	trainer T_SUIT, 136, EVENT_GEN_TITHE_STREET8_3, TitheStreet8Trainer3SeenText, TitheStreet8Trainer3BeatenText, 0, TitheStreet8AfterScript
 
 TitheStreet8Trainer4SeenText:
-	text "I wear a collar"
-	line "because it hides"
-	para "the bruise. Don't"
-	line "ask who put it"
-	para "there."
+	text "I busk outside the"
+	line "cathedral because"
+	para "the acoustics are"
+	line "holy and the"
+	para "bishops are deaf."
 	done
 
 TitheStreet8Trainer4BeatenText:
-	text "Please don't take"
-	line "my wallet. Wait,"
-	para "you already did."
+	text "Take the guitar."
+	line "It has four"
+	para "strings left and"
+	line "two of them lie."
 	done
 
+TitheStreet8Trainer4AfterText:
+	text "I wrote a hymn"
+	line "about this city."
+	para "The clergy loved"
+	line "it and asked for a"
+	para "version without"
+	line "the words."
+	done
+
+TitheStreet8Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer4:
-	trainer T_BUSKER, 129, EVENT_GEN_TITHE_STREET8_4, TitheStreet8Trainer4SeenText, TitheStreet8Trainer4BeatenText, 0, TitheStreet8AfterScript
+	trainer T_BUSKER, 129, EVENT_GEN_TITHE_STREET8_4, TitheStreet8Trainer4SeenText, TitheStreet8Trainer4BeatenText, 0, TitheStreet8Trainer4AfterScript
 
 TitheStreet8Trainer5SeenText:
-	text "Doubt is a gift,"
-	line "my child. I sell"
-	para "the cure for it."
-	line "It comes in a"
-	para "collection plate"
-	line "and it is not"
-	para "returnable."
+	text "Augustine said the"
+	line "city of God and"
+	para "the city of man"
+	line "are tangled"
+	para "together until the"
+	line "end. I run the"
+	para "tangle. The fee is"
+	line "modest."
 	done
 
 TitheStreet8Trainer5BeatenText:
@@ -178,13 +245,12 @@ TitheStreet8Trainer5BeatenText:
 	done
 
 TitheStreet8Trainer5AfterText:
-	text "There's a rumour"
-	line "that the bells"
-	para "ring themselves"
-	line "when someone dies."
-	para "They do. I've been"
-	line "oiling the ropes"
-	para "since morning."
+	text "Mercy comes from"
+	line "the Latin for"
+	para "wages, you know. I"
+	line "have always found"
+	para "that very honest"
+	line "of it."
 	done
 
 TitheStreet8Trainer5AfterScript:

@@ -38,29 +38,27 @@ TitheStreet3AfterScript:
 	end
 
 TitheStreet3Trainer0SeenText:
-	text "Rent is the only"
-	line "honest religion."
-	para "You can see your"
-	line "god, he has an"
-	para "address, and he"
-	line "comes on the first"
-	para "of the month."
+	text "Look at that"
+	line "skyline. Every"
+	para "light is a family"
+	line "I could ruin"
+	para "before breakfast."
+	line "I say so with"
+	para "great respect."
 	done
 
 TitheStreet3Trainer0BeatenText:
-	text "Take the keys."
-	line "They open a door"
-	para "you can't afford,"
-	line "in a city you"
-	para "shouldn't live in."
+	text "Tell the board I"
+	line "fought. Tell them"
+	para "I made it"
+	line "quarterly."
 	done
 
 TitheStreet3Trainer0AfterText:
-	text "My father said a"
-	line "man's worth is"
-	para "what he can hold."
-	line "I held too much."
-	para "It leaked."
+	text "I never met the"
+	line "man who owns me."
+	para "His secretary says"
+	line "he's thrilled."
 	done
 
 TitheStreet3Trainer0AfterScript:
@@ -75,30 +73,31 @@ TitheStreet3Trainer0:
 	trainer T_SUIT, 130, EVENT_GEN_TITHE_STREET3_0, TitheStreet3Trainer0SeenText, TitheStreet3Trainer0BeatenText, 0, TitheStreet3Trainer0AfterScript
 
 TitheStreet3Trainer1SeenText:
-	text "I own the building"
-	line "you were born in,"
-	para "the building"
-	line "you'll be buried"
-	para "from, and the"
-	line "lease on the"
-	para "grave. Synergy."
+	text "Every window in"
+	line "this tower is a"
+	para "slot I could fill"
+	line "with a person or a"
+	para "plant. Plants"
+	line "never complain."
+	para "I'm lobbying the"
+	line "board."
 	done
 
 TitheStreet3Trainer1BeatenText:
-	text "My lawyers will"
-	line "call yours. Yours,"
-	para "I mean. Your"
-	line "lawyer is dead."
-	para "That's their"
-	line "problem."
+	text "I feel cheated."
+	line "I'd like to speak"
+	para "to a manager. Oh,"
+	line "that was me."
 	done
 
 TitheStreet3Trainer1AfterText:
-	text "The thing about"
-	line "owning everything"
-	para "is nobody ever"
-	line "stops to ask if"
-	para "you're all right."
+	text "Every contract I"
+	line "signed had a"
+	para "clause about"
+	line "happiness. I"
+	para "assumed it was"
+	line "boilerplate. It"
+	para "was a trapdoor."
 	done
 
 TitheStreet3Trainer1AfterScript:
@@ -113,45 +112,67 @@ TitheStreet3Trainer1:
 	trainer T_SUIT, 131, EVENT_GEN_TITHE_STREET3_1, TitheStreet3Trainer1SeenText, TitheStreet3Trainer1BeatenText, 0, TitheStreet3Trainer1AfterScript
 
 TitheStreet3Trainer2SeenText:
-	text "I saw you stare at"
-	line "my Pokemon."
-	para "That'll be forty"
-	line "dollars."
+	text "My quota is eleven"
+	line "arrests a week and"
+	para "the city has one"
+	line "decent person"
+	para "left. You look"
+	line "like a decent"
+	para "person. Sorry."
+	line "It's arithmetic."
 	done
 
 TitheStreet3Trainer2BeatenText:
-	text "Look at that. A"
-	line "man down and a"
-	para "city that doesn't"
-	line "care. A postcard."
+	text "Put me down as"
+	line "resisting. I want"
+	para "it on record that"
+	line "it was the only"
+	para "thing I ever did"
+	line "right."
 	done
 
+TitheStreet3Trainer2AfterText:
+	text "Don't tell the"
+	line "captain I lost. He"
+	para "bets against us"
+	line "and he's losing"
+	para "the bet."
+	done
+
+TitheStreet3Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet3Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet3Trainer2:
-	trainer T_COP, 134, EVENT_GEN_TITHE_STREET3_2, TitheStreet3Trainer2SeenText, TitheStreet3Trainer2BeatenText, 0, TitheStreet3AfterScript
+	trainer T_COP, 134, EVENT_GEN_TITHE_STREET3_2, TitheStreet3Trainer2SeenText, TitheStreet3Trainer2BeatenText, 0, TitheStreet3Trainer2AfterScript
 
 TitheStreet3Trainer3SeenText:
-	text "Diogenes told"
-	line "Alexander the"
-	para "Great to stand out"
-	line "of his sun. I'm"
-	para "asking you to"
-	line "stand out of my"
-	para "shade. Same"
-	line "dignity. Smaller"
-	para "empire."
+	text "Everyone says"
+	line "they'd give if"
+	para "they could. I've"
+	line "never met anyone"
+	para "who could."
 	done
 
 TitheStreet3Trainer3BeatenText:
-	text "Tell the cold I'll"
-	line "be a while."
+	text "I forgive you."
+	line "It's a luxury I"
+	para "never had to pay"
+	line "for."
 	done
 
 TitheStreet3Trainer3AfterText:
-	text "I keep a blanket"
-	line "for the dead."
-	para "There's no use for"
-	line "it but someone"
-	para "should have it."
+	text "The rich have"
+	line "lawyers. The poor"
+	para "have each other. I"
+	line "have a pigeon,"
+	para "who's loyal and"
+	line "eats more than he"
+	para "should."
 	done
 
 TitheStreet3Trainer3AfterScript:
@@ -166,36 +187,63 @@ TitheStreet3Trainer3:
 	trainer T_BEGGAR, 130, EVENT_GEN_TITHE_STREET3_3, TitheStreet3Trainer3SeenText, TitheStreet3Trainer3BeatenText, 0, TitheStreet3Trainer3AfterScript
 
 TitheStreet3Trainer4SeenText:
-	text "Quiet down. The"
-	line "choir is"
-	para "rehearsing the"
-	line "ransom note."
+	text "I counted every"
+	line "person in this"
+	para "district. The"
+	line "number falls every"
+	para "year and the"
+	line "budget stays the"
+	para "same. That's"
+	line "efficiency."
 	done
 
 TitheStreet3Trainer4BeatenText:
-	text "I'll be in the"
-	line "vestibule, weeping"
-	para "professionally."
+	text "You've balanced"
+	line "the books."
+	para "Violently, but"
+	line "balanced."
 	done
 
 TitheStreet3Trainer4:
 	trainer T_ACCOUNTANT, 129, EVENT_GEN_TITHE_STREET3_4, TitheStreet3Trainer4SeenText, TitheStreet3Trainer4BeatenText, 0, TitheStreet3AfterScript
 
 TitheStreet3Trainer5SeenText:
-	text "Your aura is bad."
-	line "I mean the smell."
-	para "Anyway, battle."
+	text "I once arrested a"
+	line "man for loitering"
+	para "in his own cell."
+	line "The paperwork was"
+	para "lovely. We framed"
+	line "it."
 	done
 
 TitheStreet3Trainer5BeatenText:
-	text "It was a good"
-	line "fight. It was a"
-	para "bad fight. It was"
-	line "one of those."
+	text "The strange thing"
+	line "is I feel nothing."
+	para "I assumed the"
+	line "pension would be"
+	para "in there"
+	line "somewhere."
 	done
 
+TitheStreet3Trainer5AfterText:
+	text "You're not the"
+	line "first thing that's"
+	para "gone wrong here."
+	line "You're just the"
+	para "first that told me"
+	line "before it did."
+	done
+
+TitheStreet3Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet3Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet3Trainer5:
-	trainer T_COP, 135, EVENT_GEN_TITHE_STREET3_5, TitheStreet3Trainer5SeenText, TitheStreet3Trainer5BeatenText, 0, TitheStreet3AfterScript
+	trainer T_COP, 135, EVENT_GEN_TITHE_STREET3_5, TitheStreet3Trainer5SeenText, TitheStreet3Trainer5BeatenText, 0, TitheStreet3Trainer5AfterScript
 
 TitheStreet3_MapEvents:
 	db 0, 0 ; filler

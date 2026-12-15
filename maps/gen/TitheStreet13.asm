@@ -33,53 +33,74 @@ TitheStreet13AfterScript:
 	end
 
 TitheStreet13Trainer0SeenText:
-	text "You look"
-	line "unaccompanied. Let"
-	para "me fix that with a"
-	line "bruise."
+	text "Camus said imagine"
+	line "Sisyphus happy."
+	para "I'm trying. The"
+	line "boulder is rent"
+	para "and the hill is"
+	line "this block."
 	done
 
 TitheStreet13Trainer0BeatenText:
-	text "Mercy! I have"
-	line "children! Okay,"
-	para "one child, and"
-	line "he's a lawyer."
+	text "It's not so bad"
+	line "down here. About"
+	para "the same as up"
+	line "there. Quieter."
 	done
 
 TitheStreet13Trainer0:
 	trainer T_HOODIE, 130, EVENT_GEN_TITHE_STREET13_0, TitheStreet13Trainer0SeenText, TitheStreet13Trainer0BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer1SeenText:
-	text "I confessed to"
-	line "everything this"
-	para "morning. I have a"
-	line "clean slate and a"
-	para "full tank."
+	text "Weber said the"
+	line "state holds the"
+	para "monopoly on"
+	line "legitimate"
+	para "violence. I'm a"
+	line "subsidiary. The"
+	para "franchise fee is"
+	line "reasonable."
 	done
 
 TitheStreet13Trainer1BeatenText:
-	text "My mom told me"
-	line "about people like"
-	para "you. She was too"
-	line "optimistic."
+	text "I always knew I'd"
+	line "be paid in kind."
 	done
 
+TitheStreet13Trainer1AfterText:
+	text "The thing about"
+	line "debt is the"
+	para "interest outlives"
+	line "the debtor. It's"
+	para "the closest thing"
+	line "I've seen to an"
+	para "immortal soul."
+	done
+
+TitheStreet13Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet13Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet13Trainer1:
-	trainer T_ENFORCER, 128, EVENT_GEN_TITHE_STREET13_1, TitheStreet13Trainer1SeenText, TitheStreet13Trainer1BeatenText, 0, TitheStreet13AfterScript
+	trainer T_ENFORCER, 128, EVENT_GEN_TITHE_STREET13_1, TitheStreet13Trainer1SeenText, TitheStreet13Trainer1BeatenText, 0, TitheStreet13Trainer1AfterScript
 
 TitheStreet13Trainer2SeenText:
-	text "I lost my faith in"
-	line "the elevator. It"
-	para "stopped between"
-	line "floors. So did my"
-	para "faith."
+	text "I'm not corrupt."
+	line "I'm just very good"
+	para "at accepting"
+	line "gifts. Hand it"
+	para "over."
 	done
 
 TitheStreet13Trainer2BeatenText:
-	text "Great. Now I have"
-	line "to explain this to"
-	para "my insurance. And"
-	line "my mistress."
+	text "Take my wallet."
+	line "It's empty. Take"
+	para "the receipt. It's"
+	line "worse."
 	done
 
 TitheStreet13Trainer2:
@@ -122,35 +143,36 @@ TitheStreet13Trainer3:
 	trainer T_CHOIR, 131, EVENT_GEN_TITHE_STREET13_3, TitheStreet13Trainer3SeenText, TitheStreet13Trainer3BeatenText, 0, TitheStreet13Trainer3AfterScript
 
 TitheStreet13Trainer4SeenText:
-	text "Citizen, you have"
-	line "been selected. Not"
-	para "for anything good."
-	line "Just selected."
+	text "Everyone dreams of"
+	line "being free. Nobody"
+	para "dreams of being"
+	line "solvent. I make a"
+	para "living from the"
+	line "gap."
 	done
 
 TitheStreet13Trainer4BeatenText:
-	text "My Pokemon fought"
-	line "bravely. It's hard"
-	para "to say the same"
-	line "for me."
+	text "Eh. At least this"
+	line "ends the sermon."
 	done
 
 TitheStreet13Trainer4:
 	trainer T_BANKER, 134, EVENT_GEN_TITHE_STREET13_4, TitheStreet13Trainer4SeenText, TitheStreet13Trainer4BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer5SeenText:
-	text "A cop told me to"
-	line "stand here and"
-	para "look scary. It's"
-	line "not working, is"
-	para "it."
+	text "Spare change?"
+	line "Spare anything."
+	para "I'm not proud."
+	line "Pride was the"
+	para "first thing they"
+	line "repossessed."
 	done
 
 TitheStreet13Trainer5BeatenText:
-	text "That's the third"
-	line "time this week. I"
-	para "need a hobby that"
-	line "doesn't bleed."
+	text "I don't have the"
+	line "faith for a"
+	para "comeback. Or the"
+	line "cash."
 	done
 
 TitheStreet13Trainer5:

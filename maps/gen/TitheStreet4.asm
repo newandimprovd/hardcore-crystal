@@ -36,40 +36,45 @@ TitheStreet4AfterScript:
 	end
 
 TitheStreet4Trainer0SeenText:
-	text "I put my whole"
-	line "life savings into"
-	para "scaffolding. It's"
-	line "going great."
+	text "Foucault wrote"
+	line "that the prison"
+	para "manufactures the"
+	line "criminals it"
+	para "claims to cure. We"
+	line "keep the book at"
+	para "the front desk as"
+	line "a mission"
+	para "statement."
 	done
 
 TitheStreet4Trainer0BeatenText:
-	text "Another one for"
-	line "the pile. At least"
-	para "I'm on top."
+	text "You hit like"
+	line "you're on"
+	para "commission. Don't"
+	line "worry. I've been"
+	para "dead on the inside"
+	line "longer than I've"
+	para "been a cop."
 	done
 
 TitheStreet4Trainer0:
 	trainer T_COP, 136, EVENT_GEN_TITHE_STREET4_0, TitheStreet4Trainer0SeenText, TitheStreet4Trainer0BeatenText, 0, TitheStreet4AfterScript
 
 TitheStreet4Trainer1SeenText:
-	text "Confession is the"
-	line "oldest database on"
-	para "earth. You tell me"
-	line "your sins and I"
-	para "tell the district"
-	line "who owes whom. We"
-	para "call it"
-	line "forgiveness. It"
-	para "balances."
+	text "The parish rolls"
+	line "were burned in a"
+	para "fire last spring."
+	line "We were very"
+	para "sorry. We are also"
+	line "now owed by"
+	para "everyone."
 	done
 
 TitheStreet4Trainer1BeatenText:
-	text "So the sermon ends"
-	line "the way every"
-	para "sermon does. With"
-	line "someone looking at"
-	para "the ceiling and"
-	line "waiting."
+	text "I forgive you. It"
+	line "costs nothing,"
+	para "which is why I do"
+	line "it so often."
 	done
 
 TitheStreet4Trainer1AfterText:
@@ -130,29 +135,30 @@ TitheStreet4Trainer2:
 	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4Trainer2AfterScript
 
 TitheStreet4Trainer3SeenText:
-	text "I was a respected"
-	line "man once. Then I"
-	para "became a cheap"
-	line "one. The city has"
-	para "no price for"
-	line "respected."
+	text "The meek shall"
+	line "inherit the earth."
+	para "I've been in that"
+	line "queue eleven"
+	para "years. The queue"
+	line "is a damp"
+	para "pavement."
 	done
 
 TitheStreet4Trainer3BeatenText:
-	text "I'm warm. Isn't"
-	line "that funny. I"
-	para "haven't been warm"
-	line "since the war."
+	text "Tell them I died"
+	line "in the open. It's"
+	para "cheaper than"
+	line "indoors."
 	done
 
 TitheStreet4Trainer3AfterText:
-	text "The priest gives"
-	line "me a coin on"
-	para "Sundays. I give it"
-	line "back on Mondays."
-	para "We both feel"
-	line "generous and"
-	para "nothing changes."
+	text "I was a clerk. I"
+	line "counted other"
+	para "people's money for"
+	line "thirty years. My"
+	para "own was always"
+	line "short by one"
+	para "digit."
 	done
 
 TitheStreet4Trainer3AfterScript:
@@ -175,28 +181,46 @@ TitheStreet4Trainer4SeenText:
 	done
 
 TitheStreet4Trainer4BeatenText:
-	text "I feel cheated."
-	line "I'd like to speak"
-	para "to a manager. Oh,"
-	line "that was me."
+	text "You're fired. No"
+	line "wait, that's me."
+	para "I've been doing it"
+	line "backwards."
 	done
 
+TitheStreet4Trainer4AfterText:
+	text "The city sold me"
+	line "the air rights. I"
+	para "never found a way"
+	line "to breathe them."
+	done
+
+TitheStreet4Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer4:
-	trainer T_SUIT, 132, EVENT_GEN_TITHE_STREET4_4, TitheStreet4Trainer4SeenText, TitheStreet4Trainer4BeatenText, 0, TitheStreet4AfterScript
+	trainer T_SUIT, 132, EVENT_GEN_TITHE_STREET4_4, TitheStreet4Trainer4SeenText, TitheStreet4Trainer4BeatenText, 0, TitheStreet4Trainer4AfterScript
 
 TitheStreet4Trainer5SeenText:
-	text "The city has a"
-	line "heart, it says"
-	para "here. I have the"
-	line "receipt for the"
-	para "heart."
+	text "Heraclitus said"
+	line "you can't step in"
+	para "the same river"
+	line "twice. I've"
+	para "stepped in the"
+	line "same puddle eleven"
+	para "years running."
+	line "Different river,"
+	para "same wet."
 	done
 
 TitheStreet4Trainer5BeatenText:
-	text "You're the first"
-	line "honest person I've"
-	para "met here. It was"
-	line "terrifying."
+	text "Don't bury me in"
+	line "this city. Feed me"
+	para "to the road."
 	done
 
 TitheStreet4Trainer5:

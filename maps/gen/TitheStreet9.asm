@@ -39,8 +39,25 @@ TitheStreet9Trainer0BeatenText:
 	line "good view of you."
 	done
 
+TitheStreet9Trainer0AfterText:
+	text "They'll say I fell"
+	line "on a rosary."
+	para "They'll say it"
+	line "with a straight"
+	para "face and a long"
+	line "one."
+	done
+
+TitheStreet9Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer0:
-	trainer T_NUN, 132, EVENT_GEN_TITHE_STREET9_0, TitheStreet9Trainer0SeenText, TitheStreet9Trainer0BeatenText, 0, TitheStreet9AfterScript
+	trainer T_NUN, 132, EVENT_GEN_TITHE_STREET9_0, TitheStreet9Trainer0SeenText, TitheStreet9Trainer0BeatenText, 0, TitheStreet9Trainer0AfterScript
 
 TitheStreet9Trainer1SeenText:
 	text "I used to believe."
@@ -51,19 +68,20 @@ TitheStreet9Trainer1SeenText:
 	done
 
 TitheStreet9Trainer1BeatenText:
-	text "I forgive you. It"
-	line "costs nothing,"
-	para "which is why I do"
-	line "it so often."
+	text "Heaven appears to"
+	line "be a long queue."
+	para "Here at least the"
+	line "queue has a roof."
 	done
 
 TitheStreet9Trainer1AfterText:
-	text "Mercy comes from"
-	line "the Latin for"
-	para "wages, you know. I"
-	line "have always found"
-	para "that very honest"
-	line "of it."
+	text "I've buried more"
+	line "people than I've"
+	para "baptised. The"
+	line "numbers are the"
+	para "only thing in this"
+	line "church I don't"
+	para "make up."
 	done
 
 TitheStreet9Trainer1AfterScript:
@@ -78,12 +96,13 @@ TitheStreet9Trainer1:
 	trainer T_PRIEST, 131, EVENT_GEN_TITHE_STREET9_1, TitheStreet9Trainer1SeenText, TitheStreet9Trainer1BeatenText, 0, TitheStreet9Trainer1AfterScript
 
 TitheStreet9Trainer2SeenText:
-	text "Why does God allow"
-	line "suffering? A free"
-	para "market in grief. I"
-	line "merely arrived"
-	para "early and bought"
-	line "up the pews."
+	text "Doubt is a gift,"
+	line "my child. I sell"
+	para "the cure for it."
+	line "It comes in a"
+	para "collection plate"
+	line "and it is not"
+	para "returnable."
 	done
 
 TitheStreet9Trainer2BeatenText:
@@ -95,35 +114,54 @@ TitheStreet9Trainer2BeatenText:
 	line "on time."
 	done
 
+TitheStreet9Trainer2AfterText:
+	text "I taught a hundred"
+	line "boys to pray."
+	para "Ninety were"
+	line "afraid. Ten were"
+	para "ambitious. Both"
+	line "groups sing very"
+	para "loudly."
+	done
+
+TitheStreet9Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer2:
-	trainer T_PRIEST, 132, EVENT_GEN_TITHE_STREET9_2, TitheStreet9Trainer2SeenText, TitheStreet9Trainer2BeatenText, 0, TitheStreet9AfterScript
+	trainer T_PRIEST, 132, EVENT_GEN_TITHE_STREET9_2, TitheStreet9Trainer2SeenText, TitheStreet9Trainer2BeatenText, 0, TitheStreet9Trainer2AfterScript
 
 TitheStreet9Trainer3SeenText:
-	text "A bishop once told"
-	line "me to turn the"
-	para "other cheek. So I"
-	line "hit him with the"
-	para "first."
+	text "I keep a cup and"
+	line "the cup keeps me."
+	para "It's the most"
+	line "stable"
+	para "relationship I've"
+	line "ever had."
 	done
 
 TitheStreet9Trainer3BeatenText:
-	text "My team is the"
-	line "only honest thing"
-	para "I own. Be kind to"
-	line "them."
+	text "I'll take the"
+	line "blow. Free things"
+	para "are scarce."
 	done
 
 TitheStreet9Trainer3:
 	trainer T_BEGGAR, 134, EVENT_GEN_TITHE_STREET9_3, TitheStreet9Trainer3SeenText, TitheStreet9Trainer3BeatenText, 0, TitheStreet9AfterScript
 
 TitheStreet9Trainer4SeenText:
-	text "The parish rolls"
-	line "were burned in a"
-	para "fire last spring."
-	line "We were very"
-	para "sorry. We are also"
-	line "now owed by"
-	para "everyone."
+	text "Nietzsche called"
+	line "Christianity a"
+	para "slave morality. I"
+	line "find that very"
+	para "flattering. Slaves"
+	line "are loyal and they"
+	para "show up on"
+	line "Sundays."
 	done
 
 TitheStreet9Trainer4BeatenText:
@@ -135,20 +173,41 @@ TitheStreet9Trainer4BeatenText:
 	line "just louder."
 	done
 
+TitheStreet9Trainer4AfterText:
+	text "My predecessor was"
+	line "found at the"
+	para "bottom of the bell"
+	line "tower. The inquiry"
+	para "said gravity. The"
+	line "congregation said"
+	para "grace."
+	done
+
+TitheStreet9Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer4:
-	trainer T_PRIEST, 133, EVENT_GEN_TITHE_STREET9_4, TitheStreet9Trainer4SeenText, TitheStreet9Trainer4BeatenText, 0, TitheStreet9AfterScript
+	trainer T_PRIEST, 133, EVENT_GEN_TITHE_STREET9_4, TitheStreet9Trainer4SeenText, TitheStreet9Trainer4BeatenText, 0, TitheStreet9Trainer4AfterScript
 
 TitheStreet9Trainer5SeenText:
-	text "Look at this city."
-	line "Look at it! Now"
-	para "look at my team"
-	line "instead."
+	text "I was a respected"
+	line "man once. Then I"
+	para "became a cheap"
+	line "one. The city has"
+	para "no price for"
+	line "respected."
 	done
 
 TitheStreet9Trainer5BeatenText:
-	text "I can stop"
-	line "anytime. I proved"
-	para "it just now."
+	text "Heaven rejected my"
+	line "application twice."
+	para "Maybe you can pull"
+	line "strings."
 	done
 
 TitheStreet9Trainer5:

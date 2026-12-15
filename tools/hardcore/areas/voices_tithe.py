@@ -193,3 +193,14 @@ VOICES = {
         ],
     ),
 }
+
+
+def _merge():
+    from .voices_tithe_b import MORE
+    for cls, kinds in MORE.items():
+        d = VOICES.setdefault(cls, {})
+        for kind, lines in kinds.items():
+            d.setdefault(kind, []).extend(lines)
+
+
+_merge()

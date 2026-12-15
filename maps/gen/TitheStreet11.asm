@@ -42,83 +42,86 @@ TitheStreet11AfterScript:
 	end
 
 TitheStreet11Trainer0SeenText:
-	text "The inspector said"
-	line "the building was"
-	para "condemned. So is"
-	line "my mood."
+	text "My ex took the"
+	line "apartment, the dog"
+	para "and my will. I"
+	line "kept the team."
 	done
 
 TitheStreet11Trainer0BeatenText:
-	text "I should have"
-	line "joined the choir."
-	para "They never get"
-	line "beaten."
+	text "Look at that. A"
+	line "man down and a"
+	para "city that doesn't"
+	line "care. A postcard."
 	done
 
 TitheStreet11Trainer0:
 	trainer T_COP, 142, EVENT_GEN_TITHE_STREET11_0, TitheStreet11Trainer0SeenText, TitheStreet11Trainer0BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer1SeenText:
-	text "Your shoes cost"
-	line "more than my rent."
-	para "I'm taking them as"
-	line "a deposit."
+	text "If there is no"
+	line "God, who counts"
+	para "the collection? I"
+	line "do. I count it"
+	para "nightly. That is"
+	line "the proof."
 	done
 
 TitheStreet11Trainer1BeatenText:
-	text "No more bells."
-	line "Please. No more"
-	para "bells."
+	text "So the sermon ends"
+	line "the way every"
+	para "sermon does. With"
+	line "someone looking at"
+	para "the ceiling and"
+	line "waiting."
 	done
 
 TitheStreet11Trainer1:
 	trainer T_PRIEST, 135, EVENT_GEN_TITHE_STREET11_1, TitheStreet11Trainer1SeenText, TitheStreet11Trainer1BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer2SeenText:
-	text "God sees"
-	line "everything, they"
-	para "say. I hope He's"
-	line "looking away right"
-	para "now."
+	text "Philanthropy is"
+	line "rent paid to your"
+	para "conscience. Mine"
+	line "is current through"
+	para "March."
 	done
 
 TitheStreet11Trainer2BeatenText:
-	text "You've done me a"
-	line "favour. I had a"
-	para "meeting at three."
-	line "I hate the"
-	para "meeting."
+	text "I'll be in the"
+	line "vestibule, weeping"
+	para "professionally."
 	done
 
 TitheStreet11Trainer2:
 	trainer T_SUIT, 137, EVENT_GEN_TITHE_STREET11_2, TitheStreet11Trainer2SeenText, TitheStreet11Trainer2BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer3SeenText:
-	text "Capital has no"
-	line "loyalty and no"
-	para "skin. I am its"
-	line "representative, so"
-	para "naturally I am"
-	line "very proud of the"
-	para "arrangement."
+	text "Debt is the only"
+	line "sacrament that"
+	para "compounds. Baptism"
+	line "fades. Communion"
+	para "fades. A good"
+	line "mortgage grows in"
+	para "the dark."
 	done
 
 TitheStreet11Trainer3BeatenText:
-	text "That wasn't a fair"
-	line "fight. It was a"
-	para "hostile"
-	line "liquidation, and I"
-	para "regret not seeing"
-	line "the signs."
+	text "I accept the loss."
+	line "Please note that"
+	para "the loss is"
+	line "accepted at the"
+	para "prevailing rate."
 	done
 
 TitheStreet11Trainer3AfterText:
-	text "I loved a woman"
-	line "once. She asked me"
-	para "to value her. I"
-	line "returned a number."
-	para "She didn't take"
-	line "the offer."
+	text "The vault is"
+	line "empty. I know"
+	para "because I'm the"
+	line "one who emptied"
+	para "it. Nobody ever"
+	line "asks the banker"
+	para "where it went."
 	done
 
 TitheStreet11Trainer3AfterScript:
@@ -133,57 +136,81 @@ TitheStreet11Trainer3:
 	trainer T_BANKER, 131, EVENT_GEN_TITHE_STREET11_3, TitheStreet11Trainer3SeenText, TitheStreet11Trainer3BeatenText, 0, TitheStreet11Trainer3AfterScript
 
 TitheStreet11Trainer4SeenText:
-	text "I got this job"
-	line "when the last guy"
-	para "stopped coming in."
-	line "He's in the"
-	para "foundation."
+	text "I own the building"
+	line "you were born in,"
+	para "the building"
+	line "you'll be buried"
+	para "from, and the"
+	line "lease on the"
+	para "grave. Synergy."
 	done
 
 TitheStreet11Trainer4BeatenText:
-	text "The rent was never"
-	line "going to be paid."
-	para "Thank you for the"
-	line "honesty."
+	text "It was a good"
+	line "fight. It was a"
+	para "bad fight. It was"
+	line "one of those."
 	done
 
 TitheStreet11Trainer4:
 	trainer T_SUIT, 138, EVENT_GEN_TITHE_STREET11_4, TitheStreet11Trainer4SeenText, TitheStreet11Trainer4BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer5SeenText:
-	text "Everyone dreams of"
-	line "being free. Nobody"
-	para "dreams of being"
-	line "solvent. I make a"
-	para "living from the"
-	line "gap."
+	text "Capital has no"
+	line "loyalty and no"
+	para "skin. I am its"
+	line "representative, so"
+	para "naturally I am"
+	line "very proud of the"
+	para "arrangement."
 	done
 
 TitheStreet11Trainer5BeatenText:
-	text "Write it off."
-	line "Everything gets"
-	para "written off"
-	line "eventually. That's"
-	para "the one thing the"
-	line "bank and the grave"
-	para "agree on."
+	text "That wasn't a fair"
+	line "fight. It was a"
+	para "hostile"
+	line "liquidation, and I"
+	para "regret not seeing"
+	line "the signs."
 	done
 
+TitheStreet11Trainer5AfterText:
+	text "I loved a woman"
+	line "once. She asked me"
+	para "to value her. I"
+	line "returned a number."
+	para "She didn't take"
+	line "the offer."
+	done
+
+TitheStreet11Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet11Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet11Trainer5:
-	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11AfterScript
+	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11Trainer5AfterScript
 
 TitheStreet11Trainer6SeenText:
-	text "Nobody gets past"
-	line "without a"
-	para "donation. Your"
-	line "face counts as"
-	para "one."
+	text "Simone Weil said"
+	line "attention is the"
+	para "rarest form of"
+	line "generosity. I am"
+	para "paying you the"
+	line "most attention"
+	para "anyone ever has."
+	line "Do not waste it."
 	done
 
 TitheStreet11Trainer6BeatenText:
-	text "Please don't hurt"
-	line "my little monster."
-	para "He has a recital."
+	text "Thank you. I've"
+	line "doubted since the"
+	para "first week and it"
+	line "feels good to be"
+	para "sure of something."
 	done
 
 TitheStreet11Trainer6:

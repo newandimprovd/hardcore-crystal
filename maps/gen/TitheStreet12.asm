@@ -22,54 +22,91 @@ TitheStreet12AfterScript:
 	end
 
 TitheStreet12Trainer0SeenText:
-	text "A priest sold me"
-	line "this team. It came"
-	para "with an indulgence"
-	line "and a restocking"
-	para "fee."
+	text "Rebellion is a"
+	line "market. I'm just"
+	para "the brand with the"
+	line "worst margins."
 	done
 
 TitheStreet12Trainer0BeatenText:
-	text "Write my name in"
-	line "the book. The big"
-	para "book. The one with"
-	line "the bad names."
+	text "Great. Now I'm a"
+	line "martyr for"
+	para "something and I"
+	line "don't even know"
+	para "what."
 	done
 
+TitheStreet12Trainer0AfterText:
+	text "Our first album"
+	line "was called"
+	para "Landlord. The"
+	line "second was"
+	para "Eviction. We"
+	line "peaked at the"
+	para "third, which was"
+	line "called Condo."
+	done
+
+TitheStreet12Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet12Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet12Trainer0:
-	trainer T_PUNK, 130, EVENT_GEN_TITHE_STREET12_0, TitheStreet12Trainer0SeenText, TitheStreet12Trainer0BeatenText, 0, TitheStreet12AfterScript
+	trainer T_PUNK, 130, EVENT_GEN_TITHE_STREET12_0, TitheStreet12Trainer0SeenText, TitheStreet12Trainer0BeatenText, 0, TitheStreet12Trainer0AfterScript
 
 TitheStreet12Trainer1SeenText:
-	text "The pigeons told"
-	line "me you were"
-	para "coming. They want"
-	line "a cut."
+	text "I wait in the dark"
+	line "because light"
+	para "costs money. Same"
+	line "reason I stay"
+	para "quiet. Quiet is"
+	line "free."
 	done
 
 TitheStreet12Trainer1BeatenText:
-	text "That was a clean"
-	line "hit. I'll give you"
-	para "a clean"
-	line "confession."
+	text "I'll take that as"
+	line "an answer. I"
+	para "didn't know there"
+	line "was a question."
 	done
 
+TitheStreet12Trainer1AfterText:
+	text "People say a"
+	line "hoodie is scary."
+	para "It's a cheap coat"
+	line "that says please"
+	para "don't ask. You"
+	line "asked."
+	done
+
+TitheStreet12Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet12Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet12Trainer1:
-	trainer T_HOODIE, 129, EVENT_GEN_TITHE_STREET12_1, TitheStreet12Trainer1SeenText, TitheStreet12Trainer1BeatenText, 0, TitheStreet12AfterScript
+	trainer T_HOODIE, 129, EVENT_GEN_TITHE_STREET12_1, TitheStreet12Trainer1SeenText, TitheStreet12Trainer1BeatenText, 0, TitheStreet12Trainer1AfterScript
 
 TitheStreet12Trainer2SeenText:
-	text "My pension is a"
-	line "rumour. Let me"
-	para "fight you for a"
-	line "rumour of my own."
+	text "I hold their hands"
+	line "at the end. It's"
+	para "the one part of"
+	line "the job they can't"
+	para "overcharge for, so"
+	line "I do it quickly."
 	done
 
 TitheStreet12Trainer2BeatenText:
-	text "A glorious"
-	line "afterlife, signed"
-	para "and stamped. I"
-	line "forgive you in"
-	para "advance. And in"
-	line "arrears."
+	text "Another one for"
+	line "the pile. At least"
+	para "I'm on top."
 	done
 
 TitheStreet12Trainer2:
@@ -85,24 +122,32 @@ TitheStreet12Trainer3SeenText:
 	done
 
 TitheStreet12Trainer3BeatenText:
-	text "Rest in peace, my"
-	line "pension."
+	text "Write it off."
+	line "Everything gets"
+	para "written off"
+	line "eventually. That's"
+	para "the one thing the"
+	line "bank and the grave"
+	para "agree on."
 	done
 
 TitheStreet12Trainer3:
 	trainer T_BANKER, 133, EVENT_GEN_TITHE_STREET12_3, TitheStreet12Trainer3SeenText, TitheStreet12Trainer3BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer4SeenText:
-	text "I only hit people"
-	line "who look like they"
-	para "can afford the"
-	line "dentist."
+	text "A home is a place"
+	line "you can't afford"
+	para "yet. Once you can"
+	line "afford it, it's an"
+	para "asset. Either way"
+	line "it isn't a home."
 	done
 
 TitheStreet12Trainer4BeatenText:
-	text "Fine. You win."
-	line "Please forget my"
-	para "face."
+	text "You're the first"
+	line "honest person I've"
+	para "met here. It was"
+	line "terrifying."
 	done
 
 TitheStreet12Trainer4:

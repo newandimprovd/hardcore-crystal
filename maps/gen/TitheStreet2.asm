@@ -34,13 +34,12 @@ TitheStreet2AfterScript:
 	end
 
 TitheStreet2Trainer0SeenText:
-	text "Sister Agnes says"
-	line "the soul is a long"
-	para "hallway with one"
-	line "door at the end."
-	para "She never says"
-	line "what the hallway"
-	para "is for."
+	text "I took vows of"
+	line "poverty, chastity"
+	para "and obedience. I"
+	line "kept two. Guess"
+	para "which one the"
+	line "diocese noticed."
 	done
 
 TitheStreet2Trainer0BeatenText:
@@ -52,12 +51,13 @@ TitheStreet2Trainer0BeatenText:
 	done
 
 TitheStreet2Trainer0AfterText:
-	text "The bishop says"
-	line "suffering is"
-	para "purifying. He says"
-	line "it from a heated"
-	para "room, with a"
-	line "little hand bell."
+	text "I kept a ledger of"
+	line "every sin I saw."
+	para "It's three"
+	line "volumes. Yours is"
+	para "on the first page"
+	line "and the first page"
+	para "is on fire."
 	done
 
 TitheStreet2Trainer0AfterScript:
@@ -83,22 +83,20 @@ TitheStreet2Trainer1SeenText:
 	done
 
 TitheStreet2Trainer1BeatenText:
-	text "I forgive you, and"
-	line "I will not forget."
-	para "These are"
-	line "different muscles"
-	para "and I've trained"
-	line "both."
+	text "I won't ask for"
+	line "mercy. It has been"
+	para "rationed since my"
+	line "vows."
 	done
 
 TitheStreet2Trainer1AfterText:
-	text "I kept a ledger of"
-	line "every sin I saw."
-	para "It's three"
-	line "volumes. Yours is"
-	para "on the first page"
-	line "and the first page"
-	para "is on fire."
+	text "Chastity was never"
+	line "the hard vow. The"
+	para "hard one was the"
+	line "silence. Everyone"
+	para "I wanted to tell"
+	line "is dead or"
+	para "ordained."
 	done
 
 TitheStreet2Trainer1AfterScript:
@@ -132,13 +130,11 @@ TitheStreet2Trainer2BeatenText:
 	done
 
 TitheStreet2Trainer2AfterText:
-	text "I was a clerk. I"
-	line "counted other"
-	para "people's money for"
-	line "thirty years. My"
-	para "own was always"
-	line "short by one"
-	para "digit."
+	text "I keep a blanket"
+	line "for the dead."
+	para "There's no use for"
+	line "it but someone"
+	para "should have it."
 	done
 
 TitheStreet2Trainer2AfterScript:
@@ -153,23 +149,22 @@ TitheStreet2Trainer2:
 	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2Trainer2AfterScript
 
 TitheStreet2Trainer3SeenText:
-	text "My quota is eleven"
-	line "arrests a week and"
-	para "the city has one"
-	line "decent person"
-	para "left. You look"
-	line "like a decent"
-	para "person. Sorry."
-	line "It's arithmetic."
+	text "They say a cop who"
+	line "takes nothing is"
+	para "dangerous. I'm"
+	line "very safe. I take"
+	para "everything, then a"
+	line "little more for"
+	para "the walk home."
 	done
 
 TitheStreet2Trainer3BeatenText:
-	text "The strange thing"
-	line "is I feel nothing."
-	para "I assumed the"
-	line "pension would be"
-	para "in there"
-	line "somewhere."
+	text "That's assault on"
+	line "an officer."
+	para "Congratulations,"
+	line "you finally have"
+	para "something to be"
+	line "proud of."
 	done
 
 TitheStreet2Trainer3AfterText:
@@ -193,44 +188,81 @@ TitheStreet2Trainer3:
 	trainer T_COP, 132, EVENT_GEN_TITHE_STREET2_3, TitheStreet2Trainer3SeenText, TitheStreet2Trainer3BeatenText, 0, TitheStreet2Trainer3AfterScript
 
 TitheStreet2Trainer4SeenText:
-	text "I've read the last"
-	line "page. It says you"
-	para "come for us. Make"
-	line "it quick. Make it"
-	para "theological."
+	text "I nurse the dying"
+	line "for the parish."
+	para "Fourteen this"
+	line "month. It's a nice"
+	para "number. It means"
+	line "the ward is full"
+	para "and the fund is"
+	line "healthy."
 	done
 
 TitheStreet2Trainer4BeatenText:
-	text "Heaven rejected my"
-	line "application twice."
-	para "Maybe you can pull"
-	line "strings."
+	text "Lie still. I've"
+	line "said it to so"
+	para "many. It sounds"
+	line "different from"
+	para "this side."
 	done
 
+TitheStreet2Trainer4AfterText:
+	text "The ward has nine"
+	line "beds and eleven"
+	para "patients. We solve"
+	line "that with a slow,"
+	para "regular"
+	line "arithmetic."
+	done
+
+TitheStreet2Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer4:
-	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2AfterScript
+	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2Trainer4AfterScript
 
 TitheStreet2Trainer5SeenText:
-	text "They taught us"
-	line "that a badge is a"
-	para "promise to the"
-	line "public. The public"
-	para "is a rumor. The"
-	line "badge is real."
-	para "Guess which one I"
-	line "protect."
+	text "I watch because"
+	line "watching is the"
+	para "job. Whether"
+	line "anything happens"
+	para "is a separate"
+	line "department and"
+	para "I've never met"
+	line "them."
 	done
 
 TitheStreet2Trainer5BeatenText:
-	text "Fine. Write it up."
-	line "Nobody will read"
-	para "it, but it's"
-	line "important that it"
-	para "exists."
+	text "I always wondered"
+	line "who'd arrest me."
+	para "It's a quiet kind"
+	line "of relief to find"
+	para "out it's weather."
 	done
 
+TitheStreet2Trainer5AfterText:
+	text "My badge is real"
+	line "and my gun is"
+	para "real. My reasons"
+	line "are a rumor I"
+	para "started myself."
+	done
+
+TitheStreet2Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer5:
-	trainer T_COP, 133, EVENT_GEN_TITHE_STREET2_5, TitheStreet2Trainer5SeenText, TitheStreet2Trainer5BeatenText, 0, TitheStreet2AfterScript
+	trainer T_COP, 133, EVENT_GEN_TITHE_STREET2_5, TitheStreet2Trainer5SeenText, TitheStreet2Trainer5BeatenText, 0, TitheStreet2Trainer5AfterScript
 
 TitheStreet2_MapEvents:
 	db 0, 0 ; filler

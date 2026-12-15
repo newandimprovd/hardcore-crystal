@@ -36,13 +36,14 @@ TitheStreet1AfterScript:
 	end
 
 TitheStreet1Trainer0SeenText:
-	text "Look at that"
-	line "skyline. Every"
-	para "light is a family"
-	line "I could ruin"
-	para "before breakfast."
-	line "I say so with"
-	para "great respect."
+	text "Marx said the"
+	line "bourgeoisie tore"
+	para "asunder the motley"
+	line "feudal ties"
+	para "without pity. I"
+	line "read it on the"
+	para "plane and found it"
+	line "very encouraging."
 	done
 
 TitheStreet1Trainer0BeatenText:
@@ -73,30 +74,28 @@ TitheStreet1Trainer0:
 	trainer T_SUIT, 128, EVENT_GEN_TITHE_STREET1_0, TitheStreet1Trainer0SeenText, TitheStreet1Trainer0BeatenText, 0, TitheStreet1Trainer0AfterScript
 
 TitheStreet1Trainer1SeenText:
-	text "Do you know why"
-	line "the lights in a"
-	para "precinct never go"
-	line "off? Nobody trusts"
-	para "what they'd see."
-	line "Come here, I'll"
-	para "show you the dark."
+	text "I'd love to say"
+	line "I'm corrupt. That"
+	para "implies I was"
+	line "honest once, and"
+	para "that's a rumor"
+	line "from my academy"
+	para "days."
 	done
 
 TitheStreet1Trainer1BeatenText:
-	text "I always wondered"
-	line "who'd arrest me."
-	para "It's a quiet kind"
-	line "of relief to find"
-	para "out it's weather."
+	text "I believed in"
+	line "order once. It"
+	para "lasted until the"
+	line "first shift."
 	done
 
 TitheStreet1Trainer1AfterText:
-	text "You're not the"
-	line "first thing that's"
-	para "gone wrong here."
-	line "You're just the"
-	para "first that told me"
-	line "before it did."
+	text "Evidence has a"
+	line "half life. Ours is"
+	para "about forty"
+	line "minutes, usually"
+	para "by the river."
 	done
 
 TitheStreet1Trainer1AfterScript:
@@ -111,44 +110,67 @@ TitheStreet1Trainer1:
 	trainer T_COP, 130, EVENT_GEN_TITHE_STREET1_1, TitheStreet1Trainer1SeenText, TitheStreet1Trainer1BeatenText, 0, TitheStreet1Trainer1AfterScript
 
 TitheStreet1Trainer2SeenText:
-	text "My ex took the"
-	line "apartment, the dog"
-	para "and my will. I"
-	line "kept the team."
+	text "They call me"
+	line "Sister because the"
+	para "hospital wanted a"
+	line "word that sounds"
+	para "like family and"
+	line "charges like a"
+	para "hospital."
 	done
 
 TitheStreet1Trainer2BeatenText:
-	text "Funny. I always"
-	line "thought the fall"
-	para "would hurt more."
+	text "Don't pity me."
+	line "I've spent forty"
+	para "years rationing it"
+	line "and there isn't"
+	para "any left."
 	done
 
+TitheStreet1Trainer2AfterText:
+	text "We say passed away"
+	line "because dumped"
+	para "needs a licence."
+	done
+
+TitheStreet1Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet1Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet1Trainer2:
-	trainer T_SISTER, 129, EVENT_GEN_TITHE_STREET1_2, TitheStreet1Trainer2SeenText, TitheStreet1Trainer2BeatenText, 0, TitheStreet1AfterScript
+	trainer T_SISTER, 129, EVENT_GEN_TITHE_STREET1_2, TitheStreet1Trainer2SeenText, TitheStreet1Trainer2BeatenText, 0, TitheStreet1Trainer2AfterScript
 
 TitheStreet1Trainer3SeenText:
-	text "A home is a place"
-	line "you can't afford"
-	para "yet. Once you can"
-	line "afford it, it's an"
-	para "asset. Either way"
-	line "it isn't a home."
+	text "I love the poor."
+	line "Honestly. They"
+	para "keep the numbers"
+	line "honest and they"
+	para "are the only"
+	line "people who always"
+	para "show up."
 	done
 
 TitheStreet1Trainer3BeatenText:
-	text "Nothing personal."
-	line "That's what I say"
-	para "before I ruin"
-	line "people. It sounds"
-	para "different from"
-	line "this side."
+	text "What a waste. I"
+	line "had a corner"
+	para "office. I could"
+	line "see the whole city"
+	para "and none of it was"
+	line "mine, it turns"
+	para "out."
 	done
 
 TitheStreet1Trainer3AfterText:
-	text "The city sold me"
-	line "the air rights. I"
-	para "never found a way"
-	line "to breathe them."
+	text "At the top there's"
+	line "a view and a very"
+	para "small room. I"
+	line "thought I was"
+	para "lonely. It was"
+	line "just altitude."
 	done
 
 TitheStreet1Trainer3AfterScript:
@@ -163,13 +185,12 @@ TitheStreet1Trainer3:
 	trainer T_SUIT, 129, EVENT_GEN_TITHE_STREET1_3, TitheStreet1Trainer3SeenText, TitheStreet1Trainer3BeatenText, 0, TitheStreet1Trainer3AfterScript
 
 TitheStreet1Trainer4SeenText:
-	text "Poverty is a"
-	line "lesson. The"
-	para "tuition is the"
-	line "lesson. The"
-	para "teacher is hunger"
-	line "and he's very bad"
-	para "at marking."
+	text "You can look away"
+	line "if you like."
+	para "Everyone does."
+	line "It's the only"
+	para "exercise this"
+	line "block gets."
 	done
 
 TitheStreet1Trainer4BeatenText:
@@ -200,50 +221,66 @@ TitheStreet1Trainer4:
 	trainer T_BEGGAR, 128, EVENT_GEN_TITHE_STREET1_4, TitheStreet1Trainer4SeenText, TitheStreet1Trainer4BeatenText, 0, TitheStreet1Trainer4AfterScript
 
 TitheStreet1Trainer5SeenText:
-	text "I'm not corrupt."
-	line "I'm just very good"
-	para "at accepting"
-	line "gifts. Hand it"
-	para "over."
+	text "Kafka understood"
+	line "the system. He"
+	para "just filed it"
+	line "under fiction. I"
+	para "file it under Q3."
 	done
 
 TitheStreet1Trainer5BeatenText:
-	text "Hail Mary. Full of"
-	line "grace. Not full of"
-	para "luck."
+	text "Please attach a"
+	line "receipt to my"
+	para "body. For next of"
+	line "kin or the next"
+	para "audit, whichever"
+	line "comes first."
 	done
 
+TitheStreet1Trainer5AfterText:
+	text "Death is the final"
+	line "write off. It's"
+	para "the only line item"
+	line "nobody disputes."
+	done
+
+TitheStreet1Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet1Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet1Trainer5:
-	trainer T_ACCOUNTANT, 128, EVENT_GEN_TITHE_STREET1_5, TitheStreet1Trainer5SeenText, TitheStreet1Trainer5BeatenText, 0, TitheStreet1AfterScript
+	trainer T_ACCOUNTANT, 128, EVENT_GEN_TITHE_STREET1_5, TitheStreet1Trainer5SeenText, TitheStreet1Trainer5BeatenText, 0, TitheStreet1Trainer5AfterScript
 
 TitheStreet1Trainer6SeenText:
-	text "Civil forfeiture"
-	line "is a sacrament in"
-	para "this city. You"
-	line "hand me your"
-	para "property and I"
-	line "give you a"
-	para "receipt. Mostly"
-	line "the receipt is a"
-	para "bruise."
+	text "They taught us"
+	line "that a badge is a"
+	para "promise to the"
+	line "public. The public"
+	para "is a rumor. The"
+	line "badge is real."
+	para "Guess which one I"
+	line "protect."
 	done
 
 TitheStreet1Trainer6BeatenText:
-	text "You hit like"
-	line "you're on"
-	para "commission. Don't"
-	line "worry. I've been"
-	para "dead on the inside"
-	line "longer than I've"
-	para "been a cop."
+	text "Fine. Write it up."
+	line "Nobody will read"
+	para "it, but it's"
+	line "important that it"
+	para "exists."
 	done
 
 TitheStreet1Trainer6AfterText:
-	text "My partner says"
-	line "the city runs on"
-	para "trust. He says it"
-	line "while checking my"
-	para "pockets."
+	text "I'll write this as"
+	line "a fall down some"
+	para "stairs. The city"
+	line "has plenty of"
+	para "stairs and no"
+	line "witnesses."
 	done
 
 TitheStreet1Trainer6AfterScript:

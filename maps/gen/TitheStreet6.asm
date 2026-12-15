@@ -106,18 +106,22 @@ TitheStreet6Trainer0:
 	trainer T_CHOIR, 128, EVENT_GEN_TITHE_STREET6_0, TitheStreet6Trainer0SeenText, TitheStreet6Trainer0BeatenText, 0, TitheStreet6Trainer0AfterScript
 
 TitheStreet6Trainer1SeenText:
-	text "You can look away"
-	line "if you like."
-	para "Everyone does."
-	line "It's the only"
-	para "exercise this"
-	line "block gets."
+	text "Diogenes told"
+	line "Alexander the"
+	para "Great to stand out"
+	line "of his sun. I'm"
+	para "asking you to"
+	line "stand out of my"
+	para "shade. Same"
+	line "dignity. Smaller"
+	para "empire."
 	done
 
 TitheStreet6Trainer1BeatenText:
-	text "My knees were the"
-	line "last thing I owned"
-	para "outright."
+	text "I'm warm. Isn't"
+	line "that funny. I"
+	para "haven't been warm"
+	line "since the war."
 	done
 
 TitheStreet6Trainer1:
@@ -160,18 +164,16 @@ TitheStreet6Trainer2:
 	trainer T_CHOIR, 129, EVENT_GEN_TITHE_STREET6_2, TitheStreet6Trainer2SeenText, TitheStreet6Trainer2BeatenText, 0, TitheStreet6Trainer2AfterScript
 
 TitheStreet6Trainer3SeenText:
-	text "Eviction notice"
-	line "for your face."
-	para "Effective"
-	line "immediately."
-	para "Appeal by losing."
+	text "Sunday is the day"
+	line "of rest. Today is"
+	para "Tuesday. Rest in"
+	line "pieces."
 	done
 
 TitheStreet6Trainer3BeatenText:
-	text "I used to be"
-	line "somebody's"
-	para "favorite altar"
-	line "boy. Now look."
+	text "Funny. I always"
+	line "thought the fall"
+	para "would hurt more."
 	done
 
 TitheStreet6Trainer3:
@@ -216,34 +218,30 @@ TitheStreet6Trainer4:
 	trainer T_CHOIR, 130, EVENT_GEN_TITHE_STREET6_4, TitheStreet6Trainer4SeenText, TitheStreet6Trainer4BeatenText, 0, TitheStreet6Trainer4AfterScript
 
 TitheStreet6Trainer5SeenText:
-	text "Interest is"
-	line "original sin,"
-	para "friend. You owe"
-	line "more than you"
-	para "borrowed because"
-	line "borrowing is a"
-	para "kind of sin and"
-	line "time is the"
-	para "priest."
+	text "Max Weber said the"
+	line "Protestant ethic"
+	para "built capitalism."
+	line "I said it made the"
+	para "vault. We're both"
+	line "proud of the"
+	para "paperwork."
 	done
 
 TitheStreet6Trainer5BeatenText:
-	text "The interesting"
-	line "thing about dying"
-	para "is there's no"
-	line "overdraft. It's"
-	para "refreshingly"
-	line "final."
+	text "I've always"
+	line "believed in"
+	para "diversification."
+	line "Please check my"
+	para "other bodies."
 	done
 
 TitheStreet6Trainer5AfterText:
-	text "I used to dream I"
-	line "was rich. Now I"
-	para "dream I'm audited."
-	line "It's a nicer"
-	para "dream, it ends"
-	line "with someone"
-	para "caring."
+	text "Trust is a"
+	line "currency. I've"
+	para "counterfeited it"
+	line "for thirty years"
+	para "and nobody noticed"
+	line "the difference."
 	done
 
 TitheStreet6Trainer5AfterScript:
@@ -258,20 +256,39 @@ TitheStreet6Trainer5:
 	trainer T_BANKER, 128, EVENT_GEN_TITHE_STREET6_5, TitheStreet6Trainer5SeenText, TitheStreet6Trainer5BeatenText, 0, TitheStreet6Trainer5AfterScript
 
 TitheStreet6Trainer6SeenText:
-	text "You look like a"
-	line "witness. Witnesses"
-	para "go missing in this"
-	line "city. It's"
-	para "weather."
+	text "I play for tips."
+	line "Last month I made"
+	para "eleven dollars and"
+	line "a button. The"
+	para "button was the"
+	line "most sincere thing"
+	para "anyone gave me."
 	done
 
 TitheStreet6Trainer6BeatenText:
-	text "That wasn't in the"
-	line "lease."
+	text "Play it at my"
+	line "funeral. Don't"
+	para "play it well."
+	line "Nobody ever did."
 	done
 
+TitheStreet6Trainer6AfterText:
+	text "Somebody dropped a"
+	line "button in my case"
+	para "again. I'm keeping"
+	line "the button."
+	done
+
+TitheStreet6Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet6Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet6Trainer6:
-	trainer T_BUSKER, 128, EVENT_GEN_TITHE_STREET6_6, TitheStreet6Trainer6SeenText, TitheStreet6Trainer6BeatenText, 0, TitheStreet6AfterScript
+	trainer T_BUSKER, 128, EVENT_GEN_TITHE_STREET6_6, TitheStreet6Trainer6SeenText, TitheStreet6Trainer6BeatenText, 0, TitheStreet6Trainer6AfterScript
 
 TitheStreet6_MapEvents:
 	db 0, 0 ; filler

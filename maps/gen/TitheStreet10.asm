@@ -36,47 +36,53 @@ TitheStreet10AfterScript:
 	end
 
 TitheStreet10Trainer0SeenText:
-	text "Lend me a hand."
-	line "Not a Pokemon. An"
-	para "actual hand. I'm"
-	line "collecting."
+	text "Why does God allow"
+	line "suffering? A free"
+	para "market in grief. I"
+	line "merely arrived"
+	para "early and bought"
+	line "up the pews."
 	done
 
 TitheStreet10Trainer0BeatenText:
-	text "Nobody told me"
-	line "they'd send a"
-	para "professional."
+	text "It was God's will."
+	line "I like saying"
+	para "that. It means the"
+	line "blame has left the"
+	para "building."
 	done
 
 TitheStreet10Trainer0:
 	trainer T_PRIEST, 134, EVENT_GEN_TITHE_STREET10_0, TitheStreet10Trainer0SeenText, TitheStreet10Trainer0BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer1SeenText:
-	text "Debt is the only"
-	line "sacrament that"
-	para "compounds. Baptism"
-	line "fades. Communion"
-	para "fades. A good"
-	line "mortgage grows in"
-	para "the dark."
+	text "I keep a"
+	line "spreadsheet on"
+	para "everyone in this"
+	line "district. Yours"
+	para "has a cell that"
+	line "says unlikely to"
+	para "survive Q2. A tidy"
+	line "forecast, I think."
 	done
 
 TitheStreet10Trainer1BeatenText:
-	text "I accept the loss."
-	line "Please note that"
-	para "the loss is"
-	line "accepted at the"
-	para "prevailing rate."
+	text "I always imagined"
+	line "someone would"
+	para "eventually"
+	line "collect. I didn't"
+	para "think it would be"
+	line "so personal."
 	done
 
 TitheStreet10Trainer1AfterText:
-	text "The vault is"
-	line "empty. I know"
-	para "because I'm the"
-	line "one who emptied"
-	para "it. Nobody ever"
-	line "asks the banker"
-	para "where it went."
+	text "I told them every"
+	line "portfolio is a"
+	para "prayer. They"
+	line "laughed. I've been"
+	para "right for thirty"
+	line "years and nobody"
+	para "pays for correct."
 	done
 
 TitheStreet10Trainer1AfterScript:
@@ -91,38 +97,42 @@ TitheStreet10Trainer1:
 	trainer T_BANKER, 130, EVENT_GEN_TITHE_STREET10_1, TitheStreet10Trainer1SeenText, TitheStreet10Trainer1BeatenText, 0, TitheStreet10Trainer1AfterScript
 
 TitheStreet10Trainer2SeenText:
-	text "I was raised on"
-	line "sermons and"
-	para "noodles. One of"
-	line "them was free."
+	text "Nietzsche said"
+	line "without music life"
+	para "would be a"
+	line "mistake. He never"
+	para "played for tips or"
+	line "he'd have found"
+	para "other mistakes."
 	done
 
 TitheStreet10Trainer2BeatenText:
-	text "It's beautiful."
-	line "There's a priest."
-	para "There's a"
-	line "landlord. They are"
-	para "both so small."
+	text "The last song is"
+	line "free. It's the"
+	para "only one I wrote"
+	line "that I meant."
 	done
 
 TitheStreet10Trainer2:
 	trainer T_BUSKER, 130, EVENT_GEN_TITHE_STREET10_2, TitheStreet10Trainer2SeenText, TitheStreet10Trainer2BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer3SeenText:
-	text "I took vows of"
-	line "poverty, chastity"
-	para "and obedience. I"
-	line "kept two. Guess"
-	para "which one the"
-	line "diocese noticed."
+	text "Mother Superior"
+	line "says every sin is"
+	para "the same sin in"
+	line "different shoes."
+	para "I've been"
+	line "collecting the"
+	para "shoes."
 	done
 
 TitheStreet10Trainer3BeatenText:
-	text "Don't take my"
-	line "watch. It's the"
-	para "last thing my"
-	line "father and I"
-	para "fought over."
+	text "Put me in the"
+	line "chapel. It's the"
+	para "only warm room in"
+	line "the city and God"
+	para "hates a cold"
+	line "corpse."
 	done
 
 TitheStreet10Trainer3:
@@ -170,21 +180,40 @@ TitheStreet10Trainer4:
 	trainer T_THUG, 130, EVENT_GEN_TITHE_STREET10_4, TitheStreet10Trainer4SeenText, TitheStreet10Trainer4BeatenText, 0, TitheStreet10Trainer4AfterScript
 
 TitheStreet10Trainer5SeenText:
-	text "The bells ring for"
-	line "the dead and the"
-	para "rent. I get paid"
-	line "for neither."
+	text "Nietzsche said God"
+	line "is dead. I said so"
+	para "to Father and he"
+	line "asked who then was"
+	para "paying me. I've"
+	line "been quiet since."
 	done
 
 TitheStreet10Trainer5BeatenText:
-	text "Mercy, then. Mercy"
-	line "is on the menu."
-	para "It's the cheapest"
-	line "dish."
+	text "I sold the"
+	line "collection plate"
+	para "yesterday. Don't"
+	line "let them look"
+	para "under the pulpit."
 	done
 
+TitheStreet10Trainer5AfterText:
+	text "Father says I'll"
+	line "make a fine"
+	para "priest. He says it"
+	line "like a threat and"
+	para "he's right."
+	done
+
+TitheStreet10Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet10Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet10Trainer5:
-	trainer T_ALTARBOY, 128, EVENT_GEN_TITHE_STREET10_5, TitheStreet10Trainer5SeenText, TitheStreet10Trainer5BeatenText, 0, TitheStreet10AfterScript
+	trainer T_ALTARBOY, 128, EVENT_GEN_TITHE_STREET10_5, TitheStreet10Trainer5SeenText, TitheStreet10Trainer5BeatenText, 0, TitheStreet10Trainer5AfterScript
 
 TitheStreet10_MapEvents:
 	db 0, 0 ; filler

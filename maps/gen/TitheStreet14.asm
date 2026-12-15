@@ -58,53 +58,80 @@ TitheStreet14Trainer0:
 	trainer T_THUG, 132, EVENT_GEN_TITHE_STREET14_0, TitheStreet14Trainer0SeenText, TitheStreet14Trainer0BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer1SeenText:
-	text "The parish blesses"
-	line "this block. I just"
-	para "bill it."
+	text "I've read the last"
+	line "page. It says you"
+	para "come for us. Make"
+	line "it quick. Make it"
+	para "theological."
 	done
 
 TitheStreet14Trainer1BeatenText:
-	text "I'd call a cop,"
-	line "but you know. He'd"
-	para "want his cut."
+	text "I should've taken"
+	line "the bribe."
 	done
 
 TitheStreet14Trainer1:
 	trainer T_COP, 144, EVENT_GEN_TITHE_STREET14_1, TitheStreet14Trainer1SeenText, TitheStreet14Trainer1BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer2SeenText:
-	text "I took a vow of"
-	line "poverty. I'm very"
-	para "good at it. Very"
-	line "good."
+	text "Interest is"
+	line "original sin,"
+	para "friend. You owe"
+	line "more than you"
+	para "borrowed because"
+	line "borrowing is a"
+	para "kind of sin and"
+	line "time is the"
+	para "priest."
 	done
 
 TitheStreet14Trainer2BeatenText:
-	text "Ow. That's coming"
-	line "out of my"
-	para "overtime."
+	text "My knees were the"
+	line "last thing I owned"
+	para "outright."
 	done
 
 TitheStreet14Trainer2:
 	trainer T_BANKER, 135, EVENT_GEN_TITHE_STREET14_2, TitheStreet14Trainer2SeenText, TitheStreet14Trainer2BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer3SeenText:
-	text "Your mother called"
-	line "me last night. I"
-	para "didn't pick up,"
-	line "but I'll tell her"
-	para "you lost."
+	text "I carry the wine."
+	line "I've never carried"
+	para "all of it. Father"
+	line "pretends not to"
+	para "count and I"
+	line "pretend not to"
+	para "drink. It's called"
+	line "ritual."
 	done
 
 TitheStreet14Trainer3BeatenText:
-	text "I'll light a"
-	line "candle. In the"
-	para "dark. Where it"
-	line "isn't seen."
+	text "Ow. Oh. So that's"
+	line "what that is. I"
+	para "thought Father was"
+	line "being poetic."
 	done
 
+TitheStreet14Trainer3AfterText:
+	text "I worked out what"
+	line "the sacrament"
+	para "costs. It's less"
+	line "than the wine."
+	para "It's a scandal and"
+	line "nobody reads the"
+	para "books."
+	done
+
+TitheStreet14Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet14Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet14Trainer3:
-	trainer T_ALTARBOY, 129, EVENT_GEN_TITHE_STREET14_3, TitheStreet14Trainer3SeenText, TitheStreet14Trainer3BeatenText, 0, TitheStreet14AfterScript
+	trainer T_ALTARBOY, 129, EVENT_GEN_TITHE_STREET14_3, TitheStreet14Trainer3SeenText, TitheStreet14Trainer3BeatenText, 0, TitheStreet14Trainer3AfterScript
 
 TitheStreet14Trainer4SeenText:
 	text "Kierkegaard said"
@@ -127,19 +154,22 @@ TitheStreet14Trainer4:
 	trainer T_CHOIR, 132, EVENT_GEN_TITHE_STREET14_4, TitheStreet14Trainer4SeenText, TitheStreet14Trainer4BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer5SeenText:
-	text "I forgave my"
-	line "debtors. Then I"
-	para "forgot who they"
-	line "were. Then I"
-	para "remembered I never"
-	line "lent anything."
+	text "Anarchy means no"
+	line "rulers. I'm the"
+	para "only one in the"
+	line "band who"
+	para "understands that,"
+	line "and also the"
+	para "drummer's"
+	line "landlord."
 	done
 
 TitheStreet14Trainer5BeatenText:
-	text "Don't stand there"
-	line "looking holy."
-	para "You're not good at"
-	line "it."
+	text "Okay, that's"
+	line "actually very"
+	para "punk. You weren't"
+	line "even in the band."
+	para "You just ended it."
 	done
 
 TitheStreet14Trainer5:
