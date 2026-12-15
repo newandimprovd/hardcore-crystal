@@ -36,101 +36,167 @@ TitheStreet4AfterScript:
 	end
 
 TitheStreet4Trainer0SeenText:
-	text "Look at this city."
-	line "Look at it! Now"
-	para "look at my team"
-	line "instead."
+	text "I put my whole"
+	line "life savings into"
+	para "scaffolding. It's"
+	line "going great."
 	done
 
 TitheStreet4Trainer0BeatenText:
-	text "Please don't take"
-	line "my wallet. Wait,"
-	para "you already did."
+	text "Another one for"
+	line "the pile. At least"
+	para "I'm on top."
 	done
 
 TitheStreet4Trainer0:
 	trainer T_COP, 136, EVENT_GEN_TITHE_STREET4_0, TitheStreet4Trainer0SeenText, TitheStreet4Trainer0BeatenText, 0, TitheStreet4AfterScript
 
 TitheStreet4Trainer1SeenText:
-	text "Lend me a hand."
-	line "Not a Pokemon. An"
-	para "actual hand. I'm"
-	line "collecting."
+	text "Confession is the"
+	line "oldest database on"
+	para "earth. You tell me"
+	line "your sins and I"
+	para "tell the district"
+	line "who owes whom. We"
+	para "call it"
+	line "forgiveness. It"
+	para "balances."
 	done
 
 TitheStreet4Trainer1BeatenText:
-	text "My team is the"
-	line "only honest thing"
-	para "I own. Be kind to"
-	line "them."
+	text "So the sermon ends"
+	line "the way every"
+	para "sermon does. With"
+	line "someone looking at"
+	para "the ceiling and"
+	line "waiting."
 	done
 
+TitheStreet4Trainer1AfterText:
+	text "The collection box"
+	line "is warm because"
+	para "the guilt is warm."
+	line "Take what you"
+	para "want. It will not"
+	line "make you lighter."
+	done
+
+TitheStreet4Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer1:
-	trainer T_PRIEST, 128, EVENT_GEN_TITHE_STREET4_1, TitheStreet4Trainer1SeenText, TitheStreet4Trainer1BeatenText, 0, TitheStreet4AfterScript
+	trainer T_PRIEST, 128, EVENT_GEN_TITHE_STREET4_1, TitheStreet4Trainer1SeenText, TitheStreet4Trainer1BeatenText, 0, TitheStreet4Trainer1AfterScript
 
 TitheStreet4Trainer2SeenText:
-	text "I was raised on"
-	line "sermons and"
-	para "noodles. One of"
-	line "them was free."
+	text "Give me what's in"
+	line "your bag. Then"
+	para "I'll tell you"
+	line "what's in mine."
+	para "It's a better"
+	line "story than yours."
 	done
 
 TitheStreet4Trainer2BeatenText:
-	text "I can stop"
-	line "anytime. I proved"
-	para "it just now."
+	text "I'm not scared."
+	line "I'm just very,"
+	para "very surprised at"
+	line "how it ends. It"
+	para "doesn't even"
+	line "rhyme."
 	done
 
+TitheStreet4Trainer2AfterText:
+	text "I'm not a bad guy."
+	line "I'm a guy in a bad"
+	para "economy. The"
+	line "economy is more"
+	para "violent than I am."
+	done
+
+TitheStreet4Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer2:
-	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4AfterScript
+	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4Trainer2AfterScript
 
 TitheStreet4Trainer3SeenText:
-	text "The bells ring for"
-	line "the dead and the"
-	para "rent. I get paid"
-	line "for neither."
+	text "I was a respected"
+	line "man once. Then I"
+	para "became a cheap"
+	line "one. The city has"
+	para "no price for"
+	line "respected."
 	done
 
 TitheStreet4Trainer3BeatenText:
-	text "Nobody told me"
-	line "they'd send a"
-	para "professional."
+	text "I'm warm. Isn't"
+	line "that funny. I"
+	para "haven't been warm"
+	line "since the war."
 	done
 
+TitheStreet4Trainer3AfterText:
+	text "The priest gives"
+	line "me a coin on"
+	para "Sundays. I give it"
+	line "back on Mondays."
+	para "We both feel"
+	line "generous and"
+	para "nothing changes."
+	done
+
+TitheStreet4Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer3:
-	trainer T_BEGGAR, 131, EVENT_GEN_TITHE_STREET4_3, TitheStreet4Trainer3SeenText, TitheStreet4Trainer3BeatenText, 0, TitheStreet4AfterScript
+	trainer T_BEGGAR, 131, EVENT_GEN_TITHE_STREET4_3, TitheStreet4Trainer3SeenText, TitheStreet4Trainer3BeatenText, 0, TitheStreet4Trainer3AfterScript
 
 TitheStreet4Trainer4SeenText:
-	text "The inspector said"
-	line "the building was"
-	para "condemned. So is"
-	line "my mood."
+	text "I don't evict"
+	line "anyone. The market"
+	para "does. I merely"
+	line "hold its coat and"
+	para "send the invoice."
 	done
 
 TitheStreet4Trainer4BeatenText:
-	text "It's beautiful."
-	line "There's a priest."
-	para "There's a"
-	line "landlord. They are"
-	para "both so small."
+	text "I feel cheated."
+	line "I'd like to speak"
+	para "to a manager. Oh,"
+	line "that was me."
 	done
 
 TitheStreet4Trainer4:
 	trainer T_SUIT, 132, EVENT_GEN_TITHE_STREET4_4, TitheStreet4Trainer4SeenText, TitheStreet4Trainer4BeatenText, 0, TitheStreet4AfterScript
 
 TitheStreet4Trainer5SeenText:
-	text "Your shoes cost"
-	line "more than my rent."
-	para "I'm taking them as"
-	line "a deposit."
+	text "The city has a"
+	line "heart, it says"
+	para "here. I have the"
+	line "receipt for the"
+	para "heart."
 	done
 
 TitheStreet4Trainer5BeatenText:
-	text "Don't take my"
-	line "watch. It's the"
-	para "last thing my"
-	line "father and I"
-	para "fought over."
+	text "You're the first"
+	line "honest person I've"
+	para "met here. It was"
+	line "terrifying."
 	done
 
 TitheStreet4Trainer5:

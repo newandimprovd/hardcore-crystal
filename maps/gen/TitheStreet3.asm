@@ -38,105 +38,160 @@ TitheStreet3AfterScript:
 	end
 
 TitheStreet3Trainer0SeenText:
-	text "I pay six thousand"
-	line "a month for a"
-	para "closet. I need"
-	line "this win."
+	text "Rent is the only"
+	line "honest religion."
+	para "You can see your"
+	line "god, he has an"
+	para "address, and he"
+	line "comes on the first"
+	para "of the month."
 	done
 
 TitheStreet3Trainer0BeatenText:
-	text "Don't tell my"
-	line "mother I lost."
-	para "Tell her I was"
-	line "martyred."
+	text "Take the keys."
+	line "They open a door"
+	para "you can't afford,"
+	line "in a city you"
+	para "shouldn't live in."
 	done
 
+TitheStreet3Trainer0AfterText:
+	text "My father said a"
+	line "man's worth is"
+	para "what he can hold."
+	line "I held too much."
+	para "It leaked."
+	done
+
+TitheStreet3Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet3Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet3Trainer0:
-	trainer T_SUIT, 130, EVENT_GEN_TITHE_STREET3_0, TitheStreet3Trainer0SeenText, TitheStreet3Trainer0BeatenText, 0, TitheStreet3AfterScript
+	trainer T_SUIT, 130, EVENT_GEN_TITHE_STREET3_0, TitheStreet3Trainer0SeenText, TitheStreet3Trainer0BeatenText, 0, TitheStreet3Trainer0AfterScript
 
 TitheStreet3Trainer1SeenText:
-	text "Do you have a"
-	line "permit for that"
-	para "face? No? That's a"
-	line "fine."
+	text "I own the building"
+	line "you were born in,"
+	para "the building"
+	line "you'll be buried"
+	para "from, and the"
+	line "lease on the"
+	para "grave. Synergy."
 	done
 
 TitheStreet3Trainer1BeatenText:
-	text "Right. I was never"
-	line "here. Neither were"
-	para "you. Go."
+	text "My lawyers will"
+	line "call yours. Yours,"
+	para "I mean. Your"
+	line "lawyer is dead."
+	para "That's their"
+	line "problem."
 	done
 
+TitheStreet3Trainer1AfterText:
+	text "The thing about"
+	line "owning everything"
+	para "is nobody ever"
+	line "stops to ask if"
+	para "you're all right."
+	done
+
+TitheStreet3Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet3Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet3Trainer1:
-	trainer T_SUIT, 131, EVENT_GEN_TITHE_STREET3_1, TitheStreet3Trainer1SeenText, TitheStreet3Trainer1BeatenText, 0, TitheStreet3AfterScript
+	trainer T_SUIT, 131, EVENT_GEN_TITHE_STREET3_1, TitheStreet3Trainer1SeenText, TitheStreet3Trainer1BeatenText, 0, TitheStreet3Trainer1AfterScript
 
 TitheStreet3Trainer2SeenText:
-	text "You have the right"
-	line "to remain broke."
-	para "Everything you say"
-	line "may be billed."
+	text "I saw you stare at"
+	line "my Pokemon."
+	para "That'll be forty"
+	line "dollars."
 	done
 
 TitheStreet3Trainer2BeatenText:
-	text "Every loss is a"
-	line "lesson. I've"
-	para "learned nothing."
-	line "It's very"
-	para "consistent."
+	text "Look at that. A"
+	line "man down and a"
+	para "city that doesn't"
+	line "care. A postcard."
 	done
 
 TitheStreet3Trainer2:
 	trainer T_COP, 134, EVENT_GEN_TITHE_STREET3_2, TitheStreet3Trainer2SeenText, TitheStreet3Trainer2BeatenText, 0, TitheStreet3AfterScript
 
 TitheStreet3Trainer3SeenText:
-	text "Another traveller."
-	line "Another lost soul."
-	para "Another fight I'm"
-	line "going to enjoy"
-	para "more than I"
-	line "should."
+	text "Diogenes told"
+	line "Alexander the"
+	para "Great to stand out"
+	line "of his sun. I'm"
+	para "asking you to"
+	line "stand out of my"
+	para "shade. Same"
+	line "dignity. Smaller"
+	para "empire."
 	done
 
 TitheStreet3Trainer3BeatenText:
-	text "Oh. It's quieter"
-	line "than I expected."
-	para "Hello."
+	text "Tell the cold I'll"
+	line "be a while."
 	done
 
+TitheStreet3Trainer3AfterText:
+	text "I keep a blanket"
+	line "for the dead."
+	para "There's no use for"
+	line "it but someone"
+	para "should have it."
+	done
+
+TitheStreet3Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet3Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet3Trainer3:
-	trainer T_BEGGAR, 130, EVENT_GEN_TITHE_STREET3_3, TitheStreet3Trainer3SeenText, TitheStreet3Trainer3BeatenText, 0, TitheStreet3AfterScript
+	trainer T_BEGGAR, 130, EVENT_GEN_TITHE_STREET3_3, TitheStreet3Trainer3SeenText, TitheStreet3Trainer3BeatenText, 0, TitheStreet3Trainer3AfterScript
 
 TitheStreet3Trainer4SeenText:
-	text "I wear a collar"
-	line "because it hides"
-	para "the bruise. Don't"
-	line "ask who put it"
-	para "there."
+	text "Quiet down. The"
+	line "choir is"
+	para "rehearsing the"
+	line "ransom note."
 	done
 
 TitheStreet3Trainer4BeatenText:
-	text "I smelled like a"
-	line "victory and now I"
-	para "smell like the"
-	line "gutter. It was a"
-	para "short trip."
+	text "I'll be in the"
+	line "vestibule, weeping"
+	para "professionally."
 	done
 
 TitheStreet3Trainer4:
 	trainer T_ACCOUNTANT, 129, EVENT_GEN_TITHE_STREET3_4, TitheStreet3Trainer4SeenText, TitheStreet3Trainer4BeatenText, 0, TitheStreet3AfterScript
 
 TitheStreet3Trainer5SeenText:
-	text "A bishop once told"
-	line "me to turn the"
-	para "other cheek. So I"
-	line "hit him with the"
-	para "first."
+	text "Your aura is bad."
+	line "I mean the smell."
+	para "Anyway, battle."
 	done
 
 TitheStreet3Trainer5BeatenText:
-	text "The cathedral will"
-	line "stand and I won't."
-	para "Seems about right."
+	text "It was a good"
+	line "fight. It was a"
+	para "bad fight. It was"
+	line "one of those."
 	done
 
 TitheStreet3Trainer5:

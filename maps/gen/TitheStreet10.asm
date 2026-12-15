@@ -36,102 +36,151 @@ TitheStreet10AfterScript:
 	end
 
 TitheStreet10Trainer0SeenText:
-	text "Sign here. Not"
-	line "here. There."
-	para "That's a waiver."
-	line "And a will."
+	text "Lend me a hand."
+	line "Not a Pokemon. An"
+	para "actual hand. I'm"
+	line "collecting."
 	done
 
 TitheStreet10Trainer0BeatenText:
-	text "I blessed this"
-	line "street myself. You"
-	para "will not enjoy the"
-	line "aftertaste."
+	text "Nobody told me"
+	line "they'd send a"
+	para "professional."
 	done
 
 TitheStreet10Trainer0:
 	trainer T_PRIEST, 134, EVENT_GEN_TITHE_STREET10_0, TitheStreet10Trainer0SeenText, TitheStreet10Trainer0BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer1SeenText:
-	text "You must be the"
-	line "one they whisper"
-	para "about. Say"
-	line "something."
-	para "Anything. Make it"
-	line "brief."
+	text "Debt is the only"
+	line "sacrament that"
+	para "compounds. Baptism"
+	line "fades. Communion"
+	para "fades. A good"
+	line "mortgage grows in"
+	para "the dark."
 	done
 
 TitheStreet10Trainer1BeatenText:
-	text "Oh. The river. It"
-	line "runs backward. I"
-	para "see the wake."
-	line "Thank you."
+	text "I accept the loss."
+	line "Please note that"
+	para "the loss is"
+	line "accepted at the"
+	para "prevailing rate."
 	done
 
+TitheStreet10Trainer1AfterText:
+	text "The vault is"
+	line "empty. I know"
+	para "because I'm the"
+	line "one who emptied"
+	para "it. Nobody ever"
+	line "asks the banker"
+	para "where it went."
+	done
+
+TitheStreet10Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet10Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet10Trainer1:
-	trainer T_BANKER, 130, EVENT_GEN_TITHE_STREET10_1, TitheStreet10Trainer1SeenText, TitheStreet10Trainer1BeatenText, 0, TitheStreet10AfterScript
+	trainer T_BANKER, 130, EVENT_GEN_TITHE_STREET10_1, TitheStreet10Trainer1SeenText, TitheStreet10Trainer1BeatenText, 0, TitheStreet10Trainer1AfterScript
 
 TitheStreet10Trainer2SeenText:
-	text "My therapist says"
-	line "to face my"
-	para "problems. You are"
-	line "a problem."
+	text "I was raised on"
+	line "sermons and"
+	para "noodles. One of"
+	line "them was free."
 	done
 
 TitheStreet10Trainer2BeatenText:
-	text "I confess to"
-	line "everything. Not"
-	para "this fight. The"
-	line "rest."
+	text "It's beautiful."
+	line "There's a priest."
+	para "There's a"
+	line "landlord. They are"
+	para "both so small."
 	done
 
 TitheStreet10Trainer2:
 	trainer T_BUSKER, 130, EVENT_GEN_TITHE_STREET10_2, TitheStreet10Trainer2SeenText, TitheStreet10Trainer2BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer3SeenText:
-	text "I got into this"
-	line "city to make it"
-	para "big. I'm nine"
-	line "inches tall."
+	text "I took vows of"
+	line "poverty, chastity"
+	para "and obedience. I"
+	line "kept two. Guess"
+	para "which one the"
+	line "diocese noticed."
 	done
 
 TitheStreet10Trainer3BeatenText:
-	text "My knees. My"
-	line "dignity. My lease."
+	text "Don't take my"
+	line "watch. It's the"
+	para "last thing my"
+	line "father and I"
+	para "fought over."
 	done
 
 TitheStreet10Trainer3:
 	trainer T_NUN, 133, EVENT_GEN_TITHE_STREET10_3, TitheStreet10Trainer3SeenText, TitheStreet10Trainer3BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer4SeenText:
-	text "I'm legally"
-	line "required to inform"
-	para "you I'm legally"
-	line "required to"
-	para "nothing."
+	text "Everybody here is"
+	line "afraid of"
+	para "somebody. I work"
+	line "out who, then I"
+	para "sell them"
+	line "protection from"
+	para "the somebody. It's"
+	line "the only honest"
+	para "supply chain."
 	done
 
 TitheStreet10Trainer4BeatenText:
-	text "Okay, okay, okay."
-	line "That's enough. Why"
-	para "are you smiling?"
+	text "Take the knife."
+	line "It's just a knife."
+	para "It was never going"
+	line "to open anything I"
+	para "wanted."
 	done
 
+TitheStreet10Trainer4AfterText:
+	text "I wanted to be a"
+	line "carpenter. They"
+	para "asked for a"
+	line "deposit. I asked"
+	para "for a different"
+	line "life. We settled"
+	para "on a knife."
+	done
+
+TitheStreet10Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet10Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet10Trainer4:
-	trainer T_THUG, 130, EVENT_GEN_TITHE_STREET10_4, TitheStreet10Trainer4SeenText, TitheStreet10Trainer4BeatenText, 0, TitheStreet10AfterScript
+	trainer T_THUG, 130, EVENT_GEN_TITHE_STREET10_4, TitheStreet10Trainer4SeenText, TitheStreet10Trainer4BeatenText, 0, TitheStreet10Trainer4AfterScript
 
 TitheStreet10Trainer5SeenText:
-	text "Don't mind the"
-	line "badge. It's a"
-	para "hobby. The gun is"
-	line "a hobby too."
+	text "The bells ring for"
+	line "the dead and the"
+	para "rent. I get paid"
+	line "for neither."
 	done
 
 TitheStreet10Trainer5BeatenText:
-	text "I used to be a"
-	line "good man. I used"
-	para "to be a lot of"
-	line "things."
+	text "Mercy, then. Mercy"
+	line "is on the menu."
+	para "It's the cheapest"
+	line "dish."
 	done
 
 TitheStreet10Trainer5:

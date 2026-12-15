@@ -34,104 +34,147 @@ TitheStreet7AfterScript:
 	end
 
 TitheStreet7Trainer0SeenText:
-	text "I took a vow of"
-	line "poverty. I'm very"
-	para "good at it. Very"
-	line "good."
+	text "Augustine said the"
+	line "city of God and"
+	para "the city of man"
+	line "are tangled"
+	para "together until the"
+	line "end. I run the"
+	para "tangle. The fee is"
+	line "modest."
 	done
 
 TitheStreet7Trainer0BeatenText:
-	text "Great. Now I have"
-	line "to explain this to"
-	para "my insurance. And"
-	line "my mistress."
+	text "Heaven appears to"
+	line "be a long queue."
+	para "Here at least the"
+	line "queue has a roof."
 	done
 
+TitheStreet7Trainer0AfterText:
+	text "I taught a hundred"
+	line "boys to pray."
+	para "Ninety were"
+	line "afraid. Ten were"
+	para "ambitious. Both"
+	line "groups sing very"
+	para "loudly."
+	done
+
+TitheStreet7Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet7Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet7Trainer0:
-	trainer T_PRIEST, 129, EVENT_GEN_TITHE_STREET7_0, TitheStreet7Trainer0SeenText, TitheStreet7Trainer0BeatenText, 0, TitheStreet7AfterScript
+	trainer T_PRIEST, 129, EVENT_GEN_TITHE_STREET7_0, TitheStreet7Trainer0SeenText, TitheStreet7Trainer0BeatenText, 0, TitheStreet7Trainer0AfterScript
 
 TitheStreet7Trainer1SeenText:
-	text "Your mother called"
-	line "me last night. I"
-	para "didn't pick up,"
-	line "but I'll tell her"
-	para "you lost."
+	text "The collection"
+	line "plate is empty and"
+	para "I'm holding the"
+	line "knife. I mean the"
+	para "Pokemon."
 	done
 
 TitheStreet7Trainer1BeatenText:
-	text "My Pokemon fought"
-	line "bravely. It's hard"
-	para "to say the same"
-	line "for me."
+	text "Tell the parish I"
+	line "tried. They'll"
+	para "still dock my pay."
 	done
 
 TitheStreet7Trainer1:
 	trainer T_PUNK, 128, EVENT_GEN_TITHE_STREET7_1, TitheStreet7Trainer1SeenText, TitheStreet7Trainer1BeatenText, 0, TitheStreet7AfterScript
 
 TitheStreet7Trainer2SeenText:
-	text "I forgave my"
-	line "debtors. Then I"
-	para "forgot who they"
-	line "were. Then I"
-	para "remembered I never"
-	line "lent anything."
+	text "I do the Lord's"
+	line "work. The Lord is"
+	para "behind on"
+	line "payments."
 	done
 
 TitheStreet7Trainer2BeatenText:
-	text "That's the third"
-	line "time this week. I"
-	para "need a hobby that"
-	line "doesn't bleed."
+	text "My landlord will"
+	line "hear of this. He"
+	para "hears of"
+	line "everything, then"
+	para "raises the rent."
 	done
 
 TitheStreet7Trainer2:
 	trainer T_COP, 141, EVENT_GEN_TITHE_STREET7_2, TitheStreet7Trainer2SeenText, TitheStreet7Trainer2BeatenText, 0, TitheStreet7AfterScript
 
 TitheStreet7Trainer3SeenText:
-	text "Mass is at nine."
-	line "Confession is at"
-	para "ten. Murder is at"
-	line "your convenience."
+	text "The alley is a"
+	line "toll road now. I'm"
+	para "the toll. The road"
+	line "is optional."
 	done
 
 TitheStreet7Trainer3BeatenText:
-	text "I'd call a cop,"
-	line "but you know. He'd"
-	para "want his cut."
+	text "Don't tell my"
+	line "mother I lost."
+	para "Tell her I was"
+	line "martyred."
 	done
 
 TitheStreet7Trainer3:
 	trainer T_PUNK, 129, EVENT_GEN_TITHE_STREET7_3, TitheStreet7Trainer3SeenText, TitheStreet7Trainer3BeatenText, 0, TitheStreet7AfterScript
 
 TitheStreet7Trainer4SeenText:
-	text "I am one of"
-	line "FINNEGAN's. My"
-	para "seat at the wake"
-	line "is booked. Send me"
-	para "ahead, friend."
+	text "Max Weber said the"
+	line "Protestant ethic"
+	para "built capitalism."
+	line "I said it made the"
+	para "vault. We're both"
+	line "proud of the"
+	para "paperwork."
 	done
 
 TitheStreet7Trainer4BeatenText:
-	text "Ow. That's coming"
-	line "out of my"
-	para "overtime."
+	text "I always imagined"
+	line "someone would"
+	para "eventually"
+	line "collect. I didn't"
+	para "think it would be"
+	line "so personal."
 	done
 
+TitheStreet7Trainer4AfterText:
+	text "I told them every"
+	line "portfolio is a"
+	para "prayer. They"
+	line "laughed. I've been"
+	para "right for thirty"
+	line "years and nobody"
+	para "pays for correct."
+	done
+
+TitheStreet7Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet7Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet7Trainer4:
-	trainer T_BANKER, 129, EVENT_GEN_TITHE_STREET7_4, TitheStreet7Trainer4SeenText, TitheStreet7Trainer4BeatenText, 0, TitheStreet7AfterScript
+	trainer T_BANKER, 129, EVENT_GEN_TITHE_STREET7_4, TitheStreet7Trainer4SeenText, TitheStreet7Trainer4BeatenText, 0, TitheStreet7Trainer4AfterScript
 
 TitheStreet7Trainer5SeenText:
-	text "I get paid by the"
-	line "arrest. You look"
-	para "like a month's"
-	line "wages."
+	text "You walk like a"
+	line "man with nothing"
+	para "to declare."
+	line "Declare it anyway."
 	done
 
 TitheStreet7Trainer5BeatenText:
-	text "I'll light a"
-	line "candle. In the"
-	para "dark. Where it"
-	line "isn't seen."
+	text "Right. I was never"
+	line "here. Neither were"
+	para "you. Go."
 	done
 
 TitheStreet7Trainer5:

@@ -36,105 +36,125 @@ TitheStreet5AfterScript:
 	end
 
 TitheStreet5Trainer0SeenText:
-	text "God sees"
-	line "everything, they"
-	para "say. I hope He's"
-	line "looking away right"
-	para "now."
+	text "Simone Weil said"
+	line "attention is the"
+	para "rarest form of"
+	line "generosity. I am"
+	para "paying you the"
+	line "most attention"
+	para "anyone ever has."
+	line "Do not waste it."
 	done
 
 TitheStreet5Trainer0BeatenText:
-	text "Mercy, then. Mercy"
-	line "is on the menu."
-	para "It's the cheapest"
-	line "dish."
+	text "Thank you. I've"
+	line "doubted since the"
+	para "first week and it"
+	line "feels good to be"
+	para "sure of something."
 	done
 
+TitheStreet5Trainer0AfterText:
+	text "Chastity was never"
+	line "the hard vow. The"
+	para "hard one was the"
+	line "silence. Everyone"
+	para "I wanted to tell"
+	line "is dead or"
+	para "ordained."
+	done
+
+TitheStreet5Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet5Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet5Trainer0:
-	trainer T_NUN, 131, EVENT_GEN_TITHE_STREET5_0, TitheStreet5Trainer0SeenText, TitheStreet5Trainer0BeatenText, 0, TitheStreet5AfterScript
+	trainer T_NUN, 131, EVENT_GEN_TITHE_STREET5_0, TitheStreet5Trainer0SeenText, TitheStreet5Trainer0BeatenText, 0, TitheStreet5Trainer0AfterScript
 
 TitheStreet5Trainer1SeenText:
-	text "I got this job"
-	line "when the last guy"
-	para "stopped coming in."
-	line "He's in the"
-	para "foundation."
+	text "Gentrification is"
+	line "just compound"
+	para "interest wearing"
+	line "an apron. I'd love"
+	para "to give you the"
+	line "tour. The tour is"
+	para "a fight."
 	done
 
 TitheStreet5Trainer1BeatenText:
-	text "I should have"
-	line "joined the choir."
-	para "They never get"
-	line "beaten."
+	text "Take my wallet."
+	line "It's empty. Take"
+	para "the receipt. It's"
+	line "worse."
 	done
 
 TitheStreet5Trainer1:
 	trainer T_SUIT, 133, EVENT_GEN_TITHE_STREET5_1, TitheStreet5Trainer1SeenText, TitheStreet5Trainer1BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer2SeenText:
-	text "Nobody gets past"
-	line "without a"
-	para "donation. Your"
-	line "face counts as"
-	para "one."
+	text "Spare change?"
+	line "Spare anything."
+	para "I'm not proud."
+	line "Pride was the"
+	para "first thing they"
+	line "repossessed."
 	done
 
 TitheStreet5Trainer2BeatenText:
-	text "No more bells."
-	line "Please. No more"
-	para "bells."
+	text "I forgive you."
+	line "It's a luxury I"
+	para "never had to pay"
+	line "for."
 	done
 
 TitheStreet5Trainer2:
 	trainer T_BEGGAR, 132, EVENT_GEN_TITHE_STREET5_2, TitheStreet5Trainer2SeenText, TitheStreet5Trainer2BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer3SeenText:
-	text "A priest sold me"
-	line "this team. It came"
-	para "with an indulgence"
-	line "and a restocking"
-	para "fee."
+	text "Let's keep this"
+	line "civil. By which I"
+	para "mean, let's keep"
+	line "it off the record."
 	done
 
 TitheStreet5Trainer3BeatenText:
-	text "You've done me a"
-	line "favour. I had a"
-	para "meeting at three."
-	line "I hate the"
-	para "meeting."
+	text "Eh. At least this"
+	line "ends the sermon."
 	done
 
 TitheStreet5Trainer3:
 	trainer T_COP, 137, EVENT_GEN_TITHE_STREET5_3, TitheStreet5Trainer3SeenText, TitheStreet5Trainer3BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer4SeenText:
-	text "The pigeons told"
-	line "me you were"
-	para "coming. They want"
-	line "a cut."
+	text "Big city, small"
+	line "hospitality. Let's"
+	para "get on with it."
 	done
 
 TitheStreet5Trainer4BeatenText:
-	text "The rent was never"
-	line "going to be paid."
-	para "Thank you for the"
-	line "honesty."
+	text "I don't have the"
+	line "faith for a"
+	para "comeback. Or the"
+	line "cash."
 	done
 
 TitheStreet5Trainer4:
 	trainer T_COP, 138, EVENT_GEN_TITHE_STREET5_4, TitheStreet5Trainer4SeenText, TitheStreet5Trainer4BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer5SeenText:
-	text "My pension is a"
-	line "rumour. Let me"
-	para "fight you for a"
-	line "rumour of my own."
+	text "This is a gated"
+	line "neighbourhood. You"
+	para "are the gate. Open"
+	line "up."
 	done
 
 TitheStreet5Trainer5BeatenText:
-	text "Please don't hurt"
-	line "my little monster."
-	para "He has a recital."
+	text "I should've taken"
+	line "the bribe."
 	done
 
 TitheStreet5Trainer5:

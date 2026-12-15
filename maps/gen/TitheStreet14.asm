@@ -37,102 +37,109 @@ TitheStreet14AfterScript:
 	end
 
 TitheStreet14Trainer0SeenText:
-	text "My team and I have"
-	line "a union. You are"
-	para "the strike"
-	line "breaker."
+	text "I do violence"
+	line "because it's the"
+	para "only job where the"
+	line "manager doesn't"
+	para "pretend to like"
+	line "me."
 	done
 
 TitheStreet14Trainer0BeatenText:
-	text "Forgive me,"
-	line "Father. Oh. You're"
-	para "not him. Never"
-	line "mind."
+	text "My mother wanted"
+	line "me to be a priest."
+	para "She's going to be"
+	line "so pleased. It's a"
+	para "clean death."
+	line "Almost clerical."
 	done
 
 TitheStreet14Trainer0:
 	trainer T_THUG, 132, EVENT_GEN_TITHE_STREET14_0, TitheStreet14Trainer0SeenText, TitheStreet14Trainer0BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer1SeenText:
-	text "Every penny in"
-	line "that fountain is"
-	para "mine. Every wish"
-	line "too. Fight me for"
-	para "the change."
+	text "The parish blesses"
+	line "this block. I just"
+	para "bill it."
 	done
 
 TitheStreet14Trainer1BeatenText:
-	text "Right. Now I owe"
-	line "the bank a fall"
-	para "down some stairs."
+	text "I'd call a cop,"
+	line "but you know. He'd"
+	para "want his cut."
 	done
 
 TitheStreet14Trainer1:
 	trainer T_COP, 144, EVENT_GEN_TITHE_STREET14_1, TitheStreet14Trainer1SeenText, TitheStreet14Trainer1BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer2SeenText:
-	text "Pay no attention"
-	line "to the stain"
-	para "behind me. It's a"
-	line "previous customer."
+	text "I took a vow of"
+	line "poverty. I'm very"
+	para "good at it. Very"
+	line "good."
 	done
 
 TitheStreet14Trainer2BeatenText:
-	text "We were promised"
-	line "heaven. We got a"
-	para "parking fine."
+	text "Ow. That's coming"
+	line "out of my"
+	para "overtime."
 	done
 
 TitheStreet14Trainer2:
 	trainer T_BANKER, 135, EVENT_GEN_TITHE_STREET14_2, TitheStreet14Trainer2SeenText, TitheStreet14Trainer2BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer3SeenText:
-	text "I own three"
-	line "buildings and none"
-	para "of them have heat."
-	line "Heat is a tenant's"
-	para "problem."
+	text "Your mother called"
+	line "me last night. I"
+	para "didn't pick up,"
+	line "but I'll tell her"
+	para "you lost."
 	done
 
 TitheStreet14Trainer3BeatenText:
-	text "I tithed ten"
-	line "percent of my"
-	para "strength to the"
-	line "Church. Explains a"
-	para "lot."
+	text "I'll light a"
+	line "candle. In the"
+	para "dark. Where it"
+	line "isn't seen."
 	done
 
 TitheStreet14Trainer3:
 	trainer T_ALTARBOY, 129, EVENT_GEN_TITHE_STREET14_3, TitheStreet14Trainer3SeenText, TitheStreet14Trainer3BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer4SeenText:
-	text "I'm a deacon and a"
-	line "dealer. The hours"
-	para "are the same."
+	text "Kierkegaard said"
+	line "anxiety is the"
+	para "dizziness of"
+	line "freedom. I'm"
+	para "eleven and I feel"
+	line "it every time I"
+	para "look at the"
+	line "ceiling."
 	done
 
 TitheStreet14Trainer4BeatenText:
-	text "I'll light a"
-	line "candle for you."
-	para "Maybe two. They're"
-	line "thirty bucks each."
+	text "Oh. So that's the"
+	line "part nobody"
+	para "practises."
 	done
 
 TitheStreet14Trainer4:
 	trainer T_CHOIR, 132, EVENT_GEN_TITHE_STREET14_4, TitheStreet14Trainer4SeenText, TitheStreet14Trainer4BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer5SeenText:
-	text "Brother, spare"
-	line "some change? No?"
-	para "Then spare some"
-	line "HP."
+	text "I forgave my"
+	line "debtors. Then I"
+	para "forgot who they"
+	line "were. Then I"
+	para "remembered I never"
+	line "lent anything."
 	done
 
 TitheStreet14Trainer5BeatenText:
-	text "Put it on my tab."
-	line "Everything is on"
-	para "my tab. Even my"
-	line "death."
+	text "Don't stand there"
+	line "looking holy."
+	para "You're not good at"
+	line "it."
 	done
 
 TitheStreet14Trainer5:

@@ -123,103 +123,187 @@ TitheRoadAfterScript:
 	end
 
 TitheRoadTrainer0SeenText:
+	text "I watch because"
+	line "watching is the"
+	para "job. Whether"
+	line "anything happens"
+	para "is a separate"
+	line "department and"
+	para "I've never met"
+	line "them."
+	done
+
+TitheRoadTrainer0BeatenText:
+	text "Put me down as"
+	line "resisting. I want"
+	para "it on record that"
+	line "it was the only"
+	para "thing I ever did"
+	line "right."
+	done
+
+TitheRoadTrainer0AfterText:
+	text "Don't tell the"
+	line "captain I lost. He"
+	para "bets against us"
+	line "and he's losing"
+	para "the bet."
+	done
+
+TitheRoadTrainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer0AfterText
+	waitbutton
+	closetext
+	end
+
+TitheRoadTrainer0:
+	trainer T_COP, 128, EVENT_GEN_TITHE_ROAD_0, TitheRoadTrainer0SeenText, TitheRoadTrainer0BeatenText, 0, TitheRoadTrainer0AfterScript
+
+TitheRoadTrainer1SeenText:
 	text "Sunday is the day"
 	line "of rest. Today is"
 	para "Tuesday. Rest in"
 	line "pieces."
 	done
 
-TitheRoadTrainer0BeatenText:
+TitheRoadTrainer1BeatenText:
 	text "That was"
 	line "unprofessional. Of"
 	para "me. I'll write it"
 	line "up."
 	done
 
-TitheRoadTrainer0:
-	trainer T_COP, 128, EVENT_GEN_TITHE_ROAD_0, TitheRoadTrainer0SeenText, TitheRoadTrainer0BeatenText, 0, TitheRoadAfterScript
+TitheRoadTrainer1:
+	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadAfterScript
 
-TitheRoadTrainer1SeenText:
+TitheRoadTrainer2SeenText:
+	text "I'm not here to"
+	line "catch criminals. A"
+	para "caught criminal is"
+	line "a closed file. I'm"
+	para "here to keep the"
+	line "file open and the"
+	para "overtime coming."
+	done
+
+TitheRoadTrainer2BeatenText:
+	text "That's assault on"
+	line "an officer."
+	para "Congratulations,"
+	line "you finally have"
+	para "something to be"
+	line "proud of."
+	done
+
+TitheRoadTrainer2AfterText:
+	text "I'll write this as"
+	line "a fall down some"
+	para "stairs. The city"
+	line "has plenty of"
+	para "stairs and no"
+	line "witnesses."
+	done
+
+TitheRoadTrainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer2AfterText
+	waitbutton
+	closetext
+	end
+
+TitheRoadTrainer2:
+	trainer T_COP, 129, EVENT_GEN_TITHE_ROAD_2, TitheRoadTrainer2SeenText, TitheRoadTrainer2BeatenText, 0, TitheRoadTrainer2AfterScript
+
+TitheRoadTrainer3SeenText:
+	text "The convent was"
+	line "closed for"
+	para "repairs. The"
+	line "repairs are me. I"
+	para "am applying them"
+	line "to you now."
+	done
+
+TitheRoadTrainer3BeatenText:
+	text "Ah. So the Lord"
+	line "does have a sense"
+	para "of humor. It's the"
+	line "cruel kind. I've"
+	para "missed it."
+	done
+
+TitheRoadTrainer3AfterText:
+	text "You hit a nun."
+	line "That's one of the"
+	para "three sins even"
+	line "the sinners won't"
+	para "forgive. The other"
+	line "two are tax and"
+	para "decency."
+	done
+
+TitheRoadTrainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer3AfterText
+	waitbutton
+	closetext
+	end
+
+TitheRoadTrainer3:
+	trainer T_NUN, 128, EVENT_GEN_TITHE_ROAD_3, TitheRoadTrainer3SeenText, TitheRoadTrainer3BeatenText, 0, TitheRoadTrainer3AfterScript
+
+TitheRoadTrainer4SeenText:
+	text "Hobbes said life"
+	line "is nasty, brutish"
+	para "and short. I just"
+	line "supply the short."
+	done
+
+TitheRoadTrainer4BeatenText:
+	text "Huh. So that's"
+	line "what the feeling's"
+	para "called. I'd always"
+	line "heard it was"
+	para "worse."
+	done
+
+TitheRoadTrainer4AfterText:
+	text "The cops take my"
+	line "money on the"
+	para "corner and the"
+	line "church takes it on"
+	para "Sundays. I'm the"
+	line "only honest tax in"
+	para "town."
+	done
+
+TitheRoadTrainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer4AfterText
+	waitbutton
+	closetext
+	end
+
+TitheRoadTrainer4:
+	trainer T_THUG, 128, EVENT_GEN_TITHE_ROAD_4, TitheRoadTrainer4SeenText, TitheRoadTrainer4BeatenText, 0, TitheRoadTrainer4AfterScript
+
+TitheRoadTrainer5SeenText:
 	text "Is it a sin to"
 	line "enjoy this? Asking"
 	para "for the whole"
 	line "block."
 	done
 
-TitheRoadTrainer1BeatenText:
+TitheRoadTrainer5BeatenText:
 	text "I forgive you."
 	line "It's a reflex. I"
 	para "forgive everyone I"
 	line "can't afford to"
 	para "fight."
-	done
-
-TitheRoadTrainer1:
-	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadAfterScript
-
-TitheRoadTrainer2SeenText:
-	text "My ex took the"
-	line "apartment, the dog"
-	para "and my will. I"
-	line "kept the team."
-	done
-
-TitheRoadTrainer2BeatenText:
-	text "Funny. I always"
-	line "thought the fall"
-	para "would hurt more."
-	done
-
-TitheRoadTrainer2:
-	trainer T_COP, 129, EVENT_GEN_TITHE_ROAD_2, TitheRoadTrainer2SeenText, TitheRoadTrainer2BeatenText, 0, TitheRoadAfterScript
-
-TitheRoadTrainer3SeenText:
-	text "I'm not corrupt."
-	line "I'm just very good"
-	para "at accepting"
-	line "gifts. Hand it"
-	para "over."
-	done
-
-TitheRoadTrainer3BeatenText:
-	text "Hail Mary. Full of"
-	line "grace. Not full of"
-	para "luck."
-	done
-
-TitheRoadTrainer3:
-	trainer T_NUN, 128, EVENT_GEN_TITHE_ROAD_3, TitheRoadTrainer3SeenText, TitheRoadTrainer3BeatenText, 0, TitheRoadAfterScript
-
-TitheRoadTrainer4SeenText:
-	text "I've read the last"
-	line "page. It says you"
-	para "come for us. Make"
-	line "it quick. Make it"
-	para "theological."
-	done
-
-TitheRoadTrainer4BeatenText:
-	text "Heaven rejected my"
-	line "application twice."
-	para "Maybe you can pull"
-	line "strings."
-	done
-
-TitheRoadTrainer4:
-	trainer T_THUG, 128, EVENT_GEN_TITHE_ROAD_4, TitheRoadTrainer4SeenText, TitheRoadTrainer4BeatenText, 0, TitheRoadAfterScript
-
-TitheRoadTrainer5SeenText:
-	text "I saw you stare at"
-	line "my Pokemon."
-	para "That'll be forty"
-	line "dollars."
-	done
-
-TitheRoadTrainer5BeatenText:
-	text "Look at that. A"
-	line "man down and a"
-	para "city that doesn't"
-	line "care. A postcard."
 	done
 
 TitheRoadTrainer5:

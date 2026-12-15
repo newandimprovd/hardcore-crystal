@@ -34,101 +34,99 @@ TitheStreet15AfterScript:
 	end
 
 TitheStreet15Trainer0SeenText:
-	text "Tithe's due. I"
-	line "take cash, cards"
-	para "or teeth."
+	text "Mass is at nine."
+	line "Confession is at"
+	para "ten. Murder is at"
+	line "your convenience."
 	done
 
 TitheStreet15Trainer0BeatenText:
-	text "Is it Sunday yet?"
-	line "I'd like to be"
-	para "forgiven early."
+	text "Tell the bishop I"
+	line "tried. He'll say"
+	para "it wasn't enough."
+	line "He always does."
 	done
 
 TitheStreet15Trainer0:
 	trainer T_BEGGAR, 137, EVENT_GEN_TITHE_STREET15_0, TitheStreet15Trainer0SeenText, TitheStreet15Trainer0BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer1SeenText:
-	text "I give charity. I"
-	line "give it to myself."
-	para "It has never been"
-	line "refused."
+	text "I am one of"
+	line "FINNEGAN's. My"
+	para "seat at the wake"
+	line "is booked. Send me"
+	para "ahead, friend."
 	done
 
 TitheStreet15Trainer1BeatenText:
-	text "Ow. Ow. Don't"
-	line "worry, it's"
-	para "covered. By"
-	line "nobody."
+	text "My badge. Tell"
+	line "them it was never"
+	para "real."
 	done
 
 TitheStreet15Trainer1:
 	trainer T_ENFORCER, 129, EVENT_GEN_TITHE_STREET15_1, TitheStreet15Trainer1SeenText, TitheStreet15Trainer1BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer2SeenText:
-	text "The only thing"
-	line "cheaper than a"
-	para "priest in this"
-	line "city is a promise"
-	para "from one."
+	text "I get paid by the"
+	line "arrest. You look"
+	para "like a month's"
+	line "wages."
 	done
 
 TitheStreet15Trainer2BeatenText:
-	text "I meant to quit"
-	line "this morning. Now"
-	para "I've quit forever."
+	text "So this is how it"
+	line "ends. In a puddle"
+	para "behind a tower."
 	done
 
 TitheStreet15Trainer2:
 	trainer T_HOODIE, 131, EVENT_GEN_TITHE_STREET15_2, TitheStreet15Trainer2SeenText, TitheStreet15Trainer2BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer3SeenText:
-	text "The river runs"
-	line "backward at the"
-	para "end of the book."
-	line "I'd like to be the"
-	para "first in. Aim for"
-	line "the neck."
+	text "Hold still, the"
+	line "camera on that"
+	para "pole is mine. I'd"
+	line "like a close-up of"
+	para "this."
 	done
 
 TitheStreet15Trainer3BeatenText:
-	text "So this is the"
-	line "part where the"
-	para "choir goes quiet."
+	text "I bet you brag"
+	line "about this at"
+	para "parties. You don't"
+	line "go to parties."
 	done
 
 TitheStreet15Trainer3:
 	trainer T_SUIT, 140, EVENT_GEN_TITHE_STREET15_3, TitheStreet15Trainer3SeenText, TitheStreet15Trainer3BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer4SeenText:
-	text "Rain again. The"
-	line "sky is also a"
-	para "collection plate,"
-	line "and it is also"
-	para "empty."
+	text "Do you know who my"
+	line "uncle is? Neither"
+	para "do I. Fight me."
 	done
 
 TitheStreet15Trainer4BeatenText:
-	text "I was going to"
-	line "retire this year."
-	para "Was. Grammar is"
-	line "cruel."
+	text "You hit like"
+	line "landlords evict."
 	done
 
 TitheStreet15Trainer4:
 	trainer T_NUN, 135, EVENT_GEN_TITHE_STREET15_4, TitheStreet15Trainer4SeenText, TitheStreet15Trainer4BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer5SeenText:
-	text "Rent's up again."
-	line "So is my temper."
+	text "This corner is"
+	line "blessed. I blessed"
+	para "it myself, with a"
+	line "bottle."
 	done
 
 TitheStreet15Trainer5BeatenText:
-	text "Take the next"
-	line "road. They pay"
-	para "worse. They fight"
-	line "worse. They're my"
-	para "cousins."
+	text "The city gave me"
+	line "nothing. I gave it"
+	para "everything. Fair"
+	line "trade."
 	done
 
 TitheStreet15Trainer5:

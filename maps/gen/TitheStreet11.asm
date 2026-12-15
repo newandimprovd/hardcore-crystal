@@ -42,121 +42,148 @@ TitheStreet11AfterScript:
 	end
 
 TitheStreet11Trainer0SeenText:
-	text "I learned"
-	line "everything I know"
-	para "in a church"
-	line "basement. Mostly"
-	para "about the"
-	line "basement."
+	text "The inspector said"
+	line "the building was"
+	para "condemned. So is"
+	line "my mood."
 	done
 
 TitheStreet11Trainer0BeatenText:
-	text "I confessed"
-	line "everything. The"
-	para "priest laughed. He"
-	line "said it wasn't"
-	para "enough."
+	text "I should have"
+	line "joined the choir."
+	para "They never get"
+	line "beaten."
 	done
 
 TitheStreet11Trainer0:
 	trainer T_COP, 142, EVENT_GEN_TITHE_STREET11_0, TitheStreet11Trainer0SeenText, TitheStreet11Trainer0BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer1SeenText:
-	text "I eat tourists."
-	line "Figuratively."
-	para "Mostly."
+	text "Your shoes cost"
+	line "more than my rent."
+	para "I'm taking them as"
+	line "a deposit."
 	done
 
 TitheStreet11Trainer1BeatenText:
-	text "Hold my hand. No."
-	line "The other one."
-	para "Never mind, that"
-	line "one's gone."
+	text "No more bells."
+	line "Please. No more"
+	para "bells."
 	done
 
 TitheStreet11Trainer1:
 	trainer T_PRIEST, 135, EVENT_GEN_TITHE_STREET11_1, TitheStreet11Trainer1SeenText, TitheStreet11Trainer1BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer2SeenText:
-	text "This street has a"
-	line "collection plate."
-	para "You are the"
-	line "collection."
+	text "God sees"
+	line "everything, they"
+	para "say. I hope He's"
+	line "looking away right"
+	para "now."
 	done
 
 TitheStreet11Trainer2BeatenText:
-	text "I want a refund on"
-	line "my childhood."
+	text "You've done me a"
+	line "favour. I had a"
+	para "meeting at three."
+	line "I hate the"
+	para "meeting."
 	done
 
 TitheStreet11Trainer2:
 	trainer T_SUIT, 137, EVENT_GEN_TITHE_STREET11_2, TitheStreet11Trainer2SeenText, TitheStreet11Trainer2BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer3SeenText:
-	text "I would offer you"
-	line "a pamphlet, but"
-	para "I'd rather offer"
-	line "you a beating."
+	text "Capital has no"
+	line "loyalty and no"
+	para "skin. I am its"
+	line "representative, so"
+	para "naturally I am"
+	line "very proud of the"
+	para "arrangement."
 	done
 
 TitheStreet11Trainer3BeatenText:
-	text "Well. That's it"
-	line "for my pension."
-	para "And the rest of"
-	line "me."
+	text "That wasn't a fair"
+	line "fight. It was a"
+	para "hostile"
+	line "liquidation, and I"
+	para "regret not seeing"
+	line "the signs."
 	done
 
+TitheStreet11Trainer3AfterText:
+	text "I loved a woman"
+	line "once. She asked me"
+	para "to value her. I"
+	line "returned a number."
+	para "She didn't take"
+	line "the offer."
+	done
+
+TitheStreet11Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet11Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet11Trainer3:
-	trainer T_BANKER, 131, EVENT_GEN_TITHE_STREET11_3, TitheStreet11Trainer3SeenText, TitheStreet11Trainer3BeatenText, 0, TitheStreet11AfterScript
+	trainer T_BANKER, 131, EVENT_GEN_TITHE_STREET11_3, TitheStreet11Trainer3SeenText, TitheStreet11Trainer3BeatenText, 0, TitheStreet11Trainer3AfterScript
 
 TitheStreet11Trainer4SeenText:
-	text "Move along,"
-	line "citizen. Or don't."
-	para "I could use the"
-	line "overtime."
+	text "I got this job"
+	line "when the last guy"
+	para "stopped coming in."
+	line "He's in the"
+	para "foundation."
 	done
 
 TitheStreet11Trainer4BeatenText:
-	text "I had a bad"
-	line "feeling this"
-	para "morning. It was"
-	line "breakfast. I still"
-	para "lost."
+	text "The rent was never"
+	line "going to be paid."
+	para "Thank you for the"
+	line "honesty."
 	done
 
 TitheStreet11Trainer4:
 	trainer T_SUIT, 138, EVENT_GEN_TITHE_STREET11_4, TitheStreet11Trainer4SeenText, TitheStreet11Trainer4BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer5SeenText:
-	text "Stand still. This"
-	line "is a routine stop."
-	para "The routine is"
-	line "that I stop you."
+	text "Everyone dreams of"
+	line "being free. Nobody"
+	para "dreams of being"
+	line "solvent. I make a"
+	para "living from the"
+	line "gap."
 	done
 
 TitheStreet11Trainer5BeatenText:
-	text "I lost? The union"
-	line "is going to hear"
-	para "about this. Ow."
+	text "Write it off."
+	line "Everything gets"
+	para "written off"
+	line "eventually. That's"
+	para "the one thing the"
+	line "bank and the grave"
+	para "agree on."
 	done
 
 TitheStreet11Trainer5:
 	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer6SeenText:
-	text "I paid my tithe to"
-	line "FINNEGAN. The"
-	para "receipt says one"
-	line "death, paid in"
-	para "full."
+	text "Nobody gets past"
+	line "without a"
+	para "donation. Your"
+	line "face counts as"
+	para "one."
 	done
 
 TitheStreet11Trainer6BeatenText:
-	text "The collection"
-	line "plate is passed to"
-	para "whoever is left"
-	line "standing. Hold"
-	para "this."
+	text "Please don't hurt"
+	line "my little monster."
+	para "He has a recital."
 	done
 
 TitheStreet11Trainer6:

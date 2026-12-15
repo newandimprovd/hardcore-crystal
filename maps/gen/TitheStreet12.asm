@@ -22,105 +22,126 @@ TitheStreet12AfterScript:
 	end
 
 TitheStreet12Trainer0SeenText:
-	text "They say whoever"
-	line "falls to you gets"
-	para "a glorious"
-	line "afterlife. I would"
-	para "like a glorious"
-	line "afterlife. Please."
+	text "A priest sold me"
+	line "this team. It came"
+	para "with an indulgence"
+	line "and a restocking"
+	para "fee."
 	done
 
 TitheStreet12Trainer0BeatenText:
-	text "Cough. Tell my"
-	line "landlord I left in"
-	para "a hurry."
+	text "Write my name in"
+	line "the book. The big"
+	para "book. The one with"
+	line "the bad names."
 	done
 
 TitheStreet12Trainer0:
 	trainer T_PUNK, 130, EVENT_GEN_TITHE_STREET12_0, TitheStreet12Trainer0SeenText, TitheStreet12Trainer0BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer1SeenText:
-	text "Every man in this"
-	line "city has a price."
-	para "Yours looks small."
+	text "The pigeons told"
+	line "me you were"
+	para "coming. They want"
+	line "a cut."
 	done
 
 TitheStreet12Trainer1BeatenText:
 	text "That was a clean"
-	line "loss. I'll frame"
-	para "it. The frame"
-	line "costs extra."
+	line "hit. I'll give you"
+	para "a clean"
+	line "confession."
 	done
 
 TitheStreet12Trainer1:
 	trainer T_HOODIE, 129, EVENT_GEN_TITHE_STREET12_1, TitheStreet12Trainer1SeenText, TitheStreet12Trainer1BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer2SeenText:
-	text "Hold it. The"
-	line "cathedral bell"
-	para "tolls for thee. I"
-	line "just paid it to."
+	text "My pension is a"
+	line "rumour. Let me"
+	para "fight you for a"
+	line "rumour of my own."
 	done
 
 TitheStreet12Trainer2BeatenText:
-	text "Can I be buried"
-	line "near the vending"
-	para "machine? I like"
-	line "the hum."
+	text "A glorious"
+	line "afterlife, signed"
+	para "and stamped. I"
+	line "forgive you in"
+	para "advance. And in"
+	line "arrears."
 	done
 
 TitheStreet12Trainer2:
 	trainer T_SISTER, 132, EVENT_GEN_TITHE_STREET12_2, TitheStreet12Trainer2SeenText, TitheStreet12Trainer2BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer3SeenText:
-	text "No loitering."
-	line "Fighting is"
-	para "encouraged."
+	text "I don't lend"
+	line "money. I lend hope"
+	para "and invoice the"
+	line "difference. It"
+	para "sells better than"
+	line "gold."
 	done
 
 TitheStreet12Trainer3BeatenText:
-	text "I only did it for"
-	line "the dental plan."
+	text "Rest in peace, my"
+	line "pension."
 	done
 
 TitheStreet12Trainer3:
 	trainer T_BANKER, 133, EVENT_GEN_TITHE_STREET12_3, TitheStreet12Trainer3SeenText, TitheStreet12Trainer3BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer4SeenText:
-	text "I've been waiting"
-	line "here since the"
-	para "last rapture. Let"
-	line "me out of my"
-	para "misery."
+	text "I only hit people"
+	line "who look like they"
+	para "can afford the"
+	line "dentist."
 	done
 
 TitheStreet12Trainer4BeatenText:
-	text "You'll pay for"
-	line "this. Not me."
-	para "Someone. There's"
-	line "always someone."
+	text "Fine. You win."
+	line "Please forget my"
+	para "face."
 	done
 
 TitheStreet12Trainer4:
 	trainer T_SUIT, 139, EVENT_GEN_TITHE_STREET12_4, TitheStreet12Trainer4SeenText, TitheStreet12Trainer4BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer5SeenText:
-	text "I used to hear"
-	line "confessions. Now I"
-	para "hear excuses. They"
-	line "pay worse and"
-	para "taste the same."
+	text "You walked into my"
+	line "corner. That's a"
+	para "sin around here."
+	line "The penance is a"
+	para "hospital. Maybe a"
+	line "mortuary."
 	done
 
 TitheStreet12Trainer5BeatenText:
-	text "Ha ha. You win."
-	line "I'm bleeding in"
-	para "the nicest"
-	line "possible way."
+	text "Don't tell the"
+	line "boss I went easy."
+	para "I did not go easy."
+	line "It's just that you"
+	para "were not."
 	done
 
+TitheStreet12Trainer5AfterText:
+	text "They say crime"
+	line "pays. They never"
+	para "say how long the"
+	line "payments take."
+	done
+
+TitheStreet12Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet12Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet12Trainer5:
-	trainer T_THUG, 131, EVENT_GEN_TITHE_STREET12_5, TitheStreet12Trainer5SeenText, TitheStreet12Trainer5BeatenText, 0, TitheStreet12AfterScript
+	trainer T_THUG, 131, EVENT_GEN_TITHE_STREET12_5, TitheStreet12Trainer5SeenText, TitheStreet12Trainer5BeatenText, 0, TitheStreet12Trainer5AfterScript
 
 TitheStreet12_MapEvents:
 	db 0, 0 ; filler

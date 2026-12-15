@@ -22,102 +22,133 @@ TitheStreet9AfterScript:
 	end
 
 TitheStreet9Trainer0SeenText:
-	text "Heard a nutcase is"
-	line "walking around"
-	para "killing trainers."
-	line "Lucky for me,"
-	para "that's a rumor."
+	text "I do not pray for"
+	line "you. I pray"
+	para "against what"
+	line "you're about to"
+	para "do. It's a small,"
+	line "clerical"
+	para "distinction but I"
+	line "am proud of it."
 	done
 
 TitheStreet9Trainer0BeatenText:
-	text "The city gave me"
-	line "nothing. I gave it"
-	para "everything. Fair"
-	line "trade."
+	text "My last prayer is"
+	line "for a short"
+	para "purgatory with a"
+	line "good view of you."
 	done
 
 TitheStreet9Trainer0:
 	trainer T_NUN, 132, EVENT_GEN_TITHE_STREET9_0, TitheStreet9Trainer0SeenText, TitheStreet9Trainer0BeatenText, 0, TitheStreet9AfterScript
 
 TitheStreet9Trainer1SeenText:
-	text "Oh good. Another"
-	line "witness for the"
-	para "fight. Wait,"
-	line "you're the fight."
+	text "I used to believe."
+	line "It was exhausting."
+	para "This is better."
+	line "This is merely a"
+	para "job with candles."
 	done
 
 TitheStreet9Trainer1BeatenText:
-	text "I can't feel my"
-	line "legs. It's the"
-	para "first honest thing"
-	line "to happen to me"
-	para "all year."
+	text "I forgive you. It"
+	line "costs nothing,"
+	para "which is why I do"
+	line "it so often."
 	done
 
+TitheStreet9Trainer1AfterText:
+	text "Mercy comes from"
+	line "the Latin for"
+	para "wages, you know. I"
+	line "have always found"
+	para "that very honest"
+	line "of it."
+	done
+
+TitheStreet9Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer1:
-	trainer T_PRIEST, 131, EVENT_GEN_TITHE_STREET9_1, TitheStreet9Trainer1SeenText, TitheStreet9Trainer1BeatenText, 0, TitheStreet9AfterScript
+	trainer T_PRIEST, 131, EVENT_GEN_TITHE_STREET9_1, TitheStreet9Trainer1SeenText, TitheStreet9Trainer1BeatenText, 0, TitheStreet9Trainer1AfterScript
 
 TitheStreet9Trainer2SeenText:
-	text "I've got a degree"
-	line "in theology and a"
-	para "debt of eighty"
-	line "grand. Hit me."
+	text "Why does God allow"
+	line "suffering? A free"
+	para "market in grief. I"
+	line "merely arrived"
+	para "early and bought"
+	line "up the pews."
 	done
 
 TitheStreet9Trainer2BeatenText:
-	text "Please tell the"
-	line "sergeant I tried"
-	para "to resist arrest."
-	line "He'll understand."
+	text "If there is a"
+	line "judgment I would"
+	para "like to point out"
+	line "that I always paid"
+	para "my tithe to myself"
+	line "on time."
 	done
 
 TitheStreet9Trainer2:
 	trainer T_PRIEST, 132, EVENT_GEN_TITHE_STREET9_2, TitheStreet9Trainer2SeenText, TitheStreet9Trainer2BeatenText, 0, TitheStreet9AfterScript
 
 TitheStreet9Trainer3SeenText:
-	text "Do not make eye"
-	line "contact. Too late."
-	para "Now it's personal."
+	text "A bishop once told"
+	line "me to turn the"
+	para "other cheek. So I"
+	line "hit him with the"
+	para "first."
 	done
 
 TitheStreet9Trainer3BeatenText:
-	text "That was a hell of"
-	line "a lot more than a"
-	para "donation."
+	text "My team is the"
+	line "only honest thing"
+	para "I own. Be kind to"
+	line "them."
 	done
 
 TitheStreet9Trainer3:
 	trainer T_BEGGAR, 134, EVENT_GEN_TITHE_STREET9_3, TitheStreet9Trainer3SeenText, TitheStreet9Trainer3BeatenText, 0, TitheStreet9AfterScript
 
 TitheStreet9Trainer4SeenText:
-	text "Quiet, the tower"
-	line "next door is"
-	para "sleeping. Let me"
-	line "ruin that for you"
-	para "instead."
+	text "The parish rolls"
+	line "were burned in a"
+	para "fire last spring."
+	line "We were very"
+	para "sorry. We are also"
+	line "now owed by"
+	para "everyone."
 	done
 
 TitheStreet9Trainer4BeatenText:
-	text "My shoes were"
-	line "nice. Take them."
-	para "Take the socks."
-	line "I'm done."
+	text "I've heard ten"
+	line "thousand"
+	para "confessions and"
+	line "they were all the"
+	para "same one. Yours is"
+	line "just louder."
 	done
 
 TitheStreet9Trainer4:
 	trainer T_PRIEST, 133, EVENT_GEN_TITHE_STREET9_4, TitheStreet9Trainer4SeenText, TitheStreet9Trainer4BeatenText, 0, TitheStreet9AfterScript
 
 TitheStreet9Trainer5SeenText:
-	text "My shift ended an"
-	line "hour ago. You owe"
-	para "me for that hour."
+	text "Look at this city."
+	line "Look at it! Now"
+	para "look at my team"
+	line "instead."
 	done
 
 TitheStreet9Trainer5BeatenText:
-	text "Bless you. I mean"
-	line "it. It costs"
-	para "nothing. I"
-	line "checked."
+	text "I can stop"
+	line "anytime. I proved"
+	para "it just now."
 	done
 
 TitheStreet9Trainer5:

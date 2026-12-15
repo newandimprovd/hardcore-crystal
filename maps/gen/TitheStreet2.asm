@@ -34,100 +34,199 @@ TitheStreet2AfterScript:
 	end
 
 TitheStreet2Trainer0SeenText:
-	text "Eviction notice"
-	line "for your face."
-	para "Effective"
-	line "immediately."
-	para "Appeal by losing."
+	text "Sister Agnes says"
+	line "the soul is a long"
+	para "hallway with one"
+	line "door at the end."
+	para "She never says"
+	line "what the hallway"
+	para "is for."
 	done
 
 TitheStreet2Trainer0BeatenText:
-	text "I should've taken"
-	line "the bribe."
+	text "Kneel for me, if"
+	line "you must. The"
+	para "floor in here is"
+	line "cold and I won't"
+	para "be needing it."
 	done
 
+TitheStreet2Trainer0AfterText:
+	text "The bishop says"
+	line "suffering is"
+	para "purifying. He says"
+	line "it from a heated"
+	para "room, with a"
+	line "little hand bell."
+	done
+
+TitheStreet2Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer0:
-	trainer T_NUN, 129, EVENT_GEN_TITHE_STREET2_0, TitheStreet2Trainer0SeenText, TitheStreet2Trainer0BeatenText, 0, TitheStreet2AfterScript
+	trainer T_NUN, 129, EVENT_GEN_TITHE_STREET2_0, TitheStreet2Trainer0SeenText, TitheStreet2Trainer0BeatenText, 0, TitheStreet2Trainer0AfterScript
 
 TitheStreet2Trainer1SeenText:
-	text "You look like a"
-	line "witness. Witnesses"
-	para "go missing in this"
-	line "city. It's"
-	para "weather."
+	text "Pascal bet on God"
+	line "because the odds"
+	para "were good. I bet"
+	line "on the Church"
+	para "because the odds"
+	line "were fixed. Both"
+	para "of us are still"
+	line "here."
 	done
 
 TitheStreet2Trainer1BeatenText:
-	text "My knees were the"
-	line "last thing I owned"
-	para "outright."
+	text "I forgive you, and"
+	line "I will not forget."
+	para "These are"
+	line "different muscles"
+	para "and I've trained"
+	line "both."
 	done
 
+TitheStreet2Trainer1AfterText:
+	text "I kept a ledger of"
+	line "every sin I saw."
+	para "It's three"
+	line "volumes. Yours is"
+	para "on the first page"
+	line "and the first page"
+	para "is on fire."
+	done
+
+TitheStreet2Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer1:
-	trainer T_NUN, 130, EVENT_GEN_TITHE_STREET2_1, TitheStreet2Trainer1SeenText, TitheStreet2Trainer1BeatenText, 0, TitheStreet2AfterScript
+	trainer T_NUN, 130, EVENT_GEN_TITHE_STREET2_1, TitheStreet2Trainer1SeenText, TitheStreet2Trainer1BeatenText, 0, TitheStreet2Trainer1AfterScript
 
 TitheStreet2Trainer2SeenText:
-	text "The collection"
-	line "plate is empty and"
-	para "I'm holding the"
-	line "knife. I mean the"
-	para "Pokemon."
+	text "I'm the only"
+	line "honest accountant"
+	para "in this district."
+	line "I put exactly what"
+	para "I own on the"
+	line "pavement in front"
+	para "of me."
 	done
 
 TitheStreet2Trainer2BeatenText:
-	text "I used to be"
-	line "somebody's"
-	para "favorite altar"
-	line "boy. Now look."
+	text "Ah. Now I own"
+	line "nothing and you've"
+	para "taken that too."
+	line "Your efficiency is"
+	para "a credit to the"
+	line "city."
 	done
 
+TitheStreet2Trainer2AfterText:
+	text "I was a clerk. I"
+	line "counted other"
+	para "people's money for"
+	line "thirty years. My"
+	para "own was always"
+	line "short by one"
+	para "digit."
+	done
+
+TitheStreet2Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer2:
-	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2AfterScript
+	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2Trainer2AfterScript
 
 TitheStreet2Trainer3SeenText:
-	text "I do the Lord's"
-	line "work. The Lord is"
-	para "behind on"
-	line "payments."
+	text "My quota is eleven"
+	line "arrests a week and"
+	para "the city has one"
+	line "decent person"
+	para "left. You look"
+	line "like a decent"
+	para "person. Sorry."
+	line "It's arithmetic."
 	done
 
 TitheStreet2Trainer3BeatenText:
-	text "That wasn't in the"
-	line "lease."
+	text "The strange thing"
+	line "is I feel nothing."
+	para "I assumed the"
+	line "pension would be"
+	para "in there"
+	line "somewhere."
 	done
 
+TitheStreet2Trainer3AfterText:
+	text "Every cop in Tithe"
+	line "pays the same"
+	para "tithe upward. I"
+	line "just wanted to be"
+	para "paid downward"
+	line "once."
+	done
+
+TitheStreet2Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer3:
-	trainer T_COP, 132, EVENT_GEN_TITHE_STREET2_3, TitheStreet2Trainer3SeenText, TitheStreet2Trainer3BeatenText, 0, TitheStreet2AfterScript
+	trainer T_COP, 132, EVENT_GEN_TITHE_STREET2_3, TitheStreet2Trainer3SeenText, TitheStreet2Trainer3BeatenText, 0, TitheStreet2Trainer3AfterScript
 
 TitheStreet2Trainer4SeenText:
-	text "The alley is a"
-	line "toll road now. I'm"
-	para "the toll. The road"
-	line "is optional."
+	text "I've read the last"
+	line "page. It says you"
+	para "come for us. Make"
+	line "it quick. Make it"
+	para "theological."
 	done
 
 TitheStreet2Trainer4BeatenText:
-	text "Tell the parish I"
-	line "tried. They'll"
-	para "still dock my pay."
+	text "Heaven rejected my"
+	line "application twice."
+	para "Maybe you can pull"
+	line "strings."
 	done
 
 TitheStreet2Trainer4:
 	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2AfterScript
 
 TitheStreet2Trainer5SeenText:
-	text "You walk like a"
-	line "man with nothing"
-	para "to declare."
-	line "Declare it anyway."
+	text "They taught us"
+	line "that a badge is a"
+	para "promise to the"
+	line "public. The public"
+	para "is a rumor. The"
+	line "badge is real."
+	para "Guess which one I"
+	line "protect."
 	done
 
 TitheStreet2Trainer5BeatenText:
-	text "My landlord will"
-	line "hear of this. He"
-	para "hears of"
-	line "everything, then"
-	para "raises the rent."
+	text "Fine. Write it up."
+	line "Nobody will read"
+	para "it, but it's"
+	line "important that it"
+	para "exists."
 	done
 
 TitheStreet2Trainer5:
