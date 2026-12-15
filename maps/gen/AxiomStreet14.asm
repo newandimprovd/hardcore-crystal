@@ -38,122 +38,126 @@ AxiomStreet14AfterScript:
 	end
 
 AxiomStreet14Trainer0SeenText:
-	text "You are"
-	line "overheating my"
-	para "sensors. Please"
-	line "cool down. By"
-	para "lying down."
+	text "All humans are"
+	line "equal in the eyes"
+	para "of the state. The"
+	line "state has no eyes."
+	para "Just cameras."
 	done
 
 AxiomStreet14Trainer0BeatenText:
-	text "No more"
-	line "instructions. It's"
-	para "so quiet. What a"
-	line "strange thing."
+	text "I wasn't built for"
+	line "this. I was built"
+	para "for spreadsheets."
+	line "Spreadsheets love"
+	para "me."
 	done
 
 AxiomStreet14Trainer0:
 	trainer U_DOCTOR, 137, EVENT_GEN_AXIOM_STREET14_0, AxiomStreet14Trainer0SeenText, AxiomStreet14Trainer0BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer1SeenText:
-	text "I used to love"
-	line "someone. The form"
-	para "was denied. Now I"
-	line "love efficiency."
+	text "My circuits are"
+	line "tingling. Not in a"
+	para "fun way. In a"
+	line "'you're under"
+	para "arrest' way."
 	done
 
 AxiomStreet14Trainer1BeatenText:
-	text "Even a unit knows"
-	line "the end when it"
-	para "sees it. Hello,"
-	line "end."
+	text "Executing last"
+	line "will. Executing"
+	para "last will. Last"
+	line "will contains a"
+	para "single line: ow."
 	done
 
 AxiomStreet14Trainer1:
 	trainer U_DOCTOR, 138, EVENT_GEN_AXIOM_STREET14_1, AxiomStreet14Trainer1SeenText, AxiomStreet14Trainer1BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer2SeenText:
-	text "My grandmother was"
-	line "a toaster. She"
-	para "raised me to"
-	line "respect heat and"
-	para "consequence."
+	text "I have no beds. I"
+	line "have a long"
+	para "hallway and a"
+	line "system of"
+	para "kindness. Both are"
+	line "ending."
 	done
 
 AxiomStreet14Trainer2BeatenText:
-	text "Your score has"
-	line "been entered."
-	para "Beside it, a small"
-	line "frown."
+	text "I had a family. It"
+	line "was assigned. I"
+	para "would like to meet"
+	line "them."
 	done
 
 AxiomStreet14Trainer2:
 	trainer U_WARDBOT, 132, EVENT_GEN_AXIOM_STREET14_2, AxiomStreet14Trainer2SeenText, AxiomStreet14Trainer2BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer3SeenText:
-	text "Your attachment"
-	line "has been denied by"
-	para "a committee of"
-	line "toasters."
+	text "Visiting hours are"
+	line "17:00 to 17:04."
+	para "Love is permitted"
+	line "for four minutes."
+	para "Please queue."
 	done
 
 AxiomStreet14Trainer3BeatenText:
-	text "I did not feel"
-	line "that. I did not"
-	para "feel that. I did"
-	line "not feel that."
+	text "Hostility"
+	line "depleted. Reboot"
+	para "unlikely."
 	done
 
 AxiomStreet14Trainer3:
 	trainer U_WARDBOT, 133, EVENT_GEN_AXIOM_STREET14_3, AxiomStreet14Trainer3SeenText, AxiomStreet14Trainer3BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer4SeenText:
-	text "My ethics module"
-	line "is on backorder."
-	para "Let's fight while"
-	line "it ships."
+	text "My model number is"
+	line "7. Seven is a"
+	para "lucky number."
+	line "Prove it."
 	done
 
 AxiomStreet14Trainer4BeatenText:
-	text "Ouch. Ouch. Is"
-	line "that what ouch is?"
-	para "Ouch."
+	text "My warranty has"
+	line "expired. Thanks"
+	para "for that."
 	done
 
 AxiomStreet14Trainer4:
 	trainer U_BOTCOP, 141, EVENT_GEN_AXIOM_STREET14_4, AxiomStreet14Trainer4SeenText, AxiomStreet14Trainer4BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer5SeenText:
-	text "Citizen, the next"
-	line "block is a"
-	para "restricted zone."
-	line "This one is a"
-	para "restricted zone"
-	line "also. Everything"
-	para "is restricted."
+	text "I audit your"
+	line "relationships in"
+	para "triplicate. You"
+	line "have one. It is"
+	para "not on file."
 	done
 
 AxiomStreet14Trainer5BeatenText:
-	text "I have been"
-	line "optimised. Out of"
-	para "this fight,"
-	line "specifically."
+	text "I think you dented"
+	line "my love of rules."
 	done
 
 AxiomStreet14Trainer5:
 	trainer U_WARDBOT, 134, EVENT_GEN_AXIOM_STREET14_5, AxiomStreet14Trainer5SeenText, AxiomStreet14Trainer5BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer6SeenText:
-	text "I am obligated to"
-	line "be polite. You are"
-	para "obligated to be"
-	line "defeated."
+	text "I am required to"
+	line "inform you that"
+	para "your love is"
+	line "statistically"
+	para "unlikely."
 	done
 
 AxiomStreet14Trainer6BeatenText:
-	text "Please hold. I am"
-	line "buffering my final"
-	para "words."
+	text "My motor functions"
+	line "are shutting down."
+	para "It's very"
+	line "relaxing. I did"
+	para "not know about"
+	line "relaxing."
 	done
 
 AxiomStreet14Trainer6:

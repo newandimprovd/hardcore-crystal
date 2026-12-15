@@ -36,128 +36,149 @@ DisStreet6AfterScript:
 	end
 
 DisStreet6Trainer0SeenText:
-	text "I get one soul a"
-	line "month. You'll do"
-	para "nicely as the"
-	line "month's."
+	text "A girl from before"
+	line "came to me for a"
+	para "love potion. I"
+	line "gave her a mirror."
+	para "She's still in"
+	line "line."
 	done
 
 DisStreet6Trainer0BeatenText:
-	text "I'm filing a"
-	line "complaint. In"
-	para "triplicate. In a"
-	line "very small hell."
+	text "Ow. I thought it"
+	line "was impossible to"
+	para "hurt twice."
 	done
 
 DisStreet6Trainer0:
 	trainer D_HAG, 130, EVENT_GEN_DIS_STREET6_0, DisStreet6Trainer0SeenText, DisStreet6Trainer0BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer1SeenText:
-	text "I got here with a"
-	line "clean conscience."
-	para "They took it. It"
-	line "was a ten-minute"
-	para "scan."
+	text "Don't talk. Just"
+	line "hit. Talking is"
+	para "what got us here."
+	line "Hitting just gets"
+	para "us the next round."
 	done
 
 DisStreet6Trainer1BeatenText:
-	text "My mother used to"
-	line "say I'd end up"
-	para "here. I wish she'd"
-	line "been wrong about"
-	para "the details."
+	text "Do you hear"
+	line "screaming? That's"
+	para "the intercom. I'm"
+	line "dead. It's a perk."
 	done
 
 DisStreet6Trainer1:
 	trainer D_BRAWLER, 130, EVENT_GEN_DIS_STREET6_1, DisStreet6Trainer1SeenText, DisStreet6Trainer1BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer2SeenText:
-	text "I'm so bored. So"
-	line "bored. Do you know"
-	para "how long a century"
-	line "is when you're"
-	para "bored?"
+	text "Time doesn't pass"
+	line "in Dis. That makes"
+	para "appeals a lengthy"
+	line "matter."
 	done
 
 DisStreet6Trainer2BeatenText:
-	text "My team is"
-	line "pathetic. Like me."
-	para "Like everyone"
-	line "here."
+	text "Adjourned."
+	line "Possibly forever."
+	para "Please file the"
+	line "paperwork in the"
+	para "Lake."
 	done
 
 DisStreet6Trainer2:
 	trainer D_JUDGE, 130, EVENT_GEN_DIS_STREET6_2, DisStreet6Trainer2SeenText, DisStreet6Trainer2BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer3SeenText:
-	text "My supervisor is a"
-	line "demon. He eats my"
-	para "lunch. Fight me,"
-	line "it's a coping"
-	para "mechanism."
+	text "A good judge is a"
+	line "kind of weather."
+	para "You can't argue"
+	line "with it. You can"
+	para "only dress for it."
 	done
 
 DisStreet6Trainer3BeatenText:
-	text "It's a good thing"
-	line "I'm already dead."
-	para "Otherwise that"
-	line "would've hurt."
+	text "I did my time."
+	line "Then I was"
+	para "transferred. Then"
+	line "I was punched."
+	para "Fair."
 	done
 
 DisStreet6Trainer3:
 	trainer D_JUDGE, 131, EVENT_GEN_DIS_STREET6_3, DisStreet6Trainer3SeenText, DisStreet6Trainer3BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer4SeenText:
-	text "Please keep your"
-	line "hands inside the"
-	para "circle. The circle"
-	line "is on fire."
+	text "The defendant from"
+	line "before pleads"
+	para "innocence. The"
+	line "defendant from"
+	para "after pleads"
+	line "context. I"
+	para "sentence both to"
+	line "the ice. It's very"
+	para "democratic."
 	done
 
 DisStreet6Trainer4BeatenText:
-	text "You hit like a"
-	line "landlord. That's"
-	para "not a compliment."
-	line "It's a diagnosis."
+	text "That's one hell of"
+	line "a beating. I mean"
+	para "that"
+	line "professionally."
 	done
 
 DisStreet6Trainer4:
 	trainer D_JUDGE, 132, EVENT_GEN_DIS_STREET6_4, DisStreet6Trainer4SeenText, DisStreet6Trainer4BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer5SeenText:
-	text "Don't worry, it"
-	line "doesn't hurt."
-	para "Wait. It does. I"
-	line "lied. I'm in HR."
+	text "I'm dead, you're"
+	line "dying, the lake's"
+	para "frozen. The"
+	line "conversation's"
+	para "going great."
 	done
 
 DisStreet6Trainer5BeatenText:
-	text "Even in Hell,"
-	line "there's a last"
-	para "word. Mine is:"
-	line "oops."
+	text "I'm in the wrong"
+	line "pit. Please."
+	para "Reroute."
 	done
 
 DisStreet6Trainer5:
 	trainer D_BRUTE, 133, EVENT_GEN_DIS_STREET6_5, DisStreet6Trainer5SeenText, DisStreet6Trainer5BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer6SeenText:
-	text "I used to be a"
-	line "very tall man."
-	para "They've made me a"
-	line "short one. Fight"
-	para "me from below."
+	text "I'm damned. It's a"
+	line "technical term. It"
+	para "means listed. They"
+	line "misspelled my"
+	para "name."
 	done
 
 DisStreet6Trainer6BeatenText:
-	text "I came to this"
-	line "city to forget."
-	para "You've been very"
-	line "helpful."
+	text "At least this is"
+	line "something. Thank"
+	para "you."
 	done
 
+DisStreet6Trainer6AfterText:
+	text "I used to be"
+	line "afraid of Hell."
+	para "Now I'm afraid of"
+	line "leaving. The queue"
+	para "has become home."
+	done
+
+DisStreet6Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet6Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet6Trainer6:
-	trainer D_DAMNED, 128, EVENT_GEN_DIS_STREET6_6, DisStreet6Trainer6SeenText, DisStreet6Trainer6BeatenText, 0, DisStreet6AfterScript
+	trainer D_DAMNED, 128, EVENT_GEN_DIS_STREET6_6, DisStreet6Trainer6SeenText, DisStreet6Trainer6BeatenText, 0, DisStreet6Trainer6AfterScript
 
 DisStreet6_MapEvents:
 	db 0, 0 ; filler

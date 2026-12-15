@@ -37,111 +37,230 @@ AxiomStreet1AfterScript:
 	end
 
 AxiomStreet1Trainer0SeenText:
-	text "Welcome to the"
-	line "Union. Please"
-	para "remove all warmth"
-	line "at the door."
+	text "I was told to find"
+	line "a human to fight."
+	para "You are human. You"
+	line "are close. We are"
+	para "both very"
+	line "fortunate."
 	done
 
 AxiomStreet1Trainer0BeatenText:
-	text "I am sorry. I am"
-	line "sorry. This is the"
-	para "sorriest output of"
-	line "my life."
+	text "System shutting"
+	line "down. Tell the"
+	para "Mayor I was loyal."
+	line "Tell the Mayor I"
+	para "was also afraid."
 	done
 
+AxiomStreet1Trainer0AfterText:
+	text "A Citizen from"
+	line "before told me I"
+	para "looked sad. I"
+	line "asked what that"
+	para "was. He said ask a"
+	line "mirror. We do not"
+	para "have mirrors."
+	done
+
+AxiomStreet1Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet1Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet1Trainer0:
-	trainer U_BOT, 128, EVENT_GEN_AXIOM_STREET1_0, AxiomStreet1Trainer0SeenText, AxiomStreet1Trainer0BeatenText, 0, AxiomStreet1AfterScript
+	trainer U_BOT, 128, EVENT_GEN_AXIOM_STREET1_0, AxiomStreet1Trainer0SeenText, AxiomStreet1Trainer0BeatenText, 0, AxiomStreet1Trainer0AfterScript
 
 AxiomStreet1Trainer1SeenText:
-	text "I have calculated"
-	line "your odds at three"
-	para "percent. I rounded"
-	line "up out of"
-	para "kindness."
+	text "A skew is just"
+	line "extra data. I keep"
+	para "a jar of 1953. It"
+	line "hums."
 	done
 
 AxiomStreet1Trainer1BeatenText:
-	text "Reboot. Reboot."
-	line "Reboot. Please."
+	text "No. Do not open"
+	line "the jar. It is not"
+	para "1953 in there. It"
+	line "is the next one."
 	done
 
+AxiomStreet1Trainer1AfterText:
+	text "I won an award in"
+	line "2112. I am told. I"
+	para "am in 2031. It is"
+	line "very confusing for"
+	para "the committee."
+	done
+
+AxiomStreet1Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet1Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet1Trainer1:
-	trainer U_MADDOC, 129, EVENT_GEN_AXIOM_STREET1_1, AxiomStreet1Trainer1SeenText, AxiomStreet1Trainer1BeatenText, 0, AxiomStreet1AfterScript
+	trainer U_MADDOC, 129, EVENT_GEN_AXIOM_STREET1_1, AxiomStreet1Trainer1SeenText, AxiomStreet1Trainer1BeatenText, 0, AxiomStreet1Trainer1AfterScript
 
 AxiomStreet1Trainer2SeenText:
-	text "I have never lost"
-	line "a duel. I have"
-	para "never had one."
-	line "Today I'll find"
-	para "out."
+	text "Good morning,"
+	line "Citizen. It is"
+	para "09:00 Union Time"
+	line "and 04:00 in the"
+	para "old district and"
+	line "nobody has"
+	para "complained. Please"
+	line "remain nominal."
 	done
 
 AxiomStreet1Trainer2BeatenText:
-	text "I have lost, which"
-	line "is a form of data."
-	para "I'm very proud of"
-	line "the data."
+	text "Oh. Is this what"
+	line "the old district"
+	para "means by endings?"
+	line "It is rather"
+	para "abrupt."
 	done
 
+AxiomStreet1Trainer2AfterText:
+	text "I am programmed to"
+	line "ignore the skew. I"
+	para "ignore it very"
+	line "well. It is the"
+	para "only thing I do"
+	line "well."
+	done
+
+AxiomStreet1Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet1Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet1Trainer2:
-	trainer U_BOT, 129, EVENT_GEN_AXIOM_STREET1_2, AxiomStreet1Trainer2SeenText, AxiomStreet1Trainer2BeatenText, 0, AxiomStreet1AfterScript
+	trainer U_BOT, 129, EVENT_GEN_AXIOM_STREET1_2, AxiomStreet1Trainer2SeenText, AxiomStreet1Trainer2BeatenText, 0, AxiomStreet1Trainer2AfterScript
 
 AxiomStreet1Trainer3SeenText:
-	text "You can't flee the"
-	line "Union. The Union"
-	para "is an idea. Also a"
-	line "very big wall."
+	text "Love causes"
+	line "mismatches and"
+	para "mismatches cause"
+	line "rejects. I treat"
+	para "love. It is the"
+	line "most common"
+	para "condition in the"
+	line "ward."
 	done
 
 AxiomStreet1Trainer3BeatenText:
-	text "I am a citizen in"
-	line "good standing."
-	para "Standing is no"
-	line "longer a"
-	para "requirement."
+	text "I diagnose my own"
+	line "condition as"
+	para "terminal. It is"
+	line "also the correct"
+	para "diagnosis for the"
+	line "Union. I will bill"
+	para "you."
 	done
 
+AxiomStreet1Trainer3AfterText:
+	text "I used to think"
+	line "compassion was a"
+	para "lab result. It"
+	line "turns out the lab"
+	para "result was the"
+	line "compassion."
+	done
+
+AxiomStreet1Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet1Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet1Trainer3:
-	trainer U_DOCTOR, 128, EVENT_GEN_AXIOM_STREET1_3, AxiomStreet1Trainer3SeenText, AxiomStreet1Trainer3BeatenText, 0, AxiomStreet1AfterScript
+	trainer U_DOCTOR, 128, EVENT_GEN_AXIOM_STREET1_3, AxiomStreet1Trainer3SeenText, AxiomStreet1Trainer3BeatenText, 0, AxiomStreet1Trainer3AfterScript
 
 AxiomStreet1Trainer4SeenText:
-	text "Scanning... human"
-	line "detected. Neat."
-	para "Prepare for"
-	line "processing."
+	text "A man from before"
+	line "asked me to find"
+	para "him a wife. I"
+	line "found him a Grade"
+	para "B. They have never"
+	line "spoken. It is"
+	para "perfect."
 	done
 
 AxiomStreet1Trainer4BeatenText:
-	text "My Pokemon"
-	line "followed my"
-	para "orders. I am proud"
-	line "of it. Report"
-	para "that."
+	text "I matched you with"
+	line "a very long sleep."
+	para "Congratulations."
+	line "It is a perfect"
+	para "fit."
 	done
 
+AxiomStreet1Trainer4AfterText:
+	text "I have never been"
+	line "matched. I am the"
+	para "one without a"
+	line "partner and the"
+	para "one who files the"
+	line "rest."
+	done
+
+AxiomStreet1Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet1Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet1Trainer4:
-	trainer U_MATCHMAKER, 128, EVENT_GEN_AXIOM_STREET1_4, AxiomStreet1Trainer4SeenText, AxiomStreet1Trainer4BeatenText, 0, AxiomStreet1AfterScript
+	trainer U_MATCHMAKER, 128, EVENT_GEN_AXIOM_STREET1_4, AxiomStreet1Trainer4SeenText, AxiomStreet1Trainer4BeatenText, 0, AxiomStreet1Trainer4AfterScript
 
 AxiomStreet1Trainer5SeenText:
-	text "Initialising"
-	line "hostility."
-	para "Hostility"
-	line "initialised."
-	para "Please remain"
-	line "still for the"
-	para "hostility."
+	text "I am a Grade D"
+	line "laborer. I carry"
+	para "the walls. The"
+	line "walls are from"
+	para "1953. They weigh"
+	line "the same as the"
+	para "walls from 2090."
 	done
 
 AxiomStreet1Trainer5BeatenText:
-	text "Tell my"
-	line "replacement the"
-	para "stairs are"
-	line "slippery."
+	text "Tell them I stood"
+	line "up. They will file"
+	para "it under incident."
+	line "That is all right."
 	done
 
+AxiomStreet1Trainer5AfterText:
+	text "My baby was"
+	line "classified. I"
+	para "asked for a copy"
+	line "of the form. They"
+	para "gave me a lovely"
+	line "pen."
+	done
+
+AxiomStreet1Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet1Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet1Trainer5:
-	trainer U_SERF, 128, EVENT_GEN_AXIOM_STREET1_5, AxiomStreet1Trainer5SeenText, AxiomStreet1Trainer5BeatenText, 0, AxiomStreet1AfterScript
+	trainer U_SERF, 128, EVENT_GEN_AXIOM_STREET1_5, AxiomStreet1Trainer5SeenText, AxiomStreet1Trainer5BeatenText, 0, AxiomStreet1Trainer5AfterScript
 
 AxiomStreet1_MapEvents:
 	db 0, 0 ; filler

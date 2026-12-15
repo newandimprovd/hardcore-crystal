@@ -22,101 +22,107 @@ DisStreet11AfterScript:
 	end
 
 DisStreet11Trainer0SeenText:
-	text "Rejoice. You're"
-	line "the thousandth"
-	para "visitor. You win a"
-	line "fight."
+	text "A man once asked"
+	line "for directions. I"
+	para "killed him. I'm"
+	line "told that's why"
+	para "I'm here."
 	done
 
 DisStreet11Trainer0BeatenText:
-	text "Oh, good. A"
-	line "promotion. To the"
-	para "next circle."
+	text "I'm filing a"
+	line "complaint. In"
+	para "triplicate. In a"
+	line "very small hell."
 	done
 
 DisStreet11Trainer0:
 	trainer D_JESTER, 134, EVENT_GEN_DIS_STREET11_0, DisStreet11Trainer0SeenText, DisStreet11Trainer0BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer1SeenText:
-	text "You'll never"
-	line "leave. I say that"
-	para "with love. I say"
-	line "that with a team."
+	text "I was a girl in"
+	line "the Florentine"
+	para "section. Now I'm a"
+	line "crone. The queue"
+	para "has been very"
+	line "patient."
 	done
 
 DisStreet11Trainer1BeatenText:
-	text "You've defeated"
-	line "me. This will be"
-	para "reported. By me."
-	line "Right now."
+	text "My mother used to"
+	line "say I'd end up"
+	para "here. I wish she'd"
+	line "been wrong about"
+	para "the details."
 	done
 
 DisStreet11Trainer1:
 	trainer D_CRONE, 129, EVENT_GEN_DIS_STREET11_1, DisStreet11Trainer1SeenText, DisStreet11Trainer1BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer2SeenText:
-	text "You're a killer."
-	line "I'm in the same"
-	para "boat. The boat is"
-	line "a coffin. Let's"
-	para "talk after the"
-	line "fight."
+	text "My team comes from"
+	line "the lower circles."
+	para "They're not mean."
+	line "They're just from"
+	para "the lower circles."
 	done
 
 DisStreet11Trainer2BeatenText:
-	text "That was awful. Do"
-	line "it again."
+	text "My team is"
+	line "pathetic. Like me."
+	para "Like everyone"
+	line "here."
 	done
 
 DisStreet11Trainer2:
 	trainer D_SPECTRE, 130, EVENT_GEN_DIS_STREET11_2, DisStreet11Trainer2SeenText, DisStreet11Trainer2BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer3SeenText:
-	text "I'm already"
-	line "damned. A death at"
-	para "your hands is the"
-	line "only upgrade on"
-	para "offer. Please."
+	text "We don't do"
+	line "apologies. We do"
+	para "appointments."
+	line "Yours is now."
 	done
 
 DisStreet11Trainer3BeatenText:
-	text "I'm so bored."
-	line "Thank you for the"
-	para "entertainment."
+	text "It's a good thing"
+	line "I'm already dead."
+	para "Otherwise that"
+	line "would've hurt."
 	done
 
 DisStreet11Trainer3:
 	trainer D_MAGISTRATE, 131, EVENT_GEN_DIS_STREET11_3, DisStreet11Trainer3SeenText, DisStreet11Trainer3BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer4SeenText:
-	text "I was promised a"
-	line "day off. Instead I"
-	para "got you."
+	text "We have a policy"
+	line "of fairness. It's"
+	para "fair that everyone"
+	line "gets hit."
 	done
 
 DisStreet11Trainer4BeatenText:
-	text "I used to be a"
-	line "notary. I"
-	para "notarised my own"
-	line "fall. Please sign"
-	para "here. Ow."
+	text "You hit like a"
+	line "landlord. That's"
+	para "not a compliment."
+	line "It's a diagnosis."
 	done
 
 DisStreet11Trainer4:
 	trainer D_SHADE, 134, EVENT_GEN_DIS_STREET11_4, DisStreet11Trainer4SeenText, DisStreet11Trainer4BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer5SeenText:
-	text "I don't need hope."
-	line "I have a pension."
-	para "It doesn't pay"
-	line "out. But I have"
-	para "it."
+	text "I'm with the"
+	line "sullen. We sulk in"
+	para "mud. It's the best"
+	line "part of the day."
 	done
 
 DisStreet11Trainer5BeatenText:
-	text "Mark it down. Case"
-	line "4,119,022."
-	para "Resolution. Ouch."
+	text "Even in Hell,"
+	line "there's a last"
+	para "word. Mine is:"
+	line "oops."
 	done
 
 DisStreet11Trainer5:

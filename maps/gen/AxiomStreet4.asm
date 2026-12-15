@@ -75,109 +75,168 @@ AxiomStreet4AfterScript:
 	end
 
 AxiomStreet4Trainer0SeenText:
-	text "All violence must"
-	line "be scheduled. You"
-	para "are scheduled for"
-	line "now."
+	text "My mother was from"
+	line "before and my"
+	para "father from after."
+	line "They never met. I"
+	para "was a clerical"
+	line "error."
 	done
 
 AxiomStreet4Trainer0BeatenText:
-	text "You win. File a"
-	line "claim at window 6."
-	para "Window 6 does not"
-	line "exist."
+	text "Please. Not the"
+	line "Farm. Just leave"
+	para "me here with the"
+	line "sky."
 	done
 
 AxiomStreet4Trainer0:
 	trainer U_SERFF, 130, EVENT_GEN_AXIOM_STREET4_0, AxiomStreet4Trainer0SeenText, AxiomStreet4Trainer0BeatenText, 0, AxiomStreet4AfterScript
 
 AxiomStreet4Trainer1SeenText:
-	text "I cannot lose."
-	line "Losing would"
-	para "reduce my score,"
-	line "and my score is my"
-	para "pension."
+	text "The Union says"
+	line "work is freedom. I"
+	para "have worked forty"
+	line "years. I would"
+	para "like to see the"
+	line "freedom. Is it on"
+	para "the next floor?"
 	done
 
 AxiomStreet4Trainer1BeatenText:
-	text "That was a"
-	line "violation of at"
-	para "least seven codes."
-	line "I only know six."
-	para "I'm learning."
+	text "I am sorry. I am"
+	line "sorry. This is the"
+	para "sorriest output of"
+	line "my life."
 	done
 
 AxiomStreet4Trainer1:
 	trainer U_SERF, 130, EVENT_GEN_AXIOM_STREET4_1, AxiomStreet4Trainer1SeenText, AxiomStreet4Trainer1BeatenText, 0, AxiomStreet4AfterScript
 
 AxiomStreet4Trainer2SeenText:
-	text "My loyalty is"
-	line "absolute. My"
-	para "reasons are"
-	line "classified. Even"
-	para "to me."
+	text "Papers. Not those"
+	line "papers. The papers"
+	para "from before the"
+	line "skew. Those are"
+	para "illegal. Those are"
+	line "lovely. Hand them"
+	para "over."
 	done
 
 AxiomStreet4Trainer2BeatenText:
-	text "My programming"
-	line "says goodbye. My"
-	para "feelings say"
-	line "hello. Both are"
-	para "very confused."
+	text "Fine. Go through."
+	line "The gate was never"
+	para "very interesting."
 	done
 
+AxiomStreet4Trainer2AfterText:
+	text "My wife is Grade"
+	line "C. I am Grade B."
+	para "We are not"
+	line "permitted to"
+	para "touch. We wave"
+	line "across the wall."
+	done
+
+AxiomStreet4Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet4Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet4Trainer2:
-	trainer U_GUARD, 128, EVENT_GEN_AXIOM_STREET4_2, AxiomStreet4Trainer2SeenText, AxiomStreet4Trainer2BeatenText, 0, AxiomStreet4AfterScript
+	trainer U_GUARD, 128, EVENT_GEN_AXIOM_STREET4_2, AxiomStreet4Trainer2SeenText, AxiomStreet4Trainer2BeatenText, 0, AxiomStreet4Trainer2AfterScript
 
 AxiomStreet4Trainer3SeenText:
-	text "This is an"
-	line "official duel."
-	para "Please sign the"
-	line "waiver. The waiver"
-	para "is in my other"
-	line "hand."
+	text "A skew ticket has"
+	line "been opened for"
+	para "your face. It"
+	line "resembles a face"
+	para "from 1953. Please"
+	line "come with me and"
+	para "be corrected."
 	done
 
 AxiomStreet4Trainer3BeatenText:
-	text "My warranty covers"
-	line "acts of defeat."
-	para "Please wait on"
-	line "hold. The hold is"
-	para "forever."
+	text "Citizen, I am"
+	line "logging this"
+	para "defeat under a"
+	line "regrettable skew."
+	para "Nobody will read"
+	line "it. Excellent."
 	done
 
+AxiomStreet4Trainer3AfterText:
+	text "The Union has one"
+	line "time and one law."
+	para "It also has twelve"
+	line "versions of each."
+	para "We are working on"
+	line "it."
+	done
+
+AxiomStreet4Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet4Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet4Trainer3:
-	trainer U_BOTCOP, 130, EVENT_GEN_AXIOM_STREET4_3, AxiomStreet4Trainer3SeenText, AxiomStreet4Trainer3BeatenText, 0, AxiomStreet4AfterScript
+	trainer U_BOTCOP, 130, EVENT_GEN_AXIOM_STREET4_3, AxiomStreet4Trainer3SeenText, AxiomStreet4Trainer3BeatenText, 0, AxiomStreet4Trainer3AfterScript
 
 AxiomStreet4Trainer4SeenText:
-	text "I regret nothing."
-	line "I cannot regret."
-	para "It was removed in"
-	line "the last firmware."
+	text "Citizen, I am a"
+	line "Drone. I hover, I"
+	para "observe, I log. I"
+	line "have logged you"
+	para "six times today."
+	line "Congratulations,"
+	para "you are my"
+	line "favourite."
 	done
 
 AxiomStreet4Trainer4BeatenText:
-	text "The data point is"
-	line "submitted. Thank"
-	para "you for your"
-	line "service. I'd like"
-	para "a receipt."
+	text "Altitude lost."
+	line "Please file the"
+	para "wreckage under"
+	line "sky."
 	done
 
+AxiomStreet4Trainer4AfterText:
+	text "A bird landed on"
+	line "me once. We looked"
+	para "at each other. We"
+	line "both reported it."
+	done
+
+AxiomStreet4Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet4Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet4Trainer4:
-	trainer U_DRONE, 129, EVENT_GEN_AXIOM_STREET4_4, AxiomStreet4Trainer4SeenText, AxiomStreet4Trainer4BeatenText, 0, AxiomStreet4AfterScript
+	trainer U_DRONE, 129, EVENT_GEN_AXIOM_STREET4_4, AxiomStreet4Trainer4SeenText, AxiomStreet4Trainer4BeatenText, 0, AxiomStreet4Trainer4AfterScript
 
 AxiomStreet4Trainer5SeenText:
-	text "All humans must be"
-	line "registered."
-	para "Registration fee:"
-	line "one defeat."
+	text "I work the Union"
+	line "loom, nine to nine"
+	para "in both timelines."
+	line "The skew gives us"
+	para "an extra hour. It"
+	line "is the only gift I"
+	para "have received."
 	done
 
 AxiomStreet4Trainer5BeatenText:
-	text "Please file my"
-	line "complaint under:"
-	para "Everything."
+	text "Reboot. Reboot."
+	line "Reboot. Please."
 	done
 
 AxiomStreet4Trainer5:

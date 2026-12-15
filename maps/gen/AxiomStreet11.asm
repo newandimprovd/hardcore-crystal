@@ -110,124 +110,128 @@ AxiomStreet11AfterScript:
 	end
 
 AxiomStreet11Trainer0SeenText:
-	text "Your bond with"
-	line "that Pokemon is"
-	para "non-compliant. I"
-	line "am filing a motion"
-	para "to dissolve it."
+	text "The wake has a"
+	line "loyalty program."
+	para "Ten deaths, one"
+	line "free resurrection."
+	para "I'm so close."
+	line "Please help."
 	done
 
 AxiomStreet11Trainer0BeatenText:
-	text "I am scheduled for"
-	line "deletion."
-	para "Congratulations on"
-	line "being early."
+	text "Congratulations."
+	line "You have been"
+	para "promoted to"
+	line "Problem."
 	done
 
 AxiomStreet11Trainer0:
 	trainer U_BOTCOP, 138, EVENT_GEN_AXIOM_STREET11_0, AxiomStreet11Trainer0SeenText, AxiomStreet11Trainer0BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer1SeenText:
-	text "Query: why are you"
-	line "here? Answer:"
-	para "irrelevant. Fight"
-	line "begins now."
+	text "State-approved"
+	line "attraction only."
+	para "You are not"
+	line "approved. Hold my"
+	para "feelings."
 	done
 
 AxiomStreet11Trainer1BeatenText:
-	text "I request a patch."
-	line "I request a patch."
-	para "I request a"
-	line "funeral."
+	text "System diagnostic"
+	line "complete. Cause of"
+	para "failure. You."
 	done
 
 AxiomStreet11Trainer1:
 	trainer U_DOCTOR, 135, EVENT_GEN_AXIOM_STREET11_1, AxiomStreet11Trainer1SeenText, AxiomStreet11Trainer1BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer2SeenText:
-	text "I have been"
-	line "trained on ten"
-	para "million fights."
-	line "All of them were"
-	para "this one."
+	text "Patients are"
+	line "nominal. Visitors"
+	para "are a variable."
+	line "You are currently"
+	para "a variable with a"
+	line "face."
 	done
 
 AxiomStreet11Trainer2BeatenText:
-	text "That was"
-	line "efficient. I hope"
-	para "you'll recommend"
-	line "us."
+	text "Visitors may"
+	line "leave. I may not."
+	para "I have a charging"
+	line "cable."
 	done
 
 AxiomStreet11Trainer2:
 	trainer U_WARDBOT, 131, EVENT_GEN_AXIOM_STREET11_2, AxiomStreet11Trainer2SeenText, AxiomStreet11Trainer2BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer3SeenText:
-	text "ATTENTION. THIS IS"
-	line "A FRIENDLY FIGHT."
-	para "FRIENDS ARE NOT"
-	line "PERMITTED. SORRY."
+	text "My bonus is paid"
+	line "in Union Hours. I"
+	para "have eleven"
+	line "thousand. It is"
+	para "the one currency"
+	line "that cannot be"
+	para "skewed."
 	done
 
 AxiomStreet11Trainer3BeatenText:
-	text "I was programmed"
-	line "to say something"
-	para "here. It has been"
-	line "deleted."
+	text "I am resigning."
+	line "Effective"
+	para "retroactively, in"
+	line "every timeline."
 	done
 
 AxiomStreet11Trainer3:
 	trainer U_EXEC, 129, EVENT_GEN_AXIOM_STREET11_3, AxiomStreet11Trainer3SeenText, AxiomStreet11Trainer3BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer4SeenText:
-	text "Don't look at my"
-	line "face. It's not a"
-	para "face. It's a"
-	line "display."
+	text "I am happy. I am"
+	line "required to be"
+	para "happy. Please do"
+	line "not test my"
+	para "happiness."
 	done
 
 AxiomStreet11Trainer4BeatenText:
-	text "Citizen, you are"
-	line "very efficient. It"
-	para "is not a"
-	line "compliment."
+	text "Reboot required."
+	line "Please stand by."
+	para "Do not stand by."
 	done
 
 AxiomStreet11Trainer4:
 	trainer U_MATCHMAKER, 133, EVENT_GEN_AXIOM_STREET11_4, AxiomStreet11Trainer4SeenText, AxiomStreet11Trainer4BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer5SeenText:
-	text "Please queue."
-	line "Please queue"
-	para "behind your own"
-	line "corpse. Thank you"
-	para "for queueing."
+	text "My orders are"
+	line "simple. No one in,"
+	para "no one out,"
+	line "everyone busy. It"
+	para "is the third part"
+	line "I find hard."
 	done
 
 AxiomStreet11Trainer5BeatenText:
-	text "I'm forgiven. The"
-	line "system says so."
-	para "The system is"
-	line "wrong."
+	text "I have a second"
+	line "form. It's"
+	para "labelled Mercy."
+	line "It's blank."
 	done
 
 AxiomStreet11Trainer5:
 	trainer U_GUARD, 132, EVENT_GEN_AXIOM_STREET11_5, AxiomStreet11Trainer5SeenText, AxiomStreet11Trainer5BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer6SeenText:
-	text "My programming"
-	line "forbids me from"
-	para "showing mercy. My"
-	line "programmers are on"
-	para "holiday."
+	text "I am a citizen. I"
+	line "have a citizen's"
+	para "feelings. They are"
+	line "as approved as"
+	para "yours."
 	done
 
 AxiomStreet11Trainer6BeatenText:
-	text "Ten percent of my"
-	line "processing power"
-	para "was devoted to"
-	line "hoping. It's off"
-	para "now."
+	text "ERROR."
+	line "HUMILIATION."
+	para "REBOOTING."
 	done
 
 AxiomStreet11Trainer6:

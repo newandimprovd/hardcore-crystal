@@ -37,123 +37,130 @@ GroveStreet13AfterScript:
 	end
 
 GroveStreet13Trainer0SeenText:
-	text "Join the commune!"
-	line "The initiation is"
-	para "a battle. And the"
-	line "other thing, but"
-	para "later."
+	text "Our rooster crows"
+	line "at midnight. It's"
+	para "a very confused"
+	line "rooster. Like us"
+	para "all."
 	done
 
 GroveStreet13Trainer0BeatenText:
-	text "You're a good"
-	line "fighter. You'd"
-	para "make a lousy"
-	line "farmer."
+	text "My shoes are"
+	line "clean. Even in"
+	para "death I'm a"
+	line "hippie."
 	done
 
 GroveStreet13Trainer0:
 	trainer G_GRANNY, 133, EVENT_GEN_GROVE_STREET13_0, GroveStreet13Trainer0SeenText, GroveStreet13Trainer0BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer1SeenText:
-	text "Everything here is"
-	line "communal, even"
-	para "this duel."
-	line "Spectators may"
-	para "join."
+	text "Welcome, friend!"
+	line "Please leave a"
+	para "donation of blood"
+	line "by the fire."
 	done
 
 GroveStreet13Trainer1BeatenText:
-	text "So this is the"
-	line "circle of life."
-	para "It's a little"
-	line "pointy."
+	text "Don't cry for me."
+	line "Cry into the"
+	para "compost. It needs"
+	line "the moisture."
 	done
 
 GroveStreet13Trainer1:
 	trainer G_HIKER, 139, EVENT_GEN_GROVE_STREET13_1, GroveStreet13Trainer1SeenText, GroveStreet13Trainer1BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer2SeenText:
-	text "Plenty of food and"
-	line "no landlords."
-	para "What's the catch?"
-	line "Me. I'm the catch."
+	text "Nobody in the"
+	line "Commune owns a"
+	para "pair of trousers."
+	line "A man from before"
+	para "tried to sell some"
+	line "for a flint. We"
+	para "gave him a berry."
 	done
 
 GroveStreet13Trainer2BeatenText:
-	text "The moon told me."
-	line "Why didn't anyone"
-	para "listen to the"
-	line "moon."
+	text "I had a feeling in"
+	line "my heart. It was"
+	para "indigestion."
 	done
 
 GroveStreet13Trainer2:
 	trainer G_NATURISTM, 131, EVENT_GEN_GROVE_STREET13_2, GroveStreet13Trainer2SeenText, GroveStreet13Trainer2BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer3SeenText:
-	text "The council voted."
-	line "You're a threat to"
-	para "harmony. The vote"
-	line "was me."
+	text "A man tried to"
+	line "build a fence here"
+	para "once. We ate him."
+	line "Gently."
+	para "Spiritually."
 	done
 
 GroveStreet13Trainer3BeatenText:
-	text "Yes! Yes! More!"
-	line "Wait, no, I'm"
-	para "kidding. Stop."
-	line "Seriously."
+	text "I lost? I lost!"
+	line "Wow. That doesn't"
+	para "feel like sharing"
+	line "at all."
 	done
 
 GroveStreet13Trainer3:
 	trainer G_FLOWERKID, 133, EVENT_GEN_GROVE_STREET13_3, GroveStreet13Trainer3SeenText, GroveStreet13Trainer3BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer4SeenText:
-	text "All paths lead to"
-	line "the commune. All"
-	para "paths also lead"
-	line "away. I forget"
-	para "which one I'm on."
+	text "My guru says"
+	line "restrictive"
+	para "boundaries are"
+	line "Ahrimanic. I'm"
+	para "still working out"
+	line "what that means."
+	para "Fight me about it."
 	done
 
 GroveStreet13Trainer4BeatenText:
-	text "I forgive you. In"
-	line "fact I forgive"
-	para "everyone. It's"
-	line "easier than"
-	para "getting up."
+	text "This one's for the"
+	line "harvest. This"
+	para "one's for the"
+	line "sickle."
 	done
 
 GroveStreet13Trainer4:
 	trainer G_SPROUT, 138, EVENT_GEN_GROVE_STREET13_4, GroveStreet13Trainer4SeenText, GroveStreet13Trainer4BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer5SeenText:
-	text "Careful, the grass"
-	line "is damp and I'm"
-	para "not wearing much."
-	line "I'm still going to"
-	para "win."
+	text "My Pokemon and I"
+	line "share a bed. Don't"
+	para "ask which of us"
+	line "snores."
 	done
 
 GroveStreet13Trainer5BeatenText:
-	text "Is that how it's"
-	line "done out there?"
-	para "Out there is"
-	line "terrible."
+	text "I heard nobody"
+	line "dies here. You'd"
+	para "better be a very"
+	line "good liar."
 	done
 
 GroveStreet13Trainer5:
 	trainer G_NATURISTM, 132, EVENT_GEN_GROVE_STREET13_5, GroveStreet13Trainer5SeenText, GroveStreet13Trainer5BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer6SeenText:
-	text "The commune has no"
-	line "police. The"
-	para "commune has me."
+	text "I keep the Long"
+	line "Dusk. Without me"
+	para "it would fall into"
+	line "night, or into"
+	para "noon. I've"
+	line "forgotten which"
+	para "one I was warned"
+	line "about."
 	done
 
 GroveStreet13Trainer6BeatenText:
-	text "You've broken the"
-	line "circle. Sort of."
-	para "We'll draw a"
-	line "bigger one."
+	text "My ancestors are"
+	line "watching. They're"
+	para "also hiding. I can"
+	line "feel them hiding."
 	done
 
 GroveStreet13Trainer6:

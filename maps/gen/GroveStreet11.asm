@@ -73,106 +73,133 @@ GroveStreet11AfterScript:
 	end
 
 GroveStreet11Trainer0SeenText:
-	text "We of the wake do"
-	line "not fear you. We"
-	para "are the compost of"
-	line "the next book."
-	para "Please spread us"
-	line "well."
+	text "You walk like a"
+	line "man who owns"
+	para "shoes. Shoes are a"
+	line "bourgeois tool of"
+	para "oppression."
 	done
 
 GroveStreet11Trainer0BeatenText:
-	text "Tell the elders I"
-	line "died as I lived."
-	para "Confused."
+	text "Collect my staff."
+	line "Tell it I'm sorry."
+	para "It was a good"
+	line "staff."
 	done
 
 GroveStreet11Trainer0:
 	trainer G_HIKER, 136, EVENT_GEN_GROVE_STREET11_0, GroveStreet11Trainer0SeenText, GroveStreet11Trainer0BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer1SeenText:
-	text "Free love, free"
-	line "death. Those are"
-	para "the only two free"
-	line "things, and I'd"
-	para "like the second"
-	line "today."
+	text "I walk the three"
+	line "ages at night. The"
+	para "first fire, the"
+	line "late fire, the"
+	para "after fire. They"
+	line "greet me by"
+	para "different names"
+	line "and want different"
+	para "offerings."
 	done
 
 GroveStreet11Trainer1BeatenText:
-	text "I'll go meditate."
-	line "Or cry. Possibly"
-	para "both. Possibly in"
-	line "a tree."
+	text "Put me by the"
+	line "fire. Feed it"
+	para "gently. The ash"
+	line "remembers."
 	done
 
+GroveStreet11Trainer1AfterText:
+	text "The dead don't"
+	line "haunt this place."
+	para "They sit at the"
+	line "Council, tired and"
+	para "very polite."
+	done
+
+GroveStreet11Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet11Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet11Trainer1:
-	trainer G_SHAMAN, 129, EVENT_GEN_GROVE_STREET11_1, GroveStreet11Trainer1SeenText, GroveStreet11Trainer1BeatenText, 0, GroveStreet11AfterScript
+	trainer G_SHAMAN, 129, EVENT_GEN_GROVE_STREET11_1, GroveStreet11Trainer1SeenText, GroveStreet11Trainer1BeatenText, 0, GroveStreet11Trainer1AfterScript
 
 GroveStreet11Trainer2SeenText:
-	text "I've been"
-	line "gathering my"
-	para "thoughts all"
-	line "morning. Here,"
-	para "take them. Take"
-	line "them all."
+	text "I'm sorry in"
+	line "advance. I'm a"
+	para "very sorry person."
+	line "I apologize for"
+	para "everything"
+	line "including this."
 	done
 
 GroveStreet11Trainer2BeatenText:
-	text "Everything dies."
-	line "It's in the"
-	para "compost agreement."
+	text "Ahh. The grass is"
+	line "soft. Who knew the"
+	para "grass was soft."
 	done
 
 GroveStreet11Trainer2:
 	trainer G_ANGLER, 132, EVENT_GEN_GROVE_STREET11_2, GroveStreet11Trainer2SeenText, GroveStreet11Trainer2BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer3SeenText:
-	text "Sharing is caring."
-	line "I'd like to share"
-	para "my Pokemon with"
-	line "your face."
+	text "In the first fire"
+	line "we had one law."
+	para "Don't be the"
+	line "reason someone"
+	para "goes hungry. The"
+	line "late fire added"
+	para "forty rules and"
+	line "everyone is"
+	para "hungrier."
 	done
 
 GroveStreet11Trainer3BeatenText:
-	text "Don't thank me."
-	line "Thank the soil."
-	para "The soil is what"
-	line "you've been"
-	para "fighting."
+	text "No hard feelings."
+	line "Hard bruises,"
+	para "though. Lots of"
+	line "those."
 	done
 
 GroveStreet11Trainer3:
 	trainer G_ELDER, 132, EVENT_GEN_GROVE_STREET11_3, GroveStreet11Trainer3SeenText, GroveStreet11Trainer3BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer4SeenText:
-	text "The drum circle is"
-	line "on break. So am I."
-	para "Let's make this"
-	line "quick."
+	text "We don't have"
+	line "money. We have"
+	para "vibes. And a"
+	line "hundred mushrooms"
+	para "I can't identify."
 	done
 
 GroveStreet11Trainer4BeatenText:
-	text "You've got a nice"
-	line "aura. Dark, wet, a"
-	para "little bit"
-	line "murdery."
+	text "Wait. I forgot the"
+	line "goat. Somebody get"
+	para "the goat. It was"
+	line "in my will."
 	done
 
 GroveStreet11Trainer4:
 	trainer G_SPROUT, 137, EVENT_GEN_GROVE_STREET11_4, GroveStreet11Trainer4SeenText, GroveStreet11Trainer4BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer5SeenText:
-	text "Trade you my knife"
-	line "for your socks."
-	para "No? Then I'll take"
-	line "the socks anyway."
+	text "We have"
+	line "thirty-seven words"
+	para "for rain and one"
+	line "for fighting. Hit"
+	para "me."
 	done
 
 GroveStreet11Trainer5BeatenText:
-	text "I'm going home."
-	line "Tell the Commune"
-	para "my chore is done."
+	text "I should have"
+	line "stayed in the"
+	para "city. At least"
+	line "there I'd be rich"
+	para "and dead."
 	done
 
 GroveStreet11Trainer5:

@@ -72,125 +72,130 @@ GroveStreet9AfterScript:
 	end
 
 GroveStreet9Trainer0SeenText:
-	text "Every night we sit"
-	line "in a circle and"
-	para "share our"
-	line "feelings. Tonight"
-	para "it's your turn,"
-	line "with my fists."
+	text "Clothes are a"
+	line "costume from the"
+	para "tithe folk. We"
+	line "wear weather."
+	para "Today it's a light"
+	line "drizzle and a"
+	para "decent breeze."
 	done
 
 GroveStreet9Trainer0BeatenText:
-	text "Take it. It's"
-	line "communal anyway."
+	text "You didn't have to"
+	line "hit that hard."
+	para "We're all just a"
+	line "little hungry."
 	done
 
 GroveStreet9Trainer0:
 	trainer G_NATURISTF, 130, EVENT_GEN_GROVE_STREET9_0, GroveStreet9Trainer0SeenText, GroveStreet9Trainer0BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer1SeenText:
-	text "I audit"
-	line "relationships for"
-	para "a living. Yours is"
-	line "a disaster. Let me"
-	para "take that out on"
-	line "your team."
+	text "You're wearing so"
+	line "many layers. Let"
+	para "me help with"
+	line "those. By force."
 	done
 
 GroveStreet9Trainer1BeatenText:
-	text "I traded my shoes"
-	line "for this training."
-	para "It was a poor"
-	line "trade."
+	text "I knew I should"
+	line "have joined the"
+	para "pottery circle."
 	done
 
 GroveStreet9Trainer1:
 	trainer G_URCHIN, 132, EVENT_GEN_GROVE_STREET9_1, GroveStreet9Trainer1SeenText, GroveStreet9Trainer1BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer2SeenText:
-	text "Everyone is"
-	line "welcome here, even"
-	para "rude people."
-	line "Especially rude"
-	para "people. We have a"
-	line "berry for that."
+	text "The sitters say a"
+	line "man who plants has"
+	para "a home. I say a"
+	line "man who walks has"
+	para "a world. We've"
+	line "argued since"
+	para "before the Turn."
+	line "It's pleasant."
 	done
 
 GroveStreet9Trainer2BeatenText:
-	text "The mushrooms were"
-	line "right. They always"
-	para "are. I hate them."
+	text "A fair fight. I'm"
+	line "told it's fairer"
+	para "than a Council."
+	line "Put me down beside"
+	para "the fire."
 	done
 
 GroveStreet9Trainer2:
 	trainer G_ELDER, 130, EVENT_GEN_GROVE_STREET9_2, GroveStreet9Trainer2SeenText, GroveStreet9Trainer2BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer3SeenText:
-	text "Silence, please."
-	line "The grass is"
-	para "thinking."
+	text "I forage. I"
+	line "gather. I punch."
+	para "It's a cycle."
 	done
 
 GroveStreet9Trainer3BeatenText:
-	text "I'm going to"
-	line "meditate on this."
-	para "By meditate I mean"
-	line "sulk."
+	text "You're not from"
+	line "here. You hit like"
+	para "someone who's"
+	line "worried about"
+	para "rent."
 	done
 
 GroveStreet9Trainer3:
 	trainer G_BIRDER, 133, EVENT_GEN_GROVE_STREET9_3, GroveStreet9Trainer3SeenText, GroveStreet9Trainer3BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer4SeenText:
-	text "Everyone here"
-	line "loves everyone."
-	para "Except you. You"
-	line "I'm still deciding"
-	para "about."
+	text "Come, break bread."
+	line "Or break something"
+	para "else. The bread is"
+	line "stale."
 	done
 
 GroveStreet9Trainer4BeatenText:
-	text "I thought I'd feel"
-	line "enlightened. I"
-	para "feel lightened."
+	text "I was a banker. I"
+	line "feel so much"
+	para "better being"
+	line "beaten."
 	done
 
 GroveStreet9Trainer4:
 	trainer G_SPROUT, 135, EVENT_GEN_GROVE_STREET9_4, GroveStreet9Trainer4SeenText, GroveStreet9Trainer4BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer5SeenText:
-	text "We believe in"
-	line "total honesty."
-	para "Your team is"
-	line "mediocre. Your"
-	para "aura is mediocre."
-	line "Your shoes are"
-	para "mediocre."
+	text "I carved this"
+	line "staff myself, from"
+	para "a tree that"
+	line "annoyed me."
 	done
 
 GroveStreet9Trainer5BeatenText:
-	text "Bury me in the"
-	line "north field. The"
-	para "cows can have the"
-	line "rest."
+	text "That's it. I'm"
+	line "moving to the"
+	para "beach commune."
 	done
 
 GroveStreet9Trainer5:
 	trainer G_FORAGER, 131, EVENT_GEN_GROVE_STREET9_5, GroveStreet9Trainer5SeenText, GroveStreet9Trainer5BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer6SeenText:
-	text "I've been chewing"
-	line "the same root for"
-	para "a week. It is the"
-	line "only thing that"
-	para "tastes like me."
+	text "A man from after"
+	line "sells lines that"
+	para "never break. A"
+	line "woman from before"
+	para "sells lines that"
+	line "always do. I use"
+	para "string and shame."
 	done
 
 GroveStreet9Trainer6BeatenText:
-	text "The drum has"
-	line "stopped. It's a"
-	para "shame. It was a"
-	line "good beat."
+	text "We'll discuss this"
+	line "at the meeting."
+	para "The meeting is in"
+	line "a week. I'll bring"
+	para "snacks and a"
+	line "grudge."
 	done
 
 GroveStreet9Trainer6:

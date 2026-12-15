@@ -34,105 +34,121 @@ GroveStreet8AfterScript:
 	end
 
 GroveStreet8Trainer0SeenText:
-	text "I joined for the"
-	line "free love. I"
-	para "stayed for the"
-	line "free lunch. I'm"
-	para "fighting for"
-	line "neither."
+	text "Peace, man. I"
+	line "walked in from the"
+	para "Flower Years in"
+	line "1968 and the"
+	para "Commune said I"
+	line "could stay. They"
+	para "say the Flower"
+	line "Years are still"
+	para "going. Just not"
+	line "here."
 	done
 
 GroveStreet8Trainer0BeatenText:
-	text "My ancestors are"
-	line "watching. They're"
-	para "also hiding. I can"
-	line "feel them hiding."
+	text "Ow ow ow. Sorry."
+	line "Ow."
 	done
 
 GroveStreet8Trainer0:
 	trainer G_FLOWERKID, 131, EVENT_GEN_GROVE_STREET8_0, GroveStreet8Trainer0SeenText, GroveStreet8Trainer0BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer1SeenText:
-	text "Please remove your"
-	line "shoes. Not for"
-	para "ritual. I'm just"
-	line "very tired of mud."
+	text "Fishing is"
+	line "patience. In this"
+	para "world patience"
+	line "takes about two"
+	para "seasons. I've"
+	line "learned to do it"
+	para "in one."
 	done
 
 GroveStreet8Trainer1BeatenText:
-	text "Okay, I'll go back"
-	line "to weaving."
-	para "Weaving never"
-	line "punches back."
+	text "They said violence"
+	line "was a bourgeois"
+	para "habit. I'd like to"
+	line "speak to the"
+	para "bourgeoisie."
 	done
 
 GroveStreet8Trainer1:
 	trainer G_ANGLER, 130, EVENT_GEN_GROVE_STREET8_1, GroveStreet8Trainer1SeenText, GroveStreet8Trainer1BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer2SeenText:
-	text "I traded a basket"
-	line "of nuts for this"
-	para "team. Best deal I"
-	line "never made."
+	text "I knew your"
+	line "grandmother. In"
+	para "some valley, in"
+	line "some year. She had"
+	para "a nice laugh and a"
+	line "very small knife."
 	done
 
 GroveStreet8Trainer2BeatenText:
-	text "No hard feelings."
-	line "I'm also a little"
-	para "proud."
+	text "Fine. I've"
+	line "outlived worse."
+	para "I'll just outlive"
+	line "this a little"
+	para "less."
 	done
 
 GroveStreet8Trainer2:
 	trainer G_GRANNY, 130, EVENT_GEN_GROVE_STREET8_2, GroveStreet8Trainer2SeenText, GroveStreet8Trainer2BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer3SeenText:
-	text "The mushrooms said"
-	line "you'd make a good"
-	para "compost. I'm just"
-	line "here to help."
+	text "The weather is the"
+	line "only thing I fear."
+	para "A fierce wind is a"
+	line "very honest"
+	para "critic."
 	done
 
 GroveStreet8Trainer3BeatenText:
-	text "Ow. This is why I"
-	line "don't normally"
-	para "fight. Or normally"
-	line "bathe."
+	text "Cover my face. The"
+	line "rest of me doesn't"
+	para "mind."
 	done
 
 GroveStreet8Trainer3:
 	trainer G_NATURISTM, 129, EVENT_GEN_GROVE_STREET8_3, GroveStreet8Trainer3SeenText, GroveStreet8Trainer3BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer4SeenText:
-	text "You smell like"
-	line "money. We don't"
-	para "like that here."
-	line "Wash it off. In my"
-	para "fight."
+	text "Eleven kinds of"
+	line "bird nest in the"
+	para "Long Dusk. I'd"
+	line "like to count them"
+	para "before it ends. It"
+	line "never ends. I've"
+	para "counted them"
+	line "nineteen times."
 	done
 
 GroveStreet8Trainer4BeatenText:
-	text "Fine, fine, take"
-	line "my berries. Take"
-	para "my goat. Don't"
-	line "take my goat."
+	text "That was a very"
+	line "honest fight."
+	para "Honestly, I hated"
+	line "it."
 	done
 
 GroveStreet8Trainer4:
 	trainer G_BIRDER, 132, EVENT_GEN_GROVE_STREET8_4, GroveStreet8Trainer4SeenText, GroveStreet8Trainer4BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer5SeenText:
-	text "The river"
-	line "provides. The"
-	para "forest provides."
-	line "You provide a"
-	para "challenge."
+	text "People from before"
+	line "stare. People from"
+	para "after don't look"
+	line "up from their"
+	para "talking stones. I"
+	line "prefer the"
+	para "staring. It's an"
+	line "honest hobby."
 	done
 
 GroveStreet8Trainer5BeatenText:
-	text "Whoa. Heavy. Real"
-	line "heavy, man. Like,"
-	para "structurally"
-	line "heavy."
+	text "Cover me with the"
+	line "cloak. Not for"
+	para "shame. It's cold"
+	line "where I'm going."
 	done
 
 GroveStreet8Trainer5:

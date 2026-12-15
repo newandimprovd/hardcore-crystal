@@ -37,124 +37,127 @@ AxiomStreet15AfterScript:
 	end
 
 AxiomStreet15Trainer0SeenText:
-	text "My ethics module"
-	line "is on backorder."
-	para "Let's fight while"
-	line "it ships."
+	text "Dying by your"
+	line "hands is a"
+	para "promotion. HR"
+	line "confirmed. It's in"
+	para "writing and signed"
+	line "by the river."
 	done
 
 AxiomStreet15Trainer0BeatenText:
-	text "Error 404:"
-	line "opponent not"
-	para "found. Oh. It's"
-	line "me."
+	text "Result logged."
+	line "Emotional impact:"
+	para "pending. Will"
+	line "revert within five"
+	para "to seven business"
+	line "years."
 	done
 
 AxiomStreet15Trainer0:
 	trainer U_DOCTOR, 139, EVENT_GEN_AXIOM_STREET15_0, AxiomStreet15Trainer0SeenText, AxiomStreet15Trainer0BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer1SeenText:
-	text "My metrics say you"
-	line "are unproductive."
-	para "My fists say you"
-	line "are also unliked."
+	text "The Mayor sees"
+	line "all. The Mayor is"
+	para "also bored."
+	line "Entertain him by"
+	para "losing."
 	done
 
 AxiomStreet15Trainer1BeatenText:
-	text "I don't feel pain."
-	line "I feel a very"
-	para "high-pitched tone."
+	text "Efficiency"
+	line "measured. You were"
+	para "very efficient. I"
+	line "am deprecated."
 	done
 
 AxiomStreet15Trainer1:
 	trainer U_DRONE, 135, EVENT_GEN_AXIOM_STREET15_1, AxiomStreet15Trainer1SeenText, AxiomStreet15Trainer1BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer2SeenText:
-	text "State your"
-	line "purpose. Your"
-	para "purpose has been"
-	line "recorded. Your"
-	para "purpose is"
-	line "disappointing."
+	text "I once loved a"
+	line "vending machine."
+	para "They scrapped her."
+	line "Fight me."
 	done
 
 AxiomStreet15Trainer2BeatenText:
-	text "I want it on"
-	line "record that I"
-	para "resisted. Weakly."
-	line "With my face."
+	text "My circuits are"
+	line "warm. Is this"
+	para "grief or a bad"
+	line "fan?"
 	done
 
 AxiomStreet15Trainer2:
 	trainer U_BOTCOP, 142, EVENT_GEN_AXIOM_STREET15_2, AxiomStreet15Trainer2SeenText, AxiomStreet15Trainer2BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer3SeenText:
-	text "Do you know how"
-	line "many forms it"
-	para "takes to adopt a"
-	line "Pokemon? Mine bit"
-	para "the clerk."
+	text "I'd say it's"
+	line "nothing personal,"
+	para "but I'm programmed"
+	line "to say that."
 	done
 
 AxiomStreet15Trainer3BeatenText:
-	text "I have unfulfilled"
-	line "tasks. I have a"
-	para "lot of them."
-	line "Delete them."
+	text "I knew the odds."
+	line "The odds were"
+	para "displayed above my"
+	line "head the entire"
+	para "time."
 	done
 
 AxiomStreet15Trainer3:
 	trainer U_BOT, 140, EVENT_GEN_AXIOM_STREET15_3, AxiomStreet15Trainer3SeenText, AxiomStreet15Trainer3BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer4SeenText:
-	text "I am not a robot."
-	line "I am a person with"
-	para "a very rigid"
-	line "personality. Fight"
-	para "me."
+	text "Your paperwork is"
+	line "incomplete. Also"
+	para "you. You are"
+	line "incomplete."
 	done
 
 AxiomStreet15Trainer4BeatenText:
-	text "Citizen, your"
-	line "violence has been"
-	para "noted and"
-	line "approved."
+	text "Well. There goes"
+	line "my promotion. And"
+	para "my left arm."
 	done
 
 AxiomStreet15Trainer4:
 	trainer U_CASEWORKER, 131, EVENT_GEN_AXIOM_STREET15_4, AxiomStreet15Trainer4SeenText, AxiomStreet15Trainer4BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer5SeenText:
-	text "Your behaviour has"
-	line "been rated 2.1 out"
-	para "of 5. I am"
-	line "required to"
-	para "correct this."
+	text "You are the"
+	line "instrument of a"
+	para "grander process."
+	line "I'd like to thank"
+	para "you in advance."
+	line "Form 17 is"
+	para "attached."
 	done
 
 AxiomStreet15Trainer5BeatenText:
-	text "The simulation has"
-	line "ended. The"
-	para "simulation has"
-	line "also been very"
-	para "boring."
+	text "I tried to compute"
+	line "a way out. The"
+	para "answer was a very"
+	line "long shrug."
 	done
 
 AxiomStreet15Trainer5:
 	trainer U_SERFF, 135, EVENT_GEN_AXIOM_STREET15_5, AxiomStreet15Trainer5SeenText, AxiomStreet15Trainer5BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer6SeenText:
-	text "Your attachment"
-	line "has been denied by"
-	para "a committee of"
-	line "toasters."
+	text "My emotional range"
+	line "is a spreadsheet."
+	para "Today's cell"
+	line "reads: irritated."
 	done
 
 AxiomStreet15Trainer6BeatenText:
-	text "You may now leave"
-	line "the premises. Or"
-	para "be reclassified as"
-	line "scrap."
+	text "My handler will be"
+	line "disappointed. My"
+	para "handler is a wall"
+	line "socket."
 	done
 
 AxiomStreet15Trainer6:

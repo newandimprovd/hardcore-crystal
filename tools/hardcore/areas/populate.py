@@ -4,9 +4,13 @@ import random
 from .layout import FACE
 from .party import NAMES, make_party, party_size
 from .text import Text
+from .voices_axiom import VOICES as VOICES_A3
+from .voices_dis import VOICES as VOICES_A5
+from .voices_grove import VOICES as VOICES_A2
+from .voices_lotus import VOICES as VOICES_A4
 from .voices_tithe import VOICES as VOICES_A1
 
-VOICES = {"A1": VOICES_A1}  # class voices per area pool (see voices_tithe.py); other areas still use their pools only
+VOICES = {"A1": VOICES_A1, "A2": VOICES_A2, "A3": VOICES_A3, "A4": VOICES_A4, "A5": VOICES_A5}  # class voices per area pool (voices_*.py)
 
 
 def voice(w, pool, cls, kind):

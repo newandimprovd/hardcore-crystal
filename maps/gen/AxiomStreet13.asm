@@ -37,107 +37,106 @@ AxiomStreet13AfterScript:
 	end
 
 AxiomStreet13Trainer0SeenText:
-	text "The Registry has"
-	line "flagged you. I am"
-	para "the flag."
+	text "All violence must"
+	line "be scheduled. You"
+	para "are scheduled for"
+	line "now."
 	done
 
 AxiomStreet13Trainer0BeatenText:
-	text "Form accepted. The"
-	line "river approves. I"
-	para "feel properly"
-	line "filed."
+	text "I will not be"
+	line "missed. I will be"
+	para "replaced by"
+	line "Monday."
 	done
 
 AxiomStreet13Trainer0:
 	trainer U_DRONE, 134, EVENT_GEN_AXIOM_STREET13_0, AxiomStreet13Trainer0SeenText, AxiomStreet13Trainer0BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer1SeenText:
-	text "Citizen, the next"
-	line "block is a"
-	para "restricted zone."
-	line "This one is a"
-	para "restricted zone"
-	line "also. Everything"
-	para "is restricted."
+	text "I cannot lose."
+	line "Losing would"
+	para "reduce my score,"
+	line "and my score is my"
+	para "pension."
 	done
 
 AxiomStreet13Trainer1BeatenText:
-	text "SYSTEM FAILURE."
-	line "THIS WAS NOT IN"
-	para "THE MANUAL."
+	text "That outcome was"
+	line "outside my"
+	para "training data. So"
+	line "was losing."
 	done
 
 AxiomStreet13Trainer1:
 	trainer U_GUARD, 134, EVENT_GEN_AXIOM_STREET13_1, AxiomStreet13Trainer1SeenText, AxiomStreet13Trainer1BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer2SeenText:
-	text "I am obligated to"
-	line "be polite. You are"
-	para "obligated to be"
-	line "defeated."
+	text "My loyalty is"
+	line "absolute. My"
+	para "reasons are"
+	line "classified. Even"
+	para "to me."
 	done
 
 AxiomStreet13Trainer2BeatenText:
-	text "I always wondered"
-	line "what it felt like."
-	para "It feels like a"
-	line "very long yawn."
+	text "Please deposit"
+	line "your remarks into"
+	para "the suggestion"
+	line "box. It's on fire."
 	done
 
 AxiomStreet13Trainer2:
 	trainer U_GUARD, 135, EVENT_GEN_AXIOM_STREET13_2, AxiomStreet13Trainer2SeenText, AxiomStreet13Trainer2BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer3SeenText:
-	text "My metrics say you"
-	line "are unproductive."
-	para "My fists say you"
-	line "are also unliked."
+	text "This is an"
+	line "official duel."
+	para "Please sign the"
+	line "waiver. The waiver"
+	para "is in my other"
+	line "hand."
 	done
 
 AxiomStreet13Trainer3BeatenText:
-	text "Deactivating. Tell"
-	line "the Mayor I was"
-	para "compliant until"
-	line "the end."
+	text "I will be recycled"
+	line "for this. At least"
+	para "I'll be something."
 	done
 
 AxiomStreet13Trainer3:
 	trainer U_SERFF, 133, EVENT_GEN_AXIOM_STREET13_3, AxiomStreet13Trainer3SeenText, AxiomStreet13Trainer3BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer4SeenText:
-	text "Compliance check"
-	line "in progress."
-	para "Please do not"
-	line "resist the check."
-	para "Resisting is also"
-	line "checked."
+	text "I regret nothing."
+	line "I cannot regret."
+	para "It was removed in"
+	line "the last firmware."
 	done
 
 AxiomStreet13Trainer4BeatenText:
-	text "I will remember"
-	line "you. I will also"
-	para "forget you. It"
-	line "will be in a"
-	para "regular file."
+	text "Termination"
+	line "logged. Please"
+	para "enjoy your"
+	line "continued"
+	para "existence."
 	done
 
 AxiomStreet13Trainer4:
 	trainer U_SERFF, 134, EVENT_GEN_AXIOM_STREET13_4, AxiomStreet13Trainer4SeenText, AxiomStreet13Trainer4BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer5SeenText:
-	text "I do not hate you."
-	line "I do not feel."
-	para "This is a very"
-	line "polite fight."
+	text "All humans must be"
+	line "registered."
+	para "Registration fee:"
+	line "one defeat."
 	done
 
 AxiomStreet13Trainer5BeatenText:
-	text "I'm sorry. I'm so"
-	line "sorry. I do not"
-	para "know why I said"
-	line "that. I think it"
-	para "was feeling."
+	text "My shift ended."
+	line "Not just now."
+	para "Years ago. Why do"
+	line "I still work here?"
 	done
 
 AxiomStreet13Trainer5:

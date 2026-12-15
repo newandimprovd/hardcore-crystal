@@ -22,111 +22,107 @@ LotusStreet12AfterScript:
 	end
 
 LotusStreet12Trainer0SeenText:
-	text "Sand in my shoes."
-	line "Sand in my soul."
-	para "Sand in my last"
-	line "will and"
-	para "testament."
+	text "Sorry, I can't"
+	line "hear you. Over the"
+	para "sound of my own"
+	line "bliss."
 	done
 
 LotusStreet12Trainer0BeatenText:
-	text "I told them I'd"
-	line "rather be fishing."
-	para "I'm now fishing in"
-	line "the beyond."
+	text "Oof. I just"
+	line "remembered my"
+	para "mother. She was"
+	line "pretty angry. Hit"
+	para "me again."
 	done
 
 LotusStreet12Trainer0:
 	trainer L_FORGOTTEN, 132, EVENT_GEN_LOTUS_STREET12_0, LotusStreet12Trainer0SeenText, LotusStreet12Trainer0BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer1SeenText:
-	text "I took the"
-	line "jealousy package."
-	para "I took the guilt"
-	line "package. I took"
-	para "the package. I"
-	line "forgot what's in"
-	para "it."
+	text "A death in the"
+	line "afternoon. A river"
+	para "at dusk. That's"
+	line "all I want,"
+	para "friend. Spare the"
+	line "face."
 	done
 
 LotusStreet12Trainer1BeatenText:
-	text "Don't mind me. I'm"
-	line "resting my eyes."
-	para "Forever."
+	text "I will remember"
+	line "this. For about"
+	para "eight minutes."
+	line "It'll be fine."
 	done
 
 LotusStreet12Trainer1:
 	trainer L_SWIMMERM, 135, EVENT_GEN_LOTUS_STREET12_1, LotusStreet12Trainer1SeenText, LotusStreet12Trainer1BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer2SeenText:
-	text "Hold still. I'd"
-	line "like to take a"
-	para "picture so I can"
-	line "forget you later."
+	text "Sunscreen is"
+	line "optional. Sunburn"
+	para "is a subscription"
+	line "tier."
 	done
 
 LotusStreet12Trainer2BeatenText:
-	text "A seagull is"
-	line "eating my shoe. I"
-	para "deserve this."
+	text "My vacation is"
+	line "over. I never got"
+	para "to ask for the"
+	line "cocktail umbrella."
 	done
 
 LotusStreet12Trainer2:
 	trainer L_SUNBATHER, 134, EVENT_GEN_LOTUS_STREET12_2, LotusStreet12Trainer2SeenText, LotusStreet12Trainer2BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer3SeenText:
-	text "FINNEGAN promised"
-	line "a glorious"
-	para "afterlife with a"
-	line "poolside bar. I"
-	para "read the fine"
-	line "print. It's fine"
-	para "print about the"
-	line "bar."
+	text "This beach was a"
+	line "gift from my ex."
+	para "It has since been"
+	line "repossessed. I'm"
+	para "fighting for"
+	line "squatters' rights."
 	done
 
 LotusStreet12Trainer3BeatenText:
-	text "Don't worry, I'm"
-	line "fine. I'm on a"
-	para "very strong"
-	line "cocktail. I'm sure"
-	para "it's fine."
+	text "You win. I'll"
+	line "forget it by"
+	para "lunch. You won't."
 	done
 
 LotusStreet12Trainer3:
 	trainer L_SWIMMERF, 138, EVENT_GEN_LOTUS_STREET12_3, LotusStreet12Trainer3SeenText, LotusStreet12Trainer3BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer4SeenText:
-	text "A sandcastle is"
-	line "the only thing I"
-	para "ever built. You're"
-	line "about to break it."
+	text "I came here to"
+	line "relax. You are a"
+	para "threat to my"
+	line "relaxation. En"
+	para "garde, on a towel."
 	done
 
 LotusStreet12Trainer4BeatenText:
-	text "I lost. I lost"
-	line "something else."
-	para "What else did I"
-	line "lose? What was it?"
-	para "What is that?"
+	text "I felt something."
+	line "I did not like it."
+	para "Subscribe me to"
+	line "the other thing."
 	done
 
 LotusStreet12Trainer4:
 	trainer L_SUNBATHER, 135, EVENT_GEN_LOTUS_STREET12_4, LotusStreet12Trainer4SeenText, LotusStreet12Trainer4BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer5SeenText:
-	text "My ex was here"
-	line "yesterday. I don't"
-	para "remember her. She"
-	line "was lovely. We're"
-	para "getting divorced."
+	text "I'm so happy. I'm"
+	line "so happy. Why am I"
+	para "so happy? I'm so"
+	line "happy."
 	done
 
 LotusStreet12Trainer5BeatenText:
-	text "That was the best"
-	line "pain I've ever"
-	para "had. Is there a"
-	line "package?"
+	text "Sorry, who are"
+	line "you? Why am I on"
+	para "the ground? This"
+	line "is fantastic."
 	done
 
 LotusStreet12Trainer5:

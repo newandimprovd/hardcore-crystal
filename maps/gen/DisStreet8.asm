@@ -22,106 +22,106 @@ DisStreet8AfterScript:
 	end
 
 DisStreet8Trainer0SeenText:
-	text "I can smell the"
-	line "end of the road."
-	para "It smells like me."
+	text "I sold out my"
+	line "brother for a"
+	para "coat. The coat is"
+	line "long gone. He's in"
+	para "the next row. We"
+	line "share the ice."
 	done
 
 DisStreet8Trainer0BeatenText:
-	text "That's the third"
-	line "time I've died"
-	para "this month. I'm"
-	line "getting good at"
-	para "it."
+	text "Judgment is a kind"
+	line "of weather. Today"
+	para "it's you."
+	line "Tomorrow, hail."
 	done
 
 DisStreet8Trainer0:
 	trainer D_SINNER, 131, EVENT_GEN_DIS_STREET8_0, DisStreet8Trainer0SeenText, DisStreet8Trainer0BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer1SeenText:
-	text "This is the circle"
-	line "of the guards. I'm"
-	para "the guard. The"
-	line "circle is a"
-	para "metaphor."
+	text "The punch line is"
+	line "always the same."
+	para "It's the setup"
+	line "that changes by"
+	para "century. I keep"
+	line "the best ones from"
+	para "before."
 	done
 
 DisStreet8Trainer1BeatenText:
-	text "Tell the Warden I"
-	line "held the line. I"
-	para "held it for four"
-	line "seconds. That's my"
-	para "record."
+	text "I regret nothing."
+	line "The pit forbids"
+	para "it."
 	done
 
 DisStreet8Trainer1:
 	trainer D_JESTER, 131, EVENT_GEN_DIS_STREET8_1, DisStreet8Trainer1SeenText, DisStreet8Trainer1BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer2SeenText:
-	text "I can't die. I'm"
-	line "already dead. I'm"
-	para "very good at"
-	line "fighting for that"
-	para "reason."
+	text "Please take a"
+	line "number. Your"
+	para "number is: pain."
 	done
 
 DisStreet8Trainer2BeatenText:
-	text "Fire and ice. I"
-	line "begged for a"
-	para "middle ground."
-	line "They gave me the"
-	para "floor."
+	text "Form 13-D: Request"
+	line "for a second"
+	para "death. Approved."
 	done
 
 DisStreet8Trainer2:
 	trainer D_JUDGE, 133, EVENT_GEN_DIS_STREET8_2, DisStreet8Trainer2SeenText, DisStreet8Trainer2BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer3SeenText:
-	text "It's Monday. It's"
-	line "always Monday. Hit"
-	para "me, it's still"
-	line "Monday."
+	text "I was a priest."
+	line "I'm still a"
+	para "priest. Dis has a"
+	line "very strict policy"
+	para "on that."
 	done
 
 DisStreet8Trainer3BeatenText:
-	text "Fine. Fine! I'll"
-	line "write an angry"
-	para "letter. It will"
-	line "arrive in a"
-	para "century."
+	text "Boo. Hoo. Here's a"
+	line "tear. It's frozen."
+	para "Take it."
 	done
 
 DisStreet8Trainer3:
 	trainer D_JESTER, 132, EVENT_GEN_DIS_STREET8_3, DisStreet8Trainer3SeenText, DisStreet8Trainer3BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer4SeenText:
-	text "I'm a serial"
-	line "arsonist. It's"
-	para "nice here."
-	line "Everything's"
-	para "already on fire."
+	text "The Registry asked"
+	line "me to count the"
+	para "sinners. I got to"
+	line "eleven. It's a"
+	para "lot. They told me"
+	line "to stop."
 	done
 
 DisStreet8Trainer4BeatenText:
-	text "I thought this was"
-	line "a dream. It's more"
-	para "of a reminder."
+	text "Tell boss I'm"
+	line "sorry. Tell him I"
+	para "tried to think."
 	done
 
 DisStreet8Trainer4:
 	trainer D_IMPB, 129, EVENT_GEN_DIS_STREET8_4, DisStreet8Trainer4SeenText, DisStreet8Trainer4BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer5SeenText:
-	text "I'm in for fraud."
-	line "Also for the thing"
-	para "with the horse."
+	text "I'm a big imp."
+	line "That's what they"
+	para "call me. It's the"
+	line "only reason I get"
+	para "shifts."
 	done
 
 DisStreet8Trainer5BeatenText:
-	text "That was"
-	line "cathartic. I'm"
-	para "going to cry now."
-	line "Then complain."
+	text "The sky is a"
+	line "ceiling. The floor"
+	para "is a lie. The"
+	line "fight was real."
 	done
 
 DisStreet8Trainer5:

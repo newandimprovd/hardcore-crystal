@@ -34,121 +34,123 @@ DisStreet15AfterScript:
 	end
 
 DisStreet15Trainer0SeenText:
-	text "You're early. The"
-	line "torment is"
-	para "scheduled for"
-	line "four. It's three"
-	para "fifty-nine."
+	text "My supervisor is a"
+	line "demon. He eats my"
+	para "lunch. Fight me,"
+	line "it's a coping"
+	para "mechanism."
 	done
 
 DisStreet15Trainer0BeatenText:
-	text "I'll go back to my"
-	line "crying. It's much"
-	para "cosier."
+	text "Cocytus is cold."
+	line "Cold is a fact."
+	para "You're a fact. A"
+	line "cold, brutal fact."
 	done
 
 DisStreet15Trainer0:
 	trainer D_JUDGE, 137, EVENT_GEN_DIS_STREET15_0, DisStreet15Trainer0SeenText, DisStreet15Trainer0BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer1SeenText:
-	text "Welcome to the"
-	line "line. I'm line"
-	para "management. The"
-	line "line is you."
+	text "Please keep your"
+	line "hands inside the"
+	para "circle. The circle"
+	line "is on fire."
 	done
 
 DisStreet15Trainer1BeatenText:
-	text "My supervisor will"
-	line "think I gave up. I"
-	para "did. It was a"
-	line "pleasure."
+	text "You've got a good"
+	line "arm. Have you"
+	para "considered a"
+	line "career in torture?"
 	done
 
 DisStreet15Trainer1:
 	trainer D_SHADE, 136, EVENT_GEN_DIS_STREET15_1, DisStreet15Trainer1SeenText, DisStreet15Trainer1BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer2SeenText:
-	text "I'm a bad person."
-	line "I'm the best at"
-	para "being a bad"
-	line "person. I got a"
-	para "plaque."
+	text "Don't worry, it"
+	line "doesn't hurt."
+	para "Wait. It does. I"
+	line "lied. I'm in HR."
 	done
 
 DisStreet15Trainer2BeatenText:
-	text "Cough. It's the"
-	line "sulphur. It's"
-	para "always the"
-	line "sulphur."
+	text "I was an"
+	line "executioner in"
+	para "life. This is"
+	line "poetic. I hate"
+	para "poetry."
 	done
 
 DisStreet15Trainer2:
 	trainer D_WARDEN, 134, EVENT_GEN_DIS_STREET15_2, DisStreet15Trainer2SeenText, DisStreet15Trainer2BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer3SeenText:
-	text "I don't need hope."
-	line "I have a pension."
-	para "It doesn't pay"
-	line "out. But I have"
-	para "it."
+	text "I used to be a"
+	line "very tall man."
+	para "They've made me a"
+	line "short one. Fight"
+	para "me from below."
 	done
 
 DisStreet15Trainer3BeatenText:
-	text "Sentence accepted."
-	line "Please return to"
-	para "your suffering."
+	text "I can't die. Are"
+	line "you aware of that?"
+	para "You can only make"
+	line "it hurt"
+	para "differently."
 	done
 
 DisStreet15Trainer3:
 	trainer D_SHADE, 137, EVENT_GEN_DIS_STREET15_3, DisStreet15Trainer3SeenText, DisStreet15Trainer3BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer4SeenText:
-	text "Rejoice. You're"
-	line "the thousandth"
-	para "visitor. You win a"
-	line "fight."
+	text "Down here the"
+	line "clocks run"
+	para "backwards. So does"
+	line "my fuse."
 	done
 
 DisStreet15Trainer4BeatenText:
-	text "I'll go be"
-	line "miserable in the"
-	para "cold quarter. It's"
-	line "very exclusive."
+	text "So long. It's been"
+	line "a hell of a time."
+	para "Literally."
 	done
 
 DisStreet15Trainer4:
 	trainer D_FIREEATER, 131, EVENT_GEN_DIS_STREET15_4, DisStreet15Trainer4SeenText, DisStreet15Trainer4BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer5SeenText:
-	text "Do you hear that?"
-	line "That's the lake."
-	para "It wants to be"
-	line "your friend. It's"
-	para "a frozen trap."
+	text "My soul is on"
+	line "loan. The interest"
+	para "is murder."
 	done
 
 DisStreet15Trainer5BeatenText:
-	text "I was assigned"
-	line "this block by"
-	para "lottery. I'd like"
-	line "to contest the"
-	para "lottery."
+	text "I'm very much"
+	line "already dead. This"
+	para "is just an"
+	line "upgrade."
 	done
 
 DisStreet15Trainer5:
 	trainer D_SINNER, 134, EVENT_GEN_DIS_STREET15_5, DisStreet15Trainer5SeenText, DisStreet15Trainer5BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer6SeenText:
-	text "Ever been betrayed"
-	line "by yourself? It's"
-	para "the easiest, and"
-	line "the most reliable."
+	text "I was a notary in"
+	line "my last life. Now"
+	para "I notarise"
+	line "suffering. Free of"
+	para "charge."
 	done
 
 DisStreet15Trainer6BeatenText:
-	text "I knew I should"
-	line "have taken the"
-	para "other contract."
+	text "Nobody told me you"
+	line "could die in Dis."
+	para "Isn't it all"
+	line "supposed to be"
+	para "eternal?"
 	done
 
 DisStreet15Trainer6:

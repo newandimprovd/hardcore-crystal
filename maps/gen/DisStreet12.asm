@@ -22,115 +22,125 @@ DisStreet12AfterScript:
 	end
 
 DisStreet12Trainer0SeenText:
-	text "Welcome to the"
-	line "line. I'm line"
-	para "management. The"
-	line "line is you."
+	text "I was a landlord."
+	line "I have a special"
+	para "circle. It has"
+	line "rent."
 	done
 
 DisStreet12Trainer0BeatenText:
-	text "Is this death? Or"
-	line "is this Wednesday?"
+	text "I came to this"
+	line "city to forget."
+	para "You've been very"
+	line "helpful."
 	done
 
 DisStreet12Trainer0:
 	trainer D_SINNER, 132, EVENT_GEN_DIS_STREET12_0, DisStreet12Trainer0SeenText, DisStreet12Trainer0BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer1SeenText:
-	text "I'm a bad person."
-	line "I'm the best at"
-	para "being a bad"
-	line "person. I got a"
-	para "plaque."
+	text "The cold is so bad"
+	line "that I've started"
+	para "to enjoy it. I'm"
+	line "very worried about"
+	para "me."
 	done
 
 DisStreet12Trainer1BeatenText:
-	text "Down here, it's"
-	line "all the same fire."
-	para "You'll find that"
-	line "out too."
+	text "I'm out. Oh, I'm"
+	line "out. It's so warm"
+	para "and it's all so"
+	line "far away."
 	done
 
 DisStreet12Trainer1:
 	trainer D_JUDGE, 134, EVENT_GEN_DIS_STREET12_1, DisStreet12Trainer1SeenText, DisStreet12Trainer1BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer2SeenText:
-	text "I've been dead for"
-	line "thirty years. It's"
-	para "the only job with"
-	line "a pension."
+	text "If you win you go"
+	line "on. If you lose"
+	para "you stay. Either"
+	line "way I'm still"
+	para "here."
 	done
 
 DisStreet12Trainer2BeatenText:
-	text "Dead again. It"
-	line "gets easier. It"
-	para "really doesn't."
+	text "There's a joke"
+	line "here somewhere."
+	para "I'd tell it, but"
+	line "I'm out of breath."
 	done
 
 DisStreet12Trainer2:
 	trainer D_IMP, 135, EVENT_GEN_DIS_STREET12_2, DisStreet12Trainer2SeenText, DisStreet12Trainer2BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer3SeenText:
-	text "Welcome to Dis. We"
-	line "have a waiting"
-	para "list. It's"
-	line "forever."
+	text "I never believed"
+	line "in this place. I'd"
+	para "like a word with"
+	line "whoever didn't"
+	para "warn me."
 	done
 
 DisStreet12Trainer3BeatenText:
-	text "I'm sorry. I'm so"
-	line "sorry. That's my"
-	para "job description."
+	text "Lord. Lord. Is"
+	line "anyone here the"
+	para "lord? No? Typical."
 	done
 
 DisStreet12Trainer3:
 	trainer D_JESTER, 135, EVENT_GEN_DIS_STREET12_3, DisStreet12Trainer3SeenText, DisStreet12Trainer3BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer4SeenText:
-	text "We're all very"
-	line "sorry down here."
-	para "It's a fashion."
+	text "I guard the third"
+	line "ring. Nothing"
+	para "escapes. Nobody"
+	line "tries. The wall is"
+	para "mostly for show."
+	line "The ice does the"
+	para "work."
 	done
 
 DisStreet12Trainer4BeatenText:
-	text "I'm going to be"
-	line "sick. Not from the"
-	para "hit. From the"
-	line "paperwork."
+	text "Tell the demons I"
+	line "tried. They won't"
+	para "care. They'll note"
+	line "it."
 	done
 
 DisStreet12Trainer4:
 	trainer D_WARDEN, 132, EVENT_GEN_DIS_STREET12_4, DisStreet12Trainer4SeenText, DisStreet12Trainer4BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer5SeenText:
-	text "I'm in for being"
-	line "late. I was late"
-	para "to my own"
-	line "damnation. They're"
-	para "very cross."
+	text "I was a"
+	line "politician."
+	para "Everyone thought"
+	line "it'd be worse than"
+	para "this. It is."
 	done
 
 DisStreet12Trainer5BeatenText:
-	text "Whoever put you in"
-	line "my way, I hate"
-	para "them. And thank"
-	line "them. In that"
-	para "order."
+	text "My ledger is"
+	line "wrong. I'm sure of"
+	para "it. Please check."
 	done
 
 DisStreet12Trainer5:
 	trainer D_JUDGE, 135, EVENT_GEN_DIS_STREET12_5, DisStreet12Trainer5SeenText, DisStreet12Trainer5BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer6SeenText:
-	text "Form 666-C:"
-	line "Request to be hit"
-	para "by me. Approved."
+	text "I fell asleep at"
+	line "my desk. Woke up"
+	para "here. It's the"
+	line "same office."
 	done
 
 DisStreet12Trainer6BeatenText:
-	text "I've been hit by"
-	line "worse. Mostly by"
-	para "me."
+	text "Ha. I'd forgotten"
+	line "what losing felt"
+	para "like. It tastes"
+	line "like pennies and"
+	para "old snow."
 	done
 
 DisStreet12Trainer6:

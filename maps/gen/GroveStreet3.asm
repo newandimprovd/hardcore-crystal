@@ -78,126 +78,168 @@ GroveStreet3AfterScript:
 	end
 
 GroveStreet3Trainer0SeenText:
-	text "I'm sorry in"
-	line "advance. I'm a"
-	para "very sorry person."
-	line "I apologize for"
-	para "everything"
-	line "including this."
+	text "A tithe folk man"
+	line "asked me the way"
+	para "to the city. I"
+	line "pointed at three"
+	para "different"
+	line "centuries. He"
+	para "thanked me and"
+	line "walked into the"
+	para "wrong one."
 	done
 
 GroveStreet3Trainer0BeatenText:
-	text "Consensus is that"
-	line "you cheated."
-	para "Consensus is me."
+	text "Down here the"
+	line "ground is warm."
+	para "Odd. I thought I'd"
+	line "be cold."
 	done
 
+GroveStreet3Trainer0AfterText:
+	text "I was a city man"
+	line "once, in Tithe. I"
+	para "came here to be"
+	line "nobody. Nobody"
+	para "turns out to be"
+	line "very busy."
+	done
+
+GroveStreet3Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet3Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet3Trainer0:
-	trainer G_HIKER, 130, EVENT_GEN_GROVE_STREET3_0, GroveStreet3Trainer0SeenText, GroveStreet3Trainer0BeatenText, 0, GroveStreet3AfterScript
+	trainer G_HIKER, 130, EVENT_GEN_GROVE_STREET3_0, GroveStreet3Trainer0SeenText, GroveStreet3Trainer0BeatenText, 0, GroveStreet3Trainer0AfterScript
 
 GroveStreet3Trainer1SeenText:
-	text "We don't have"
-	line "money. We have"
-	para "vibes. And a"
-	line "hundred mushrooms"
-	para "I can't identify."
+	text "I find what the"
+	line "valley drops."
+	para "Today it dropped"
+	line "an apple, a clay"
+	para "tablet and a very"
+	line "confused man from"
+	para "1963."
 	done
 
 GroveStreet3Trainer1BeatenText:
-	text "Ow ow ow. Sorry."
-	line "Ow."
+	text "Plant a tree where"
+	line "I fall. I'd like"
+	para "to feed something."
 	done
 
+GroveStreet3Trainer1AfterText:
+	text "I found a root"
+	line "that makes you"
+	para "remember what you"
+	line "did last winter. I"
+	para "ate half. I've"
+	line "stopped eating."
+	done
+
+GroveStreet3Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet3Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet3Trainer1:
-	trainer G_FORAGER, 128, EVENT_GEN_GROVE_STREET3_1, GroveStreet3Trainer1SeenText, GroveStreet3Trainer1BeatenText, 0, GroveStreet3AfterScript
+	trainer G_FORAGER, 128, EVENT_GEN_GROVE_STREET3_1, GroveStreet3Trainer1SeenText, GroveStreet3Trainer1BeatenText, 0, GroveStreet3Trainer1AfterScript
 
 GroveStreet3Trainer2SeenText:
-	text "We have"
-	line "thirty-seven words"
-	para "for rain and one"
-	line "for fighting. Hit"
-	para "me."
+	text "The birds from"
+	line "after have bigger"
+	para "beaks and no fear"
+	line "of us. I find that"
+	para "honest."
 	done
 
 GroveStreet3Trainer2BeatenText:
-	text "They said violence"
-	line "was a bourgeois"
-	para "habit. I'd like to"
-	line "speak to the"
-	para "bourgeoisie."
+	text "My binoculars"
+	line "cracked. I can see"
+	para "everything now."
+	line "It's rather"
+	para "unkind."
 	done
 
 GroveStreet3Trainer2:
 	trainer G_BIRDER, 129, EVENT_GEN_GROVE_STREET3_2, GroveStreet3Trainer2SeenText, GroveStreet3Trainer2BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer3SeenText:
-	text "I came to the"
-	line "Grove to find"
-	para "peace. FINNEGAN"
-	line "found me first."
-	para "Take my hand. Then"
-	line "my life."
+	text "The Four Valleys"
+	line "fruit in different"
+	para "months. I eat all"
+	line "year and get fat"
+	para "in two languages."
 	done
 
 GroveStreet3Trainer3BeatenText:
-	text "That was a very"
-	line "honest fight."
-	para "Honestly, I hated"
-	line "it."
+	text "I forage. I did"
+	line "not forage for"
+	para "you. I didn't know"
+	line "you were on the"
+	para "menu."
 	done
 
 GroveStreet3Trainer3:
 	trainer G_FORAGER, 129, EVENT_GEN_GROVE_STREET3_3, GroveStreet3Trainer3SeenText, GroveStreet3Trainer3BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer4SeenText:
-	text "We have a policy"
-	line "of radical"
-	para "acceptance. Which"
-	line "means I accept"
-	para "that you're going"
-	line "to lose."
+	text "People ask what's"
+	line "edible. Everything"
+	para "is edible once."
+	line "That's the trick."
 	done
 
 GroveStreet3Trainer4BeatenText:
-	text "You didn't have to"
-	line "hit that hard."
-	para "We're all just a"
-	line "little hungry."
+	text "Please plant"
+	line "something over me."
+	para "A pear. I always"
+	line "liked pears."
 	done
 
 GroveStreet3Trainer4:
 	trainer G_FORAGER, 130, EVENT_GEN_GROVE_STREET3_4, GroveStreet3Trainer4SeenText, GroveStreet3Trainer4BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer5SeenText:
-	text "I'm technically on"
-	line "kitchen duty. But"
-	para "a fight is a kind"
-	line "of cooking."
+	text "I steal berries"
+	line "from the Elders."
+	para "They know. It's a"
+	line "game. I won't tell"
+	para "them I know they"
+	line "know."
 	done
 
 GroveStreet3Trainer5BeatenText:
-	text "I knew I should"
-	line "have joined the"
-	para "pottery circle."
+	text "Don't tell them."
+	line "If they find out"
+	para "they'll feed me"
+	line "and I'll have to"
+	para "stop fighting."
 	done
 
 GroveStreet3Trainer5:
 	trainer G_URCHIN, 129, EVENT_GEN_GROVE_STREET3_5, GroveStreet3Trainer5SeenText, GroveStreet3Trainer5BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer6SeenText:
-	text "Our rooster crows"
-	line "at midnight. It's"
-	para "a very confused"
-	line "rooster. Like us"
-	para "all."
+	text "The river runs"
+	line "three ways. One to"
+	para "the Spring Valley,"
+	line "one to the Winter,"
+	para "and one right back"
+	line "to where you cast."
+	para "I fish the third."
 	done
 
 GroveStreet3Trainer6BeatenText:
-	text "You're not from"
-	line "here. You hit like"
-	para "someone who's"
-	line "worried about"
-	para "rent."
+	text "Throw me back. I'm"
+	line "too thin to keep."
 	done
 
 GroveStreet3Trainer6:

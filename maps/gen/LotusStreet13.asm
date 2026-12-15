@@ -73,119 +73,130 @@ LotusStreet13AfterScript:
 	end
 
 LotusStreet13Trainer0SeenText:
-	text "My grief used to"
-	line "weigh a ton. They"
-	para "sold it back to me"
-	line "by the gram. Now I"
-	para "fight lighter."
+	text "I fell asleep on"
+	line "the beach in my"
+	para "last life. This"
+	line "one's the sequel."
 	done
 
 LotusStreet13Trainer0BeatenText:
-	text "I need an aloe"
-	line "vera. And a"
-	para "priest. In"
-	line "whichever order."
+	text "I'll never forgive"
+	line "you. I'll forget"
+	para "you in a minute."
+	line "Equal effect."
 	done
 
 LotusStreet13Trainer0:
 	trainer L_SWIMMERF, 140, EVENT_GEN_LOTUS_STREET13_0, LotusStreet13Trainer0SeenText, LotusStreet13Trainer0BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer1SeenText:
-	text "My sunscreen is"
-	line "SPF 50 and my"
-	para "morals are SPF 5."
-	line "One of them has"
-	para "failed."
+	text "They say a death"
+	line "at your hands is"
+	para "the finest"
+	line "cocktail. I'd like"
+	para "mine shaken, not"
+	line "stirred, and"
+	para "bloody."
 	done
 
 LotusStreet13Trainer1BeatenText:
-	text "My memory is"
-	line "foggy. Who's that?"
-	para "Who am I? Who are"
-	line "you? Oh right. Ow."
+	text "Pour out a drink."
+	line "No, not like that."
+	para "Aim for my mouth."
 	done
 
 LotusStreet13Trainer1:
 	trainer L_LOUNGER, 137, EVENT_GEN_LOTUS_STREET13_1, LotusStreet13Trainer1SeenText, LotusStreet13Trainer1BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer2SeenText:
-	text "I would offer you"
-	line "a drink, but I"
-	para "forgot how."
+	text "Guest Services"
+	line "reminds you that"
+	para "checking out is a"
+	line "privilege, not a"
+	para "right. The"
+	line "management"
+	para "reserves the right"
+	line "to extend it."
 	done
 
 LotusStreet13Trainer2BeatenText:
-	text "Ow. Wait. Did that"
-	line "hurt? I can't"
-	para "remember what hurt"
-	line "means. Do it again"
-	para "so I know."
+	text "That was"
+	line "refreshing. Then"
+	para "it wasn't."
 	done
 
 LotusStreet13Trainer2:
 	trainer L_BELLHOP, 130, EVENT_GEN_LOTUS_STREET13_2, LotusStreet13Trainer2SeenText, LotusStreet13Trainer2BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer3SeenText:
-	text "Tip the waiter,"
-	line "tip the lifeguard,"
-	para "tip over. All the"
-	line "same to me."
+	text "I haven't felt a"
+	line "thing in eleven"
+	para "months. Come on."
+	line "Make me."
 	done
 
 LotusStreet13Trainer3BeatenText:
-	text "I wrote myself a"
-	line "note to hate you."
-	para "I lost the note."
+	text "I forgot I was"
+	line "fighting. Then I"
+	para "forgot I'd lost."
+	line "Then you hit me."
+	para "It's all coming"
+	line "back."
 	done
 
 LotusStreet13Trainer3:
 	trainer L_SWIMMERF, 141, EVENT_GEN_LOTUS_STREET13_3, LotusStreet13Trainer3SeenText, LotusStreet13Trainer3BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer4SeenText:
-	text "Smile! It's"
-	line "mandatory. So is"
-	para "losing."
+	text "Longevity is just"
+	line "a refusal to leave"
+	para "the Season. I help"
+	line "guests refuse."
+	para "It's very"
+	line "lucrative."
 	done
 
 LotusStreet13Trainer4BeatenText:
-	text "I'm a happy man."
-	line "I'm a happy, flat"
-	para "man."
+	text "I can see the"
+	line "whole coast from"
+	para "here. It's really"
+	line "something."
 	done
 
 LotusStreet13Trainer4:
 	trainer L_CLINICIAN, 132, EVENT_GEN_LOTUS_STREET13_4, LotusStreet13Trainer4SeenText, LotusStreet13Trainer4BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer5SeenText:
-	text "The ocean is very"
-	line "deep and so is my"
-	para "disappointment."
-	line "Let's duel in the"
-	para "shallows."
+	text "I can't remember"
+	line "my name. I"
+	para "remember yours:"
+	line "it's the guy I'm"
+	para "about to beat."
 	done
 
 LotusStreet13Trainer5BeatenText:
-	text "Ow. Oh. Is this"
-	line "pain? I think it's"
-	para "pain. It's so"
-	line "unfamiliar."
+	text "This is the worst"
+	line "relapse of my"
+	para "life. I feel"
+	line "awake."
 	done
 
 LotusStreet13Trainer5:
 	trainer L_SWIMMERM, 136, EVENT_GEN_LOTUS_STREET13_5, LotusStreet13Trainer5SeenText, LotusStreet13Trainer5BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer6SeenText:
-	text "Everyone's so"
-	line "friendly here."
-	para "That's how they"
-	line "get you."
+	text "I don't mind that"
+	line "my husband forgot"
+	para "me. I mind that he"
+	line "forgot me in the"
+	para "middle of dinner."
 	done
 
 LotusStreet13Trainer6BeatenText:
-	text "My trauma is fully"
-	line "reimbursed. I just"
-	para "don't know who"
-	line "owns it now."
+	text "I told myself I'd"
+	line "be a fighter. I"
+	para "told myself a lot"
+	line "of things."
 	done
 
 LotusStreet13Trainer6:

@@ -35,129 +35,202 @@ DisStreet4AfterScript:
 	end
 
 DisStreet4Trainer0SeenText:
-	text "The cold is so bad"
-	line "that I've started"
-	para "to enjoy it. I'm"
-	line "very worried about"
-	para "me."
+	text "I'd like to"
+	line "confess. The"
+	para "confession is"
+	line "long. It's from"
+	para "1348. It's mostly"
+	line "about a goat."
 	done
 
 DisStreet4Trainer0BeatenText:
-	text "You've sent me to"
-	line "a better place."
-	para "It's got a"
-	line "different smell."
+	text "Next time bring"
+	line "something more"
+	para "flammable. We only"
+	line "offer ice in the"
+	para "afternoon."
 	done
 
 DisStreet4Trainer0:
 	trainer D_SINNER, 130, EVENT_GEN_DIS_STREET4_0, DisStreet4Trainer0SeenText, DisStreet4Trainer0BeatenText, 0, DisStreet4AfterScript
 
 DisStreet4Trainer1SeenText:
-	text "If you win you go"
-	line "on. If you lose"
-	para "you stay. Either"
-	line "way I'm still"
-	para "here."
+	text "Boss says smash. I"
+	line "smash. Boss says"
+	para "think. I smash"
+	line "slower."
 	done
 
 DisStreet4Trainer1BeatenText:
-	text "I'll hold the"
-	line "door. You'll want"
-	para "to go through it."
-	line "Or not."
+	text "Smash. Me."
+	line "Smashed."
 	done
 
+DisStreet4Trainer1AfterText:
+	text "I used to be a"
+	line "mountain. Now I'm"
+	para "a doorman. It's"
+	line "the same thing"
+	para "with a worse view."
+	done
+
+DisStreet4Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet4Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet4Trainer1:
-	trainer D_IMPB, 128, EVENT_GEN_DIS_STREET4_1, DisStreet4Trainer1SeenText, DisStreet4Trainer1BeatenText, 0, DisStreet4AfterScript
+	trainer D_IMPB, 128, EVENT_GEN_DIS_STREET4_1, DisStreet4Trainer1SeenText, DisStreet4Trainer1BeatenText, 0, DisStreet4Trainer1AfterScript
 
 DisStreet4Trainer2SeenText:
-	text "I never believed"
-	line "in this place. I'd"
-	para "like a word with"
-	line "whoever didn't"
-	para "warn me."
+	text "I'm an imp, third"
+	line "class. I poke"
+	para "things. Mostly the"
+	line "damned. Sometimes"
+	para "the ice. It's the"
+	line "most meaningful"
+	para "poking I've done."
 	done
 
 DisStreet4Trainer2BeatenText:
-	text "Pain is just"
-	line "information that"
-	para "hasn't been"
-	line "invoiced yet."
+	text "Tell the Registry"
+	line "I'm out. I'll just"
+	para "be gone a moment."
 	done
 
 DisStreet4Trainer2:
 	trainer D_IMP, 131, EVENT_GEN_DIS_STREET4_2, DisStreet4Trainer2SeenText, DisStreet4Trainer2BeatenText, 0, DisStreet4AfterScript
 
 DisStreet4Trainer3SeenText:
-	text "I was a"
-	line "politician."
-	para "Everyone thought"
-	line "it'd be worse than"
-	para "this. It is."
+	text "Why did the"
+	line "traitor cross the"
+	para "Lake? To get to"
+	line "the other side of"
+	para "the betrayal. It's"
+	line "the only joke the"
+	para "Sleeper ever"
+	line "laughed at."
 	done
 
 DisStreet4Trainer3BeatenText:
-	text "Down is up. The"
-	line "lake is a river. I"
-	para "see FINNEGAN. He's"
-	line "waving. He's also"
-	para "a typo."
+	text "Ha. I knew you'd"
+	line "have a good punch"
+	para "line. I just"
+	line "didn't think it"
+	para "was my skull."
 	done
 
+DisStreet4Trainer3AfterText:
+	text "Nobody is sad in"
+	line "Dis. Everyone is"
+	para "very, very funny"
+	line "on the surface."
+	done
+
+DisStreet4Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet4Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet4Trainer3:
-	trainer D_JESTER, 129, EVENT_GEN_DIS_STREET4_3, DisStreet4Trainer3SeenText, DisStreet4Trainer3BeatenText, 0, DisStreet4AfterScript
+	trainer D_JESTER, 129, EVENT_GEN_DIS_STREET4_3, DisStreet4Trainer3SeenText, DisStreet4Trainer3BeatenText, 0, DisStreet4Trainer3AfterScript
 
 DisStreet4Trainer4SeenText:
-	text "I fell asleep at"
-	line "my desk. Woke up"
-	para "here. It's the"
-	line "same office."
+	text "We queue by date"
+	line "of treachery. I'm"
+	para "in the Florentine"
+	line "section. The Roman"
+	para "section is three"
+	line "rows ahead and"
+	para "corrects our"
+	line "grammar."
 	done
 
 DisStreet4Trainer4BeatenText:
-	text "I won't tell"
-	line "anyone. Nobody"
-	para "will believe me."
-	line "They never do."
+	text "Well, that's the"
+	line "end of my"
+	para "probation. And me."
 	done
 
 DisStreet4Trainer4:
 	trainer D_SHADE, 131, EVENT_GEN_DIS_STREET4_4, DisStreet4Trainer4SeenText, DisStreet4Trainer4BeatenText, 0, DisStreet4AfterScript
 
 DisStreet4Trainer5SeenText:
-	text "Gluttony! I will"
-	line "eat your team."
-	para "Slowly. With"
-	line "ketchup."
+	text "My shift is eight"
+	line "hours. It's always"
+	para "the same eight"
+	line "hours. It's three"
+	para "o'clock for all of"
+	line "them."
 	done
 
 DisStreet4Trainer5BeatenText:
-	text "I'll wait for you."
-	line "I have an"
-	para "eternity. Thank"
-	line "you for the time"
-	para "off."
+	text "The cell was never"
+	line "locked. I was the"
+	para "only one in it."
 	done
 
+DisStreet4Trainer5AfterText:
+	text "Every cell holds a"
+	line "person who did"
+	para "something awful"
+	line "and a person who"
+	para "remembers it. The"
+	line "second kind is the"
+	para "worse sentence."
+	done
+
+DisStreet4Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet4Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet4Trainer5:
-	trainer D_WARDEN, 129, EVENT_GEN_DIS_STREET4_5, DisStreet4Trainer5SeenText, DisStreet4Trainer5BeatenText, 0, DisStreet4AfterScript
+	trainer D_WARDEN, 129, EVENT_GEN_DIS_STREET4_5, DisStreet4Trainer5SeenText, DisStreet4Trainer5BeatenText, 0, DisStreet4Trainer5AfterScript
 
 DisStreet4Trainer6SeenText:
-	text "Sin is a state of"
-	line "mind. Hell is a"
-	para "state of"
-	line "paperwork."
+	text "I swallowed the"
+	line "sun once. It's"
+	para "still in me. It's"
+	line "the only warm spot"
+	para "in Dis. People"
+	line "stand near me in"
+	para "lines."
 	done
 
 DisStreet4Trainer6BeatenText:
-	text "Thank you. I'll"
-	line "save you a seat at"
-	para "the wake. Bring"
-	line "snacks."
+	text "Hot. Finally. A"
+	line "bit of heat."
 	done
 
+DisStreet4Trainer6AfterText:
+	text "Warmth is a luxury"
+	line "here. I sell it by"
+	para "the minute. A"
+	line "minute costs a"
+	para "year of your"
+	line "sentence."
+	done
+
+DisStreet4Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet4Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet4Trainer6:
-	trainer D_FIREEATER, 128, EVENT_GEN_DIS_STREET4_6, DisStreet4Trainer6SeenText, DisStreet4Trainer6BeatenText, 0, DisStreet4AfterScript
+	trainer D_FIREEATER, 128, EVENT_GEN_DIS_STREET4_6, DisStreet4Trainer6SeenText, DisStreet4Trainer6BeatenText, 0, DisStreet4Trainer6AfterScript
 
 DisStreet4_MapEvents:
 	db 0, 0 ; filler

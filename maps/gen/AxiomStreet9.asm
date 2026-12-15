@@ -38,125 +38,135 @@ AxiomStreet9AfterScript:
 	end
 
 AxiomStreet9Trainer0SeenText:
-	text "Silence, citizen."
-	line "The Mayor is"
-	para "thinking. It is"
-	line "very loud."
+	text "You can't flee the"
+	line "Union. The Union"
+	para "is an idea. Also a"
+	line "very big wall."
 	done
 
 AxiomStreet9Trainer0BeatenText:
-	text "I think you dented"
-	line "my love of rules."
+	text "My circuits are"
+	line "warm. Is this what"
+	para "it means to be a"
+	line "person?"
 	done
 
 AxiomStreet9Trainer0:
 	trainer U_BOT, 137, EVENT_GEN_AXIOM_STREET9_0, AxiomStreet9Trainer0SeenText, AxiomStreet9Trainer0BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer1SeenText:
-	text "There is no love"
-	line "in the Union."
-	para "There is only"
-	line "compliance, and"
-	para "snacks."
+	text "Scanning... human"
+	line "detected. Neat."
+	para "Prepare for"
+	line "processing."
 	done
 
 AxiomStreet9Trainer1BeatenText:
-	text "My motor functions"
-	line "are shutting down."
-	para "It's very"
-	line "relaxing. I did"
-	para "not know about"
-	line "relaxing."
+	text "You win. File a"
+	line "claim at window 6."
+	para "Window 6 does not"
+	line "exist."
 	done
 
 AxiomStreet9Trainer1:
 	trainer U_BOT, 138, EVENT_GEN_AXIOM_STREET9_1, AxiomStreet9Trainer1SeenText, AxiomStreet9Trainer1BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer2SeenText:
-	text "I am a unit. I am"
-	line "a unit that"
-	para "unit-ed the wrong"
-	line "person. Anyway,"
-	para "fight."
+	text "Initialising"
+	line "hostility."
+	para "Hostility"
+	line "initialised."
+	para "Please remain"
+	line "still for the"
+	para "hostility."
 	done
 
 AxiomStreet9Trainer2BeatenText:
-	text "Result logged."
-	line "Emotional impact:"
-	para "pending. Will"
-	line "revert within five"
-	para "to seven business"
-	line "years."
+	text "That was a"
+	line "violation of at"
+	para "least seven codes."
+	line "I only know six."
+	para "I'm learning."
 	done
 
 AxiomStreet9Trainer2:
 	trainer U_SERF, 132, EVENT_GEN_AXIOM_STREET9_2, AxiomStreet9Trainer2SeenText, AxiomStreet9Trainer2BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer3SeenText:
-	text "You have been"
-	line "randomly selected"
-	para "for a battle. The"
-	line "randomness is a"
-	para "lie."
+	text "Citizen, your file"
+	line "has two birthdays,"
+	para "three addresses"
+	line "and an alibi from"
+	para "1953. I have never"
+	line "seen such a"
+	para "complete person."
 	done
 
 AxiomStreet9Trainer3BeatenText:
-	text "Efficiency"
-	line "measured. You were"
-	para "very efficient. I"
-	line "am deprecated."
+	text "My caseload ends"
+	line "here. It is quite"
+	para "a relief. I will"
+	line "miss the forms."
 	done
 
 AxiomStreet9Trainer3:
 	trainer U_CASEWORKER, 129, EVENT_GEN_AXIOM_STREET9_3, AxiomStreet9Trainer3SeenText, AxiomStreet9Trainer3BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer4SeenText:
-	text "Compliance is"
-	line "love. Resistance"
-	para "is paperwork."
+	text "I was a person"
+	line "before the update."
+	para "Now I'm a better"
+	line "person with more"
+	para "bugs."
 	done
 
 AxiomStreet9Trainer4BeatenText:
-	text "My circuits are"
-	line "warm. Is this"
-	para "grief or a bad"
-	line "fan?"
+	text "My programming"
+	line "says goodbye. My"
+	para "feelings say"
+	line "hello. Both are"
+	para "very confused."
 	done
 
 AxiomStreet9Trainer4:
 	trainer U_BOTCOP, 137, EVENT_GEN_AXIOM_STREET9_4, AxiomStreet9Trainer4SeenText, AxiomStreet9Trainer4BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer5SeenText:
-	text "Authorisation"
-	line "code: violence."
-	para "Authorisation"
-	line "granted. By me."
+	text "I deliver babies,"
+	line "Citizen. Sixty"
+	para "percent go to the"
+	line "nursery. The rest"
+	para "are Dispositioned"
+	line "before the"
+	para "paperwork. It is"
+	line "very tidy."
 	done
 
 AxiomStreet9Trainer5BeatenText:
-	text "I knew the odds."
-	line "The odds were"
-	para "displayed above my"
-	line "head the entire"
-	para "time."
+	text "My warranty covers"
+	line "acts of defeat."
+	para "Please wait on"
+	line "hold. The hold is"
+	para "forever."
 	done
 
 AxiomStreet9Trainer5:
 	trainer U_DOCTOR, 133, EVENT_GEN_AXIOM_STREET9_5, AxiomStreet9Trainer5SeenText, AxiomStreet9Trainer5BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer6SeenText:
-	text "The Mayor sees"
-	line "all. The Mayor is"
-	para "also a"
-	line "refrigerator,"
-	para "which explains his"
-	line "coldness."
+	text "I check Citizens"
+	line "at the Ninth Gate."
+	para "Eleven hundred a"
+	line "day. One of them"
+	para "is always from the"
+	line "wrong century."
 	done
 
 AxiomStreet9Trainer6BeatenText:
-	text "Well. There goes"
-	line "my promotion. And"
-	para "my left arm."
+	text "Tell the relief to"
+	line "be gentle. The"
+	para "gate hinge is"
+	line "sensitive."
 	done
 
 AxiomStreet9Trainer6:

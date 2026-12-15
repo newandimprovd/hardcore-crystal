@@ -34,126 +34,255 @@ LotusStreet1AfterScript:
 	end
 
 LotusStreet1Trainer0SeenText:
-	text "You look like"
-	line "someone who still"
-	para "feels things."
-	line "Gross. Let me fix"
-	para "that."
+	text "Your aura is off."
+	line "It's from another"
+	para "decade. I'll"
+	line "recalibrate. You"
+	para "may feel strange."
+	line "You may feel 1962."
 	done
 
 LotusStreet1Trainer0BeatenText:
-	text "Ah. So this is the"
-	line "long nap."
+	text "I prescribe rest."
+	line "I'm very good at"
+	para "prescribing."
 	done
 
+LotusStreet1Trainer0AfterText:
+	text "Every patient is"
+	line "just a good tan"
+	para "with a secret. I"
+	line "treat the secrets."
+	para "They're always"
+	line "about the same"
+	para "thing."
+	done
+
+LotusStreet1Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer0:
-	trainer L_CLINICIAN, 129, EVENT_GEN_LOTUS_STREET1_0, LotusStreet1Trainer0SeenText, LotusStreet1Trainer0BeatenText, 0, LotusStreet1AfterScript
+	trainer L_CLINICIAN, 129, EVENT_GEN_LOTUS_STREET1_0, LotusStreet1Trainer0SeenText, LotusStreet1Trainer0BeatenText, 0, LotusStreet1Trainer0AfterScript
 
 LotusStreet1Trainer1SeenText:
-	text "Go ahead. Take the"
-	line "first swing. I"
-	para "have all the time"
-	line "in the world. It's"
-	para "the only thing I"
-	line "own."
+	text "I'm a very fast"
+	line "swimmer. I've been"
+	para "chased by sharks,"
+	line "tourists and my"
+	para "second wife. All"
+	line "three were slower."
 	done
 
 LotusStreet1Trainer1BeatenText:
-	text "My package covered"
-	line "one defeat. This"
-	para "was the second. Do"
-	line "I owe anyone an"
-	para "apology?"
+	text "Scatter my ashes"
+	line "on the left side"
+	para "of the pool. The"
+	line "right side is a"
+	para "different century."
 	done
 
+LotusStreet1Trainer1AfterText:
+	text "People say the"
+	line "Coast has no"
+	para "rules. It has one."
+	line "Don't be the"
+	para "reason the Season"
+	line "ends."
+	done
+
+LotusStreet1Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer1:
-	trainer L_SWIMMERM, 128, EVENT_GEN_LOTUS_STREET1_1, LotusStreet1Trainer1SeenText, LotusStreet1Trainer1BeatenText, 0, LotusStreet1AfterScript
+	trainer L_SWIMMERM, 128, EVENT_GEN_LOTUS_STREET1_1, LotusStreet1Trainer1SeenText, LotusStreet1Trainer1BeatenText, 0, LotusStreet1Trainer1AfterScript
 
 LotusStreet1Trainer2SeenText:
-	text "Oh good, a"
-	line "visitor. I'll show"
-	para "you the grief"
-	line "clinic. Right"
-	para "after I wreck you."
+	text "We came for a"
+	line "weekend. It's been"
+	para "three decades. My"
+	line "husband is asking"
+	para "questions. I'm"
+	line "asking for a"
+	para "second helping."
 	done
 
 LotusStreet1Trainer2BeatenText:
-	text "I'd love to"
-	line "retaliate, but I'm"
-	para "contractually"
-	line "serene."
+	text "I want to speak to"
+	line "the management."
+	para "And the manager's"
+	line "manager. And"
+	para "whatever is above."
 	done
 
+LotusStreet1Trainer2AfterText:
+	text "I've lost my"
+	line "husband. He's"
+	para "either in the"
+	line "Baths or in 1931."
+	para "I can't decide"
+	line "which is better."
+	done
+
+LotusStreet1Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer2:
-	trainer L_TOURISTF, 128, EVENT_GEN_LOTUS_STREET1_2, LotusStreet1Trainer2SeenText, LotusStreet1Trainer2BeatenText, 0, LotusStreet1AfterScript
+	trainer L_TOURISTF, 128, EVENT_GEN_LOTUS_STREET1_2, LotusStreet1Trainer2SeenText, LotusStreet1Trainer2BeatenText, 0, LotusStreet1Trainer2AfterScript
 
 LotusStreet1Trainer3SeenText:
-	text "Relax. I'm only"
-	line "going to hit you a"
-	para "little. Then a"
-	line "lot. Then a little"
-	para "again."
+	text "Nobody wears much"
+	line "on the Coast. The"
+	para "sun is a very fair"
+	line "landlord. It"
+	para "charges everyone"
+	line "the same."
 	done
 
 LotusStreet1Trainer3BeatenText:
-	text "Put me on the"
-	line "sand. Facing the"
-	para "sun. I want a tan"
-	line "for the funeral."
+	text "I'll check out."
+	line "Don't make a fuss."
+	para "The towels are on"
+	line "the left."
 	done
 
+LotusStreet1Trainer3AfterText:
+	text "Nobody drowns"
+	line "here. They just"
+	para "stop surfacing in"
+	line "this year."
+	done
+
+LotusStreet1Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer3:
-	trainer L_SWIMMERF, 128, EVENT_GEN_LOTUS_STREET1_3, LotusStreet1Trainer3SeenText, LotusStreet1Trainer3BeatenText, 0, LotusStreet1AfterScript
+	trainer L_SWIMMERF, 128, EVENT_GEN_LOTUS_STREET1_3, LotusStreet1Trainer3SeenText, LotusStreet1Trainer3BeatenText, 0, LotusStreet1Trainer3AfterScript
 
 LotusStreet1Trainer4SeenText:
-	text "Don't cry! Crying"
-	line "is a premium"
-	para "feature. Fight!"
+	text "The soup of the"
+	line "day is the soup of"
+	para "the day. It's been"
+	line "the same soup"
+	para "since the Turn."
+	line "It's very good."
 	done
 
 LotusStreet1Trainer4BeatenText:
-	text "I paid good money"
-	line "to forget how to"
-	para "lose. The refund"
-	line "desk is closed."
+	text "Please leave a"
+	line "tip. I'll take it"
+	para "posthumously."
 	done
 
+LotusStreet1Trainer4AfterText:
+	text "I've served the"
+	line "same table for"
+	para "thirty years. They"
+	line "never order. They"
+	para "just look at the"
+	line "sea."
+	done
+
+LotusStreet1Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer4:
-	trainer L_WAITER, 128, EVENT_GEN_LOTUS_STREET1_4, LotusStreet1Trainer4SeenText, LotusStreet1Trainer4BeatenText, 0, LotusStreet1AfterScript
+	trainer L_WAITER, 128, EVENT_GEN_LOTUS_STREET1_4, LotusStreet1Trainer4SeenText, LotusStreet1Trainer4BeatenText, 0, LotusStreet1Trainer4AfterScript
 
 LotusStreet1Trainer5SeenText:
-	text "My chair has been"
-	line "taken. By you. In"
-	para "spirit. Let me"
-	line "punish the spirit."
+	text "I'm a tourist. I"
+	line "don't believe in"
+	para "danger. It's a"
+	line "very successful"
+	para "business model."
 	done
 
 LotusStreet1Trainer5BeatenText:
-	text "We have a no-pain"
-	line "policy on this"
-	para "coast."
-	line "Technically, you"
-	para "are now"
-	line "trespassing."
+	text "Please say it was"
+	line "a"
+	para "misunderstanding."
+	line "I'm so bad at"
+	para "conflict. And at"
+	line "breathing."
 	done
 
+LotusStreet1Trainer5AfterText:
+	text "The ferry that"
+	line "brought me hasn't"
+	para "left. I've started"
+	line "to suspect it was"
+	para "never supposed to."
+	done
+
+LotusStreet1Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer5:
-	trainer L_TOURISTF, 129, EVENT_GEN_LOTUS_STREET1_5, LotusStreet1Trainer5SeenText, LotusStreet1Trainer5BeatenText, 0, LotusStreet1AfterScript
+	trainer L_TOURISTF, 129, EVENT_GEN_LOTUS_STREET1_5, LotusStreet1Trainer5SeenText, LotusStreet1Trainer5BeatenText, 0, LotusStreet1Trainer5AfterScript
 
 LotusStreet1Trainer6SeenText:
-	text "The sun is a bully"
-	line "and I'm its"
-	para "apprentice."
+	text "The red flag means"
+	line "danger. The green"
+	para "flag means danger."
+	line "The white flag"
+	para "means the man in"
+	line "the chair from"
+	para "2060 has decided"
+	line "to talk."
 	done
 
 LotusStreet1Trainer6BeatenText:
-	text "I forgot to duck."
-	line "And I forgot to"
-	para "forgive you."
+	text "I'm out of breath."
+	line "How ironic. Nobody"
+	para "got to me in time."
 	done
 
+LotusStreet1Trainer6AfterText:
+	text "I'm paid in tides."
+	line "A good tide is a"
+	para "good wage. A bad"
+	line "tide is a funeral."
+	done
+
+LotusStreet1Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet1Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet1Trainer6:
-	trainer L_LIFEGUARD, 128, EVENT_GEN_LOTUS_STREET1_6, LotusStreet1Trainer6SeenText, LotusStreet1Trainer6BeatenText, 0, LotusStreet1AfterScript
+	trainer L_LIFEGUARD, 128, EVENT_GEN_LOTUS_STREET1_6, LotusStreet1Trainer6SeenText, LotusStreet1Trainer6BeatenText, 0, LotusStreet1Trainer6AfterScript
 
 LotusStreet1_MapEvents:
 	db 0, 0 ; filler

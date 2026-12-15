@@ -22,105 +22,107 @@ DisStreet14AfterScript:
 	end
 
 DisStreet14Trainer0SeenText:
-	text "I wrote the"
-	line "pamphlet. 'How to"
-	para "Survive the Pit.'"
-	line "It's one sentence."
-	para "'Don't.'"
+	text "I signed a"
+	line "contract in blood."
+	para "The blood wasn't"
+	line "mine. Don't ask"
+	para "whose."
 	done
 
 DisStreet14Trainer0BeatenText:
-	text "I clock out at"
-	line "midnight. I'd"
-	para "rather not clock"
-	line "out like this."
+	text "Damn. Technically"
+	line "that's redundant."
+	para "I'm already"
+	line "damned. Now I'm"
+	para "damned twice."
 	done
 
 DisStreet14Trainer0:
 	trainer D_IMPF, 133, EVENT_GEN_DIS_STREET14_0, DisStreet14Trainer0SeenText, DisStreet14Trainer0BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer1SeenText:
-	text "I came here to"
-	line "repent. They said,"
-	para "the line is that"
-	line "way. I said, fight"
-	para "first."
+	text "I'm being punished"
+	line "for my sins by"
+	para "fighting you."
+	line "Seems like a poor"
+	para "use of resources."
 	done
 
 DisStreet14Trainer1BeatenText:
-	text "I'm the lucky one."
-	line "I get to leave. In"
-	para "a bag."
+	text "The flame goes"
+	line "out. A candle in a"
+	para "cave. Wait."
+	line "There's the"
+	para "bottom."
 	done
 
 DisStreet14Trainer1:
 	trainer D_IMP, 137, EVENT_GEN_DIS_STREET14_1, DisStreet14Trainer1SeenText, DisStreet14Trainer1BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer2SeenText:
-	text "Everyone here is a"
-	line "traitor. I'm a"
-	para "traitor to the"
-	line "traitors. It's"
-	para "very complicated."
+	text "What did you do?"
+	line "Oh, you're a"
+	para "killer. Love that"
+	line "for us."
 	done
 
 DisStreet14Trainer2BeatenText:
-	text "I'd say 'go to"
-	line "hell', but you're"
-	para "already there."
-	line "Welcome."
+	text "Hell, hell, hell."
+	line "That's the entire"
+	para "sermon. Class"
+	line "dismissed."
 	done
 
 DisStreet14Trainer2:
 	trainer D_IMPB, 132, EVENT_GEN_DIS_STREET14_2, DisStreet14Trainer2SeenText, DisStreet14Trainer2BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer3SeenText:
-	text "That's a nice"
-	line "team. I'd like it"
-	para "for my collection."
-	line "My collection of"
-	para "regrets."
+	text "I get one soul a"
+	line "month. You'll do"
+	para "nicely as the"
+	line "month's."
 	done
 
 DisStreet14Trainer3BeatenText:
-	text "Don't thank me for"
-	line "the lesson. You'll"
-	para "be paying for it"
-	line "anyway."
+	text "Take my coat. It"
+	line "has a hole in it."
+	para "And a body."
 	done
 
 DisStreet14Trainer3:
 	trainer D_WARDEN, 133, EVENT_GEN_DIS_STREET14_3, DisStreet14Trainer3SeenText, DisStreet14Trainer3BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer4SeenText:
-	text "Ever been betrayed"
-	line "by yourself? It's"
-	para "the easiest, and"
-	line "the most reliable."
+	text "I got here with a"
+	line "clean conscience."
+	para "They took it. It"
+	line "was a ten-minute"
+	para "scan."
 	done
 
 DisStreet14Trainer4BeatenText:
-	text "I'll go back to my"
-	line "desk. It's on"
-	para "fire. It's always"
-	line "on fire."
+	text "I thought the end"
+	line "would hurt more."
+	para "It's a gentle"
+	line "burn."
 	done
 
 DisStreet14Trainer4:
 	trainer D_BRAWLER, 133, EVENT_GEN_DIS_STREET14_4, DisStreet14Trainer4SeenText, DisStreet14Trainer4BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer5SeenText:
-	text "I was a"
-	line "politician. I know"
-	para "about fire. I know"
-	line "about lying. I"
-	para "know about you."
+	text "I'm so bored. So"
+	line "bored. Do you know"
+	para "how long a century"
+	line "is when you're"
+	para "bored?"
 	done
 
 DisStreet14Trainer5BeatenText:
-	text "Fine. Take my"
-	line "soul. It was only"
-	para "on loan."
+	text "I'll see you at"
+	line "the next circle."
+	para "I'll be the one in"
+	line "the dumpster."
 	done
 
 DisStreet14Trainer5:

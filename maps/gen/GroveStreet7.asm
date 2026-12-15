@@ -33,122 +33,192 @@ GroveStreet7AfterScript:
 	end
 
 GroveStreet7Trainer0SeenText:
-	text "I was a"
-	line "stockbroker once."
-	para "Then I found the"
-	line "berry. Now I fight"
-	para "strangers in a"
-	line "field."
+	text "I came from a city"
+	line "where a man could"
+	para "be arrested for a"
+	line "sunburn. Out here"
+	para "they just ask if"
+	line "I'd like some"
+	para "aloe."
 	done
 
 GroveStreet7Trainer0BeatenText:
-	text "I trusted the"
-	line "mushroom. The"
-	para "mushroom said I'd"
+	text "Ah. A fight in the"
+	line "open. How"
+	para "refreshing."
+	line "Nothing to hide"
+	para "and nothing to"
 	line "win."
 	done
 
+GroveStreet7Trainer0AfterText:
+	text "Shame is a thing"
+	line "the cities"
+	para "invented to sell"
+	line "clothes. The"
+	para "Commune has a"
+	line "cheaper cure. It's"
+	para "called not caring."
+	done
+
+GroveStreet7Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet7Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet7Trainer0:
-	trainer G_NATURISTM, 128, EVENT_GEN_GROVE_STREET7_0, GroveStreet7Trainer0SeenText, GroveStreet7Trainer0BeatenText, 0, GroveStreet7AfterScript
+	trainer G_NATURISTM, 128, EVENT_GEN_GROVE_STREET7_0, GroveStreet7Trainer0SeenText, GroveStreet7Trainer0BeatenText, 0, GroveStreet7Trainer0AfterScript
 
 GroveStreet7Trainer1SeenText:
-	text "We have no locks"
-	line "here. Nobody has"
-	para "ever needed one."
-	line "Please do not make"
-	para "me start."
+	text "I came to watch"
+	line "birds. You are not"
+	para "a bird. You are"
+	line "louder, and you"
+	para "are moving toward"
+	line "me."
 	done
 
 GroveStreet7Trainer1BeatenText:
-	text "My shoes are"
-	line "clean. Even in"
-	para "death I'm a"
-	line "hippie."
+	text "I'll come back as"
+	line "a tomato. A very"
+	para "sorry tomato."
 	done
 
 GroveStreet7Trainer1:
 	trainer G_BIRDER, 131, EVENT_GEN_GROVE_STREET7_1, GroveStreet7Trainer1SeenText, GroveStreet7Trainer1BeatenText, 0, GroveStreet7AfterScript
 
 GroveStreet7Trainer2SeenText:
-	text "I grow tomatoes by"
-	line "hand and"
-	para "resentment by the"
-	line "bushel."
+	text "The circle of"
+	line "stones stands in"
+	para "four seasons at"
+	line "once. When the sun"
+	para "hits it right it's"
+	line "a calendar. When"
+	para "it doesn't it's a"
+	line "party."
 	done
 
 GroveStreet7Trainer2BeatenText:
-	text "Don't cry for me."
-	line "Cry into the"
-	para "compost. It needs"
-	line "the moisture."
+	text "The oak was right."
+	line "It said I'd lose"
+	para "to a visitor. It's"
+	line "an annoying tree."
 	done
 
 GroveStreet7Trainer2:
 	trainer G_DRUIDESS, 129, EVENT_GEN_GROVE_STREET7_2, GroveStreet7Trainer2SeenText, GroveStreet7Trainer2BeatenText, 0, GroveStreet7AfterScript
 
 GroveStreet7Trainer3SeenText:
-	text "We heal with herbs"
-	line "and fire. And with"
-	para "the occasional"
-	line "punch. Mostly the"
-	para "punch."
+	text "I'm not shy. I was"
+	line "shy once, in 1952."
+	para "It went away with"
+	line "the ration cards."
 	done
 
 GroveStreet7Trainer3BeatenText:
-	text "I had a feeling in"
-	line "my heart. It was"
-	para "indigestion."
+	text "Well, you've seen"
+	line "everything I own."
+	para "That seems fair,"
+	line "now I've seen your"
+	para "shoes."
 	done
 
+GroveStreet7Trainer3AfterText:
+	text "In the Commune"
+	line "nobody owns a"
+	para "body, even their"
+	line "own. It's a"
+	para "tenancy. It ends"
+	line "when the lease"
+	para "does."
+	done
+
+GroveStreet7Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet7Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet7Trainer3:
-	trainer G_NATURISTF, 128, EVENT_GEN_GROVE_STREET7_3, GroveStreet7Trainer3SeenText, GroveStreet7Trainer3BeatenText, 0, GroveStreet7AfterScript
+	trainer G_NATURISTF, 128, EVENT_GEN_GROVE_STREET7_3, GroveStreet7Trainer3SeenText, GroveStreet7Trainer3BeatenText, 0, GroveStreet7Trainer3AfterScript
 
 GroveStreet7Trainer4SeenText:
-	text "We have a rota for"
-	line "everything."
-	para "Today's task is"
-	line "you."
+	text "Come to the fire."
+	line "We'll make a"
+	para "circle of the nine"
+	line "ages. The first"
+	para "age is already"
+	line "weeping with joy."
+	para "It's just warm."
 	done
 
 GroveStreet7Trainer4BeatenText:
-	text "I lost? I lost!"
-	line "Wow. That doesn't"
-	para "feel like sharing"
-	line "at all."
+	text "I see them all"
+	line "now. Everyone I"
+	para "ever healed,"
+	line "standing in a"
+	para "ring. They're very"
+	line "tall."
 	done
 
+GroveStreet7Trainer4AfterText:
+	text "A man from after"
+	line "told me the fire"
+	para "is a kind of"
+	line "chemistry. I told"
+	para "him the chemistry"
+	line "is a kind of fire."
+	para "We shook on it and"
+	line "neither believed"
+	para "it."
+	done
+
+GroveStreet7Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet7Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet7Trainer4:
-	trainer G_SHAMAN, 128, EVENT_GEN_GROVE_STREET7_4, GroveStreet7Trainer4SeenText, GroveStreet7Trainer4BeatenText, 0, GroveStreet7AfterScript
+	trainer G_SHAMAN, 128, EVENT_GEN_GROVE_STREET7_4, GroveStreet7Trainer4SeenText, GroveStreet7Trainer4BeatenText, 0, GroveStreet7Trainer4AfterScript
 
 GroveStreet7Trainer5SeenText:
-	text "I read your aura."
-	line "It's the colour of"
-	para "someone about to"
-	line "lose."
+	text "I carry nothing"
+	line "and I'm very"
+	para "heavy. That's what"
+	line "the Wheel teaches."
+	para "The weight is how"
+	line "many valleys"
+	para "you've left."
 	done
 
 GroveStreet7Trainer5BeatenText:
-	text "This one's for the"
-	line "harvest. This"
-	para "one's for the"
-	line "sickle."
+	text "You win. The goats"
+	line "will be so"
+	para "ashamed."
 	done
 
 GroveStreet7Trainer5:
 	trainer G_HIKER, 134, EVENT_GEN_GROVE_STREET7_5, GroveStreet7Trainer5SeenText, GroveStreet7Trainer5BeatenText, 0, GroveStreet7AfterScript
 
 GroveStreet7Trainer6SeenText:
-	text "Do you know what"
-	line "happens to people"
-	para "who don't gather?"
-	line "They hunt. Hello."
+	text "Where's your"
+	line "tribe? No tribe?"
+	para "Then I adopt you."
+	line "After this."
 	done
 
 GroveStreet7Trainer6BeatenText:
-	text "I heard nobody"
-	line "dies here. You'd"
-	para "better be a very"
-	line "good liar."
+	text "Consensus is that"
+	line "you cheated."
+	para "Consensus is me."
 	done
 
 GroveStreet7Trainer6:

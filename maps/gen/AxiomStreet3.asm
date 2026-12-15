@@ -37,127 +37,249 @@ AxiomStreet3AfterScript:
 	end
 
 AxiomStreet3Trainer0SeenText:
-	text "I am a citizen. I"
-	line "have a citizen's"
-	para "feelings. They are"
-	line "as approved as"
-	para "yours."
+	text "This ward holds"
+	line "three centuries of"
+	para "ill. The legacy"
+	line "ones whisper to"
+	para "saints. The"
+	line "prospective ones"
+	para "whisper to apps. I"
+	line "just wheel them"
+	para "out."
 	done
 
 AxiomStreet3Trainer0BeatenText:
-	text "I was due for a"
-	line "software update."
-	para "Instead I got a"
-	line "you."
+	text "Patient"
+	line "recovering. Ward"
+	para "Bot not. Please"
+	line "advise the next"
+	para "shift."
 	done
 
+AxiomStreet3Trainer0AfterText:
+	text "I am told the old"
+	line "hospital had"
+	para "windows. I would"
+	line "like to see one."
+	para "The Union has not"
+	line "scheduled windows."
+	done
+
+AxiomStreet3Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet3Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet3Trainer0:
-	trainer U_WARDBOT, 130, EVENT_GEN_AXIOM_STREET3_0, AxiomStreet3Trainer0SeenText, AxiomStreet3Trainer0BeatenText, 0, AxiomStreet3AfterScript
+	trainer U_WARDBOT, 130, EVENT_GEN_AXIOM_STREET3_0, AxiomStreet3Trainer0SeenText, AxiomStreet3Trainer0BeatenText, 0, AxiomStreet3Trainer0AfterScript
 
 AxiomStreet3Trainer1SeenText:
-	text "A bug in my code"
-	line "says I'm allowed"
-	para "to like you. I"
-	line "have submitted a"
-	para "patch."
+	text "Union efficiency"
+	line "is kindness. The"
+	para "Union therefore"
+	line "intends to be"
+	para "extremely kind to"
+	line "you, starting now."
 	done
 
 AxiomStreet3Trainer1BeatenText:
-	text "I will forward"
-	line "your grievances to"
-	para "the department"
-	line "that does not"
-	para "exist."
+	text "Unit damaged. I"
+	line "regret to inform"
+	para "you that I regret"
+	line "nothing."
 	done
 
 AxiomStreet3Trainer1:
 	trainer U_BOT, 131, EVENT_GEN_AXIOM_STREET3_1, AxiomStreet3Trainer1SeenText, AxiomStreet3Trainer1BeatenText, 0, AxiomStreet3AfterScript
 
 AxiomStreet3Trainer2SeenText:
-	text "You are walking in"
-	line "a straight line."
-	para "Straight lines are"
-	line "suspicious. En"
-	para "garde."
+	text "I am Grade C. My"
+	line "sister is Grade A."
+	para "We are not allowed"
+	line "to share a bench."
+	para "We share the"
+	line "shadow of one."
 	done
 
 AxiomStreet3Trainer2BeatenText:
-	text "Please do not"
-	line "report this to my"
-	para "supervisor. I am"
-	line "my supervisor."
+	text "Tell my sister I"
+	line "fought. Tell her I"
+	para "fought in the"
+	line "wrong shift."
 	done
 
+AxiomStreet3Trainer2AfterText:
+	text "If you meet a man"
+	line "with a green"
+	para "armband and a"
+	line "smile, he is not"
+	para "from here. He is"
+	line "from the next"
+	para "skew. Be kind. He"
+	line "is learning."
+	done
+
+AxiomStreet3Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet3Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet3Trainer2:
-	trainer U_SERFF, 128, EVENT_GEN_AXIOM_STREET3_2, AxiomStreet3Trainer2SeenText, AxiomStreet3Trainer2BeatenText, 0, AxiomStreet3AfterScript
+	trainer U_SERFF, 128, EVENT_GEN_AXIOM_STREET3_2, AxiomStreet3Trainer2SeenText, AxiomStreet3Trainer2BeatenText, 0, AxiomStreet3Trainer2AfterScript
 
 AxiomStreet3Trainer3SeenText:
-	text "A human bond"
-	line "requires approval."
-	para "Approval requires"
-	line "bribes. Bribes"
-	para "require you."
+	text "Please hold still."
+	line "Your sentence is"
+	para "being calculated."
+	line "It is eleven"
+	para "years, or eleven"
+	line "minutes, depending"
+	para "on how this goes."
 	done
 
 AxiomStreet3Trainer3BeatenText:
-	text "Defeat processed."
-	line "I would like a"
-	para "hug. A hug is not"
-	line "in scope."
+	text "Please do not"
+	line "recycle me. I had"
+	para "a dog in a"
+	line "previous firmware."
+	para "I would like to"
+	line "see him."
 	done
 
+AxiomStreet3Trainer3AfterText:
+	text "I keep a list of"
+	line "Citizens I am"
+	para "sorry about. It is"
+	line "empty. I am sorry"
+	para "about that."
+	done
+
+AxiomStreet3Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet3Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet3Trainer3:
-	trainer U_BOTCOP, 128, EVENT_GEN_AXIOM_STREET3_3, AxiomStreet3Trainer3SeenText, AxiomStreet3Trainer3BeatenText, 0, AxiomStreet3AfterScript
+	trainer U_BOTCOP, 128, EVENT_GEN_AXIOM_STREET3_3, AxiomStreet3Trainer3SeenText, AxiomStreet3Trainer3BeatenText, 0, AxiomStreet3Trainer3AfterScript
 
 AxiomStreet3Trainer4SeenText:
-	text "Ahem. In"
-	line "accordance with"
-	para "Statute 4, I must"
-	line "now flatten you."
+	text "They say love is a"
+	line "malfunction. If it"
+	para "is a malfunction,"
+	line "why does the Union"
+	para "put up posters"
+	line "against it?"
 	done
 
 AxiomStreet3Trainer4BeatenText:
-	text "Error 404. Dignity"
-	line "not found."
+	text "I am not angry. I"
+	line "am Grade C. Grade"
+	para "C does not get"
+	line "angry. It gets"
+	para "reassigned."
 	done
 
+AxiomStreet3Trainer4AfterText:
+	text "They filed me"
+	line "under"
+	para "miscellaneous. It"
+	line "is the only warm"
+	para "drawer."
+	done
+
+AxiomStreet3Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet3Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet3Trainer4:
-	trainer U_SERFF, 129, EVENT_GEN_AXIOM_STREET3_4, AxiomStreet3Trainer4SeenText, AxiomStreet3Trainer4BeatenText, 0, AxiomStreet3AfterScript
+	trainer U_SERFF, 129, EVENT_GEN_AXIOM_STREET3_4, AxiomStreet3Trainer4SeenText, AxiomStreet3Trainer4BeatenText, 0, AxiomStreet3Trainer4AfterScript
 
 AxiomStreet3Trainer5SeenText:
-	text "I am the"
-	line "thirty-first of my"
-	para "model. The first"
-	line "thirty were also"
-	para "dutiful."
+	text "I never wanted to"
+	line "be a mad doctor."
+	para "The Union had no"
+	line "opening for a sane"
+	para "one."
 	done
 
 AxiomStreet3Trainer5BeatenText:
-	text "My battery is low."
-	line "So is my"
-	para "self-esteem."
+	text "I should have used"
+	line "a different"
+	para "species. I mean on"
+	line "myself. I mean it"
+	para "was hypothetical."
 	done
 
+AxiomStreet3Trainer5AfterText:
+	text "They call me mad."
+	line "I am merely"
+	para "thorough in a"
+	line "state that runs"
+	para "out of patience."
+	done
+
+AxiomStreet3Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet3Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet3Trainer5:
-	trainer U_MADDOC, 131, EVENT_GEN_AXIOM_STREET3_5, AxiomStreet3Trainer5SeenText, AxiomStreet3Trainer5BeatenText, 0, AxiomStreet3AfterScript
+	trainer U_MADDOC, 131, EVENT_GEN_AXIOM_STREET3_5, AxiomStreet3Trainer5SeenText, AxiomStreet3Trainer5BeatenText, 0, AxiomStreet3Trainer5AfterScript
 
 AxiomStreet3Trainer6SeenText:
-	text "Citizen, loitering"
-	line "reduces"
-	para "productivity."
-	line "Dying reduces it"
-	para "further. Pick one."
+	text "I am a Class Two"
+	line "enforcement unit."
+	para "I run on gratitude"
+	line "and low grade"
+	para "coolant. You are"
+	line "about to"
+	para "experience both."
 	done
 
 AxiomStreet3Trainer6BeatenText:
-	text "My circuits are"
-	line "warm. Is this what"
-	para "it means to be a"
-	line "person?"
+	text "My last log reads,"
+	line "It was an honour."
+	para "Please delete the"
+	line "word honour. It is"
+	para "not in my"
+	line "vocabulary."
 	done
 
+AxiomStreet3Trainer6AfterText:
+	text "Many Citizens from"
+	line "before say the"
+	para "Union was warmer"
+	line "in 1953. I have"
+	para "checked. It was"
+	line "also colder."
+	done
+
+AxiomStreet3Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet3Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet3Trainer6:
-	trainer U_BOTCOP, 129, EVENT_GEN_AXIOM_STREET3_6, AxiomStreet3Trainer6SeenText, AxiomStreet3Trainer6BeatenText, 0, AxiomStreet3AfterScript
+	trainer U_BOTCOP, 129, EVENT_GEN_AXIOM_STREET3_6, AxiomStreet3Trainer6SeenText, AxiomStreet3Trainer6BeatenText, 0, AxiomStreet3Trainer6AfterScript
 
 AxiomStreet3_MapEvents:
 	db 0, 0 ; filler

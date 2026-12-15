@@ -36,117 +36,247 @@ DisStreet3AfterScript:
 	end
 
 DisStreet3Trainer0SeenText:
-	text "The ice is cold."
-	line "The coffee is not."
-	para "The fight is hot."
+	text "I have heard ten"
+	line "thousand cases and"
+	para "found ten thousand"
+	line "guilty. The"
+	para "sentence is always"
+	line "the same. Only the"
+	para "century varies."
 	done
 
 DisStreet3Trainer0BeatenText:
-	text "I deserve that."
-	line "All of that."
-	para "Sorry. Thank you."
+	text "The court finds"
+	line "itself in"
+	para "contempt. The"
+	line "sentence is"
+	para "whatever you like."
 	done
 
+DisStreet3Trainer0AfterText:
+	text "I have a gavel"
+	line "that was made in"
+	para "1250. It still"
+	line "works. It's the"
+	para "only honest thing"
+	line "in the court."
+	done
+
+DisStreet3Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet3Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet3Trainer0:
-	trainer D_JUDGE, 129, EVENT_GEN_DIS_STREET3_0, DisStreet3Trainer0SeenText, DisStreet3Trainer0BeatenText, 0, DisStreet3AfterScript
+	trainer D_JUDGE, 129, EVENT_GEN_DIS_STREET3_0, DisStreet3Trainer0SeenText, DisStreet3Trainer0BeatenText, 0, DisStreet3Trainer0AfterScript
 
 DisStreet3Trainer1SeenText:
-	text "A man once asked"
-	line "for directions. I"
-	para "killed him. I'm"
-	line "told that's why"
-	para "I'm here."
+	text "The Lake freezes"
+	line "at three. I punch"
+	para "it. It doesn't"
+	line "mind. It's the"
+	para "only thing I've"
+	line "ever hit that"
+	para "didn't hit back."
 	done
 
 DisStreet3Trainer1BeatenText:
-	text "Judgment is a kind"
-	line "of weather. Today"
-	para "it's you."
-	line "Tomorrow, hail."
+	text "Pour a bucket of"
+	line "ice on me. I'm"
+	para "used to it."
 	done
 
+DisStreet3Trainer1AfterText:
+	text "Every brawler is a"
+	line "man who lost a"
+	para "conversation once."
+	line "I lost mine in"
+	para "1348."
+	done
+
+DisStreet3Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet3Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet3Trainer1:
-	trainer D_BRAWLER, 128, EVENT_GEN_DIS_STREET3_1, DisStreet3Trainer1SeenText, DisStreet3Trainer1BeatenText, 0, DisStreet3AfterScript
+	trainer D_BRAWLER, 128, EVENT_GEN_DIS_STREET3_1, DisStreet3Trainer1SeenText, DisStreet3Trainer1BeatenText, 0, DisStreet3Trainer1AfterScript
 
 DisStreet3Trainer2SeenText:
-	text "My team comes from"
-	line "the lower circles."
-	para "They're not mean."
-	line "They're just from"
-	para "the lower circles."
+	text "We had a boss"
+	line "before the"
+	para "Sleeper. We'll"
+	line "have another"
+	para "after. The Sleeper"
+	line "is only the"
+	para "current"
+	line "management. We"
+	para "just follow the"
+	line "memos."
 	done
 
 DisStreet3Trainer2BeatenText:
-	text "I regret nothing."
-	line "The pit forbids"
-	para "it."
+	text "I've been dying"
+	line "for ages. It's"
+	para "good to finish for"
+	line "once."
 	done
 
+DisStreet3Trainer2AfterText:
+	text "The Stillness"
+	line "keeps us fresh. I"
+	para "was hired in a"
+	line "century nobody"
+	para "remembers. I look"
+	line "about the same."
+	para "It's the one"
+	line "benefit."
+	done
+
+DisStreet3Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet3Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet3Trainer2:
-	trainer D_IMP, 129, EVENT_GEN_DIS_STREET3_2, DisStreet3Trainer2SeenText, DisStreet3Trainer2BeatenText, 0, DisStreet3AfterScript
+	trainer D_IMP, 129, EVENT_GEN_DIS_STREET3_2, DisStreet3Trainer2SeenText, DisStreet3Trainer2BeatenText, 0, DisStreet3Trainer2AfterScript
 
 DisStreet3Trainer3SeenText:
-	text "We don't do"
-	line "apologies. We do"
-	para "appointments."
-	line "Yours is now."
+	text "Don't be nervous."
+	line "Nobody has ever"
+	para "stayed nervous in"
+	line "Dis. The cold"
+	para "takes the nerves"
+	line "first."
 	done
 
 DisStreet3Trainer3BeatenText:
-	text "Form 13-D: Request"
-	line "for a second"
-	para "death. Approved."
+	text "Please don't. I"
+	line "have three kids."
+	para "They're very small"
+	line "and very tricky."
 	done
 
+DisStreet3Trainer3AfterText:
+	text "Sinners come in"
+	line "from every"
+	para "century. The"
+	line "Romans are the"
+	para "best behaved."
+	line "They've had a lot"
+	para "of practice."
+	done
+
+DisStreet3Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet3Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet3Trainer3:
-	trainer D_IMP, 130, EVENT_GEN_DIS_STREET3_3, DisStreet3Trainer3SeenText, DisStreet3Trainer3BeatenText, 0, DisStreet3AfterScript
+	trainer D_IMP, 130, EVENT_GEN_DIS_STREET3_3, DisStreet3Trainer3SeenText, DisStreet3Trainer3BeatenText, 0, DisStreet3Trainer3AfterScript
 
 DisStreet3Trainer4SeenText:
-	text "We have a policy"
-	line "of fairness. It's"
-	para "fair that everyone"
-	line "gets hit."
+	text "I do impressions"
+	line "of men from after."
+	para "They don't know"
+	line "they're men from"
+	para "after. I'm very"
+	line "good, and very"
+	para "late."
 	done
 
 DisStreet3Trainer4BeatenText:
-	text "Boo. Hoo. Here's a"
-	line "tear. It's frozen."
-	para "Take it."
+	text "Don't clap. It's"
+	line "the last thing I"
+	para "need."
 	done
 
+DisStreet3Trainer4AfterText:
+	text "The Sleeper"
+	line "laughed once. The"
+	para "wall shook. We've"
+	line "been telling that"
+	para "joke ever since."
+	line "Nobody can"
+	para "remember it."
+	done
+
+DisStreet3Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet3Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet3Trainer4:
-	trainer D_JESTER, 128, EVENT_GEN_DIS_STREET3_4, DisStreet3Trainer4SeenText, DisStreet3Trainer4BeatenText, 0, DisStreet3AfterScript
+	trainer D_JESTER, 128, EVENT_GEN_DIS_STREET3_4, DisStreet3Trainer4SeenText, DisStreet3Trainer4BeatenText, 0, DisStreet3Trainer4AfterScript
 
 DisStreet3Trainer5SeenText:
-	text "I'm with the"
-	line "sullen. We sulk in"
-	para "mud. It's the best"
-	line "part of the day."
+	text "I preside over the"
+	line "Registry. Every"
+	para "sinner is entered,"
+	line "every sin recorded"
+	para "and every century"
+	line "cross referenced."
+	para "It's a very large"
+	line "book."
 	done
 
 DisStreet3Trainer5BeatenText:
-	text "The sky is a"
-	line "ceiling. The floor"
-	para "is a lie. The"
-	line "fight was real."
+	text "Strike that from"
+	line "the record. Strike"
+	para "all of it."
 	done
 
+DisStreet3Trainer5AfterText:
+	text "The Registry keeps"
+	line "a ledger of every"
+	para "treachery. I found"
+	line "my name in it"
+	para "seventeen times."
+	line "I've been very"
+	para "consistent."
+	done
+
+DisStreet3Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet3Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet3Trainer5:
-	trainer D_MAGISTRATE, 128, EVENT_GEN_DIS_STREET3_5, DisStreet3Trainer5SeenText, DisStreet3Trainer5BeatenText, 0, DisStreet3AfterScript
+	trainer D_MAGISTRATE, 128, EVENT_GEN_DIS_STREET3_5, DisStreet3Trainer5SeenText, DisStreet3Trainer5BeatenText, 0, DisStreet3Trainer5AfterScript
 
 DisStreet3Trainer6SeenText:
-	text "I was a landlord."
-	line "I have a special"
-	para "circle. It has"
-	line "rent."
+	text "The ice is"
+	line "patient. I've been"
+	para "in it since the"
+	line "Turn and I'm still"
+	para "fresh. It's the"
+	line "one place where"
+	para "nobody rots."
 	done
 
 DisStreet3Trainer6BeatenText:
-	text "I thought I'd be"
-	line "better at this. I"
-	para "was a gladiator"
-	line "once. Briefly. In"
-	para "accounting."
+	text "Ah. There. A"
+	line "little warmth. You"
+	para "have a very"
+	line "generous fist."
 	done
 
 DisStreet3Trainer6:

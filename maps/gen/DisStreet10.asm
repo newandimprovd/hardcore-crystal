@@ -22,123 +22,124 @@ DisStreet10AfterScript:
 	end
 
 DisStreet10Trainer0SeenText:
-	text "The fire down here"
-	line "is real. The"
-	para "paperwork is"
-	line "worse."
+	text "Hell isn't hot"
+	line "here. It's the ice"
+	para "that hurts. It's"
+	line "an honest cold."
+	para "The fire eaters"
+	line "are the only warm"
+	para "ones and they"
+	line "charge."
 	done
 
 DisStreet10Trainer0BeatenText:
-	text "You've got a good"
-	line "arm. Have you"
-	para "considered a"
-	line "career in torture?"
+	text "Thank you. I'll"
+	line "save you a seat at"
+	para "the wake. Bring"
+	line "snacks."
 	done
 
 DisStreet10Trainer0:
 	trainer D_IMP, 133, EVENT_GEN_DIS_STREET10_0, DisStreet10Trainer0SeenText, DisStreet10Trainer0BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer1SeenText:
-	text "The only thing"
-	line "worse than hell is"
-	para "hell's customer"
-	line "service. Let me"
-	para "demonstrate."
+	text "I'm an intern. I'm"
+	line "eternal. Both are"
+	para "unpaid."
 	done
 
 DisStreet10Trainer1BeatenText:
-	text "I was an"
-	line "executioner in"
-	para "life. This is"
-	line "poetic. I hate"
-	para "poetry."
+	text "That was a cruel,"
+	line "honest,"
+	para "unremarkable"
+	line "beating. I commend"
+	para "you."
 	done
 
 DisStreet10Trainer1:
 	trainer D_IMPB, 131, EVENT_GEN_DIS_STREET10_1, DisStreet10Trainer1SeenText, DisStreet10Trainer1BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer2SeenText:
-	text "I like my work. I"
-	line "like torturing the"
-	para "new ones. You're"
-	line "new, aren't you?"
+	text "The sign said"
+	line "'abandon all"
+	para "hope'. I abandoned"
+	line "all my coupons"
+	para "too."
 	done
 
 DisStreet10Trainer2BeatenText:
-	text "I can't die. Are"
-	line "you aware of that?"
-	para "You can only make"
-	line "it hurt"
-	para "differently."
+	text "The pit calls. I"
+	line "can't ignore it."
+	para "It has my number."
 	done
 
 DisStreet10Trainer2:
 	trainer D_BRAWLER, 132, EVENT_GEN_DIS_STREET10_2, DisStreet10Trainer2SeenText, DisStreet10Trainer2BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer3SeenText:
-	text "This is my"
-	line "cubicle. You are"
-	para "in it. Leave or be"
-	line "filed."
+	text "No one leaves Dis."
+	line "I'm checking the"
+	para "door in case you"
+	line "try."
 	done
 
 DisStreet10Trainer3BeatenText:
-	text "So long. It's been"
-	line "a hell of a time."
-	para "Literally."
+	text "Guilt is an ice."
+	line "It melts."
+	para "Eventually."
+	line "Hopefully. Please."
 	done
 
 DisStreet10Trainer3:
 	trainer D_SHADE, 133, EVENT_GEN_DIS_STREET10_3, DisStreet10Trainer3SeenText, DisStreet10Trainer3BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer4SeenText:
-	text "You smell like the"
-	line "surface. That"
-	para "smell is hope. I'm"
-	line "allergic."
+	text "I'm very good at"
+	line "my job. My job is"
+	para "to prevent you"
+	line "from continuing."
 	done
 
 DisStreet10Trainer4BeatenText:
-	text "I'm very much"
-	line "already dead. This"
-	para "is just an"
-	line "upgrade."
+	text "That was my first"
+	line "fight in eight"
+	para "hundred years. It"
+	line "was disappointing"
+	para "for both of us."
 	done
 
 DisStreet10Trainer4:
 	trainer D_BRUTE, 136, EVENT_GEN_DIS_STREET10_4, DisStreet10Trainer4SeenText, DisStreet10Trainer4BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer5SeenText:
-	text "You're early. The"
-	line "torment is"
-	para "scheduled for"
-	line "four. It's three"
-	para "fifty-nine."
+	text "The river runs to"
+	line "the start of the"
+	para "book. I'd like to"
+	line "arrive early. Take"
+	para "me, friend."
 	done
 
 DisStreet10Trainer5BeatenText:
-	text "Nobody told me you"
-	line "could die in Dis."
-	para "Isn't it all"
-	line "supposed to be"
-	para "eternal?"
+	text "This is the third"
+	line "circle I've lost"
+	para "in. I'm running"
+	line "out of circles."
 	done
 
 DisStreet10Trainer5:
 	trainer D_IMP, 134, EVENT_GEN_DIS_STREET10_5, DisStreet10Trainer5SeenText, DisStreet10Trainer5BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer6SeenText:
-	text "The wake is my"
-	line "church. You are"
-	para "the priest. Do"
-	line "your office,"
-	para "brother."
+	text "The ice is cold."
+	line "The coffee is not."
+	para "The fight is hot."
 	done
 
 DisStreet10Trainer6BeatenText:
-	text "The flames aren't"
-	line "so bad when you're"
-	para "lying down."
+	text "I'll see you in"
+	line "the bottom."
+	para "Everyone ends up"
+	line "there."
 	done
 
 DisStreet10Trainer6:

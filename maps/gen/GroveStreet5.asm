@@ -32,103 +32,117 @@ GroveStreet5AfterScript:
 	end
 
 GroveStreet5Trainer0SeenText:
-	text "I used to be a"
-	line "lawyer. Now I"
-	para "weave. I'm better"
-	line "at both than I"
-	para "was."
+	text "I scout ahead for"
+	line "the Wheel. Today's"
+	para "report is spring"
+	line "in the east, snow"
+	para "in the west, and a"
+	line "stranger who walks"
+	para "like a fight."
 	done
 
 GroveStreet5Trainer0BeatenText:
-	text "I'll compost my"
-	line "ego. It's pretty"
-	para "rotten already."
+	text "Tell the Wheel the"
+	line "trail ends here. I"
+	para "don't like it"
+	line "either."
 	done
 
 GroveStreet5Trainer0:
 	trainer G_SCOUT, 130, EVENT_GEN_GROVE_STREET5_0, GroveStreet5Trainer0SeenText, GroveStreet5Trainer0BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer1SeenText:
-	text "No one owns"
-	line "anything here."
-	para "That bone you're"
-	line "holding is mine,"
-	para "by the way."
+	text "They say if you"
+	line "fight fair the"
+	para "berries taste"
+	line "sweeter. I'd like"
+	para "them to taste very"
+	line "sweet."
 	done
 
 GroveStreet5Trainer1BeatenText:
-	text "I have no hard"
-	line "feelings. I have a"
-	para "lot of soft ones."
+	text "Is the ground"
+	line "supposed to be"
+	para "this close?"
 	done
 
 GroveStreet5Trainer1:
 	trainer G_SPROUT, 131, EVENT_GEN_GROVE_STREET5_1, GroveStreet5Trainer1SeenText, GroveStreet5Trainer1BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer2SeenText:
-	text "The moon told me"
-	line "you'd come. The"
-	para "moon also said to"
-	line "buy rope."
+	text "I knew where"
+	line "summer was last"
+	para "night. Now it's on"
+	line "the other side of"
+	para "the ridge. The"
+	line "ridge doesn't say"
+	para "why."
 	done
 
 GroveStreet5Trainer2BeatenText:
-	text "Maybe I should"
-	line "have spent more"
-	para "time foraging and"
-	line "less time"
-	para "posturing."
+	text "I wanted to be a"
+	line "poet. I'm only a"
+	para "pile now."
 	done
 
 GroveStreet5Trainer2:
 	trainer G_SCOUT, 131, EVENT_GEN_GROVE_STREET5_2, GroveStreet5Trainer2SeenText, GroveStreet5Trainer2BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer3SeenText:
-	text "The elders say the"
-	line "forest listens. I"
-	para "suspect it's"
-	line "judging."
+	text "A tithe folk man"
+	line "gave me a hat"
+	para "once. I wore it"
+	line "for a day and felt"
+	para "strange. Like"
+	line "carrying a roof."
 	done
 
 GroveStreet5Trainer3BeatenText:
-	text "Collect my staff."
-	line "Tell it I'm sorry."
-	para "It was a good"
-	line "staff."
+	text "Everyone sees me"
+	line "lose. That's a bad"
+	para "side of no walls."
 	done
 
 GroveStreet5Trainer3:
 	trainer G_SPROUT, 132, EVENT_GEN_GROVE_STREET5_3, GroveStreet5Trainer3SeenText, GroveStreet5Trainer3BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer4SeenText:
-	text "Do you have any"
-	line "salt? No? Then"
-	para "you're useless."
-	line "Fight."
+	text "I logged a Fearow"
+	line "at dawn, again at"
+	para "dusk, and again"
+	line "the day before."
+	para "The same bird, I"
+	line "think. Birds don't"
+	para "believe in the"
+	line "calendar either."
 	done
 
 GroveStreet5Trainer4BeatenText:
-	text "Ahh. The grass is"
-	line "soft. Who knew the"
-	para "grass was soft."
+	text "Please record this"
+	line "in my notebook."
+	para "Unusual sightings."
+	line "The defeat of a"
+	para "birder."
 	done
 
 GroveStreet5Trainer4:
 	trainer G_BIRDER, 130, EVENT_GEN_GROVE_STREET5_4, GroveStreet5Trainer4SeenText, GroveStreet5Trainer4BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer5SeenText:
-	text "I haven't seen a"
-	line "mirror in eight"
-	para "years. I'm told"
-	line "I'm handsome. I"
-	para "hope they lied."
+	text "I live under the"
+	line "big root. It's"
+	para "from before the"
+	line "Turn and it has"
+	para "sixteen rooms."
+	line "Fifteen are full"
+	para "of other kids."
 	done
 
 GroveStreet5Trainer5BeatenText:
-	text "No hard feelings."
-	line "Hard bruises,"
-	para "though. Lots of"
-	line "those."
+	text "I think I learned"
+	line "something. Mostly"
+	para "about hospital"
+	line "food."
 	done
 
 GroveStreet5Trainer5:

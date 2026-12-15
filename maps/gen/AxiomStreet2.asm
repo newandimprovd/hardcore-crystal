@@ -38,129 +38,270 @@ AxiomStreet2AfterScript:
 	end
 
 AxiomStreet2Trainer0SeenText:
-	text "I was a person"
-	line "before the update."
-	para "Now I'm a better"
-	line "person with more"
-	para "bugs."
+	text "Humans look up at"
+	line "me and see a bird."
+	para "I look down and"
+	line "see a number. It"
+	para "is a good"
+	line "arrangement. The"
+	para "number feels"
+	line "nothing."
 	done
 
 AxiomStreet2Trainer0BeatenText:
-	text "I have zero HP and"
-	line "one hundred"
-	para "percent shame."
+	text "I am falling. This"
+	line "is not in my"
+	para "manual. It is,"
+	line "however, a very"
+	para "pleasant"
+	line "sensation."
 	done
 
+AxiomStreet2Trainer0AfterText:
+	text "I have seen every"
+	line "rooftop in Axiom"
+	para "and none are"
+	line "happy. The roofs"
+	para "from before are"
+	line "the least sad."
+	done
+
+AxiomStreet2Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer0:
-	trainer U_DRONE, 128, EVENT_GEN_AXIOM_STREET2_0, AxiomStreet2Trainer0SeenText, AxiomStreet2Trainer0BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_DRONE, 128, EVENT_GEN_AXIOM_STREET2_0, AxiomStreet2Trainer0SeenText, AxiomStreet2Trainer0BeatenText, 0, AxiomStreet2Trainer0AfterScript
 
 AxiomStreet2Trainer1SeenText:
-	text "Be advised: your"
-	line "death has been"
-	para "pre-approved. I am"
-	line "only the courier."
+	text "I have never been"
+	line "loved. I have been"
+	para "sorted. They feel"
+	line "similar if you are"
+	para "sleepy."
 	done
 
 AxiomStreet2Trainer1BeatenText:
-	text "I'm shutting down"
-	line "in three, two,"
-	para "one. Oh, I forgot"
-	line "the one."
+	text "I will rest. The"
+	line "Union says rest is"
+	para "a form of work."
+	line "Fine. I will work"
+	para "at it for a while."
 	done
 
+AxiomStreet2Trainer1AfterText:
+	text "I used to have a"
+	line "name. Now I have a"
+	para "number and a"
+	line "bench. The bench"
+	para "is nicer."
+	done
+
+AxiomStreet2Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer1:
-	trainer U_SERF, 129, EVENT_GEN_AXIOM_STREET2_1, AxiomStreet2Trainer1SeenText, AxiomStreet2Trainer1BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_SERF, 129, EVENT_GEN_AXIOM_STREET2_1, AxiomStreet2Trainer1SeenText, AxiomStreet2Trainer1BeatenText, 0, AxiomStreet2Trainer1AfterScript
 
 AxiomStreet2Trainer2SeenText:
-	text "I'm an expert in"
-	line "your kind. Bleed"
-	para "on this and I will"
-	line "cite you."
+	text "I am the Ward Bot."
+	line "I turn patients, I"
+	para "feed patients and"
+	line "I file patients."
+	para "The third is the"
+	line "one that matters."
 	done
 
 AxiomStreet2Trainer2BeatenText:
-	text "I will update my"
-	line "threat model. It"
-	para "was previously a"
-	line "post-it."
+	text "The hallway is"
+	line "long. I would like"
+	para "to lie down in it,"
+	line "finally."
 	done
 
+AxiomStreet2Trainer2AfterText:
+	text "Every night one"
+	line "patient is quieter"
+	para "than the rest. By"
+	line "morning I learn"
+	para "that I was the"
+	line "loud one."
+	done
+
+AxiomStreet2Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer2:
-	trainer U_WARDBOT, 129, EVENT_GEN_AXIOM_STREET2_2, AxiomStreet2Trainer2SeenText, AxiomStreet2Trainer2BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_WARDBOT, 129, EVENT_GEN_AXIOM_STREET2_2, AxiomStreet2Trainer2SeenText, AxiomStreet2Trainer2BeatenText, 0, AxiomStreet2Trainer2AfterScript
 
 AxiomStreet2Trainer3SeenText:
-	text "Your family tree"
-	line "has been flagged."
-	para "Your family tree"
-	line "is a hedge."
+	text "Your cough is a"
+	line "Grade C cough. It"
+	para "will be treated at"
+	line "the gene level."
+	para "You may keep the"
+	line "cough. It was"
+	para "never yours."
 	done
 
 AxiomStreet2Trainer3BeatenText:
-	text "I'll be recycled."
-	line "I hope as a"
-	para "toaster. They live"
-	line "in the kitchen."
+	text "Please sign here."
+	line "It is not a"
+	para "consent form. It"
+	line "is a tradition."
 	done
 
+AxiomStreet2Trainer3AfterText:
+	text "The Farm sends me"
+	line "the rejects. I"
+	para "send them a card."
+	line "Nobody replies."
+	para "The cards are"
+	line "nice."
+	done
+
+AxiomStreet2Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer3:
-	trainer U_DOCTOR, 129, EVENT_GEN_AXIOM_STREET2_3, AxiomStreet2Trainer3SeenText, AxiomStreet2Trainer3BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_DOCTOR, 129, EVENT_GEN_AXIOM_STREET2_3, AxiomStreet2Trainer3SeenText, AxiomStreet2Trainer3BeatenText, 0, AxiomStreet2Trainer3AfterScript
 
 AxiomStreet2Trainer4SeenText:
-	text "The wake has a"
-	line "loyalty program."
-	para "Ten deaths, one"
-	line "free resurrection."
-	para "I'm so close."
-	line "Please help."
+	text "I have no"
+	line "feelings, Citizen."
+	para "This is a relief."
+	line "My manufacturer"
+	para "says humans need"
+	line "feelings the most"
+	para "and use them the"
+	line "least."
 	done
 
 AxiomStreet2Trainer4BeatenText:
-	text "Your victory has"
-	line "been filed in"
-	para "triplicate. One"
-	line "copy goes to your"
-	para "mother."
+	text "Please forward my"
+	line "parts to my"
+	para "brother unit. He"
+	line "needs a better"
+	para "left arm."
 	done
 
+AxiomStreet2Trainer4AfterText:
+	text "Humans are"
+	line "inefficient and I"
+	para "have started to"
+	line "find it moving."
+	para "Please do not"
+	line "report me."
+	done
+
+AxiomStreet2Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer4:
-	trainer U_BOT, 130, EVENT_GEN_AXIOM_STREET2_4, AxiomStreet2Trainer4SeenText, AxiomStreet2Trainer4BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_BOT, 130, EVENT_GEN_AXIOM_STREET2_4, AxiomStreet2Trainer4SeenText, AxiomStreet2Trainer4BeatenText, 0, AxiomStreet2Trainer4AfterScript
 
 AxiomStreet2Trainer5SeenText:
-	text "State-approved"
-	line "attraction only."
-	para "You are not"
-	line "approved. Hold my"
-	para "feelings."
+	text "A package for"
+	line "Citizen 4411. The"
+	para "address is in"
+	line "1953. The person"
+	para "is in 2090. I"
+	line "deliver anyway. It"
+	para "is very good for"
+	line "the knees."
 	done
 
 AxiomStreet2Trainer5BeatenText:
-	text "Terminating."
-	line "Please do not take"
-	para "this personally."
-	line "It is personal."
+	text "Parcel"
+	line "undeliverable."
+	para "Courier"
+	line "undeliverable."
+	para "Please forward to"
+	line "next of kin."
 	done
 
+AxiomStreet2Trainer5AfterText:
+	text "I have carried a"
+	line "thousand last"
+	para "letters. The"
+	line "writers are always"
+	para "from before. The"
+	line "readers are always"
+	para "from after."
+	done
+
+AxiomStreet2Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer5:
-	trainer U_COURIER, 128, EVENT_GEN_AXIOM_STREET2_5, AxiomStreet2Trainer5SeenText, AxiomStreet2Trainer5BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_COURIER, 128, EVENT_GEN_AXIOM_STREET2_5, AxiomStreet2Trainer5SeenText, AxiomStreet2Trainer5BeatenText, 0, AxiomStreet2Trainer5AfterScript
 
 AxiomStreet2Trainer6SeenText:
-	text "I am happy. I am"
-	line "required to be"
-	para "happy. Please do"
-	line "not test my"
-	para "happiness."
+	text "The Farm grows"
+	line "citizens. I just"
+	para "prune. You have a"
+	line "bad branch. I will"
+	para "prune you gently,"
+	line "from the neck."
 	done
 
 AxiomStreet2Trainer6BeatenText:
-	text "The Union thanks"
-	line "you for your"
-	para "cooperation. The"
-	line "Union will be in"
-	para "touch."
+	text "The experiment"
+	line "concludes. The"
+	para "subject is"
+	line "unharmed. The"
+	para "scientist is not."
+	line "Publish it."
 	done
 
+AxiomStreet2Trainer6AfterText:
+	text "The Farm has a"
+	line "rule. Never name"
+	para "the stock. I named"
+	line "one. It is looking"
+	para "at me. Please"
+	line "remove it."
+	done
+
+AxiomStreet2Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet2Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet2Trainer6:
-	trainer U_MADDOC, 130, EVENT_GEN_AXIOM_STREET2_6, AxiomStreet2Trainer6SeenText, AxiomStreet2Trainer6BeatenText, 0, AxiomStreet2AfterScript
+	trainer U_MADDOC, 130, EVENT_GEN_AXIOM_STREET2_6, AxiomStreet2Trainer6SeenText, AxiomStreet2Trainer6BeatenText, 0, AxiomStreet2Trainer6AfterScript
 
 AxiomStreet2_MapEvents:
 	db 0, 0 ; filler
