@@ -75,132 +75,178 @@ LotusStreet4AfterScript:
 	end
 
 LotusStreet4Trainer0SeenText:
-	text "I'm so happy. I'm"
-	line "so happy. Why am I"
-	para "so happy? I'm so"
-	line "happy."
+	text "Nobody asks what I"
+	line "do. I swim. It's a"
+	para "job in the Season."
+	line "It pays in"
+	para "sunsets."
 	done
 
 LotusStreet4Trainer0BeatenText:
-	text "I think I'm"
-	line "bleeding. The"
-	para "staff will take"
-	line "care of it."
-	para "Smiling, as"
-	line "always."
+	text "Ah. So this is the"
+	line "long nap."
 	done
 
 LotusStreet4Trainer0:
 	trainer L_SWIMMERM, 132, EVENT_GEN_LOTUS_STREET4_0, LotusStreet4Trainer0SeenText, LotusStreet4Trainer0BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer1SeenText:
-	text "I fell asleep on"
-	line "the beach in my"
-	para "last life. This"
-	line "one's the sequel."
+	text "I'm the Manager. I"
+	line "manage what the"
+	para "Season gives and"
+	line "nothing it"
+	para "doesn't. Your"
+	line "complaint has been"
+	para "filed under sea."
 	done
 
 LotusStreet4Trainer1BeatenText:
-	text "A good death, a"
-	line "good drink, a good"
-	para "light. Cheers,"
-	line "friend."
+	text "Tell the staff I"
+	line "loved them. Tell"
+	para "the guests I"
+	line "regret the"
+	para "inconvenience."
 	done
 
+LotusStreet4Trainer1AfterText:
+	text "A good manager"
+	line "knows the"
+	para "difference between"
+	line "a guest and a"
+	para "resident. A"
+	line "resident doesn't"
+	para "check out."
+	done
+
+LotusStreet4Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet4Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet4Trainer1:
-	trainer L_MANAGER, 130, EVENT_GEN_LOTUS_STREET4_1, LotusStreet4Trainer1SeenText, LotusStreet4Trainer1BeatenText, 0, LotusStreet4AfterScript
+	trainer L_MANAGER, 130, EVENT_GEN_LOTUS_STREET4_1, LotusStreet4Trainer1SeenText, LotusStreet4Trainer1BeatenText, 0, LotusStreet4Trainer1AfterScript
 
 LotusStreet4Trainer2SeenText:
-	text "They say a death"
-	line "at your hands is"
-	para "the finest"
-	line "cocktail. I'd like"
-	para "mine shaken, not"
-	line "stirred, and"
-	para "bloody."
+	text "Last month I saved"
+	line "a man from 1888."
+	para "He thanked me and"
+	line "asked what year it"
+	para "was. I said the"
+	line "Season. He seemed"
+	para "satisfied."
 	done
 
 LotusStreet4Trainer2BeatenText:
-	text "I'll be fine. A"
-	line "coconut will help."
-	para "A coconut to the"
-	line "head, perhaps."
+	text "My package covered"
+	line "one defeat. This"
+	para "was the second. Do"
+	line "I owe anyone an"
+	para "apology?"
 	done
 
 LotusStreet4Trainer2:
 	trainer L_LIFEGUARD, 131, EVENT_GEN_LOTUS_STREET4_2, LotusStreet4Trainer2SeenText, LotusStreet4Trainer2BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer3SeenText:
-	text "I haven't felt a"
-	line "thing in eleven"
-	para "months. Come on."
-	line "Make me."
+	text "I came here in"
+	line "1929 for a"
+	para "weekend. My family"
+	line "is gone. The hotel"
+	para "never noticed. It"
+	line "still sends me the"
+	para "bill."
 	done
 
 LotusStreet4Trainer3BeatenText:
-	text "Oh no. I can feel"
-	line "my feelings."
-	para "Somebody get the"
-	line "nurse. Wait, I'm"
-	para "already hurt."
+	text "Tell the palm. It"
+	line "will know."
 	done
 
 LotusStreet4Trainer3:
 	trainer L_FORGOTTEN, 129, EVENT_GEN_LOTUS_STREET4_3, LotusStreet4Trainer3SeenText, LotusStreet4Trainer3BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer4SeenText:
-	text "I can't remember"
-	line "my name. I"
-	para "remember yours:"
-	line "it's the guy I'm"
-	para "about to beat."
+	text "We have a"
+	line "treatment from"
+	para "before and a"
+	line "treatment from"
+	para "after. They cancel"
+	line "out. It's the most"
+	para "relaxing therapy"
+	line "on the Coast."
 	done
 
 LotusStreet4Trainer4BeatenText:
-	text "That's okay. I was"
-	line "getting bored. I"
-	para "was also getting"
-	line "hit."
+	text "Please note my"
+	line "condition. It's"
+	para "terminal. I"
+	line "diagnose it with"
+	para "great confidence."
 	done
 
 LotusStreet4Trainer4:
 	trainer L_CLINICIAN, 130, EVENT_GEN_LOTUS_STREET4_4, LotusStreet4Trainer4SeenText, LotusStreet4Trainer4BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer5SeenText:
-	text "I don't mind that"
-	line "my husband forgot"
-	para "me. I mind that he"
-	line "forgot me in the"
-	para "middle of dinner."
+	text "Everyone has been"
+	line "so accommodating."
+	para "A man from before"
+	line "gave me his seat."
+	para "A man from after"
+	line "gave me his"
+	para "number. Neither"
+	line "has aged well."
 	done
 
 LotusStreet4Trainer5BeatenText:
-	text "I came for the"
-	line "sun. I'm leaving"
-	para "with a concussion."
-	line "Five stars."
+	text "I'd love to"
+	line "retaliate, but I'm"
+	para "contractually"
+	line "serene."
 	done
 
 LotusStreet4Trainer5:
 	trainer L_TOURISTF, 130, EVENT_GEN_LOTUS_STREET4_5, LotusStreet4Trainer5SeenText, LotusStreet4Trainer5BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer6SeenText:
-	text "The towels are"
-	line "free. The robes"
-	para "are free. The"
-	line "shame is on the"
-	para "house."
+	text "The sea gives me a"
+	line "wave a day. Some"
+	para "days a bottle."
+	line "This week a"
+	para "letter. It's"
+	line "addressed to me."
+	para "It's from after."
 	done
 
 LotusStreet4Trainer6BeatenText:
-	text "That's all right."
-	line "It's a vacation."
-	para "I'm bruising on"
-	line "schedule."
+	text "Don't leave me in"
+	line "the sun. Put me in"
+	para "the shade of the"
+	line "first thing you"
+	para "can find."
 	done
 
+LotusStreet4Trainer6AfterText:
+	text "I'm free. The"
+	line "resort doesn't"
+	para "know. I'm saving"
+	line "that for the day I"
+	para "get bored."
+	done
+
+LotusStreet4Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet4Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet4Trainer6:
-	trainer L_BEACHBUM, 128, EVENT_GEN_LOTUS_STREET4_6, LotusStreet4Trainer6SeenText, LotusStreet4Trainer6BeatenText, 0, LotusStreet4AfterScript
+	trainer L_BEACHBUM, 128, EVENT_GEN_LOTUS_STREET4_6, LotusStreet4Trainer6SeenText, LotusStreet4Trainer6BeatenText, 0, LotusStreet4Trainer6AfterScript
 
 LotusStreet4_MapEvents:
 	db 0, 0 ; filler
@@ -218,7 +264,7 @@ LotusStreet4_MapEvents:
 	object_event  7, 38, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet4GiftHermit, -1
 	object_event 18, 38, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer0, -1
 	object_event 17, 32, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer1, -1
-	object_event 12, 26, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer2, -1
+	object_event 12, 26, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer2, -1
 	object_event 17, 26, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer3, -1
 	object_event 12, 20, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer4, -1
 	object_event 16, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer5, -1

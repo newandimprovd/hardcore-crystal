@@ -40,115 +40,127 @@ LotusStreet10AfterScript:
 	end
 
 LotusStreet10Trainer0SeenText:
-	text "Hey, you look sad."
-	line "Want a refill on"
-	para "that?"
+	text "I sail the"
+	line "harbour. It's 1890"
+	para "on the starboard"
+	line "side and 2070 on"
+	para "the port. I steer"
+	line "down the middle."
+	para "It's very wet."
 	done
 
 LotusStreet10Trainer0BeatenText:
-	text "Please be gentle."
-	line "This is my first"
-	para "time remembering"
-	line "anything."
+	text "Cast me off. I'd"
+	line "like to see the"
+	para "next harbour."
 	done
 
 LotusStreet10Trainer0:
 	trainer L_SAILOR, 129, EVENT_GEN_LOTUS_STREET10_0, LotusStreet10Trainer0SeenText, LotusStreet10Trainer0BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer1SeenText:
-	text "The hammock is"
-	line "mine. The sea is"
-	para "mine. You, too,"
-	line "apparently."
+	text "The sun is a bully"
+	line "and I'm its"
+	para "apprentice."
 	done
 
 LotusStreet10Trainer1BeatenText:
-	text "Excuse me, I need"
-	line "to lie down in the"
-	para "sand and be"
-	line "forgotten."
+	text "I came for the"
+	line "sun. I'm leaving"
+	para "with a concussion."
+	line "Five stars."
 	done
 
 LotusStreet10Trainer1:
 	trainer L_LOUNGER, 135, EVENT_GEN_LOTUS_STREET10_1, LotusStreet10Trainer1SeenText, LotusStreet10Trainer1BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer2SeenText:
-	text "Pain is illegal"
-	line "here. Your face is"
-	para "therefore a crime."
+	text "I'm a professional"
+	line "smiler. I smile at"
+	para "funerals. It pays"
+	line "well. Now fight."
 	done
 
 LotusStreet10Trainer2BeatenText:
-	text "You win. Take the"
-	line "towel. Take the"
-	para "robe. Take my"
-	line "soul, it's on the"
-	para "nightstand."
+	text "That's all right."
+	line "It's a vacation."
+	para "I'm bruising on"
+	line "schedule."
 	done
 
 LotusStreet10Trainer2:
 	trainer L_TOURISTM, 131, EVENT_GEN_LOTUS_STREET10_2, LotusStreet10Trainer2SeenText, LotusStreet10Trainer2BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer3SeenText:
-	text "I used to be a"
-	line "cop. I forgot. Now"
-	para "I'm a lifeguard."
-	line "I'm very bad at"
-	para "it."
+	text "A captain from"
+	line "before and a"
+	para "captain from after"
+	line "share my boat."
+	para "They've argued"
+	line "since the Turn"
+	para "about who is lost."
 	done
 
 LotusStreet10Trainer3BeatenText:
-	text "That left a mark."
-	line "Ha. A mark. How"
-	para "very yesterday."
+	text "No hard feelings."
+	line "No soft feelings."
+	para "No feelings. Ow."
 	done
 
 LotusStreet10Trainer3:
 	trainer L_SAILOR, 130, EVENT_GEN_LOTUS_STREET10_3, LotusStreet10Trainer3SeenText, LotusStreet10Trainer3BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer4SeenText:
-	text "Welcome to the"
-	line "Lotus Coast, where"
-	para "yesterday never"
-	line "happened. Today is"
-	para "a battle."
+	text "The sun here"
+	line "doesn't set. It"
+	para "politely"
+	line "disappears behind"
+	para "the Marina and"
+	line "comes back in the"
+	para "Baths. I follow it"
+	line "with a lounge"
+	para "chair."
 	done
 
 LotusStreet10Trainer4BeatenText:
-	text "It's all right."
-	line "They'll write me a"
-	para "very nice little"
-	line "sign."
+	text "Please cover me in"
+	line "sand. It's what I"
+	para "would have wanted."
 	done
 
 LotusStreet10Trainer4:
 	trainer L_SUNBATHER, 132, EVENT_GEN_LOTUS_STREET10_4, LotusStreet10Trainer4SeenText, LotusStreet10Trainer4BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer5SeenText:
-	text "Cocktail hour is"
-	line "over. Brawl hour"
-	para "has begun."
+	text "My doctor says I'm"
+	line "a glowing example"
+	para "of recovery. I"
+	line "glow because I'm"
+	para "on fire."
 	done
 
 LotusStreet10Trainer5BeatenText:
-	text "Who am I? Where's"
-	line "my towel? Why is"
-	para "the sea moving?"
+	text "I always wanted to"
+	line "lose beautifully."
+	para "This is not"
+	line "beautiful. But"
+	para "it's very fast."
 	done
 
 LotusStreet10Trainer5:
 	trainer L_SAILOR, 131, EVENT_GEN_LOTUS_STREET10_5, LotusStreet10Trainer5SeenText, LotusStreet10Trainer5BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer6SeenText:
-	text "I have a margarita"
-	line "and a mission. The"
-	para "margarita is"
-	line "empty."
+	text "I'm a happy"
+	line "person. Do you"
+	para "want to see how"
+	line "happy I get?"
 	done
 
 LotusStreet10Trainer6BeatenText:
-	text "Well. That's one"
-	line "way to cool off."
+	text "You've ruined my"
+	line "chill. It was a"
+	para "delicate chill."
 	done
 
 LotusStreet10Trainer6:

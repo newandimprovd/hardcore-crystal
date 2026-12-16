@@ -33,119 +33,120 @@ GroveStreet15AfterScript:
 	end
 
 GroveStreet15Trainer0SeenText:
-	text "I have been"
-	line "fasting for nine"
-	para "days. Shut up and"
-	line "fight me."
+	text "No one owns"
+	line "anything here."
+	para "That bone you're"
+	line "holding is mine,"
+	para "by the way."
 	done
 
 GroveStreet15Trainer0BeatenText:
-	text "I'm not scared."
-	line "I'm very sleepy"
-	para "and very bruised."
+	text "I traded my shoes"
+	line "for this training."
+	para "It was a poor"
+	line "trade."
 	done
 
 GroveStreet15Trainer0:
 	trainer G_HIKER, 140, EVENT_GEN_GROVE_STREET15_0, GroveStreet15Trainer0SeenText, GroveStreet15Trainer0BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer1SeenText:
-	text "I once ate a"
-	line "mushroom and met"
-	para "my father. He's a"
-	line "tree now. Get out"
-	para "of his way."
+	text "The moon told me"
+	line "you'd come. The"
+	para "moon also said to"
+	line "buy rope."
 	done
 
 GroveStreet15Trainer1BeatenText:
-	text "I have wounded"
-	line "pride, a wounded"
-	para "team and a very"
-	line "exposed back. Be"
-	para "kind."
+	text "The mushrooms were"
+	line "right. They always"
+	para "are. I hate them."
 	done
 
 GroveStreet15Trainer1:
 	trainer G_ANGLER, 133, EVENT_GEN_GROVE_STREET15_1, GroveStreet15Trainer1SeenText, GroveStreet15Trainer1BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer2SeenText:
-	text "I'm a monogamy"
-	line "evangelist. They"
-	para "fed me berries and"
-	line "now I have six"
-	para "boyfriends. Pray"
-	line "for me."
+	text "The elders say the"
+	line "forest listens. I"
+	para "suspect it's"
+	line "judging."
 	done
 
 GroveStreet15Trainer2BeatenText:
-	text "My uncle hit me"
-	line "harder. He was a"
-	para "very communal man."
+	text "I'm going to"
+	line "meditate on this."
+	para "By meditate I mean"
+	line "sulk."
 	done
 
 GroveStreet15Trainer2:
 	trainer G_BIRDER, 134, EVENT_GEN_GROVE_STREET15_2, GroveStreet15Trainer2SeenText, GroveStreet15Trainer2BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer3SeenText:
-	text "They put me on"
-	line "gate duty because"
-	para "I annoyed"
-	line "everyone. It's not"
-	para "working, is it."
+	text "Do you have any"
+	line "salt? No? Then"
+	para "you're useless."
+	line "Fight."
 	done
 
 GroveStreet15Trainer3BeatenText:
-	text "Next time bring a"
-	line "flute. We lose"
-	para "less when there's"
-	line "a flute."
+	text "I thought I'd feel"
+	line "enlightened. I"
+	para "feel lightened."
 	done
 
 GroveStreet15Trainer3:
 	trainer G_BARD, 130, EVENT_GEN_GROVE_STREET15_3, GroveStreet15Trainer3SeenText, GroveStreet15Trainer3BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer4SeenText:
-	text "Sharing is caring."
-	line "I'd like to share"
-	para "my Pokemon with"
-	line "your face."
+	text "I speak for the"
+	line "trees. They aren't"
+	para "saying much."
+	line "Mostly it's please"
+	para "stop shouting."
 	done
 
 GroveStreet15Trainer4BeatenText:
-	text "I volunteered for"
-	line "this. I regret the"
-	para "volunteering."
+	text "Bury me in the"
+	line "north field. The"
+	para "cows can have the"
+	line "rest."
 	done
 
 GroveStreet15Trainer4:
 	trainer G_DRUIDESS, 130, EVENT_GEN_GROVE_STREET15_4, GroveStreet15Trainer4SeenText, GroveStreet15Trainer4BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer5SeenText:
-	text "The elders sleep"
-	line "in shifts. I'm on"
-	para "the shift where I"
-	line "punch strangers."
+	text "I haven't seen a"
+	line "mirror in eight"
+	para "years. I'm told"
+	line "I'm handsome. I"
+	para "hope they lied."
 	done
 
 GroveStreet15Trainer5BeatenText:
-	text "The forest will"
-	line "take me back. It's"
-	para "in a good mood."
+	text "The drum has"
+	line "stopped. It's a"
+	para "shame. It was a"
+	line "good beat."
 	done
 
 GroveStreet15Trainer5:
 	trainer G_NATURISTM, 133, EVENT_GEN_GROVE_STREET15_5, GroveStreet15Trainer5SeenText, GroveStreet15Trainer5BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer6SeenText:
-	text "I haven't bathed"
-	line "since the equinox."
-	para "It's called"
-	line "commitment."
+	text "We banned money,"
+	line "then invented hens"
+	para "as currency. Hens"
+	line "are worse."
 	done
 
 GroveStreet15Trainer6BeatenText:
-	text "My feelings are"
-	line "hurt. And my ribs."
-	para "Mostly the ribs."
+	text "Oh. Ow. That's a"
+	line "new feeling. I'll"
+	para "write a poem about"
+	line "it."
 	done
 
 GroveStreet15Trainer6:

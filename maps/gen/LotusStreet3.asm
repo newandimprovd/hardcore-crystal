@@ -22,106 +22,167 @@ LotusStreet3AfterScript:
 	end
 
 LotusStreet3Trainer0SeenText:
-	text "They told me"
-	line "paradise had no"
-	para "violence. They"
-	line "didn't say I"
-	para "wasn't violence."
+	text "The tide here"
+	line "comes from two"
+	para "oceans. One is"
+	line "warm and one is"
+	para "older. Never swim"
+	line "where they argue."
 	done
 
 LotusStreet3Trainer0BeatenText:
-	text "Is this what pain"
-	line "is? I paid a lot"
-	para "to be rid of it."
-	line "Where's my"
-	para "receipt?"
+	text "Dry me off. It's"
+	line "the first thing"
+	para "anyone has offered"
+	line "me in years."
 	done
 
+LotusStreet3Trainer0AfterText:
+	text "I once saw a woman"
+	line "walk into the sea"
+	para "from 1920 and come"
+	line "out in 2060. She"
+	para "was dry. She was"
+	line "rather cross."
+	done
+
+LotusStreet3Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet3Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet3Trainer0:
-	trainer L_SWIMMERF, 130, EVENT_GEN_LOTUS_STREET3_0, LotusStreet3Trainer0SeenText, LotusStreet3Trainer0BeatenText, 0, LotusStreet3AfterScript
+	trainer L_SWIMMERF, 130, EVENT_GEN_LOTUS_STREET3_0, LotusStreet3Trainer0SeenText, LotusStreet3Trainer0BeatenText, 0, LotusStreet3Trainer0AfterScript
 
 LotusStreet3Trainer1SeenText:
-	text "Sorry, I can't"
-	line "hear you. Over the"
-	para "sound of my own"
-	line "bliss."
+	text "The water is from"
+	line "the Roman baths"
+	para "and the Romans are"
+	line "still in it. They"
+	para "leave you alone if"
+	line "you keep to the"
+	para "left."
 	done
 
 LotusStreet3Trainer1BeatenText:
-	text "Everything is"
-	line "fine. There's just"
-	para "a bit of ocean in"
-	line "my lungs."
+	text "Fine. Leave me on"
+	line "the sand. I'll be"
+	para "the tide's"
+	line "problem."
 	done
 
 LotusStreet3Trainer1:
 	trainer L_SWIMMERM, 131, EVENT_GEN_LOTUS_STREET3_1, LotusStreet3Trainer1SeenText, LotusStreet3Trainer1BeatenText, 0, LotusStreet3AfterScript
 
 LotusStreet3Trainer2SeenText:
-	text "A death in the"
-	line "afternoon. A river"
-	para "at dusk. That's"
-	line "all I want,"
-	para "friend. Spare the"
-	line "face."
+	text "I've been in this"
+	line "chair since the"
+	para "Long Weekend"
+	line "began. It has been"
+	para "reupholstered"
+	line "twice, in two"
+	para "centuries. I"
+	line "hadn't noticed."
 	done
 
 LotusStreet3Trainer2BeatenText:
-	text "I forgive you. And"
-	line "you owe me a tab."
-	para "And a smoothie."
+	text "That wasn't"
+	line "restful. Please"
+	para "file a complaint"
+	line "with the"
+	para "management."
 	done
 
+LotusStreet3Trainer2AfterText:
+	text "Checkout is at"
+	line "noon. Which noon?"
+	para "I've never asked."
+	line "I've no plans to"
+	para "leave."
+	done
+
+LotusStreet3Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet3Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet3Trainer2:
-	trainer L_LOUNGER, 128, EVENT_GEN_LOTUS_STREET3_2, LotusStreet3Trainer2SeenText, LotusStreet3Trainer2BeatenText, 0, LotusStreet3AfterScript
+	trainer L_LOUNGER, 128, EVENT_GEN_LOTUS_STREET3_2, LotusStreet3Trainer2SeenText, LotusStreet3Trainer2BeatenText, 0, LotusStreet3Trainer2AfterScript
 
 LotusStreet3Trainer3SeenText:
-	text "Sunscreen is"
-	line "optional. Sunburn"
-	para "is a subscription"
-	line "tier."
+	text "Ambition is a"
+	line "disease of the"
+	para "cold. Here it's"
+	line "warm. I'm cured."
 	done
 
 LotusStreet3Trainer3BeatenText:
-	text "I forgot to be"
-	line "good at this. Rain"
-	para "check."
+	text "A drink. Anyone. A"
+	line "cold one."
+	para "Preferably"
+	line "garnished."
 	done
 
+LotusStreet3Trainer3AfterText:
+	text "I used to run a"
+	line "company. Now I run"
+	para "a tan. The returns"
+	line "are better and"
+	para "nobody audits the"
+	line "glow."
+	done
+
+LotusStreet3Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet3Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet3Trainer3:
-	trainer L_LOUNGER, 129, EVENT_GEN_LOTUS_STREET3_3, LotusStreet3Trainer3SeenText, LotusStreet3Trainer3BeatenText, 0, LotusStreet3AfterScript
+	trainer L_LOUNGER, 129, EVENT_GEN_LOTUS_STREET3_3, LotusStreet3Trainer3SeenText, LotusStreet3Trainer3BeatenText, 0, LotusStreet3Trainer3AfterScript
 
 LotusStreet3Trainer4SeenText:
-	text "This beach was a"
-	line "gift from my ex."
-	para "It has since been"
-	line "repossessed. I'm"
-	para "fighting for"
-	line "squatters' rights."
+	text "I have a ticket"
+	line "home. It's dated"
+	para "1931. I'm saving"
+	line "it for the day I"
+	para "stop liking it"
+	line "here. I'm early."
 	done
 
 LotusStreet3Trainer4BeatenText:
-	text "The sea washes"
-	line "away everything"
-	para "except the bill."
+	text "Oh. That's cold."
+	line "The water was"
+	para "never that cold."
 	done
 
 LotusStreet3Trainer4:
 	trainer L_SWIMMERF, 131, EVENT_GEN_LOTUS_STREET3_4, LotusStreet3Trainer4SeenText, LotusStreet3Trainer4BeatenText, 0, LotusStreet3AfterScript
 
 LotusStreet3Trainer5SeenText:
-	text "I came here to"
-	line "relax. You are a"
-	para "threat to my"
-	line "relaxation. En"
-	para "garde, on a towel."
+	text "I save people."
+	line "That's the whole"
+	para "job. I'm never"
+	line "told what from or"
+	para "for. I just blow"
+	line "the whistle at the"
+	para "sea."
 	done
 
 LotusStreet3Trainer5BeatenText:
-	text "I lost? Excellent."
-	line "I'll forget it by"
-	para "the time I leave"
-	line "this sentence."
+	text "Tell the sea I did"
+	line "my best. It will"
+	para "say I did, and"
+	line "then take me"
+	para "anyway."
 	done
 
 LotusStreet3Trainer5:

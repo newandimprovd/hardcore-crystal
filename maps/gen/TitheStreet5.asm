@@ -36,105 +36,187 @@ TitheStreet5AfterScript:
 	end
 
 TitheStreet5Trainer0SeenText:
-	text "God sees"
-	line "everything, they"
-	para "say. I hope He's"
-	line "looking away right"
-	para "now."
+	text "Half my parish is"
+	line "from before and"
+	para "bets on heaven."
+	line "Half is from after"
+	para "and has seen the"
+	line "odds. Both pay the"
+	para "same tithe."
 	done
 
 TitheStreet5Trainer0BeatenText:
-	text "Mercy, then. Mercy"
-	line "is on the menu."
-	para "It's the cheapest"
-	line "dish."
+	text "I forgive you and"
+	line "I won't forget."
+	para "They're different"
+	line "muscles and I've"
+	para "trained both."
 	done
 
+TitheStreet5Trainer0AfterText:
+	text "The bishop says"
+	line "suffering is"
+	para "purifying. He says"
+	line "it from a heated"
+	para "room, with a"
+	line "little hand bell"
+	para "and a view of"
+	line "three skylines."
+	done
+
+TitheStreet5Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet5Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet5Trainer0:
-	trainer T_NUN, 131, EVENT_GEN_TITHE_STREET5_0, TitheStreet5Trainer0SeenText, TitheStreet5Trainer0BeatenText, 0, TitheStreet5AfterScript
+	trainer T_NUN, 131, EVENT_GEN_TITHE_STREET5_0, TitheStreet5Trainer0SeenText, TitheStreet5Trainer0BeatenText, 0, TitheStreet5Trainer0AfterScript
 
 TitheStreet5Trainer1SeenText:
-	text "I got this job"
-	line "when the last guy"
-	para "stopped coming in."
-	line "He's in the"
-	para "foundation."
+	text "A home is a place"
+	line "you can't afford"
+	para "yet. The ones from"
+	line "before could, for"
+	para "a nickel. I keep"
+	line "them out of the"
+	para "market. For their"
+	line "protection."
 	done
 
 TitheStreet5Trainer1BeatenText:
-	text "I should have"
-	line "joined the choir."
-	para "They never get"
-	line "beaten."
+	text "Tell the board I"
+	line "fought. Tell them"
+	para "I made it"
+	line "quarterly."
+	para "Whichever quarter."
 	done
 
+TitheStreet5Trainer1AfterText:
+	text "I never met the"
+	line "man who owns me."
+	para "His secretary says"
+	line "he's thrilled. His"
+	para "secretary is from"
+	line "after and has seen"
+	para "the ending."
+	done
+
+TitheStreet5Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet5Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet5Trainer1:
-	trainer T_SUIT, 133, EVENT_GEN_TITHE_STREET5_1, TitheStreet5Trainer1SeenText, TitheStreet5Trainer1BeatenText, 0, TitheStreet5AfterScript
+	trainer T_SUIT, 133, EVENT_GEN_TITHE_STREET5_1, TitheStreet5Trainer1SeenText, TitheStreet5Trainer1BeatenText, 0, TitheStreet5Trainer1AfterScript
 
 TitheStreet5Trainer2SeenText:
-	text "Nobody gets past"
-	line "without a"
-	para "donation. Your"
-	line "face counts as"
-	para "one."
+	text "The meek shall"
+	line "inherit the earth."
+	para "I've been in that"
+	line "line eleven years."
+	para "A man from after"
+	line "says the line is"
+	para "still there in his"
+	line "time."
 	done
 
 TitheStreet5Trainer2BeatenText:
-	text "No more bells."
-	line "Please. No more"
-	para "bells."
+	text "Tell the cold I'll"
+	line "be a while. It's"
+	para "the same cold in"
+	line "every century."
+	para "It'll wait."
 	done
 
+TitheStreet5Trainer2AfterText:
+	text "The priest gives"
+	line "me a coin on"
+	para "Sundays. I give it"
+	line "back Monday. We"
+	para "both feel generous"
+	line "and nothing"
+	para "changes in any"
+	line "zone."
+	done
+
+TitheStreet5Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet5Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet5Trainer2:
-	trainer T_BEGGAR, 132, EVENT_GEN_TITHE_STREET5_2, TitheStreet5Trainer2SeenText, TitheStreet5Trainer2BeatenText, 0, TitheStreet5AfterScript
+	trainer T_BEGGAR, 132, EVENT_GEN_TITHE_STREET5_2, TitheStreet5Trainer2SeenText, TitheStreet5Trainer2BeatenText, 0, TitheStreet5Trainer2AfterScript
 
 TitheStreet5Trainer3SeenText:
-	text "A priest sold me"
-	line "this team. It came"
-	para "with an indulgence"
-	line "and a restocking"
-	para "fee."
+	text "I once arrested a"
+	line "man for loitering"
+	para "in his own cell."
+	line "The cell was from"
+	para "1952 and the"
+	line "paperwork from"
+	para "2040. We framed"
+	line "it."
 	done
 
 TitheStreet5Trainer3BeatenText:
-	text "You've done me a"
-	line "favour. I had a"
-	para "meeting at three."
-	line "I hate the"
-	para "meeting."
+	text "You hit like"
+	line "you're on"
+	para "commission. Don't"
+	line "worry. I've been"
+	para "dead inside longer"
+	line "than I've been on"
+	para "the force."
 	done
 
 TitheStreet5Trainer3:
 	trainer T_COP, 137, EVENT_GEN_TITHE_STREET5_3, TitheStreet5Trainer3SeenText, TitheStreet5Trainer3BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer4SeenText:
-	text "The pigeons told"
-	line "me you were"
-	para "coming. They want"
-	line "a cut."
+	text "Precinct Nine runs"
+	line "on 1974 rules"
+	para "until noon and"
+	line "2031 rules after."
+	para "Same suspect,"
+	line "different rights."
+	para "The overtime is"
+	line "gorgeous."
 	done
 
 TitheStreet5Trainer4BeatenText:
-	text "The rent was never"
-	line "going to be paid."
-	para "Thank you for the"
-	line "honesty."
+	text "That was"
+	line "unprofessional. Of"
+	para "me. I'll write it"
+	line "up."
 	done
 
 TitheStreet5Trainer4:
 	trainer T_COP, 138, EVENT_GEN_TITHE_STREET5_4, TitheStreet5Trainer4SeenText, TitheStreet5Trainer4BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer5SeenText:
-	text "My pension is a"
-	line "rumour. Let me"
-	para "fight you for a"
-	line "rumour of my own."
+	text "I'd say I'm"
+	line "corrupt, but that"
+	para "implies I was"
+	line "honest once."
+	para "That's a rumor"
+	line "from before the"
+	para "Turn."
 	done
 
 TitheStreet5Trainer5BeatenText:
-	text "Please don't hurt"
-	line "my little monster."
-	para "He has a recital."
+	text "I forgive you."
+	line "It's a reflex. I"
+	para "forgive everyone I"
+	line "can't afford to"
+	para "fight."
 	done
 
 TitheStreet5Trainer5:
@@ -154,9 +236,9 @@ TitheStreet5_MapEvents:
 	def_object_events
 	object_event 21,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet5Pickup, EVENT_GEN_TITHE_STREET5_PICKUP
 	object_event 28,  9, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet5Hermit, -1
-	object_event 32, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer0, -1
+	object_event 32, 13, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer0, -1
 	object_event 32,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer1, -1
-	object_event 26, 19, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer2, -1
+	object_event 26, 19, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer2, -1
 	object_event 20, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer3, -1
 	object_event 20, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer4, -1
 	object_event 14, 10, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer5, -1

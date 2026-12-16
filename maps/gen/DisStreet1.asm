@@ -35,125 +35,263 @@ DisStreet1AfterScript:
 	end
 
 DisStreet1Trainer0SeenText:
-	text "Greed: I charge"
-	line "for this fight."
-	para "Hold on, I'm"
-	line "looking for the"
-	para "card reader."
+	text "Welcome to Dis."
+	line "It's three in the"
+	para "afternoon on the"
+	line "day of the"
+	para "betrayal. It's"
+	line "always three."
+	para "We're very"
+	line "punctual."
 	done
 
 DisStreet1Trainer0BeatenText:
-	text "Next time bring"
-	line "something more"
-	para "flammable. We only"
-	line "offer ice in the"
-	para "afternoon."
+	text "Ow! Oh. That one"
+	line "was paid for,"
+	para "wasn't it. In"
+	line "advance."
 	done
 
+DisStreet1Trainer0AfterText:
+	text "I tried to leave"
+	line "once. The door"
+	para "opened onto the"
+	line "1920s. They have a"
+	para "very good Hell"
+	line "there too. I came"
+	para "back."
+	done
+
+DisStreet1Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer0:
-	trainer D_IMP, 128, EVENT_GEN_DIS_STREET1_0, DisStreet1Trainer0SeenText, DisStreet1Trainer0BeatenText, 0, DisStreet1AfterScript
+	trainer D_IMP, 128, EVENT_GEN_DIS_STREET1_0, DisStreet1Trainer0SeenText, DisStreet1Trainer0BeatenText, 0, DisStreet1Trainer0AfterScript
 
 DisStreet1Trainer1SeenText:
-	text "I'm dead, you're"
-	line "dying, the lake's"
-	para "frozen. The"
-	line "conversation's"
-	para "going great."
+	text "I'm told I'm the"
+	line "pretty imp. I'm"
+	para "told by sinners."
+	line "They have very low"
+	para "standards and"
+	line "they're very cold."
 	done
 
 DisStreet1Trainer1BeatenText:
-	text "Well, that's the"
-	line "end of my"
-	para "probation. And me."
+	text "Don't tell my"
+	line "mother. She's from"
+	para "the Roman section."
+	line "She'd never get"
+	para "over it."
 	done
 
+DisStreet1Trainer1AfterText:
+	text "Every imp is a"
+	line "failed angel or a"
+	para "successful clerk."
+	line "I'm both on"
+	para "different days."
+	done
+
+DisStreet1Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer1:
-	trainer D_IMPF, 128, EVENT_GEN_DIS_STREET1_1, DisStreet1Trainer1SeenText, DisStreet1Trainer1BeatenText, 0, DisStreet1AfterScript
+	trainer D_IMPF, 128, EVENT_GEN_DIS_STREET1_1, DisStreet1Trainer1SeenText, DisStreet1Trainer1BeatenText, 0, DisStreet1Trainer1AfterScript
 
 DisStreet1Trainer2SeenText:
-	text "Wrath! Mostly"
-	line "about the traffic."
-	para "Fight me!"
+	text "I carry the stones"
+	line "for the wall. The"
+	para "wall is the same"
+	line "height every day."
+	para "It's the stones"
+	line "that get lighter."
 	done
 
 DisStreet1Trainer2BeatenText:
-	text "Put me in a very"
-	line "cold lake. I'd"
-	para "like to think"
-	line "about my choices."
+	text "Tell my mother I"
+	line "was a decent"
+	para "brute."
 	done
 
+DisStreet1Trainer2AfterText:
+	text "The wall has seven"
+	line "gates. I guard the"
+	para "third. The fourth"
+	line "is guarded by"
+	para "someone I used to"
+	line "love."
+	done
+
+DisStreet1Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer2:
-	trainer D_BRUTE, 128, EVENT_GEN_DIS_STREET1_2, DisStreet1Trainer2SeenText, DisStreet1Trainer2BeatenText, 0, DisStreet1AfterScript
+	trainer D_BRUTE, 128, EVENT_GEN_DIS_STREET1_2, DisStreet1Trainer2SeenText, DisStreet1Trainer2BeatenText, 0, DisStreet1Trainer2AfterScript
 
 DisStreet1Trainer3SeenText:
-	text "Please take a"
-	line "number. Your"
-	para "number is: pain."
+	text "Boss says hit. I"
+	line "hit. Boss says"
+	para "stop. I hit"
+	line "slower. It's a"
+	para "system."
 	done
 
 DisStreet1Trainer3BeatenText:
-	text "My soul is the"
-	line "property of"
-	para "someone else. Take"
-	line "it up with him."
+	text "I'll lie down. The"
+	line "wall can wait."
+	para "It's been waiting"
+	line "longer than me."
 	done
 
+DisStreet1Trainer3AfterText:
+	text "I've killed four"
+	line "hundred men. I"
+	para "remember six. The"
+	line "rest are an"
+	para "average."
+	done
+
+DisStreet1Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer3:
-	trainer D_BRUTE, 129, EVENT_GEN_DIS_STREET1_3, DisStreet1Trainer3SeenText, DisStreet1Trainer3BeatenText, 0, DisStreet1AfterScript
+	trainer D_BRUTE, 129, EVENT_GEN_DIS_STREET1_3, DisStreet1Trainer3SeenText, DisStreet1Trainer3BeatenText, 0, DisStreet1Trainer3AfterScript
 
 DisStreet1Trainer4SeenText:
-	text "I was a priest."
-	line "I'm still a"
-	para "priest. Dis has a"
-	line "very strict policy"
-	para "on that."
+	text "I'm not damned for"
+	line "what I did. I'm"
+	para "damned for the"
+	line "excuse. It was"
+	para "very elaborate."
 	done
 
 DisStreet1Trainer4BeatenText:
-	text "They'll send me"
-	line "back in a week,"
-	para "freshly burnt."
-	line "It's called"
-	para "customer service."
+	text "Don't be angry."
+	line "I'm sorry. I'm"
+	para "very, very sorry."
+	line "It doesn't help"
+	para "but it's all I"
+	line "have."
 	done
 
+DisStreet1Trainer4AfterText:
+	text "I'd go back and do"
+	line "it again. That's"
+	para "the real sin and"
+	line "nobody has the"
+	para "courage to say it."
+	done
+
+DisStreet1Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer4:
-	trainer D_SINNER, 128, EVENT_GEN_DIS_STREET1_4, DisStreet1Trainer4SeenText, DisStreet1Trainer4BeatenText, 0, DisStreet1AfterScript
+	trainer D_SINNER, 128, EVENT_GEN_DIS_STREET1_4, DisStreet1Trainer4SeenText, DisStreet1Trainer4BeatenText, 0, DisStreet1Trainer4AfterScript
 
 DisStreet1Trainer5SeenText:
-	text "I've been told my"
-	line "attitude is"
-	para "hellish. I took it"
-	line "as a compliment."
+	text "I was somebody in"
+	line "1840. Now I'm a"
+	para "shape. The cold"
+	line "took most of the"
+	para "details. It left"
+	line "the grudges. It"
+	para "knows what's"
+	line "important."
 	done
 
 DisStreet1Trainer5BeatenText:
-	text "Ow. I thought it"
-	line "was impossible to"
-	para "hurt twice."
+	text "Tell my friend I'm"
+	line "sorry. He's three"
+	para "rows ahead. He"
+	line "knows."
 	done
 
+DisStreet1Trainer5AfterText:
+	text "A man from after"
+	line "came down who had"
+	para "betrayed nobody."
+	line "He sat by us for a"
+	para "decade. We said"
+	line "he'd made a"
+	para "mistake. He said"
+	line "so had we."
+	done
+
+DisStreet1Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer5:
-	trainer D_SHADE, 128, EVENT_GEN_DIS_STREET1_5, DisStreet1Trainer5SeenText, DisStreet1Trainer5BeatenText, 0, DisStreet1AfterScript
+	trainer D_SHADE, 128, EVENT_GEN_DIS_STREET1_5, DisStreet1Trainer5SeenText, DisStreet1Trainer5BeatenText, 0, DisStreet1Trainer5AfterScript
 
 DisStreet1Trainer6SeenText:
-	text "I'm a mediocre"
-	line "devil. The good"
-	para "ones got promoted"
-	line "to Judecca. I got"
-	para "a lanyard."
+	text "Order. In this"
+	line "court the verdict"
+	para "comes first. The"
+	line "trial follows when"
+	para "someone has time."
+	line "Usually nobody"
+	para "does."
 	done
 
 DisStreet1Trainer6BeatenText:
-	text "Do you hear"
-	line "screaming? That's"
-	para "the intercom. I'm"
-	line "dead. It's a perk."
+	text "I rule against"
+	line "myself. It's the"
+	para "first fair ruling"
+	line "I've made."
 	done
 
+DisStreet1Trainer6AfterText:
+	text "Every betrayal is"
+	line "a person who"
+	para "changed their mind"
+	line "in a way that cost"
+	para "somebody else. I"
+	line "was a good judge"
+	para "because I was a"
+	line "good traitor."
+	done
+
+DisStreet1Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet1Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet1Trainer6:
-	trainer D_JUDGE, 128, EVENT_GEN_DIS_STREET1_6, DisStreet1Trainer6SeenText, DisStreet1Trainer6BeatenText, 0, DisStreet1AfterScript
+	trainer D_JUDGE, 128, EVENT_GEN_DIS_STREET1_6, DisStreet1Trainer6SeenText, DisStreet1Trainer6BeatenText, 0, DisStreet1Trainer6AfterScript
 
 DisStreet1_MapEvents:
 	db 0, 0 ; filler

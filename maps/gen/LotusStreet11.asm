@@ -73,129 +73,123 @@ LotusStreet11AfterScript:
 	end
 
 LotusStreet11Trainer0SeenText:
-	text "My bathing suit is"
-	line "on backwards. I"
-	para "forgot. That's the"
-	line "whole point of"
-	para "this place."
+	text "I'm not lazy. I'm"
+	line "conserving"
+	para "violence."
 	done
 
 LotusStreet11Trainer0BeatenText:
-	text "They told me"
-	line "defeat is just a"
-	para "sunset with worse"
-	line "lighting. I need a"
-	para "better window."
+	text "That hurt in a"
+	line "place my memory"
+	para "used to live."
 	done
 
 LotusStreet11Trainer0:
 	trainer L_SWIMMERF, 137, EVENT_GEN_LOTUS_STREET11_0, LotusStreet11Trainer0SeenText, LotusStreet11Trainer0BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer1SeenText:
-	text "My therapist is a"
-	line "parrot. It says"
-	para "'Fight.' I trust"
-	line "it."
+	text "I've spent the"
+	line "last month"
+	para "rehearsing this"
+	line "line. I forgot it."
+	para "Fight me."
 	done
 
 LotusStreet11Trainer1BeatenText:
-	text "Please tell the"
-	line "bartender I paid."
-	para "I didn't. Please"
-	line "tell him I did."
+	text "The waves are"
+	line "lovely. They're"
+	para "counting me down."
 	done
 
 LotusStreet11Trainer1:
 	trainer L_LOUNGER, 136, EVENT_GEN_LOTUS_STREET11_1, LotusStreet11Trainer1SeenText, LotusStreet11Trainer1BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer2SeenText:
-	text "My subscription"
-	line "includes a pool,"
-	para "happiness and no"
-	line "memory of my"
-	para "children. Great"
-	line "deal."
+	text "A man once told me"
+	line "I'm too relaxed. I"
+	para "buried him in the"
+	line "sand to prove"
+	para "otherwise."
 	done
 
 LotusStreet11Trainer2BeatenText:
-	text "I'm the"
-	line "instructor. We"
-	para "teach people to"
-	line "take a hit and"
-	para "smile. I'm"
-	line "smiling."
+	text "Honestly, this is"
+	line "the most"
+	para "excitement I've"
+	line "had in a decade."
 	done
 
 LotusStreet11Trainer2:
 	trainer L_LIFEGUARD, 135, EVENT_GEN_LOTUS_STREET11_2, LotusStreet11Trainer2SeenText, LotusStreet11Trainer2BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer3SeenText:
-	text "Everyone talks"
-	line "about the sunset."
-	para "Nobody talks about"
-	line "the sunrise."
-	para "That's when I"
-	line "strike."
+	text "I got a tan, a"
+	line "divorce and an"
+	para "addiction. Fight"
+	line "for the second"
+	para "one."
 	done
 
 LotusStreet11Trainer3BeatenText:
-	text "I paid for peace"
-	line "and got this. I"
-	para "want a refund. Or"
-	line "a hug."
+	text "Don't put me in a"
+	line "box. Put me in a"
+	para "boat. Push it out."
 	done
 
 LotusStreet11Trainer3:
 	trainer L_LIFEGUARD, 136, EVENT_GEN_LOTUS_STREET11_3, LotusStreet11Trainer3SeenText, LotusStreet11Trainer3BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer4SeenText:
-	text "Lotus Coast has a"
-	line "motto. The motto"
-	para "is 'Hush.' You are"
-	line "not hushing."
+	text "They told me"
+	line "paradise had no"
+	para "violence. They"
+	line "didn't say I"
+	para "wasn't violence."
 	done
 
 LotusStreet11Trainer4BeatenText:
-	text "You have such"
-	line "lovely eyes. I"
-	para "wish I could"
-	line "remember the last"
-	para "time I saw them."
+	text "I want a spa day."
+	line "And a lawyer. And"
+	para "a spa lawyer."
 	done
 
 LotusStreet11Trainer4:
 	trainer L_TOURISTF, 134, EVENT_GEN_LOTUS_STREET11_4, LotusStreet11Trainer4SeenText, LotusStreet11Trainer4BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer5SeenText:
-	text "Hold my drink."
-	line "Hold it carefully."
-	para "Hold it until I'm"
-	line "done with you."
+	text "A man from before"
+	line "asked me what a"
+	para "lift is. I showed"
+	line "him. He's still in"
+	para "it. He's very"
+	line "happy and fairly"
+	para "dizzy."
 	done
 
 LotusStreet11Trainer5BeatenText:
-	text "I forgot why I"
-	line "attacked you. Was"
-	para "it money? Love? A"
-	line "parking dispute?"
+	text "Put my cap on the"
+	line "desk. It was a"
+	para "good cap. It was"
+	line "my father's."
 	done
 
 LotusStreet11Trainer5:
 	trainer L_BELLHOP, 129, EVENT_GEN_LOTUS_STREET11_5, LotusStreet11Trainer5SeenText, LotusStreet11Trainer5BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer6SeenText:
-	text "I used to cry. Now"
-	line "I fight. Same"
-	para "thing, fewer"
-	line "tears."
+	text "I haven't been"
+	line "indoors since the"
+	para "Turn. My skin is a"
+	line "warning to all of"
+	para "you. Please look"
+	line "but don't ask."
 	done
 
 LotusStreet11Trainer6BeatenText:
-	text "You've ruined my"
-	line "vacation. Please"
-	para "leave a review."
-	line "Make it five"
-	para "stars."
+	text "My wife is going"
+	line "to hear about"
+	para "this. Which wife?"
+	line "I'll ask later."
 	done
 
 LotusStreet11Trainer6:

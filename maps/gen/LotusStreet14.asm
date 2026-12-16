@@ -36,125 +36,124 @@ LotusStreet14AfterScript:
 	end
 
 LotusStreet14Trainer0SeenText:
-	text "Do you know how"
-	line "long I've been"
-	para "waiting for a"
-	line "worthy opponent?"
-	para "Eleven coconuts'"
-	line "worth."
+	text "The towels are"
+	line "free. The robes"
+	para "are free. The"
+	line "shame is on the"
+	para "house."
 	done
 
 LotusStreet14Trainer0BeatenText:
-	text "Hey, it's nice"
-	line "here. The sky. The"
-	para "sand. The sudden"
-	line "lack of pulse."
+	text "Oh no. I'm fading."
+	line "Please move the"
+	para "umbrella."
 	done
 
 LotusStreet14Trainer0:
 	trainer L_SUNBATHER, 136, EVENT_GEN_LOTUS_STREET14_0, LotusStreet14Trainer0SeenText, LotusStreet14Trainer0BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer1SeenText:
-	text "A seagull stole my"
-	line "lunch and my"
-	para "dignity. Please"
-	line "restore at least"
-	para "one."
+	text "I drink to forget."
+	line "I'm now very good"
+	para "at forgetting the"
+	line "rules."
 	done
 
 LotusStreet14Trainer1BeatenText:
-	text "The sunset is"
-	line "early today. I"
-	para "think that's me."
+	text "This is why I"
+	line "stopped"
+	para "remembering"
+	line "things. They keep"
+	para "happening."
 	done
 
 LotusStreet14Trainer1:
 	trainer L_SWIMMERM, 138, EVENT_GEN_LOTUS_STREET14_1, LotusStreet14Trainer1SeenText, LotusStreet14Trainer1BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer2SeenText:
-	text "I had a dream"
-	line "you'd show up. I"
-	para "woke up angry"
-	line "about it."
+	text "We are all very"
+	line "relaxed here."
+	para "Relaxed people are"
+	line "very efficient"
+	para "fighters."
 	done
 
 LotusStreet14Trainer2BeatenText:
-	text "That was the best"
-	line "time I've had in"
-	para "years. Please do"
-	line "it again. No,"
-	para "don't."
+	text "Oof. I'm moving to"
+	line "the mountains."
+	para "Forever. Starting"
+	line "after this nap."
 	done
 
 LotusStreet14Trainer2:
 	trainer L_SWIMMERF, 142, EVENT_GEN_LOTUS_STREET14_2, LotusStreet14Trainer2SeenText, LotusStreet14Trainer2BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer3SeenText:
-	text "Everything is all"
-	line "inclusive here."
-	para "Even the regret."
+	text "Don't mind me. I'm"
+	line "just tanned and"
+	para "furious."
 	done
 
 LotusStreet14Trainer3BeatenText:
-	text "Don't take it"
-	line "personally. I"
-	para "treat everyone"
-	line "this way. Mostly I"
-	para "forget them after."
+	text "My last wish is a"
+	line "mango. Somebody. A"
+	para "mango."
 	done
 
 LotusStreet14Trainer3:
 	trainer L_TOURISTF, 135, EVENT_GEN_LOTUS_STREET14_3, LotusStreet14Trainer3SeenText, LotusStreet14Trainer3BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer4SeenText:
-	text "Stay awhile! Stay"
-	line "forever! I've been"
-	para "told to say that."
-	line "I don't know by"
-	para "whom."
+	text "I carry bags. In"
+	line "the Marina wing"
+	para "they're from 2060"
+	line "and weigh nothing."
+	para "In the Baths"
+	line "they're from 40 AD"
+	para "and weigh what"
+	line "you'd think."
 	done
 
 LotusStreet14Trainer4BeatenText:
-	text "I remember"
-	line "something. It's"
-	para "awful. Quick,"
-	line "someone hand me a"
-	para "drink."
+	text "I never wanted to"
+	line "win. I just wanted"
+	para "to be near the"
+	line "water."
 	done
 
 LotusStreet14Trainer4:
 	trainer L_BELLHOP, 131, EVENT_GEN_LOTUS_STREET14_4, LotusStreet14Trainer4SeenText, LotusStreet14Trainer4BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer5SeenText:
-	text "Sand in my shoes."
-	line "Sand in my soul."
-	para "Sand in my last"
-	line "will and"
-	para "testament."
+	text "Every day is"
+	line "Tuesday here. It's"
+	para "wonderful. I hate"
+	line "Tuesdays."
 	done
 
 LotusStreet14Trainer5BeatenText:
-	text "Another one down."
-	line "The beach is full"
-	para "of us."
+	text "I paid a lot to"
+	line "have no regrets. I"
+	para "feel something"
+	line "suspiciously like"
+	para "regret."
 	done
 
 LotusStreet14Trainer5:
 	trainer L_SUNBATHER, 137, EVENT_GEN_LOTUS_STREET14_5, LotusStreet14Trainer5SeenText, LotusStreet14Trainer5BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer6SeenText:
-	text "Do you know how"
-	line "long I've been"
-	para "waiting for a"
-	line "worthy opponent?"
-	para "Eleven coconuts'"
-	line "worth."
+	text "Another tourist."
+	line "Another reason to"
+	para "lower the room"
+	line "rate."
 	done
 
 LotusStreet14Trainer6BeatenText:
-	text "I'd call the cops"
-	line "but I used to be"
-	para "one. I forgot."
+	text "Look at that. The"
+	line "sunset. I haven't"
+	para "seen one in years."
+	line "Thank you."
 	done
 
 LotusStreet14Trainer6:

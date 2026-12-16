@@ -36,121 +36,132 @@ DisStreet9AfterScript:
 	end
 
 DisStreet9Trainer0SeenText:
-	text "I die for"
-	line "FINNEGAN, for the"
-	para "loop, and for the"
-	line "discount. Mostly"
-	para "the discount."
+	text "Time in Dis is"
+	line "paperwork. Every"
+	para "ward keeps its own"
+	line "hour. I keep the"
+	para "master clock. It's"
+	line "wrong in all of"
+	para "them."
 	done
 
 DisStreet9Trainer0BeatenText:
-	text "Damn. Technically"
-	line "that's redundant."
-	para "I'm already"
-	line "damned. Now I'm"
-	para "damned twice."
+	text "I thought I'd be"
+	line "better at this. I"
+	para "was a gladiator"
+	line "once. Briefly. In"
+	para "accounting."
 	done
 
 DisStreet9Trainer0:
 	trainer D_MAGISTRATE, 130, EVENT_GEN_DIS_STREET9_0, DisStreet9Trainer0SeenText, DisStreet9Trainer0BeatenText, 0, DisStreet9AfterScript
 
 DisStreet9Trainer1SeenText:
-	text "I was put with the"
-	line "heretics. They"
-	para "have better"
-	line "snacks."
+	text "I have keys to"
+	line "every cell. None"
+	para "of the locks work."
+	line "It keeps the gates"
+	para "honest."
 	done
 
 DisStreet9Trainer1BeatenText:
-	text "The flame goes"
-	line "out. A candle in a"
-	para "cave. Wait."
-	line "There's the"
-	para "bottom."
+	text "You've sent me to"
+	line "a better place."
+	para "It's got a"
+	line "different smell."
 	done
 
 DisStreet9Trainer1:
 	trainer D_WARDEN, 131, EVENT_GEN_DIS_STREET9_1, DisStreet9Trainer1SeenText, DisStreet9Trainer1BeatenText, 0, DisStreet9AfterScript
 
 DisStreet9Trainer2SeenText:
-	text "I deserve it. I"
-	line "really do. Please"
-	para "hit me anyway."
+	text "I've been told my"
+	line "attitude is"
+	para "hellish. I took it"
+	line "as a compliment."
 	done
 
 DisStreet9Trainer2BeatenText:
-	text "Hell, hell, hell."
-	line "That's the entire"
-	para "sermon. Class"
-	line "dismissed."
+	text "I'll hold the"
+	line "door. You'll want"
+	para "to go through it."
+	line "Or not."
 	done
 
 DisStreet9Trainer2:
 	trainer D_BRUTE, 134, EVENT_GEN_DIS_STREET9_2, DisStreet9Trainer2SeenText, DisStreet9Trainer2BeatenText, 0, DisStreet9AfterScript
 
 DisStreet9Trainer3SeenText:
-	text "My cousin is"
-	line "Satan. He doesn't"
-	para "call. He doesn't"
-	line "write. He does"
-	para "collect."
+	text "I'm a mediocre"
+	line "devil. The good"
+	para "ones got promoted"
+	line "to Judecca. I got"
+	para "a lanyard."
 	done
 
 DisStreet9Trainer3BeatenText:
-	text "Take my coat. It"
-	line "has a hole in it."
-	para "And a body."
+	text "Pain is just"
+	line "information that"
+	para "hasn't been"
+	line "invoiced yet."
 	done
 
 DisStreet9Trainer3:
 	trainer D_DAMNED, 130, EVENT_GEN_DIS_STREET9_3, DisStreet9Trainer3SeenText, DisStreet9Trainer3BeatenText, 0, DisStreet9AfterScript
 
 DisStreet9Trainer4SeenText:
-	text "My boss has a"
-	line "pitchfork and a"
-	para "clipboard. He's a"
-	line "stickler for both."
+	text "I work in Intake."
+	line "Everyone's from a"
+	para "different century."
+	line "Same sin,"
+	para "different excuses."
+	line "The excuses get"
+	para "longer."
 	done
 
 DisStreet9Trainer4BeatenText:
-	text "I thought the end"
-	line "would hurt more."
-	para "It's a gentle"
-	line "burn."
+	text "Down is up. The"
+	line "lake is a river. I"
+	para "see FINNEGAN. He's"
+	line "waving. He's also"
+	para "a typo."
 	done
 
 DisStreet9Trainer4:
 	trainer D_IMP, 132, EVENT_GEN_DIS_STREET9_4, DisStreet9Trainer4SeenText, DisStreet9Trainer4BeatenText, 0, DisStreet9AfterScript
 
 DisStreet9Trainer5SeenText:
-	text "My wife is"
-	line "upstairs. I'm"
-	para "downstairs. It's"
-	line "the happiest we've"
-	para "been."
+	text "I drift. I have no"
+	line "hand to hold a"
+	para "sword. It's a"
+	line "relief. It's the"
+	para "first rest I've"
+	line "had."
 	done
 
 DisStreet9Trainer5BeatenText:
-	text "I'll see you at"
-	line "the next circle."
-	para "I'll be the one in"
-	line "the dumpster."
+	text "I won't tell"
+	line "anyone. Nobody"
+	para "will believe me."
+	line "They never do."
 	done
 
 DisStreet9Trainer5:
 	trainer D_SPECTRE, 129, EVENT_GEN_DIS_STREET9_5, DisStreet9Trainer5SeenText, DisStreet9Trainer5BeatenText, 0, DisStreet9AfterScript
 
 DisStreet9Trainer6SeenText:
-	text "I have a dozen"
-	line "personalities. All"
-	para "of them hate you."
+	text "I'm here for lust."
+	line "It's cold down"
+	para "here. I'm very"
+	line "disappointed."
 	done
 
 DisStreet9Trainer6BeatenText:
-	text "Cocytus is cold."
-	line "Cold is a fact."
-	para "You're a fact. A"
-	line "cold, brutal fact."
+	text "I'll wait for you."
+	line "I have an"
+	para "eternity. Thank"
+	line "you for the time"
+	para "off."
 	done
 
 DisStreet9Trainer6:
@@ -174,8 +185,8 @@ DisStreet9_MapEvents:
 	object_event  5,  8, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer0, -1
 	object_event  5, 13, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer1, -1
 	object_event 11, 14, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer2, -1
-	object_event 17, 16, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer3, -1
-	object_event 17, 21, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer4, -1
+	object_event 17, 16, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer3, -1
+	object_event 17, 21, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer4, -1
 	object_event 23, 27, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer5, -1
 	object_event 29, 20, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer6, -1
 

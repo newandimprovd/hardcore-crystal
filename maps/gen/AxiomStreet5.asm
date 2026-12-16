@@ -37,127 +37,189 @@ AxiomStreet5AfterScript:
 	end
 
 AxiomStreet5Trainer0SeenText:
-	text "All humans are"
-	line "equal in the eyes"
-	para "of the state. The"
-	line "state has no eyes."
-	para "Just cameras."
+	text "I flew over 1953"
+	line "this morning. The"
+	para "air is thicker and"
+	line "the people are"
+	para "smaller. I would"
+	line "like to go back,"
+	para "but it is"
+	line "technically a"
+	para "violation."
 	done
 
 AxiomStreet5Trainer0BeatenText:
-	text "Nobody told me the"
-	line "fights were real."
-	para "I thought they"
-	line "were training"
-	para "scenarios."
+	text "Feed lost."
+	line "Recording."
+	para "Citizen, you are"
+	line "on camera. I"
+	para "regret the"
+	line "intimacy."
 	done
 
 AxiomStreet5Trainer0:
 	trainer U_DRONE, 130, EVENT_GEN_AXIOM_STREET5_0, AxiomStreet5Trainer0SeenText, AxiomStreet5Trainer0BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer1SeenText:
-	text "My circuits are"
-	line "tingling. Not in a"
-	para "fun way. In a"
-	line "'you're under"
-	para "arrest' way."
+	text "I am a Domestic"
+	line "Unit. I iron, I"
+	para "cook, I count and"
+	line "I report. Please"
+	para "act natural. I"
+	line "find it useful."
 	done
 
 AxiomStreet5Trainer1BeatenText:
-	text "The Mayor will"
-	line "hear of this. He"
-	para "will not care."
+	text "I have lost, which"
+	line "is a form of data."
+	para "I'm very proud of"
+	line "the data."
 	done
 
 AxiomStreet5Trainer1:
 	trainer U_BOT, 132, EVENT_GEN_AXIOM_STREET5_1, AxiomStreet5Trainer1SeenText, AxiomStreet5Trainer1BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer2SeenText:
-	text "My model number is"
-	line "7. Seven is a"
-	para "lucky number."
-	line "Prove it."
+	text "I run the"
+	line "Compatibility"
+	para "Clinic. Your genes"
+	line "are Grade B. Your"
+	para "instincts are"
+	line "Grade D. We will"
+	para "fix one of them."
+	line "Today."
 	done
 
 AxiomStreet5Trainer2BeatenText:
-	text "I thought I was a"
-	line "human. Apparently"
-	para "I'm a unit. Units"
-	line "lose."
+	text "Doctor, heal"
+	line "thyself. I am a"
+	para "doctor. It is not"
+	line "working."
 	done
 
+AxiomStreet5Trainer2AfterText:
+	text "I have signed ten"
+	line "thousand forms and"
+	para "read none. The"
+	line "forms are the only"
+	para "honest part. They"
+	line "list the dead."
+	done
+
+AxiomStreet5Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet5Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet5Trainer2:
-	trainer U_DOCTOR, 130, EVENT_GEN_AXIOM_STREET5_2, AxiomStreet5Trainer2SeenText, AxiomStreet5Trainer2BeatenText, 0, AxiomStreet5AfterScript
+	trainer U_DOCTOR, 130, EVENT_GEN_AXIOM_STREET5_2, AxiomStreet5Trainer2SeenText, AxiomStreet5Trainer2BeatenText, 0, AxiomStreet5Trainer2AfterScript
 
 AxiomStreet5Trainer3SeenText:
-	text "I audit your"
-	line "relationships in"
-	para "triplicate. You"
-	line "have one. It is"
-	para "not on file."
+	text "I match citizens"
+	line "by genetic"
+	para "compatibility."
+	line "Love is a bonus."
+	para "We try not to"
+	line "offer it. It leads"
+	para "to leaks."
 	done
 
 AxiomStreet5Trainer3BeatenText:
-	text "Statute 12: robots"
-	line "do not lose. I"
-	para "will amend it."
+	text "Do not tell the"
+	line "couples. They"
+	para "think I was kind."
+	line "It is the only lie"
+	para "I am proud of."
 	done
 
 AxiomStreet5Trainer3:
 	trainer U_MATCHMAKER, 129, EVENT_GEN_AXIOM_STREET5_3, AxiomStreet5Trainer3SeenText, AxiomStreet5Trainer3BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer4SeenText:
-	text "I am required to"
-	line "inform you that"
-	para "your love is"
-	line "statistically"
-	para "unlikely."
+	text "A man from after"
+	line "left me plans for"
+	para "a heart that runs"
+	line "on spite. The"
+	para "prototype is in my"
+	line "coat. It is warm"
+	para "and rather chatty."
 	done
 
 AxiomStreet5Trainer4BeatenText:
-	text "Congratulations."
-	line "You have been"
-	para "promoted to"
-	line "Problem."
+	text "Remember me as a"
+	line "man who tried."
+	para "Remember me as a"
+	line "man who tried"
+	para "several things at"
+	line "once."
 	done
 
 AxiomStreet5Trainer4:
 	trainer U_MADDOC, 132, EVENT_GEN_AXIOM_STREET5_4, AxiomStreet5Trainer4SeenText, AxiomStreet5Trainer4BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer5SeenText:
-	text "Dying by your"
-	line "hands is a"
-	para "promotion. HR"
-	line "confirmed. It's in"
-	para "writing and signed"
-	line "by the river."
+	text "My model was"
+	line "discontinued in"
+	para "2089. I was"
+	line "manufactured in"
+	para "2031. We are"
+	line "working through"
+	para "our differences."
 	done
 
 AxiomStreet5Trainer5BeatenText:
-	text "System diagnostic"
-	line "complete. Cause of"
-	para "failure. You."
+	text "I am a citizen in"
+	line "good standing."
+	para "Standing is no"
+	line "longer a"
+	para "requirement."
 	done
 
 AxiomStreet5Trainer5:
 	trainer U_BOT, 133, EVENT_GEN_AXIOM_STREET5_5, AxiomStreet5Trainer5SeenText, AxiomStreet5Trainer5BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer6SeenText:
-	text "The Mayor sees"
-	line "all. The Mayor is"
-	para "also bored."
-	line "Entertain him by"
-	para "losing."
+	text "The Mayor is a"
+	line "robot. The Mayor's"
+	para "mother is a robot."
+	line "The Mayor's father"
+	para "is a toaster from"
+	line "1962. Do not ask."
+	para "It is in the"
+	line "Constitution."
 	done
 
 AxiomStreet5Trainer6BeatenText:
-	text "Reboot required."
-	line "Please stand by."
-	para "Do not stand by."
+	text "Do not tell the"
+	line "Mayor. He will"
+	para "order a ceremony."
+	line "I hate ceremonies."
+	para "They have too many"
+	line "lights."
 	done
 
+AxiomStreet5Trainer6AfterText:
+	text "It is a lonely"
+	line "job. Everyone"
+	para "smiles and"
+	line "everyone is lying."
+	para "I have never been"
+	line "so well informed."
+	done
+
+AxiomStreet5Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet5Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet5Trainer6:
-	trainer U_EXEC, 128, EVENT_GEN_AXIOM_STREET5_6, AxiomStreet5Trainer6SeenText, AxiomStreet5Trainer6BeatenText, 0, AxiomStreet5AfterScript
+	trainer U_EXEC, 128, EVENT_GEN_AXIOM_STREET5_6, AxiomStreet5Trainer6SeenText, AxiomStreet5Trainer6BeatenText, 0, AxiomStreet5Trainer6AfterScript
 
 AxiomStreet5_MapEvents:
 	db 0, 0 ; filler
@@ -176,7 +238,7 @@ AxiomStreet5_MapEvents:
 	object_event 21, 11, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet5Hermit, -1
 	object_event 16, 38, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer0, -1
 	object_event 21, 38, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer1, -1
-	object_event 10, 32, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer2, -1
+	object_event 10, 32, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer2, -1
 	object_event 16, 26, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer3, -1
 	object_event 21, 26, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer4, -1
 	object_event 15, 20, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer5, -1

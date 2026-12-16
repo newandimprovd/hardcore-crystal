@@ -123,107 +123,250 @@ TitheRoadAfterScript:
 	end
 
 TitheRoadTrainer0SeenText:
-	text "Sunday is the day"
-	line "of rest. Today is"
-	para "Tuesday. Rest in"
-	line "pieces."
+	text "I don't hit"
+	line "people. I escort"
+	para "them into pain."
+	line "This way. Mind the"
+	para "tram, it's from"
+	line "1911 and won't"
+	para "stop for you."
 	done
 
 TitheRoadTrainer0BeatenText:
-	text "That was"
-	line "unprofessional. Of"
-	para "me. I'll write it"
-	line "up."
+	text "The strange thing"
+	line "is I feel nothing."
+	para "I assumed the"
+	line "pension would be"
+	para "in there"
+	line "somewhere, in 1974"
+	para "or 2031."
 	done
 
+TitheRoadTrainer0AfterText:
+	text "Evidence has a"
+	line "half life. Ours is"
+	para "about forty"
+	line "minutes, usually"
+	para "by the river."
+	line "Parish minutes, so"
+	para "longer."
+	done
+
+TitheRoadTrainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheRoadTrainer0:
-	trainer T_COP, 128, EVENT_GEN_TITHE_ROAD_0, TitheRoadTrainer0SeenText, TitheRoadTrainer0BeatenText, 0, TitheRoadAfterScript
+	trainer T_COP, 128, EVENT_GEN_TITHE_ROAD_0, TitheRoadTrainer0SeenText, TitheRoadTrainer0BeatenText, 0, TitheRoadTrainer0AfterScript
 
 TitheRoadTrainer1SeenText:
-	text "Is it a sin to"
-	line "enjoy this? Asking"
-	para "for the whole"
-	line "block."
+	text "The ones from"
+	line "before ask for a"
+	para "priest. The ones"
+	line "from after ask the"
+	para "glass to hold"
+	line "their hand. I give"
+	para "them a pillow"
+	line "either way."
 	done
 
 TitheRoadTrainer1BeatenText:
-	text "I forgive you."
-	line "It's a reflex. I"
-	para "forgive everyone I"
-	line "can't afford to"
-	para "fight."
+	text "A pillow, please."
+	line "It's the only"
+	para "mercy in the"
+	line "building that's"
+	para "the same in every"
+	line "century and has no"
+	para "fee."
 	done
 
+TitheRoadTrainer1AfterText:
+	text "I washed the"
+	line "bodies for twenty"
+	para "years, of every"
+	line "century. Nobody"
+	para "washes mine."
+	line "That's the"
+	para "contract."
+	done
+
+TitheRoadTrainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheRoadTrainer1:
-	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadAfterScript
+	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadTrainer1AfterScript
 
 TitheRoadTrainer2SeenText:
-	text "My ex took the"
-	line "apartment, the dog"
-	para "and my will. I"
-	line "kept the team."
+	text "I seize your"
+	line "property in"
+	para "Lowtown time and"
+	line "write the receipt"
+	para "in Midtown time."
+	line "The receipt is"
+	para "dated before I met"
+	line "you. Very clean."
 	done
 
 TitheRoadTrainer2BeatenText:
-	text "Funny. I always"
-	line "thought the fall"
-	para "would hurt more."
+	text "I always wondered"
+	line "who would arrest"
+	para "me. It's a relief"
+	line "to find out it's"
+	para "weather."
 	done
 
+TitheRoadTrainer2AfterText:
+	text "My badge is real"
+	line "and my gun is"
+	para "real. My reasons"
+	line "are from after."
+	para "I'm told I'll have"
+	line "them by Thursday."
+	done
+
+TitheRoadTrainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheRoadTrainer2:
-	trainer T_COP, 129, EVENT_GEN_TITHE_ROAD_2, TitheRoadTrainer2SeenText, TitheRoadTrainer2BeatenText, 0, TitheRoadAfterScript
+	trainer T_COP, 129, EVENT_GEN_TITHE_ROAD_2, TitheRoadTrainer2SeenText, TitheRoadTrainer2BeatenText, 0, TitheRoadTrainer2AfterScript
 
 TitheRoadTrainer3SeenText:
-	text "I'm not corrupt."
-	line "I'm just very good"
-	para "at accepting"
-	line "gifts. Hand it"
-	para "over."
+	text "The nuns from"
+	line "before wear the"
+	para "long habit. The"
+	line "nuns from after"
+	para "wear the short one"
+	line "and carry a taser."
+	para "We share the"
+	line "chapel."
 	done
 
 TitheRoadTrainer3BeatenText:
-	text "Hail Mary. Full of"
-	line "grace. Not full of"
-	para "luck."
+	text "Ah. So the Lord"
+	line "does have a sense"
+	para "of humor. It's the"
+	line "cruel kind. I've"
+	para "missed it."
 	done
 
+TitheRoadTrainer3AfterText:
+	text "You hit a nun."
+	line "It's one of the"
+	para "three sins even"
+	line "the sinners won't"
+	para "forgive in any"
+	line "century. The other"
+	para "two are tax and"
+	line "decency."
+	done
+
+TitheRoadTrainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheRoadTrainer3:
-	trainer T_NUN, 128, EVENT_GEN_TITHE_ROAD_3, TitheRoadTrainer3SeenText, TitheRoadTrainer3BeatenText, 0, TitheRoadAfterScript
+	trainer T_NUN, 128, EVENT_GEN_TITHE_ROAD_3, TitheRoadTrainer3SeenText, TitheRoadTrainer3BeatenText, 0, TitheRoadTrainer3AfterScript
 
 TitheRoadTrainer4SeenText:
-	text "I've read the last"
-	line "page. It says you"
-	para "come for us. Make"
-	line "it quick. Make it"
-	para "theological."
+	text "Life here is"
+	line "nasty, brutish and"
+	para "short. The ones"
+	line "from before say it"
+	para "was worse. The"
+	line "ones from after"
+	para "say it gets"
+	line "shorter. I supply"
+	para "the short."
 	done
 
 TitheRoadTrainer4BeatenText:
-	text "Heaven rejected my"
-	line "application twice."
-	para "Maybe you can pull"
-	line "strings."
+	text "Huh. So that's"
+	line "what the feeling's"
+	para "called. I'd always"
+	line "heard it was"
+	para "worse."
 	done
 
+TitheRoadTrainer4AfterText:
+	text "The cops take my"
+	line "money on the"
+	para "corner and the"
+	line "church takes it on"
+	para "Sundays. Thirty"
+	line "hours of Sunday."
+	para "I'm the only"
+	line "honest tax in"
+	para "town."
+	done
+
+TitheRoadTrainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheRoadTrainer4:
-	trainer T_THUG, 128, EVENT_GEN_TITHE_ROAD_4, TitheRoadTrainer4SeenText, TitheRoadTrainer4BeatenText, 0, TitheRoadAfterScript
+	trainer T_THUG, 128, EVENT_GEN_TITHE_ROAD_4, TitheRoadTrainer4SeenText, TitheRoadTrainer4BeatenText, 0, TitheRoadTrainer4AfterScript
 
 TitheRoadTrainer5SeenText:
-	text "I saw you stare at"
-	line "my Pokemon."
-	para "That'll be forty"
-	line "dollars."
+	text "I walk because"
+	line "standing still is"
+	para "where they get"
+	line "you. I've been"
+	para "walking since"
+	line "before the Turn."
+	para "The Turn's still"
+	line "where I left it."
 	done
 
 TitheRoadTrainer5BeatenText:
-	text "Look at that. A"
-	line "man down and a"
-	para "city that doesn't"
-	line "care. A postcard."
+	text "Good place for it."
+	line "There's a crack in"
+	para "the pavement here"
+	line "that I know by"
+	para "name."
 	done
 
+TitheRoadTrainer5AfterText:
+	text "The road goes on."
+	line "It's the one thing"
+	para "in the city that's"
+	line "the same age at"
+	para "both ends. I'm"
+	line "told it ends at"
+	para "the sea."
+	done
+
+TitheRoadTrainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheRoadTrainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheRoadTrainer5:
-	trainer T_DRIFTER, 128, EVENT_GEN_TITHE_ROAD_5, TitheRoadTrainer5SeenText, TitheRoadTrainer5BeatenText, 0, TitheRoadAfterScript
+	trainer T_DRIFTER, 128, EVENT_GEN_TITHE_ROAD_5, TitheRoadTrainer5SeenText, TitheRoadTrainer5BeatenText, 0, TitheRoadTrainer5AfterScript
 
 TitheRoad_MapEvents:
 	db 0, 0 ; filler
@@ -240,11 +383,11 @@ TitheRoad_MapEvents:
 
 	def_object_events
 	object_event 10, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheRoadPickup, EVENT_GEN_TITHE_ROAD_PICKUP
-	object_event  7, 21, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheRoadGiftHermit, -1
+	object_event  7, 21, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheRoadGiftHermit, -1
 	object_event  4, 32, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer0, -1
-	object_event  9, 32, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer1, -1
+	object_event  9, 32, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer1, -1
 	object_event 10, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer2, -1
-	object_event 21, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer3, -1
+	object_event 21, 20, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer3, -1
 	object_event 18, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer4, -1
-	object_event 23, 14, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer5, -1
+	object_event 23, 14, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer5, -1
 

@@ -71,122 +71,132 @@ LotusStreet8AfterScript:
 	end
 
 LotusStreet8Trainer0SeenText:
-	text "I haven't worked"
-	line "in eleven years."
-	para "This is the first"
-	line "thing I've wanted"
-	para "to do."
+	text "I used to be an"
+	line "executive in the"
+	para "Union. Now I do"
+	line "nothing. It's the"
+	para "first career with"
+	line "satisfying"
+	para "results."
 	done
 
 LotusStreet8Trainer0BeatenText:
-	text "I can see the"
-	line "whole coast from"
-	para "here. It's really"
-	line "something."
+	text "Fine. I've done"
+	line "nothing for twenty"
+	para "years. I may as"
+	line "well do this."
 	done
 
 LotusStreet8Trainer0:
 	trainer L_BEACHBUM, 129, EVENT_GEN_LOTUS_STREET8_0, LotusStreet8Trainer0SeenText, LotusStreet8Trainer0BeatenText, 0, LotusStreet8AfterScript
 
 LotusStreet8Trainer1SeenText:
-	text "This coast has"
-	line "seen a thousand of"
-	para "you. A thousand of"
-	line "you are in the"
-	para "sand."
+	text "I run the Wellness"
+	line "wing. We treat"
+	para "every complaint in"
+	line "every century. The"
+	para "cure is always the"
+	line "same. Rest, and"
+	para "the bill."
 	done
 
 LotusStreet8Trainer1BeatenText:
-	text "This is the worst"
-	line "relapse of my"
-	para "life. I feel"
-	line "awake."
+	text "Everything is"
+	line "fine. There's just"
+	para "a bit of ocean in"
+	line "my lungs."
 	done
 
 LotusStreet8Trainer1:
 	trainer L_CLINICIAN, 131, EVENT_GEN_LOTUS_STREET8_1, LotusStreet8Trainer1SeenText, LotusStreet8Trainer1BeatenText, 0, LotusStreet8AfterScript
 
 LotusStreet8Trainer2SeenText:
-	text "I came here to die"
-	line "peacefully. Now"
-	para "you're making it"
-	line "difficult."
+	text "I'm working on my"
+	line "tan in the"
+	para "Season's sun. Same"
+	line "sun as last year,"
+	para "same as next. It's"
+	line "the one thing here"
+	para "that keeps its"
+	line "word."
 	done
 
 LotusStreet8Trainer2BeatenText:
-	text "I told myself I'd"
-	line "be a fighter. I"
-	para "told myself a lot"
-	line "of things."
+	text "Turn me. I'd like"
+	line "to be even."
 	done
 
 LotusStreet8Trainer2:
 	trainer L_SUNBATHER, 130, EVENT_GEN_LOTUS_STREET8_2, LotusStreet8Trainer2SeenText, LotusStreet8Trainer2BeatenText, 0, LotusStreet8AfterScript
 
 LotusStreet8Trainer3SeenText:
-	text "I forgot why I'm"
-	line "angry. Now I'm"
-	para "angry about that."
+	text "Oh good, a"
+	line "visitor. I'll show"
+	para "you the grief"
+	line "clinic. Right"
+	para "after I wreck you."
 	done
 
 LotusStreet8Trainer3BeatenText:
-	text "Oh no. I'm fading."
-	line "Please move the"
-	para "umbrella."
+	text "I forgive you. And"
+	line "you owe me a tab."
+	para "And a smoothie."
 	done
 
 LotusStreet8Trainer3:
 	trainer L_LIFEGUARD, 133, EVENT_GEN_LOTUS_STREET8_3, LotusStreet8Trainer3SeenText, LotusStreet8Trainer3BeatenText, 0, LotusStreet8AfterScript
 
 LotusStreet8Trainer4SeenText:
-	text "I am here for a"
-	line "good time and a"
-	para "better death,"
-	line "courtesy of"
-	para "FINNEGAN's wake."
-	line "Shall we?"
+	text "I sleep on the"
+	line "sand. The sand is"
+	para "from three"
+	line "centuries. It's"
+	para "very warm and"
+	line "nobody asks for"
+	para "rent. It's the"
+	line "nearest thing to"
+	para "socialism."
 	done
 
 LotusStreet8Trainer4BeatenText:
-	text "This is why I"
-	line "stopped"
-	para "remembering"
-	line "things. They keep"
-	para "happening."
+	text "I forgot to be"
+	line "good at this. Rain"
+	para "check."
 	done
 
 LotusStreet8Trainer4:
 	trainer L_BEACHBUM, 130, EVENT_GEN_LOTUS_STREET8_4, LotusStreet8Trainer4SeenText, LotusStreet8Trainer4BeatenText, 0, LotusStreet8AfterScript
 
 LotusStreet8Trainer5SeenText:
-	text "Welcome to"
-	line "paradise. We have"
-	para "a no refund"
-	line "policy."
+	text "Relax. I'm only"
+	line "going to hit you a"
+	para "little. Then a"
+	line "lot. Then a little"
+	para "again."
 	done
 
 LotusStreet8Trainer5BeatenText:
-	text "Oof. I'm moving to"
-	line "the mountains."
-	para "Forever. Starting"
-	line "after this nap."
+	text "The sea washes"
+	line "away everything"
+	para "except the bill."
 	done
 
 LotusStreet8Trainer5:
 	trainer L_LOUNGER, 134, EVENT_GEN_LOTUS_STREET8_5, LotusStreet8Trainer5SeenText, LotusStreet8Trainer5BeatenText, 0, LotusStreet8AfterScript
 
 LotusStreet8Trainer6SeenText:
-	text "Are you here for"
-	line "the memory"
-	para "massage? No? Then"
-	line "you're here for"
-	para "the other thing."
+	text "Sun is the only"
+	line "religion that"
+	para "gives something"
+	line "back. It isn't"
+	para "much. It's a glow."
 	done
 
 LotusStreet8Trainer6BeatenText:
-	text "My last wish is a"
-	line "mango. Somebody. A"
-	para "mango."
+	text "I lost? Excellent."
+	line "I'll forget it by"
+	para "the time I leave"
+	line "this sentence."
 	done
 
 LotusStreet8Trainer6:

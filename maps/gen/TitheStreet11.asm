@@ -42,121 +42,184 @@ TitheStreet11AfterScript:
 	end
 
 TitheStreet11Trainer0SeenText:
-	text "I learned"
-	line "everything I know"
-	para "in a church"
-	line "basement. Mostly"
-	para "about the"
-	line "basement."
+	text "My ex took the"
+	line "apartment, the dog"
+	para "and my will. I"
+	line "kept the team."
 	done
 
 TitheStreet11Trainer0BeatenText:
-	text "I confessed"
-	line "everything. The"
-	para "priest laughed. He"
-	line "said it wasn't"
-	para "enough."
+	text "Look at that. A"
+	line "man down and a"
+	para "city that doesn't"
+	line "care. A postcard."
 	done
 
 TitheStreet11Trainer0:
 	trainer T_COP, 142, EVENT_GEN_TITHE_STREET11_0, TitheStreet11Trainer0SeenText, TitheStreet11Trainer0BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer1SeenText:
-	text "I eat tourists."
-	line "Figuratively."
-	para "Mostly."
+	text "I used to believe."
+	line "It was exhausting."
+	para "This is better."
+	line "It's a job with"
+	para "candles and a very"
+	line "good alarm clock."
 	done
 
 TitheStreet11Trainer1BeatenText:
-	text "Hold my hand. No."
-	line "The other one."
-	para "Never mind, that"
-	line "one's gone."
+	text "Last rites, last"
+	line "rites. Somebody"
+	para "fetch a priest. A"
+	line "priest from"
+	para "before, if"
+	line "possible. They"
+	para "actually mean it."
 	done
 
 TitheStreet11Trainer1:
 	trainer T_PRIEST, 135, EVENT_GEN_TITHE_STREET11_1, TitheStreet11Trainer1SeenText, TitheStreet11Trainer1BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer2SeenText:
-	text "This street has a"
-	line "collection plate."
-	para "You are the"
-	line "collection."
+	text "A recession is"
+	line "when the poor get"
+	para "noticed. In the"
+	line "Parish it runs"
+	para "thirty hours a"
+	line "day, so it feels"
+	para "longer."
 	done
 
 TitheStreet11Trainer2BeatenText:
-	text "I want a refund on"
-	line "my childhood."
+	text "I'll be in the"
+	line "vestibule, weeping"
+	para "professionally."
 	done
 
 TitheStreet11Trainer2:
 	trainer T_SUIT, 137, EVENT_GEN_TITHE_STREET11_2, TitheStreet11Trainer2SeenText, TitheStreet11Trainer2BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer3SeenText:
-	text "I would offer you"
-	line "a pamphlet, but"
-	para "I'd rather offer"
-	line "you a beating."
+	text "Debt is the only"
+	line "sacrament that"
+	para "compounds. Baptism"
+	line "fades. A good"
+	para "mortgage grows in"
+	line "the dark, under a"
+	para "glass tower from"
+	line "next year."
 	done
 
 TitheStreet11Trainer3BeatenText:
-	text "Well. That's it"
-	line "for my pension."
-	para "And the rest of"
-	line "me."
+	text "I accept the loss"
+	line "at the prevailing"
+	para "rate. Which zone's"
+	line "rate, I couldn't"
+	para "tell you."
 	done
 
+TitheStreet11Trainer3AfterText:
+	text "The vault is"
+	line "empty. I emptied"
+	para "it in the eighteen"
+	line "hours between"
+	para "Lowtown midnight"
+	line "and Parish"
+	para "midnight. Nobody"
+	line "audits that"
+	para "window."
+	done
+
+TitheStreet11Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet11Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet11Trainer3:
-	trainer T_BANKER, 131, EVENT_GEN_TITHE_STREET11_3, TitheStreet11Trainer3SeenText, TitheStreet11Trainer3BeatenText, 0, TitheStreet11AfterScript
+	trainer T_BANKER, 131, EVENT_GEN_TITHE_STREET11_3, TitheStreet11Trainer3SeenText, TitheStreet11Trainer3BeatenText, 0, TitheStreet11Trainer3AfterScript
 
 TitheStreet11Trainer4SeenText:
-	text "Move along,"
-	line "citizen. Or don't."
-	para "I could use the"
-	line "overtime."
+	text "I own the building"
+	line "you were born in."
+	para "I owned it in 1890"
+	line "too. The deed"
+	para "doesn't care which"
+	line "year I'm standing"
+	para "in."
 	done
 
 TitheStreet11Trainer4BeatenText:
-	text "I had a bad"
-	line "feeling this"
-	para "morning. It was"
-	line "breakfast. I still"
-	para "lost."
+	text "It was a good"
+	line "fight. It was a"
+	para "bad fight. It was"
+	line "one of those."
 	done
 
 TitheStreet11Trainer4:
 	trainer T_SUIT, 138, EVENT_GEN_TITHE_STREET11_4, TitheStreet11Trainer4SeenText, TitheStreet11Trainer4BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer5SeenText:
-	text "Stand still. This"
-	line "is a routine stop."
-	para "The routine is"
-	line "that I stop you."
+	text "Capital has no"
+	line "loyalty and no"
+	para "calendar. I move"
+	line "it between the"
+	para "three zones every"
+	line "night and by"
+	para "morning it has"
+	line "interest. Nobody"
+	para "asks whose."
 	done
 
 TitheStreet11Trainer5BeatenText:
-	text "I lost? The union"
-	line "is going to hear"
-	para "about this. Ow."
+	text "That wasn't a fair"
+	line "fight. That was a"
+	para "hostile"
+	line "liquidation, and I"
+	para "should have read"
+	line "the signs."
 	done
 
+TitheStreet11Trainer5AfterText:
+	text "Trust is a"
+	line "currency. I've"
+	para "counterfeited it"
+	line "for thirty years"
+	para "across three zones"
+	line "and nobody noticed"
+	para "the difference."
+	done
+
+TitheStreet11Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet11Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet11Trainer5:
-	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11AfterScript
+	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11Trainer5AfterScript
 
 TitheStreet11Trainer6SeenText:
-	text "I paid my tithe to"
-	line "FINNEGAN. The"
-	para "receipt says one"
-	line "death, paid in"
-	para "full."
+	text "I was a nun in the"
+	line "1950s block for"
+	para "nineteen years."
+	line "Then the Overlap"
+	para "moved me forward."
+	line "The new neighbors"
+	para "think my habit is"
+	line "a costume."
 	done
 
 TitheStreet11Trainer6BeatenText:
-	text "The collection"
-	line "plate is passed to"
-	para "whoever is left"
-	line "standing. Hold"
-	para "this."
+	text "Thank you. I've"
+	line "doubted since the"
+	para "first week and it"
+	line "feels good to be"
+	para "sure of something."
 	done
 
 TitheStreet11Trainer6:
@@ -185,5 +248,5 @@ TitheStreet11_MapEvents:
 	object_event 13, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer3, -1
 	object_event  4, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer4, -1
 	object_event  4, 14, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer5, -1
-	object_event  9, 14, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer6, -1
+	object_event  9, 14, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer6, -1
 

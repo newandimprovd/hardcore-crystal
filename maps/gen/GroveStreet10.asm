@@ -40,16 +40,15 @@ GroveStreet10AfterScript:
 	end
 
 GroveStreet10Trainer0SeenText:
-	text "I like you. That's"
-	line "what scares me."
-	para "Fight me before it"
-	line "grows."
+	text "Don't mind the"
+	line "smell. It's the"
+	para "compost. Also me."
 	done
 
 GroveStreet10Trainer0BeatenText:
-	text "Oh. Ow. That's a"
-	line "new feeling. I'll"
-	para "write a poem about"
+	text "I lost. The whole"
+	line "commune lost."
+	para "That's how we do"
 	line "it."
 	done
 
@@ -57,102 +56,111 @@ GroveStreet10Trainer0:
 	trainer G_SPROUT, 136, EVENT_GEN_GROVE_STREET10_0, GroveStreet10Trainer0SeenText, GroveStreet10Trainer0BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer1SeenText:
-	text "Ever think a"
-	line "cooked meal is"
-	para "just a raw meal"
-	line "that gave up?"
+	text "A woman from after"
+	line "showed me her"
+	para "talking stone. I"
+	line "showed her my"
+	para "knitting. We each"
+	line "thought the other"
+	para "was a witch."
 	done
 
 GroveStreet10Trainer1BeatenText:
-	text "Please be gentle"
-	line "with the bodies."
-	para "They've got"
-	line "feelings. Or at"
-	para "least pollen."
+	text "The apples were"
+	line "right. They're"
+	para "always right. It's"
+	line "the pits."
 	done
 
 GroveStreet10Trainer1:
 	trainer G_GRANNY, 131, EVENT_GEN_GROVE_STREET10_1, GroveStreet10Trainer1SeenText, GroveStreet10Trainer1BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer2SeenText:
-	text "I'm told I"
-	line "overshare. I had"
-	para "no idea. Anyway,"
-	line "here's my team."
+	text "I left the city to"
+	line "find myself. Found"
+	para "a goat. Fight the"
+	line "goat. Fight me."
+	para "Whichever."
 	done
 
 GroveStreet10Trainer2BeatenText:
-	text "The chief said"
-	line "fight with love."
-	para "He didn't say who"
-	line "wins."
+	text "Fine. You win. We"
+	line "share everything"
+	para "here, and now that"
+	line "includes the loss."
 	done
 
 GroveStreet10Trainer2:
 	trainer G_FLOWERKID, 132, EVENT_GEN_GROVE_STREET10_2, GroveStreet10Trainer2SeenText, GroveStreet10Trainer2BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer3SeenText:
-	text "I'm in charge of"
-	line "conflict"
-	para "resolution. Here's"
-	line "the resolution:"
-	para "me, you, a duel."
+	text "My body is a place"
+	line "I live in, like"
+	para "the Commune. Some"
+	line "rooms are bigger."
+	para "Some are drafty."
+	line "All are open to"
+	para "visitors."
 	done
 
 GroveStreet10Trainer3BeatenText:
-	text "Aaah! My aura! My"
-	line "other aura!"
+	text "Take what you"
+	line "need. I mean it. I"
+	para "can't stop you"
+	line "either way."
 	done
 
 GroveStreet10Trainer3:
 	trainer G_NATURISTF, 131, EVENT_GEN_GROVE_STREET10_3, GroveStreet10Trainer3SeenText, GroveStreet10Trainer3BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer4SeenText:
-	text "Do you like sauna?"
-	line "No? Then you're"
-	para "going to love"
-	line "this."
+	text "A seed is a"
+	line "promise. A fight"
+	para "is also a promise."
+	line "Let's both keep"
+	para "ours."
 	done
 
 GroveStreet10Trainer4BeatenText:
-	text "No hard feelings."
-	line "A few soft ones. A"
-	para "bruise or two."
+	text "I'll compost my"
+	line "ego. It's pretty"
+	para "rotten already."
 	done
 
 GroveStreet10Trainer4:
 	trainer G_HIKER, 135, EVENT_GEN_GROVE_STREET10_4, GroveStreet10Trainer4SeenText, GroveStreet10Trainer4BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer5SeenText:
-	text "My daughter wants"
-	line "to leave the"
-	para "commune. I told"
-	line "her to fight me"
-	para "about it. You'll"
-	line "do."
+	text "I like how you"
+	line "look at me. No,"
+	para "wait. That's fear."
 	done
 
 GroveStreet10Trainer5BeatenText:
-	text "This is the wrong"
-	line "kind of intimacy."
+	text "I have no hard"
+	line "feelings. I have a"
+	para "lot of soft ones."
 	done
 
 GroveStreet10Trainer5:
 	trainer G_SCOUT, 134, EVENT_GEN_GROVE_STREET10_5, GroveStreet10Trainer5SeenText, GroveStreet10Trainer5BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer6SeenText:
-	text "I haven't worn"
-	line "shoes in six"
-	para "years. My feet are"
-	line "armor. My Pokemon"
-	para "are armor."
+	text "People from after"
+	line "bring lessons."
+	para "People from before"
+	line "bring tools."
+	para "People from here"
+	line "bring supper. We"
+	para "take everything."
 	done
 
 GroveStreet10Trainer6BeatenText:
-	text "Everyone's equal"
-	line "in the dirt. It's"
-	para "very sad how fast"
-	line "it happens."
+	text "Maybe I should"
+	line "have spent more"
+	para "time foraging and"
+	line "less time"
+	para "posturing."
 	done
 
 GroveStreet10Trainer6:
@@ -172,12 +180,12 @@ GroveStreet10_MapEvents:
 
 	def_object_events
 	object_event  6, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet10Pickup, EVENT_GEN_GROVE_STREET10_PICKUP
-	object_event  4, 32, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet10Hermit, -1
+	object_event  4, 32, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet10Hermit, -1
 	object_event 16, 38, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer0, -1
-	object_event 21, 38, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer1, -1
+	object_event 21, 38, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer1, -1
 	object_event 12, 32, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer2, -1
 	object_event 19, 26, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer3, -1
 	object_event 12, 20, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer4, -1
 	object_event 18, 14, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer5, -1
-	object_event 23, 14, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer6, -1
+	object_event 23, 14, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer6, -1
 

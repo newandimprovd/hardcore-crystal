@@ -36,106 +36,193 @@ TitheStreet10AfterScript:
 	end
 
 TitheStreet10Trainer0SeenText:
-	text "Sign here. Not"
-	line "here. There."
-	para "That's a waiver."
-	line "And a will."
+	text "The Cathars rent"
+	line "our basement and"
+	para "the Lutherans our"
+	line "roof. We share one"
+	para "boiler and one"
+	line "grudge. It's"
+	para "ecumenism."
 	done
 
 TitheStreet10Trainer0BeatenText:
-	text "I blessed this"
-	line "street myself. You"
-	para "will not enjoy the"
-	line "aftertaste."
+	text "Bury me by the old"
+	line "wall. It's the"
+	para "only place in the"
+	line "city that stays"
+	para "the same age."
 	done
 
 TitheStreet10Trainer0:
 	trainer T_PRIEST, 134, EVENT_GEN_TITHE_STREET10_0, TitheStreet10Trainer0SeenText, TitheStreet10Trainer0BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer1SeenText:
-	text "You must be the"
-	line "one they whisper"
-	para "about. Say"
-	line "something."
-	para "Anything. Make it"
-	line "brief."
+	text "I keep a"
+	line "spreadsheet on"
+	para "everyone in this"
+	line "district. Yours"
+	para "says unlikely to"
+	line "survive Q2."
+	para "Whichever Q2 that"
+	line "is."
 	done
 
 TitheStreet10Trainer1BeatenText:
-	text "Oh. The river. It"
-	line "runs backward. I"
-	para "see the wake."
-	line "Thank you."
+	text "Write it off."
+	line "Everything gets"
+	para "written off"
+	line "eventually, in"
+	para "every zone. It's"
+	line "the one thing the"
+	para "bank and the grave"
+	line "agree on."
 	done
 
+TitheStreet10Trainer1AfterText:
+	text "I told them every"
+	line "portfolio is a"
+	para "prayer. They"
+	line "laughed. A man"
+	para "from after saw the"
+	line "returns and"
+	para "wouldn't tell me"
+	line "which way they"
+	para "went."
+	done
+
+TitheStreet10Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet10Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet10Trainer1:
-	trainer T_BANKER, 130, EVENT_GEN_TITHE_STREET10_1, TitheStreet10Trainer1SeenText, TitheStreet10Trainer1BeatenText, 0, TitheStreet10AfterScript
+	trainer T_BANKER, 130, EVENT_GEN_TITHE_STREET10_1, TitheStreet10Trainer1SeenText, TitheStreet10Trainer1BeatenText, 0, TitheStreet10Trainer1AfterScript
 
 TitheStreet10Trainer2SeenText:
-	text "My therapist says"
-	line "to face my"
-	para "problems. You are"
-	line "a problem."
+	text "I busk outside the"
+	line "cathedral. The"
+	para "acoustics are holy"
+	line "and the bishops"
+	para "are deaf. The bell"
+	line "goes three times a"
+	para "day so I play in"
+	line "the gaps."
 	done
 
 TitheStreet10Trainer2BeatenText:
-	text "I confess to"
-	line "everything. Not"
-	para "this fight. The"
-	line "rest."
+	text "The last song is"
+	line "free. It's the"
+	para "only one I wrote"
+	line "that I meant."
 	done
 
 TitheStreet10Trainer2:
 	trainer T_BUSKER, 130, EVENT_GEN_TITHE_STREET10_2, TitheStreet10Trainer2SeenText, TitheStreet10Trainer2BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer3SeenText:
-	text "I got into this"
-	line "city to make it"
-	para "big. I'm nine"
-	line "inches tall."
+	text "Sister Agnes says"
+	line "the soul is a"
+	para "hallway with one"
+	line "door at the end."
+	para "She never says"
+	line "which century the"
+	para "door opens in."
 	done
 
 TitheStreet10Trainer3BeatenText:
-	text "My knees. My"
-	line "dignity. My lease."
+	text "Kneel for me, if"
+	line "you must. The"
+	para "floor in here is"
+	line "cold and I won't"
+	para "be needing it."
 	done
 
 TitheStreet10Trainer3:
 	trainer T_NUN, 133, EVENT_GEN_TITHE_STREET10_3, TitheStreet10Trainer3SeenText, TitheStreet10Trainer3BeatenText, 0, TitheStreet10AfterScript
 
 TitheStreet10Trainer4SeenText:
-	text "I'm legally"
-	line "required to inform"
-	para "you I'm legally"
-	line "required to"
-	para "nothing."
+	text "Everybody here is"
+	line "afraid of"
+	para "somebody. The ones"
+	line "from before fear"
+	para "God and the ones"
+	line "from after fear"
+	para "the glass. I sell"
+	line "protection from"
+	para "both."
 	done
 
 TitheStreet10Trainer4BeatenText:
-	text "Okay, okay, okay."
-	line "That's enough. Why"
-	para "are you smiling?"
+	text "Take the knife."
+	line "It's from 1890 and"
+	para "it never opened"
+	line "anything I wanted."
 	done
 
+TitheStreet10Trainer4AfterText:
+	text "I wanted to be a"
+	line "carpenter. They"
+	para "asked for a"
+	line "deposit in a"
+	para "currency from"
+	line "2060. I asked for"
+	para "a different life."
+	line "We settled on a"
+	para "knife."
+	done
+
+TitheStreet10Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet10Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet10Trainer4:
-	trainer T_THUG, 130, EVENT_GEN_TITHE_STREET10_4, TitheStreet10Trainer4SeenText, TitheStreet10Trainer4BeatenText, 0, TitheStreet10AfterScript
+	trainer T_THUG, 130, EVENT_GEN_TITHE_STREET10_4, TitheStreet10Trainer4SeenText, TitheStreet10Trainer4BeatenText, 0, TitheStreet10Trainer4AfterScript
 
 TitheStreet10Trainer5SeenText:
-	text "Don't mind the"
-	line "badge. It's a"
-	para "hobby. The gun is"
-	line "a hobby too."
+	text "I told Father God"
+	line "is dead. He said"
+	para "ask a man from"
+	line "after. I did. The"
+	para "man wouldn't say,"
+	line "which I think is"
+	para "worse."
 	done
 
 TitheStreet10Trainer5BeatenText:
-	text "I used to be a"
-	line "good man. I used"
-	para "to be a lot of"
-	line "things."
+	text "I sold the"
+	line "collection plate"
+	para "yesterday to a man"
+	line "from after. Don't"
+	para "let them look"
+	line "under the pulpit."
 	done
 
+TitheStreet10Trainer5AfterText:
+	text "Father says I'll"
+	line "make a fine"
+	para "priest. He says it"
+	line "like a threat."
+	para "He's from before."
+	line "He's right."
+	done
+
+TitheStreet10Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet10Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet10Trainer5:
-	trainer T_ALTARBOY, 128, EVENT_GEN_TITHE_STREET10_5, TitheStreet10Trainer5SeenText, TitheStreet10Trainer5BeatenText, 0, TitheStreet10AfterScript
+	trainer T_ALTARBOY, 128, EVENT_GEN_TITHE_STREET10_5, TitheStreet10Trainer5SeenText, TitheStreet10Trainer5BeatenText, 0, TitheStreet10Trainer5AfterScript
 
 TitheStreet10_MapEvents:
 	db 0, 0 ; filler
@@ -154,7 +241,7 @@ TitheStreet10_MapEvents:
 	object_event  4, 32, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer0, -1
 	object_event 10, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer1, -1
 	object_event 15, 26, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer2, -1
-	object_event 13, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer3, -1
+	object_event 13, 20, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer3, -1
 	object_event  8, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer4, -1
 	object_event 13, 14, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer5, -1
 

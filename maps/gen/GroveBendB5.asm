@@ -31,5 +31,5 @@ GroveBendB5_MapEvents:
 	bg_event 19, 18, BGEVENT_ITEM, GroveBendB5Hidden
 
 	def_object_events
-	object_event 18, 21, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
+	object_event 18, 21, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
 

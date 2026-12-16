@@ -19,7 +19,7 @@ def R(name, plan, params, pal, shiny, front=None, back=None, poses=None, fill=0.
 R("TYPHONEUS", "biped",
   dict(bulk=1.3, hunch=18, head="beast", head_s=1.7, head_kw=dict(horns_=("curved", 1.3), fangs=1.0, cheek=1.0), back=("spikes", 6, 0.65),
        tail={"kind": "spike", "length": 1.8, "thick": 0.34}, hand="claw", hand_size=1.4, arms=1, tex=("cracks", 1.6, 0.045, 0)),
-  ((15, 19, 14), (24, 5, 5)), ((14, 16, 24), (26, 20, 6)), import_front="imports/typhoneus.png", back_mirror="drop")
+  ((15, 19, 14), (24, 5, 5)), ((14, 16, 24), (26, 20, 6)), import_front="imports/typhoneus.png", import_back="imports/typhoneus_back.png")
 R("EMBERWYRM", "biped",
   dict(bulk=1.0, hunch=8, head="dragon", head_s=1.75, head_kw=dict(horns_=("back", 1.3), fangs=1.0, cheek=1.0), hand="claw", hand_size=1.2,
        wings=dict(kind="bat", span=1.8, height=1.3), tail={"kind": "flame", "length": 1.7, "thick": 0.32}, back=("spikes", 4, 0.4)),
@@ -27,7 +27,7 @@ R("EMBERWYRM", "biped",
 R("HELLHOUND", "quad",
   dict(bulk=1.15, head="beast", head_s=1.65, head_kw=dict(fangs=1.0, cheek=1.0, ears="point"), mane=1.2, back=("spikes", 7, 0.55),
        tail={"kind": "flame", "length": 1.5, "thick": 0.28}),
-  ((21, 18, 19), (11, 9, 10)), ((14, 18, 24), (6, 8, 14)), front=dict(yaw=48), back=dict(yaw=-140), import_front="imports/hellhound.png", back_mirror="keep")
+  ((21, 18, 19), (11, 9, 10)), ((14, 18, 24), (6, 8, 14)), front=dict(yaw=48), back=dict(yaw=-140))
 R("KINGCOBRA", "serpent",
   dict(head="dragon", head_s=1.8, hood=1.1, head_kw=dict(fangs=1.0, horns_=("back", 1.0))),
   ((17, 8, 22), (6, 3, 12)), ((28, 24, 6), (14, 8, 3)), front=dict(yaw=20), back=dict(yaw=-160))

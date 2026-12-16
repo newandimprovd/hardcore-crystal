@@ -404,8 +404,22 @@ def one_hat(f, view, rec, k):
                 f.r(5, 4, 10, 8, S)
                 f.px(5, 4, hc)
                 f.px(10, 4, hc)
+                f.r(6, 4, 9, 4, D)  # the hood throws a shadow over the brow
+                if rec.get("skinc") == 3:  # a shade: an empty hood with two lit eyes
+                    f.r(5, 4, 10, 8, D)
+                    f.r(5, 6, 6, 6, S)
+                    f.r(9, 6, 10, 6, S)
+                if rec.get("skinc") is None and rec["face"] not in ("none", "glow", "hollow"):
+                    f.px(6, 6, D)  # the hood face used to be a blank patch
+                    f.px(9, 6, D)
+                    if rec["face"] == "angry":
+                        f.r(7, 8, 8, 8, D)
             elif view == "L":
                 f.r(4, 5, 5, 8, S)
+                f.px(4, 5, D)
+                if rec.get("skinc") == 3:
+                    f.r(4, 5, 5, 8, D)
+                    f.px(4, 6, S)
     elif k == "wimple":
         f.r(5, 1, 10, 1, hc)
         f.r(4, 2, 11, 3, hc)
@@ -930,8 +944,14 @@ def sheet_rows(rec):
 PNG_SHADES = {0: 255, 1: 170, 2: 85, 3: 0}
 
 
-def write_png(rec, path):
+def write_png(rec, path, slug=None):
     rows = sheet_rows(rec)
+    if slug:
+        import chibi_cast  # figures drawn from the chibi kit replace the generated drawing
+        if slug in chibi_cast.CHIBI:
+            rows = chibi_cast.rows(slug)
+        import owimport  # the author's own pictures replace the generated views (art/ow_imports/)
+        rows = owimport.override(slug, rows)
     im = Image.new("L", (16, 96), 255)
     for y, row in enumerate(rows):
         for x, v in enumerate(row):

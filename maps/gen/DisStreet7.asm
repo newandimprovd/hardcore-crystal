@@ -37,120 +37,165 @@ DisStreet7AfterScript:
 	end
 
 DisStreet7Trainer0SeenText:
-	text "Down here the"
-	line "clocks run"
-	para "backwards. So does"
-	line "my fuse."
+	text "I betrayed a"
+	line "friend for a"
+	para "promotion. The"
+	line "promotion was a"
+	para "coat. It was an"
+	line "ordinary coat. I'd"
+	para "like it back so I"
+	line "could be warm."
 	done
 
 DisStreet7Trainer0BeatenText:
-	text "I'm out. Oh, I'm"
-	line "out. It's so warm"
-	para "and it's all so"
-	line "far away."
+	text "I'll be back as a"
+	line "gargoyle. I always"
+	para "wanted a view."
 	done
 
 DisStreet7Trainer0:
 	trainer D_SHADE, 132, EVENT_GEN_DIS_STREET7_0, DisStreet7Trainer0SeenText, DisStreet7Trainer0BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer1SeenText:
-	text "My soul is on"
-	line "loan. The interest"
-	para "is murder."
+	text "I tell jokes in"
+	line "the court of Dis."
+	para "The audience is"
+	line "damned. They laugh"
+	para "at everything."
+	line "It's the worst"
+	para "crowd in the"
+	line "world."
 	done
 
 DisStreet7Trainer1BeatenText:
-	text "There's a joke"
-	line "here somewhere."
-	para "I'd tell it, but"
-	line "I'm out of breath."
+	text "Your technique is"
+	line "very good. Your"
+	para "soul is poorly"
+	line "maintained."
 	done
 
 DisStreet7Trainer1:
 	trainer D_JESTER, 130, EVENT_GEN_DIS_STREET7_1, DisStreet7Trainer1SeenText, DisStreet7Trainer1BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer2SeenText:
-	text "I was a notary in"
-	line "my last life. Now"
-	para "I notarise"
-	line "suffering. Free of"
-	para "charge."
+	text "Visitors aren't"
+	line "allowed. Neither"
+	para "are residents."
+	line "You'd be surprised"
+	para "how few complaints"
+	line "we receive."
 	done
 
 DisStreet7Trainer2BeatenText:
-	text "Lord. Lord. Is"
-	line "anyone here the"
-	para "lord? No? Typical."
+	text "Take the keys. I"
+	line "never used them."
+	para "They're the right"
+	line "ones."
 	done
 
+DisStreet7Trainer2AfterText:
+	text "People think Dis"
+	line "is a prison. It's"
+	para "a clock that"
+	line "stopped. We're all"
+	para "just staff."
+	done
+
+DisStreet7Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet7Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet7Trainer2:
-	trainer D_WARDEN, 130, EVENT_GEN_DIS_STREET7_2, DisStreet7Trainer2SeenText, DisStreet7Trainer2BeatenText, 0, DisStreet7AfterScript
+	trainer D_WARDEN, 130, EVENT_GEN_DIS_STREET7_2, DisStreet7Trainer2SeenText, DisStreet7Trainer2BeatenText, 0, DisStreet7Trainer2AfterScript
 
 DisStreet7Trainer3SeenText:
-	text "I used to scream"
-	line "for help. Now I"
-	para "scream for the"
-	line "sport."
+	text "The charge is"
+	line "betrayal. The plea"
+	para "is irrelevant. The"
+	line "verdict is already"
+	para "written. The only"
+	line "question is the"
+	para "handwriting."
 	done
 
 DisStreet7Trainer3BeatenText:
-	text "Tell the demons I"
-	line "tried. They won't"
-	para "care. They'll note"
-	line "it."
+	text "Case dismissed."
+	line "The defendant is"
+	para "the court."
 	done
 
 DisStreet7Trainer3:
 	trainer D_MAGISTRATE, 129, EVENT_GEN_DIS_STREET7_3, DisStreet7Trainer3SeenText, DisStreet7Trainer3BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer4SeenText:
-	text "My spouse is in"
-	line "the circle"
-	para "upstairs. I'm in"
-	line "this one. We write"
-	para "letters. They get"
-	line "lost."
+	text "Everyone here is"
+	line "very polite about"
+	para "being damned. It's"
+	line "a courtesy. It"
+	para "makes the cold"
+	line "easier."
 	done
 
 DisStreet7Trainer4BeatenText:
-	text "My ledger is"
-	line "wrong. I'm sure of"
-	para "it. Please check."
+	text "Don't pity me. I"
+	line "pre-ordered this"
+	para "loss in the year"
+	line "of the plague."
 	done
 
 DisStreet7Trainer4:
 	trainer D_DAMNED, 129, EVENT_GEN_DIS_STREET7_4, DisStreet7Trainer4SeenText, DisStreet7Trainer4BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer5SeenText:
-	text "The chains are"
-	line "decorative. I'm"
-	para "just very attached"
-	line "to them."
+	text "I was a general"
+	line "once. I betrayed"
+	para "my own army to a"
+	line "stranger for a"
+	para "quiet farm. The"
+	line "farm is in the"
+	para "Lake. It's very"
+	line "green."
 	done
 
 DisStreet7Trainer5BeatenText:
-	text "Ha. I'd forgotten"
-	line "what losing felt"
-	para "like. It tastes"
-	line "like pennies and"
-	para "old snow."
+	text "Pass through me."
+	line "It's the most"
+	para "intimate thing"
+	line "I've had in"
+	para "centuries."
 	done
 
+DisStreet7Trainer5AfterText:
+	text "Spectres don't"
+	line "die. We just get"
+	para "less specific."
+	done
+
+DisStreet7Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet7Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet7Trainer5:
-	trainer D_SPECTRE, 128, EVENT_GEN_DIS_STREET7_5, DisStreet7Trainer5SeenText, DisStreet7Trainer5BeatenText, 0, DisStreet7AfterScript
+	trainer D_SPECTRE, 128, EVENT_GEN_DIS_STREET7_5, DisStreet7Trainer5SeenText, DisStreet7Trainer5BeatenText, 0, DisStreet7Trainer5AfterScript
 
 DisStreet7Trainer6SeenText:
-	text "Say hi to everyone"
-	line "I'm going to be,"
-	para "when you kill me"
-	line "again."
+	text "Wrath! Mostly"
+	line "about the traffic."
+	para "Fight me!"
 	done
 
 DisStreet7Trainer6BeatenText:
-	text "The ice is cold."
-	line "The fire is hot."
-	para "You are somehow"
-	line "both. Please stop."
+	text "I deserve that."
+	line "All of that."
+	para "Sorry. Thank you."
 	done
 
 DisStreet7Trainer6:
@@ -168,12 +213,12 @@ DisStreet7_MapEvents:
 
 	def_object_events
 	object_event 37, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet7Pickup, EVENT_GEN_DIS_STREET7_PICKUP
-	object_event 38, 19, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet7Hermit, -1
+	object_event 38, 19, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet7Hermit, -1
 	object_event 38, 13, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer0, -1
 	object_event 38,  8, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer1, -1
 	object_event 32,  7, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer2, -1
 	object_event 32,  2, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer3, -1
-	object_event 26, 13, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer4, -1
+	object_event 26, 13, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer4, -1
 	object_event 20,  8, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer5, -1
 	object_event 14, 13, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer6, -1
 

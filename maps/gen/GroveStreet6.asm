@@ -74,125 +74,167 @@ GroveStreet6AfterScript:
 	end
 
 GroveStreet6Trainer0SeenText:
-	text "We banned money,"
-	line "then invented hens"
-	para "as currency. Hens"
-	line "are worse."
+	text "I've been old in"
+	line "the Spring Valley"
+	para "and young in the"
+	line "Winter. Spring was"
+	para "more fun. Winter"
+	line "was more honest."
 	done
 
 GroveStreet6Trainer0BeatenText:
-	text "Wait. I forgot the"
-	line "goat. Somebody get"
-	para "the goat. It was"
-	line "in my will."
+	text "Don't weep. I've"
+	line "been waiting for a"
+	para "seat since the"
+	line "Long Dusk began."
 	done
 
+GroveStreet6Trainer0AfterText:
+	text "The Commune shares"
+	line "everything. The"
+	para "old shared more."
+	line "I've shared three"
+	para "husbands and one"
+	line "regret."
+	done
+
+GroveStreet6Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet6Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet6Trainer0:
-	trainer G_GRANNY, 129, EVENT_GEN_GROVE_STREET6_0, GroveStreet6Trainer0SeenText, GroveStreet6Trainer0BeatenText, 0, GroveStreet6AfterScript
+	trainer G_GRANNY, 129, EVENT_GEN_GROVE_STREET6_0, GroveStreet6Trainer0SeenText, GroveStreet6Trainer0BeatenText, 0, GroveStreet6Trainer0AfterScript
 
 GroveStreet6Trainer1SeenText:
-	text "A bee landed on my"
-	line "nose. I took it as"
-	para "a sign. I'm taking"
-	line "you as another."
+	text "My partners and I"
+	line "are in an open"
+	para "relationship with"
+	line "the whole forest."
+	para "Mostly the"
+	line "squirrels."
 	done
 
 GroveStreet6Trainer1BeatenText:
-	text "I should have"
-	line "stayed in the"
-	para "city. At least"
-	line "there I'd be rich"
-	para "and dead."
+	text "Take what you"
+	line "need. We never"
+	para "lock anything."
+	line "You'll understand"
+	para "soon."
 	done
 
 GroveStreet6Trainer1:
 	trainer G_URCHIN, 131, EVENT_GEN_GROVE_STREET6_1, GroveStreet6Trainer1SeenText, GroveStreet6Trainer1BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer2SeenText:
-	text "There is a"
-	line "sunscreen"
-	para "shortage. I am"
-	line "very upset. You"
-	para "will pay for it."
+	text "The Four Valleys"
+	line "never share a"
+	para "season. I pack for"
+	line "all four and wear"
+	para "none of it, like"
+	line "everyone here."
 	done
 
 GroveStreet6Trainer2BeatenText:
-	text "There's a feast"
-	line "tonight. Eat"
-	para "something. Eat me,"
-	line "if it comes to"
-	para "that."
+	text "The forest heard"
+	line "that. The forest"
+	para "is judging you,"
+	line "too."
 	done
 
 GroveStreet6Trainer2:
 	trainer G_HIKER, 133, EVENT_GEN_GROVE_STREET6_2, GroveStreet6Trainer2SeenText, GroveStreet6Trainer2BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer3SeenText:
-	text "No time to talk,"
-	line "I'm on my second"
-	para "breakfast. Have a"
-	line "battle."
+	text "I sit on the"
+	line "Council of the"
+	para "Fire. We decide"
+	line "things. Mostly we"
+	para "decide who sits"
+	line "where. It matters"
+	para "more than it"
+	line "sounds."
 	done
 
 GroveStreet6Trainer3BeatenText:
-	text "The stones have"
-	line "been telling me to"
-	para "sit this one out."
-	line "I don't speak"
-	para "stone."
+	text "I'd like the young"
+	line "to hear me say it."
+	para "The old are not"
+	line "always right. Just"
+	para "earlier."
 	done
 
+GroveStreet6Trainer3AfterText:
+	text "We have no jail."
+	line "We have a long"
+	para "walk to the next"
+	line "valley. It works"
+	para "better than a"
+	line "jail."
+	done
+
+GroveStreet6Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet6Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet6Trainer3:
-	trainer G_ELDER, 129, EVENT_GEN_GROVE_STREET6_3, GroveStreet6Trainer3SeenText, GroveStreet6Trainer3BeatenText, 0, GroveStreet6AfterScript
+	trainer G_ELDER, 129, EVENT_GEN_GROVE_STREET6_3, GroveStreet6Trainer3SeenText, GroveStreet6Trainer3BeatenText, 0, GroveStreet6Trainer3AfterScript
 
 GroveStreet6Trainer4SeenText:
-	text "I once ate a"
-	line "mushroom that told"
-	para "me my future. I'm"
-	line "still angry about"
-	para "it."
+	text "I can name forty"
+	line "plants and every"
+	para "one of them can"
+	line "kill you. That's a"
+	para "good start for a"
+	line "person my size."
 	done
 
 GroveStreet6Trainer4BeatenText:
-	text "All things are"
-	line "shared. I hope you"
-	para "share the next one"
-	line "with a doctor."
+	text "I wanted to be a"
+	line "poet. I'm a"
+	para "fighter. The nouns"
+	line "got mixed up."
 	done
 
 GroveStreet6Trainer4:
 	trainer G_SPROUT, 133, EVENT_GEN_GROVE_STREET6_4, GroveStreet6Trainer4SeenText, GroveStreet6Trainer4BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer5SeenText:
-	text "Our commune has a"
-	line "zero violence"
-	para "policy. Rejoice,"
-	line "I'm in compliance."
-	para "This is a debate."
+	text "I'm a pacifist. I"
+	line "have been all"
+	para "morning. Don't"
+	line "ruin my streak."
+	para "Actually, ruin it."
 	done
 
 GroveStreet6Trainer5BeatenText:
-	text "That was a very"
-	line "unsustainable"
-	para "outcome."
+	text "That wasn't a fair"
+	line "fight. It was an"
+	para "honest one, which"
+	line "is worse."
 	done
 
 GroveStreet6Trainer5:
 	trainer G_SCOUT, 132, EVENT_GEN_GROVE_STREET6_5, GroveStreet6Trainer5SeenText, GroveStreet6Trainer5BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer6SeenText:
-	text "I'm not the"
-	line "leader. Nobody's"
-	para "the leader. I just"
-	line "have the keys and"
-	para "the clipboard."
+	text "No names here. No"
+	line "property. No"
+	para "sleep. It's all"
+	line "very freeing."
 	done
 
 GroveStreet6Trainer6BeatenText:
-	text "I'll be in the hot"
-	line "spring crying."
-	para "Join me, or don't."
-	line "Both are valid."
+	text "I am one with the"
+	line "soil. It was a"
+	para "quick union."
 	done
 
 GroveStreet6Trainer6:
@@ -216,10 +258,10 @@ GroveStreet6_MapEvents:
 	object_event  2, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet6Pickup, EVENT_GEN_GROVE_STREET6_PICKUP
 	object_event 26, 17, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6Hermit, -1
 	object_event 24, 38, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer0, -1
-	object_event 29, 38, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer1, -1
+	object_event 29, 38, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer1, -1
 	object_event 18, 32, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer2, -1
 	object_event 21, 26, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer3, -1
 	object_event 10, 20, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer4, -1
-	object_event 12, 14, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer5, -1
-	object_event 17, 14, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer6, -1
+	object_event 12, 14, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer5, -1
+	object_event 17, 14, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer6, -1
 

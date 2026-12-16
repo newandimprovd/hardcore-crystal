@@ -4,6 +4,26 @@ import random
 from .layout import FACE
 from .party import NAMES, make_party, party_size
 from .text import Text
+from .voices_axiom import VOICES as VOICES_A3
+from .voices_dis import VOICES as VOICES_A5
+from .voices_grove import VOICES as VOICES_A2
+from .voices_lotus import VOICES as VOICES_A4
+from .voices_tithe import VOICES as VOICES_A1
+
+VOICES = {"A1": VOICES_A1, "A2": VOICES_A2, "A3": VOICES_A3, "A4": VOICES_A4, "A5": VOICES_A5}  # class voices per area pool (voices_*.py)
+
+
+def voice(w, pool, cls, kind):
+    """The next line of this class's own voice for `kind`, each line once; None when the class has none (left) so the caller falls back to the pool."""
+    v = VOICES.get(pool, {}).get(cls, {}).get(kind)
+    if not v:
+        return None
+    vd = w.__dict__.setdefault("voice_decks", {})
+    key = (pool, cls, kind)
+    if key not in vd:
+        vd[key] = list(v)
+        random.Random(f"voice:{pool}:{cls}:{kind}").shuffle(vd[key])
+    return vd[key].pop() if vd[key] else None
 
 
 class Deck:
@@ -53,8 +73,16 @@ def populate(w, m, slots, spec, rng, roster, prog0, prog1):
         tid = w.trainer(cls, name, party)
         flag = w.flag(f"EVENT_GEN_{m.const}_{i}")
         label = f"{m.name}Trainer{i}"
-        m.scripts.append(Text(deck(w, pool, "seen").draw()).emit(f"{label}SeenText"))
-        m.scripts.append(Text(deck(w, pool, "beaten").draw()).emit(f"{label}BeatenText"))
-        m.scripts.append(f"{label}:\n\ttrainer {cls}, {tid}, {flag}, {label}SeenText, {label}BeatenText, 0, {m.name}AfterScript\n")
+        seen = voice(w, pool, cls, "seen") or deck(w, pool, "seen").draw()
+        beaten = voice(w, pool, cls, "beaten") or deck(w, pool, "beaten").draw()
+        after = voice(w, pool, cls, "after")
+        m.scripts.append(Text(seen).emit(f"{label}SeenText"))
+        m.scripts.append(Text(beaten).emit(f"{label}BeatenText"))
+        after_script = f"{m.name}AfterScript"
+        if after:  # this fighter has something of their own to say once beaten
+            after_script = f"{label}AfterScript"
+            m.scripts.append(Text(after).emit(f"{label}AfterText"))
+            m.scripts.append(f"{after_script}:\n\tendifjustbattled\n\topentext\n\twritetext {label}AfterText\n\twaitbutton\n\tclosetext\n\tend\n")
+        m.scripts.append(f"{label}:\n\ttrainer {cls}, {tid}, {flag}, {label}SeenText, {label}BeatenText, 0, {after_script}\n")
         m.obj(s.x, s.y, sprite, FACE[s.face], label, pal=pal, otype="OBJECTTYPE_TRAINER", sight=s.sight)
     return n

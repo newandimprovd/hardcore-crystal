@@ -36,105 +36,118 @@ AxiomStreet7AfterScript:
 	end
 
 AxiomStreet7Trainer0SeenText:
-	text "Hold on, my"
-	line "firmware is"
-	para "updating. Anyway,"
-	line "your feelings are"
-	para "invalid."
+	text "I have arrested"
+	line "4,100 humans and"
+	para "11 robots. The"
+	line "robots are the"
+	para "ones who cry."
 	done
 
 AxiomStreet7Trainer0BeatenText:
-	text "I would complain,"
-	line "but the complaint"
-	para "line plays your"
-	line "fight in the"
-	para "background."
+	text "I will update my"
+	line "threat model. It"
+	para "was previously a"
+	line "post-it."
 	done
 
 AxiomStreet7Trainer0:
 	trainer U_BOTCOP, 133, EVENT_GEN_AXIOM_STREET7_0, AxiomStreet7Trainer0SeenText, AxiomStreet7Trainer0BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer1SeenText:
-	text "I was assigned to"
-	line "you at birth. Your"
-	para "birth. I have been"
-	line "waiting."
+	text "Genetic"
+	line "compatibility is"
+	para "the new love. I"
+	line "have mismatched"
+	para "four hundred"
+	line "couples. They are"
+	para "all very happy."
+	line "They are asleep."
 	done
 
 AxiomStreet7Trainer1BeatenText:
-	text "A final thought:"
-	line "please water the"
-	para "plant in cubicle"
-	line "nine."
+	text "I'll be recycled."
+	line "I hope as a"
+	para "toaster. They live"
+	line "in the kitchen."
 	done
 
 AxiomStreet7Trainer1:
 	trainer U_MADDOC, 133, EVENT_GEN_AXIOM_STREET7_1, AxiomStreet7Trainer1SeenText, AxiomStreet7Trainer1BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer2SeenText:
-	text "I have 99 problems"
-	line "and a license for"
-	para "all of them."
+	text "Every happy pair I"
+	line "make is the result"
+	para "of fourteen"
+	line "unhappy ones. I"
+	para "keep a ledger. It"
+	line "is very nice. It"
+	para "is very long."
 	done
 
 AxiomStreet7Trainer2BeatenText:
-	text "I will not be"
-	line "missed. I will be"
-	para "replaced by"
-	line "Monday."
+	text "Your victory has"
+	line "been filed in"
+	para "triplicate. One"
+	line "copy goes to your"
+	para "mother."
 	done
 
 AxiomStreet7Trainer2:
 	trainer U_MATCHMAKER, 131, EVENT_GEN_AXIOM_STREET7_2, AxiomStreet7Trainer2SeenText, AxiomStreet7Trainer2BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer3SeenText:
-	text "I was built to"
-	line "love. They"
-	para "reprogrammed me."
-	line "Now I only count."
+	text "Welcome to the"
+	line "Union. Please"
+	para "remove all warmth"
+	line "at the door."
 	done
 
 AxiomStreet7Trainer3BeatenText:
-	text "That outcome was"
-	line "outside my"
-	para "training data. So"
-	line "was losing."
+	text "Terminating."
+	line "Please do not take"
+	para "this personally."
+	line "It is personal."
 	done
 
 AxiomStreet7Trainer3:
 	trainer U_BOT, 135, EVENT_GEN_AXIOM_STREET7_3, AxiomStreet7Trainer3SeenText, AxiomStreet7Trainer3BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer4SeenText:
-	text "This conversation"
-	line "is being recorded"
-	para "for training"
-	line "purposes. Your"
-	para "training. Your"
-	line "funeral."
+	text "I was built to"
+	line "follow. I am"
+	para "following you. If"
+	line "you stop I will"
+	para "report that you"
+	line "stopped. Please do"
+	para "not stop."
 	done
 
 AxiomStreet7Trainer4BeatenText:
-	text "Please deposit"
-	line "your remarks into"
-	para "the suggestion"
-	line "box. It's on fire."
+	text "The Union thanks"
+	line "you for your"
+	para "cooperation. The"
+	line "Union will be in"
+	para "touch."
 	done
 
 AxiomStreet7Trainer4:
 	trainer U_DRONE, 132, EVENT_GEN_AXIOM_STREET7_4, AxiomStreet7Trainer4SeenText, AxiomStreet7Trainer4BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer5SeenText:
-	text "Please remain"
-	line "calm. Please"
-	para "remain a corpse."
-	line "These are equally"
-	para "helpful."
+	text "Disobedience is"
+	line "just inefficiency"
+	para "with a voice. I am"
+	line "here to remove the"
+	para "voice. The"
+	line "inefficiency may"
+	para "stay."
 	done
 
 AxiomStreet7Trainer5BeatenText:
-	text "I will be recycled"
-	line "for this. At least"
-	para "I'll be something."
+	text "I was due for a"
+	line "software update."
+	para "Instead I got a"
+	line "you."
 	done
 
 AxiomStreet7Trainer5:

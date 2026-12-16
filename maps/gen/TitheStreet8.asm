@@ -72,102 +72,210 @@ TitheStreet8AfterScript:
 	end
 
 TitheStreet8Trainer0SeenText:
-	text "Hold still, the"
-	line "camera on that"
-	para "pole is mine. I'd"
-	line "like a close-up of"
-	para "this."
+	text "I don't have a"
+	line "plan. Plans are"
+	para "for people with a"
+	line "future. I have"
+	para "Tuesday. Up in the"
+	line "Parish it's thirty"
+	para "hours long. That's"
+	line "plenty."
 	done
 
 TitheStreet8Trainer0BeatenText:
-	text "Don't stand there"
-	line "looking holy."
-	para "You're not good at"
-	line "it."
+	text "Tell nobody."
+	line "Nobody's the only"
+	para "one who'd listen"
+	line "anyway."
 	done
 
+TitheStreet8Trainer0AfterText:
+	text "I tagged every"
+	line "wall in the"
+	para "district. They"
+	line "paint over it by"
+	para "morning, in"
+	line "whichever decade"
+	para "they're painting."
+	line "We have an"
+	para "arrangement."
+	done
+
+TitheStreet8Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer0:
-	trainer T_HOODIE, 128, EVENT_GEN_TITHE_STREET8_0, TitheStreet8Trainer0SeenText, TitheStreet8Trainer0BeatenText, 0, TitheStreet8AfterScript
+	trainer T_HOODIE, 128, EVENT_GEN_TITHE_STREET8_0, TitheStreet8Trainer0SeenText, TitheStreet8Trainer0BeatenText, 0, TitheStreet8Trainer0AfterScript
 
 TitheStreet8Trainer1SeenText:
-	text "Do you know who my"
-	line "uncle is? Neither"
-	para "do I. Fight me."
+	text "Rent is the only"
+	line "honest religion."
+	para "You can see your"
+	line "god, he has an"
+	para "address, and he"
+	line "comes on the"
+	para "first. Lowtown"
+	line "first, Midtown"
+	para "first, Parish"
+	line "first."
 	done
 
 TitheStreet8Trainer1BeatenText:
-	text "Tell the bishop I"
-	line "tried. He'll say"
-	para "it wasn't enough."
-	line "He always does."
+	text "Well. That's a"
+	line "hostile takeover."
+	para "I respect the"
+	line "form, if not the"
+	para "execution."
 	done
 
+TitheStreet8Trainer1AfterText:
+	text "At the top there's"
+	line "a view of three"
+	para "skylines and a"
+	line "very small room. I"
+	para "thought I was"
+	line "lonely. It was"
+	para "just altitude."
+	done
+
+TitheStreet8Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer1:
-	trainer T_SUIT, 134, EVENT_GEN_TITHE_STREET8_1, TitheStreet8Trainer1SeenText, TitheStreet8Trainer1BeatenText, 0, TitheStreet8AfterScript
+	trainer T_SUIT, 134, EVENT_GEN_TITHE_STREET8_1, TitheStreet8Trainer1SeenText, TitheStreet8Trainer1BeatenText, 0, TitheStreet8Trainer1AfterScript
 
 TitheStreet8Trainer2SeenText:
-	text "This corner is"
-	line "blessed. I blessed"
-	para "it myself, with a"
-	line "bottle."
+	text "Every window in"
+	line "this tower is a"
+	para "slot for a person"
+	line "or a plant. The"
+	para "plants are from"
+	line "after. They never"
+	para "complain."
 	done
 
 TitheStreet8Trainer2BeatenText:
-	text "My badge. Tell"
-	line "them it was never"
-	para "real."
+	text "Nothing personal."
+	line "That's what I say"
+	para "before I ruin"
+	line "people. It sounds"
+	para "different from"
+	line "this side."
 	done
 
 TitheStreet8Trainer2:
 	trainer T_SUIT, 135, EVENT_GEN_TITHE_STREET8_2, TitheStreet8Trainer2SeenText, TitheStreet8Trainer2BeatenText, 0, TitheStreet8AfterScript
 
 TitheStreet8Trainer3SeenText:
-	text "I do this because"
-	line "I'm sad and it's"
-	para "cheaper than a"
-	line "bar."
+	text "Gentrification is"
+	line "compound interest"
+	para "in an apron. We're"
+	line "doing the 1880s"
+	para "block next."
+	line "They've been"
+	para "warned, by"
+	line "telegram."
 	done
 
 TitheStreet8Trainer3BeatenText:
-	text "So this is how it"
-	line "ends. In a puddle"
-	para "behind a tower."
+	text "Take the keys."
+	line "They open a door"
+	para "you can't afford"
+	line "in a city you"
+	para "shouldn't live in."
 	done
 
 TitheStreet8Trainer3:
 	trainer T_SUIT, 136, EVENT_GEN_TITHE_STREET8_3, TitheStreet8Trainer3SeenText, TitheStreet8Trainer3BeatenText, 0, TitheStreet8AfterScript
 
 TitheStreet8Trainer4SeenText:
-	text "Sir, this is a"
-	line "sidewalk."
-	para "Sidewalks cost"
-	line "extra."
+	text "Everybody walks"
+	line "past. It's a kind"
+	para "of applause if you"
+	line "squint. Fast"
+	para "applause, in"
+	line "whichever zone."
 	done
 
 TitheStreet8Trainer4BeatenText:
-	text "I bet you brag"
-	line "about this at"
-	para "parties. You don't"
-	line "go to parties."
+	text "Take the guitar."
+	line "It has four"
+	para "strings left and"
+	line "two of them lie."
 	done
 
+TitheStreet8Trainer4AfterText:
+	text "I wrote a hymn"
+	line "about this city."
+	para "The clergy loved"
+	line "it and asked for a"
+	para "version without"
+	line "the words. The"
+	para "glass played it"
+	line "back to me in"
+	para "2050."
+	done
+
+TitheStreet8Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer4:
-	trainer T_BUSKER, 129, EVENT_GEN_TITHE_STREET8_4, TitheStreet8Trainer4SeenText, TitheStreet8Trainer4BeatenText, 0, TitheStreet8AfterScript
+	trainer T_BUSKER, 129, EVENT_GEN_TITHE_STREET8_4, TitheStreet8Trainer4SeenText, TitheStreet8Trainer4BeatenText, 0, TitheStreet8Trainer4AfterScript
 
 TitheStreet8Trainer5SeenText:
-	text "Is that a weapon"
-	line "in your pocket or"
-	para "are you just happy"
-	line "to be mugged?"
+	text "The Old Build is"
+	line "eight centuries"
+	para "old and the lift"
+	line "is brand new. I"
+	para "charge for both."
 	done
 
 TitheStreet8Trainer5BeatenText:
-	text "You hit like"
-	line "landlords evict."
+	text "Don't be afraid,"
+	line "child. The thing"
+	para "in the dark isn't"
+	line "God. God would at"
+	para "least have called"
+	line "ahead."
 	done
 
+TitheStreet8Trainer5AfterText:
+	text "I've buried more"
+	line "people than I've"
+	para "baptised. The"
+	line "Overlap sends me"
+	para "the dead of three"
+	line "centuries. The"
+	para "numbers are the"
+	line "only thing here I"
+	para "don't make up."
+	done
+
+TitheStreet8Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet8Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet8Trainer5:
-	trainer T_PRIEST, 130, EVENT_GEN_TITHE_STREET8_5, TitheStreet8Trainer5SeenText, TitheStreet8Trainer5BeatenText, 0, TitheStreet8AfterScript
+	trainer T_PRIEST, 130, EVENT_GEN_TITHE_STREET8_5, TitheStreet8Trainer5SeenText, TitheStreet8Trainer5BeatenText, 0, TitheStreet8Trainer5AfterScript
 
 TitheStreet8_MapEvents:
 	db 0, 0 ; filler
@@ -182,7 +290,7 @@ TitheStreet8_MapEvents:
 
 	def_object_events
 	object_event 23, 30, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet8Pickup, EVENT_GEN_TITHE_STREET8_PICKUP
-	object_event 26, 18, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet8GiftHermit, -1
+	object_event 26, 18, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet8GiftHermit, -1
 	object_event 14, 32, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer0, -1
 	object_event 12, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer1, -1
 	object_event 17, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer2, -1

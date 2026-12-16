@@ -22,127 +22,189 @@ LotusStreet7AfterScript:
 	end
 
 LotusStreet7Trainer0SeenText:
-	text "The tide took my"
-	line "wallet and my"
-	para "wedding ring. I"
-	line "was glad about the"
-	para "ring."
+	text "I'm a man of"
+	line "leisure. I've been"
+	para "leisurely since"
+	line "the Turn. It's the"
+	para "only job where the"
+	line "hours keep"
+	para "extending."
 	done
 
 LotusStreet7Trainer0BeatenText:
-	text "You win. I'll"
-	line "forget it by"
-	para "lunch. You won't."
+	text "That was not on"
+	line "the itinerary."
+	para "Please refund me."
 	done
 
 LotusStreet7Trainer0:
 	trainer L_TOURISTM, 129, EVENT_GEN_LOTUS_STREET7_0, LotusStreet7Trainer0SeenText, LotusStreet7Trainer0BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer1SeenText:
-	text "My life is a"
-	line "series of pleasant"
-	para "blanks. Let me"
-	line "fill one with you."
+	text "Don't talk to me"
+	line "about the Union."
+	para "I've been to the"
+	line "Union. They gave"
+	para "me a form. I'm"
+	line "still on the form."
 	done
 
 LotusStreet7Trainer1BeatenText:
-	text "I felt something."
-	line "I did not like it."
-	para "Subscribe me to"
-	line "the other thing."
+	text "Excellent. I'm"
+	line "about to be turned"
+	para "into a cautionary"
+	line "brochure."
 	done
 
 LotusStreet7Trainer1:
 	trainer L_TOURISTM, 130, EVENT_GEN_LOTUS_STREET7_1, LotusStreet7Trainer1SeenText, LotusStreet7Trainer1BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer2SeenText:
-	text "You look stressed."
-	line "I can fix that"
-	para "with a short and"
-	line "painful"
-	para "distraction."
+	text "You look like"
+	line "someone who still"
+	para "feels things."
+	line "Gross. Let me fix"
+	para "that."
 	done
 
 LotusStreet7Trainer2BeatenText:
-	text "Sorry, who are"
-	line "you? Why am I on"
-	para "the ground? This"
-	line "is fantastic."
+	text "I'd cry, but it's"
+	line "an extra fee."
 	done
 
 LotusStreet7Trainer2:
 	trainer L_LOUNGER, 133, EVENT_GEN_LOTUS_STREET7_2, LotusStreet7Trainer2SeenText, LotusStreet7Trainer2BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer3SeenText:
-	text "Do you have a"
-	line "grief license? No?"
-	para "I'll have to take"
-	line "your sadness. By"
-	para "force."
+	text "The ferry docks"
+	line "before it leaves."
+	para "I've tried to be"
+	line "on it for eleven"
+	para "years. I can't"
+	line "work out which one"
+	para "it is."
 	done
 
 LotusStreet7Trainer3BeatenText:
-	text "I'll never forgive"
-	line "you. I'll forget"
-	para "you in a minute."
-	line "Equal effect."
+	text "Tell the tide I"
+	line "won't be needing"
+	para "the ropes."
 	done
 
+LotusStreet7Trainer3AfterText:
+	text "Every sailor knows"
+	line "the sea has two"
+	para "ends. The Coast"
+	line "just has both on"
+	para "the same chart."
+	done
+
+LotusStreet7Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet7Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet7Trainer3:
-	trainer L_SAILOR, 128, EVENT_GEN_LOTUS_STREET7_3, LotusStreet7Trainer3SeenText, LotusStreet7Trainer3BeatenText, 0, LotusStreet7AfterScript
+	trainer L_SAILOR, 128, EVENT_GEN_LOTUS_STREET7_3, LotusStreet7Trainer3SeenText, LotusStreet7Trainer3BeatenText, 0, LotusStreet7Trainer3AfterScript
 
 LotusStreet7Trainer4SeenText:
-	text "Don't take it"
-	line "hard. I'll forget"
-	para "this in the"
-	line "morning. You'll"
-	para "forget it forever."
+	text "Go ahead. Take the"
+	line "first swing. I"
+	para "have all the time"
+	line "in the world. It's"
+	para "the only thing I"
+	line "own."
 	done
 
 LotusStreet7Trainer4BeatenText:
-	text "Pour out a drink."
-	line "No, not like that."
-	para "Aim for my mouth."
+	text "Is this what pain"
+	line "is? I paid a lot"
+	para "to be rid of it."
+	line "Where's my"
+	para "receipt?"
 	done
 
 LotusStreet7Trainer4:
 	trainer L_TOURISTF, 132, EVENT_GEN_LOTUS_STREET7_4, LotusStreet7Trainer4SeenText, LotusStreet7Trainer4BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer5SeenText:
-	text "I'm waiting for"
-	line "the sunset. It's"
-	para "late. It's always"
-	line "late. So is my"
-	para "patience."
+	text "Welcome to the"
+	line "Tour of the Coast!"
+	para "On your left, the"
+	line "Baths. On your"
+	para "right, a different"
+	line "century. Please"
+	para "don't touch"
+	line "either."
 	done
 
 LotusStreet7Trainer5BeatenText:
-	text "That was"
-	line "refreshing. Then"
-	para "it wasn't."
+	text "Group! Group,"
+	line "please disperse."
+	para "I'm not leading"
+	line "this any more."
 	done
 
+LotusStreet7Trainer5AfterText:
+	text "The tour is booked"
+	line "until the end of"
+	para "time. It's a good"
+	line "package. I"
+	para "wouldn't book the"
+	line "cheaper one."
+	done
+
+LotusStreet7Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet7Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet7Trainer5:
-	trainer L_TOURISTG, 128, EVENT_GEN_LOTUS_STREET7_5, LotusStreet7Trainer5SeenText, LotusStreet7Trainer5BeatenText, 0, LotusStreet7AfterScript
+	trainer L_TOURISTG, 128, EVENT_GEN_LOTUS_STREET7_5, LotusStreet7Trainer5SeenText, LotusStreet7Trainer5BeatenText, 0, LotusStreet7Trainer5AfterScript
 
 LotusStreet7Trainer6SeenText:
-	text "You can't hurry"
-	line "the tide. But you"
-	para "can hurry me. Time"
-	line "for a fight."
+	text "A woman from"
+	line "before brought a"
+	para "parasol. A woman"
+	line "from after brought"
+	para "SPF a hundred and"
+	line "ninety. We'll all"
+	para "be fine,"
+	line "eventually."
 	done
 
 LotusStreet7Trainer6BeatenText:
-	text "I forgot I was"
-	line "fighting. Then I"
-	para "forgot I'd lost."
-	line "Then you hit me."
-	para "It's all coming"
-	line "back."
+	text "Rub some oil on my"
+	line "back. It's the"
+	para "last thing I'll"
+	line "ever ask."
 	done
 
+LotusStreet7Trainer6AfterText:
+	text "My tan line is"
+	line "from 1962. The"
+	para "rest of me is from"
+	line "2040. People ask."
+	para "I say it's a work"
+	line "in progress."
+	done
+
+LotusStreet7Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet7Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet7Trainer6:
-	trainer L_SUNBATHER, 129, EVENT_GEN_LOTUS_STREET7_6, LotusStreet7Trainer6SeenText, LotusStreet7Trainer6BeatenText, 0, LotusStreet7AfterScript
+	trainer L_SUNBATHER, 129, EVENT_GEN_LOTUS_STREET7_6, LotusStreet7Trainer6SeenText, LotusStreet7Trainer6BeatenText, 0, LotusStreet7Trainer6AfterScript
 
 LotusStreet7_MapEvents:
 	db 0, 0 ; filler

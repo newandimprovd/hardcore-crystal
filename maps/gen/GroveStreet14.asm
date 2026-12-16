@@ -71,106 +71,104 @@ GroveStreet14AfterScript:
 	end
 
 GroveStreet14Trainer0SeenText:
-	text "The apples told me"
-	line "you were coming."
-	para "They said bring a"
-	line "towel. I brought"
-	para "the towel. Let's"
-	line "begin."
+	text "I compose songs"
+	line "about the Wheel."
+	para "They're long. The"
+	line "valleys are long."
+	para "Everyone here has"
+	line "time."
 	done
 
 GroveStreet14Trainer0BeatenText:
-	text "Share the news."
-	line "Share it widely."
-	para "Share it at the"
-	line "feast."
+	text "Okay, I'll go back"
+	line "to weaving."
+	para "Weaving never"
+	line "punches back."
 	done
 
 GroveStreet14Trainer0:
 	trainer G_BARD, 129, EVENT_GEN_GROVE_STREET14_0, GroveStreet14Trainer0SeenText, GroveStreet14Trainer0BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer1SeenText:
-	text "Welcome, friend!"
-	line "Everything here is"
-	para "free. Including"
-	line "this beating."
+	text "The old gods and"
+	line "the new gods share"
+	para "one drum. I keep"
+	line "both beats. It's"
+	para "the worst rhythm"
+	line "in any valley."
 	done
 
 GroveStreet14Trainer1BeatenText:
-	text "Peace, peace, and"
-	line "also pain. Mostly"
-	para "pain."
+	text "No hard feelings."
+	line "I'm also a little"
+	para "proud."
 	done
 
 GroveStreet14Trainer1:
 	trainer G_SHAMAN, 132, EVENT_GEN_GROVE_STREET14_1, GroveStreet14Trainer1SeenText, GroveStreet14Trainer1BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer2SeenText:
-	text "The Commune taught"
-	line "me that all things"
-	para "return. FINNEGAN"
-	line "says it faster."
-	para "Send me back,"
-	line "friend."
+	text "Everyone here is a"
+	line "poet. Mine's about"
+	para "hurting you. It"
+	line "rhymes."
 	done
 
 GroveStreet14Trainer2BeatenText:
-	text "I'll file a"
-	line "complaint. We"
-	para "don't have a place"
-	line "to file it. It's a"
-	para "new thing."
+	text "Ow. This is why I"
+	line "don't normally"
+	para "fight. Or normally"
+	line "bathe."
 	done
 
 GroveStreet14Trainer2:
 	trainer G_ELDER, 133, EVENT_GEN_GROVE_STREET14_2, GroveStreet14Trainer2SeenText, GroveStreet14Trainer2BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer3SeenText:
-	text "I'm very, very"
-	line "relaxed. Which is"
-	para "a lot of"
-	line "confidence for"
-	para "what's about to"
-	line "happen."
+	text "My mother raised"
+	line "me on berries and"
+	para "spite. One of them"
+	line "ran out."
 	done
 
 GroveStreet14Trainer3BeatenText:
-	text "I left the city"
-	line "for peace. I got"
-	para "it. It's a bit"
-	line "sudden."
+	text "Fine, fine, take"
+	line "my berries. Take"
+	para "my goat. Don't"
+	line "take my goat."
 	done
 
 GroveStreet14Trainer3:
 	trainer G_GRANNY, 134, EVENT_GEN_GROVE_STREET14_3, GroveStreet14Trainer3SeenText, GroveStreet14Trainer3BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer4SeenText:
-	text "I made this team"
-	line "from scratch. And"
-	para "by scratch I mean"
-	line "I found it in a"
-	para "ditch."
+	text "Anyone can join"
+	line "us. Provided they"
+	para "bring a goat and a"
+	line "grudge."
 	done
 
 GroveStreet14Trainer4BeatenText:
-	text "You win. Take a"
-	line "berry. Take all"
-	para "the berries."
+	text "Whoa. Heavy. Real"
+	line "heavy, man. Like,"
+	para "structurally"
+	line "heavy."
 	done
 
 GroveStreet14Trainer4:
 	trainer G_SPROUT, 139, EVENT_GEN_GROVE_STREET14_4, GroveStreet14Trainer4SeenText, GroveStreet14Trainer4BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer5SeenText:
-	text "Clothes are"
-	line "optional here. So"
-	para "is manners,"
-	line "apparently."
+	text "I used to be a"
+	line "lawyer. Now I"
+	para "weave. I'm better"
+	line "at both than I"
+	para "was."
 	done
 
 GroveStreet14Trainer5BeatenText:
-	text "I give up. In a"
-	line "very organic way."
+	text "Take it. It's"
+	line "communal anyway."
 	done
 
 GroveStreet14Trainer5:
@@ -192,8 +190,8 @@ GroveStreet14_MapEvents:
 	object_event 21, 24, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet14GiftHermit, -1
 	object_event 18, 32, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer0, -1
 	object_event 17, 26, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer1, -1
-	object_event 10, 20, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer2, -1
-	object_event 15, 20, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer3, -1
+	object_event 10, 20, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer2, -1
+	object_event 15, 20, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer3, -1
 	object_event 10, 14, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer4, -1
-	object_event 15, 14, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer5, -1
+	object_event 15, 14, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer5, -1
 

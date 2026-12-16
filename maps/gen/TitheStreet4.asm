@@ -36,101 +36,207 @@ TitheStreet4AfterScript:
 	end
 
 TitheStreet4Trainer0SeenText:
-	text "Look at this city."
-	line "Look at it! Now"
-	para "look at my team"
-	line "instead."
+	text "Don't mind the"
+	line "horse. The eleven"
+	para "o'clock horse has"
+	line "right of way. It's"
+	para "older than the"
+	line "traffic law and"
+	para "has better"
+	line "lawyers."
 	done
 
 TitheStreet4Trainer0BeatenText:
-	text "Please don't take"
-	line "my wallet. Wait,"
-	para "you already did."
+	text "I believed in"
+	line "order once. It"
+	para "lasted until the"
+	line "first shift"
+	para "change, which was"
+	line "Thursday, which"
+	para "came twice."
 	done
 
 TitheStreet4Trainer0:
 	trainer T_COP, 136, EVENT_GEN_TITHE_STREET4_0, TitheStreet4Trainer0SeenText, TitheStreet4Trainer0BeatenText, 0, TitheStreet4AfterScript
 
 TitheStreet4Trainer1SeenText:
-	text "Lend me a hand."
-	line "Not a Pokemon. An"
-	para "actual hand. I'm"
-	line "collecting."
+	text "Why does God allow"
+	line "suffering? A free"
+	para "market in grief. I"
+	line "bought the pews"
+	para "early, back when"
+	line "this street still"
+	para "held one century."
 	done
 
 TitheStreet4Trainer1BeatenText:
-	text "My team is the"
-	line "only honest thing"
-	para "I own. Be kind to"
-	line "them."
+	text "I forgive you. It"
+	line "costs nothing,"
+	para "which is why I do"
+	line "it so often."
 	done
 
+TitheStreet4Trainer1AfterText:
+	text "The collection box"
+	line "is warm because"
+	para "the guilt is warm."
+	line "A man from after"
+	para "took the lot and"
+	line "left a coin from"
+	para "his year. It"
+	line "didn't make me"
+	para "lighter."
+	done
+
+TitheStreet4Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer1:
-	trainer T_PRIEST, 128, EVENT_GEN_TITHE_STREET4_1, TitheStreet4Trainer1SeenText, TitheStreet4Trainer1BeatenText, 0, TitheStreet4AfterScript
+	trainer T_PRIEST, 128, EVENT_GEN_TITHE_STREET4_1, TitheStreet4Trainer1SeenText, TitheStreet4Trainer1BeatenText, 0, TitheStreet4Trainer1AfterScript
 
 TitheStreet4Trainer2SeenText:
-	text "I was raised on"
-	line "sermons and"
-	para "noodles. One of"
-	line "them was free."
+	text "You walked onto my"
+	line "corner. That's a"
+	para "sin around here."
+	line "The penance is a"
+	para "hospital. The"
+	line "hospital's from"
+	para "1940 so bring"
+	line "cash."
 	done
 
 TitheStreet4Trainer2BeatenText:
-	text "I can stop"
-	line "anytime. I proved"
-	para "it just now."
+	text "I'm not scared."
+	line "I'm very surprised"
+	para "at how it ends. It"
+	line "doesn't even"
+	para "rhyme."
 	done
 
+TitheStreet4Trainer2AfterText:
+	text "I'm not a bad guy."
+	line "I'm a guy in a bad"
+	para "economy. The"
+	line "economy is from"
+	para "after and more"
+	line "violent than I am."
+	done
+
+TitheStreet4Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer2:
-	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4AfterScript
+	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4Trainer2AfterScript
 
 TitheStreet4Trainer3SeenText:
-	text "The bells ring for"
-	line "the dead and the"
-	para "rent. I get paid"
-	line "for neither."
+	text "Poverty is the"
+	line "only thing that"
+	para "costs the same in"
+	line "all three zones. I"
+	para "find that a"
+	line "comfort."
 	done
 
 TitheStreet4Trainer3BeatenText:
-	text "Nobody told me"
-	line "they'd send a"
-	para "professional."
+	text "I forgive you."
+	line "It's a luxury I"
+	para "never had to pay"
+	line "for."
 	done
 
+TitheStreet4Trainer3AfterText:
+	text "The rich have"
+	line "lawyers. The poor"
+	para "have each other. I"
+	line "have a pigeon who"
+	para "remembers the"
+	line "1880s, is loyal"
+	para "and eats more than"
+	line "he should."
+	done
+
+TitheStreet4Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer3:
-	trainer T_BEGGAR, 131, EVENT_GEN_TITHE_STREET4_3, TitheStreet4Trainer3SeenText, TitheStreet4Trainer3BeatenText, 0, TitheStreet4AfterScript
+	trainer T_BEGGAR, 131, EVENT_GEN_TITHE_STREET4_3, TitheStreet4Trainer3SeenText, TitheStreet4Trainer3BeatenText, 0, TitheStreet4Trainer3AfterScript
 
 TitheStreet4Trainer4SeenText:
-	text "The inspector said"
-	line "the building was"
-	para "condemned. So is"
-	line "my mood."
+	text "I don't evict"
+	line "anyone. The market"
+	para "does. I hold its"
+	line "coat and send the"
+	para "invoice. The"
+	line "invoice is dated"
+	para "tomorrow, so it's"
+	line "already late."
 	done
 
 TitheStreet4Trainer4BeatenText:
-	text "It's beautiful."
-	line "There's a priest."
-	para "There's a"
-	line "landlord. They are"
-	para "both so small."
+	text "What a waste. I"
+	line "had a corner"
+	para "office. I could"
+	line "see all three"
+	para "zones and none of"
+	line "them were mine, it"
+	para "turns out."
 	done
 
+TitheStreet4Trainer4AfterText:
+	text "My father held a"
+	line "block in 1920 and"
+	para "it leaked forward"
+	line "through three"
+	para "centuries. I only"
+	line "inherited the"
+	para "damp."
+	done
+
+TitheStreet4Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet4Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet4Trainer4:
-	trainer T_SUIT, 132, EVENT_GEN_TITHE_STREET4_4, TitheStreet4Trainer4SeenText, TitheStreet4Trainer4BeatenText, 0, TitheStreet4AfterScript
+	trainer T_SUIT, 132, EVENT_GEN_TITHE_STREET4_4, TitheStreet4Trainer4SeenText, TitheStreet4Trainer4BeatenText, 0, TitheStreet4Trainer4AfterScript
 
 TitheStreet4Trainer5SeenText:
-	text "Your shoes cost"
-	line "more than my rent."
-	para "I'm taking them as"
-	line "a deposit."
+	text "Heraclitus said"
+	line "you can't step in"
+	para "the same river"
+	line "twice. I've"
+	para "stepped in the"
+	line "same puddle eleven"
+	para "years running."
+	line "Different century,"
+	para "same wet."
 	done
 
 TitheStreet4Trainer5BeatenText:
-	text "Don't take my"
-	line "watch. It's the"
-	para "last thing my"
-	line "father and I"
-	para "fought over."
+	text "Don't bury me in"
+	line "this city. Feed me"
+	para "to the road. It's"
+	line "the one thing"
+	para "that's the same"
+	line "age everywhere."
 	done
 
 TitheStreet4Trainer5:
@@ -149,11 +255,11 @@ TitheStreet4_MapEvents:
 
 	def_object_events
 	object_event  8, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet4Pickup, EVENT_GEN_TITHE_STREET4_PICKUP
-	object_event 13, 29, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet4Hermit, -1
+	object_event 13, 29, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet4Hermit, -1
 	object_event 24, 32, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer0, -1
 	object_event 18, 26, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer1, -1
 	object_event 23, 26, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer2, -1
-	object_event 24, 20, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer3, -1
-	object_event 29, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer4, -1
-	object_event 25, 14, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer5, -1
+	object_event 24, 20, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer3, -1
+	object_event 29, 20, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer4, -1
+	object_event 25, 14, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer5, -1
 

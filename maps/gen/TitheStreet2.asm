@@ -34,104 +34,243 @@ TitheStreet2AfterScript:
 	end
 
 TitheStreet2Trainer0SeenText:
-	text "Eviction notice"
-	line "for your face."
-	para "Effective"
-	line "immediately."
-	para "Appeal by losing."
+	text "The convent keeps"
+	line "Parish time. A day"
+	para "is thirty hours so"
+	line "we pray extra."
+	para "It's the only"
+	line "overtime God has"
+	para "ever audited."
 	done
 
 TitheStreet2Trainer0BeatenText:
-	text "I should've taken"
-	line "the bribe."
+	text "I won't ask for"
+	line "mercy. It's been"
+	para "rationed since my"
+	line "vows."
 	done
 
+TitheStreet2Trainer0AfterText:
+	text "I kept a ledger of"
+	line "every sin I saw."
+	para "Three volumes, one"
+	line "for each zone."
+	para "Yours is on page"
+	line "one and it's on"
+	para "fire."
+	done
+
+TitheStreet2Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer0:
-	trainer T_NUN, 129, EVENT_GEN_TITHE_STREET2_0, TitheStreet2Trainer0SeenText, TitheStreet2Trainer0BeatenText, 0, TitheStreet2AfterScript
+	trainer T_NUN, 129, EVENT_GEN_TITHE_STREET2_0, TitheStreet2Trainer0SeenText, TitheStreet2Trainer0BeatenText, 0, TitheStreet2Trainer0AfterScript
 
 TitheStreet2Trainer1SeenText:
-	text "You look like a"
-	line "witness. Witnesses"
-	para "go missing in this"
-	line "city. It's"
-	para "weather."
+	text "I took my vows in"
+	line "1951 and they"
+	para "still count in"
+	line "this century,"
+	para "which is the"
+	line "century's mistake."
+	para "I kept two. Guess"
+	line "which one the"
+	para "diocese audits."
 	done
 
 TitheStreet2Trainer1BeatenText:
-	text "My knees were the"
-	line "last thing I owned"
-	para "outright."
+	text "My last prayer is"
+	line "for a short"
+	para "purgatory with a"
+	line "good view of you,"
+	para "in a century of my"
+	line "choosing."
 	done
 
+TitheStreet2Trainer1AfterText:
+	text "Chastity was never"
+	line "the hard vow. The"
+	para "hard one was the"
+	line "silence. Everyone"
+	para "I wanted to tell"
+	line "is dead, ordained"
+	para "or from a century"
+	line "that won't answer."
+	done
+
+TitheStreet2Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer1:
-	trainer T_NUN, 130, EVENT_GEN_TITHE_STREET2_1, TitheStreet2Trainer1SeenText, TitheStreet2Trainer1BeatenText, 0, TitheStreet2AfterScript
+	trainer T_NUN, 130, EVENT_GEN_TITHE_STREET2_1, TitheStreet2Trainer1SeenText, TitheStreet2Trainer1BeatenText, 0, TitheStreet2Trainer1AfterScript
 
 TitheStreet2Trainer2SeenText:
-	text "The collection"
-	line "plate is empty and"
-	para "I'm holding the"
-	line "knife. I mean the"
-	para "Pokemon."
+	text "Stand out of my"
+	line "shade. It belongs"
+	para "to a tower from"
+	line "after. They built"
+	para "it over my pitch"
+	line "and charged me for"
+	para "the darkness."
 	done
 
 TitheStreet2Trainer2BeatenText:
-	text "I used to be"
-	line "somebody's"
-	para "favorite altar"
-	line "boy. Now look."
+	text "Ah. Now I own"
+	line "nothing and you've"
+	para "taken that too."
+	line "Efficient. A man"
+	para "from after would"
+	line "have charged me."
 	done
 
+TitheStreet2Trainer2AfterText:
+	text "I keep a blanket"
+	line "for the dead. They"
+	para "turn up from every"
+	line "century. They"
+	para "never ask where"
+	line "they are. They ask"
+	para "for the blanket."
+	done
+
+TitheStreet2Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer2:
-	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2AfterScript
+	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2Trainer2AfterScript
 
 TitheStreet2Trainer3SeenText:
-	text "I do the Lord's"
-	line "work. The Lord is"
-	para "behind on"
-	line "payments."
+	text "I patrol three"
+	line "zones in a shift."
+	para "By Parish time I'm"
+	line "on day two and my"
+	para "feet were not"
+	line "consulted."
 	done
 
 TitheStreet2Trainer3BeatenText:
-	text "That wasn't in the"
-	line "lease."
+	text "That's assault on"
+	line "an officer."
+	para "Congratulations."
+	line "It's the one"
+	para "charge that"
+	line "carries over"
+	para "between centuries."
 	done
 
+TitheStreet2Trainer3AfterText:
+	text "Every cop in Tithe"
+	line "pays the same"
+	para "tithe upward. Even"
+	line "the ones from"
+	para "after. Especially"
+	line "them, they know"
+	para "the rate."
+	done
+
+TitheStreet2Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer3:
-	trainer T_COP, 132, EVENT_GEN_TITHE_STREET2_3, TitheStreet2Trainer3SeenText, TitheStreet2Trainer3BeatenText, 0, TitheStreet2AfterScript
+	trainer T_COP, 132, EVENT_GEN_TITHE_STREET2_3, TitheStreet2Trainer3SeenText, TitheStreet2Trainer3BeatenText, 0, TitheStreet2Trainer3AfterScript
 
 TitheStreet2Trainer4SeenText:
-	text "The alley is a"
-	line "toll road now. I'm"
-	para "the toll. The road"
-	line "is optional."
+	text "I nurse the dying"
+	line "for the parish."
+	para "Fourteen this"
+	line "month. It means"
+	para "the ward's full"
+	line "and the fund is"
+	para "healthy."
 	done
 
 TitheStreet2Trainer4BeatenText:
-	text "Tell the parish I"
-	line "tried. They'll"
-	para "still dock my pay."
+	text "Lie still. I've"
+	line "said it to so"
+	para "many. It sounds"
+	line "different from"
+	para "this side."
 	done
 
+TitheStreet2Trainer4AfterText:
+	text "The ward has nine"
+	line "beds and eleven"
+	para "patients. The two"
+	line "extra are from"
+	para "before and won't"
+	line "mind the floor. We"
+	para "solve the rest"
+	line "with arithmetic."
+	done
+
+TitheStreet2Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer4:
-	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2AfterScript
+	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2Trainer4AfterScript
 
 TitheStreet2Trainer5SeenText:
-	text "You walk like a"
-	line "man with nothing"
-	para "to declare."
-	line "Declare it anyway."
+	text "Justice is blind,"
+	line "so the body camera"
+	para "stays off. We have"
+	line "three timelines of"
+	para "footage and they"
+	line "never agree. Call"
+	para "it solidarity."
 	done
 
 TitheStreet2Trainer5BeatenText:
-	text "My landlord will"
-	line "hear of this. He"
-	para "hears of"
-	line "everything, then"
-	para "raises the rent."
+	text "My partner from"
+	line "after said I'd"
+	para "lose today. He was"
+	line "kind enough not to"
+	para "say how."
 	done
 
+TitheStreet2Trainer5AfterText:
+	text "My partner says"
+	line "the city runs on"
+	para "trust. He says it"
+	line "while checking my"
+	para "pockets and three"
+	line "clocks at once."
+	done
+
+TitheStreet2Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet2Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet2Trainer5:
-	trainer T_COP, 133, EVENT_GEN_TITHE_STREET2_5, TitheStreet2Trainer5SeenText, TitheStreet2Trainer5BeatenText, 0, TitheStreet2AfterScript
+	trainer T_COP, 133, EVENT_GEN_TITHE_STREET2_5, TitheStreet2Trainer5SeenText, TitheStreet2Trainer5BeatenText, 0, TitheStreet2Trainer5AfterScript
 
 TitheStreet2_MapEvents:
 	db 0, 0 ; filler
@@ -145,11 +284,11 @@ TitheStreet2_MapEvents:
 
 	def_object_events
 	object_event  8, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet2Pickup, EVENT_GEN_TITHE_STREET2_PICKUP
-	object_event  7, 19, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet2Hermit, -1
-	object_event  5,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer0, -1
-	object_event 11,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer1, -1
+	object_event  7, 19, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet2Hermit, -1
+	object_event  5,  6, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer0, -1
+	object_event 11,  6, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer1, -1
 	object_event 11, 11, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer2, -1
 	object_event 17, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer3, -1
-	object_event 23, 12, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer4, -1
+	object_event 23, 12, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer4, -1
 	object_event 23, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer5, -1
 

@@ -37,124 +37,190 @@ GroveStreet4AfterScript:
 	end
 
 GroveStreet4Trainer0SeenText:
-	text "Welcome, friend!"
-	line "Please leave a"
-	para "donation of blood"
-	line "by the fire."
+	text "I'm seven springs"
+	line "old, or nineteen"
+	para "winters, nobody's"
+	line "sure. The valleys"
+	para "count differently."
+	line "I'm either very"
+	para "young or extremely"
+	line "overdue."
 	done
 
 GroveStreet4Trainer0BeatenText:
-	text "I was a banker. I"
-	line "feel so much"
-	para "better being"
-	line "beaten."
+	text "Tell Mother I was"
+	line "brave. Tell Father"
+	para "I was early. He'll"
+	line "understand."
 	done
 
+GroveStreet4Trainer0AfterText:
+	text "The Elders say"
+	line "death is just the"
+	para "Wheel turning. I'd"
+	line "like to see it"
+	para "turn somewhere"
+	line "nearer."
+	done
+
+GroveStreet4Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet4Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet4Trainer0:
-	trainer G_SPROUT, 128, EVENT_GEN_GROVE_STREET4_0, GroveStreet4Trainer0SeenText, GroveStreet4Trainer0BeatenText, 0, GroveStreet4AfterScript
+	trainer G_SPROUT, 128, EVENT_GEN_GROVE_STREET4_0, GroveStreet4Trainer0SeenText, GroveStreet4Trainer0BeatenText, 0, GroveStreet4Trainer0AfterScript
 
 GroveStreet4Trainer1SeenText:
-	text "A man tried to"
-	line "build a fence here"
-	para "once. We ate him."
-	line "Gently."
-	para "Spiritually."
+	text "We hold hands with"
+	line "the first fire"
+	para "people at dusk."
+	line "They think it's a"
+	para "hunting ritual. We"
+	line "let them."
 	done
 
 GroveStreet4Trainer1BeatenText:
-	text "That's it. I'm"
-	line "moving to the"
-	para "beach commune."
+	text "I'm not dead. I'm"
+	line "just sharing"
+	para "myself with the"
+	line "earth."
 	done
 
 GroveStreet4Trainer1:
 	trainer G_FLOWERKID, 130, EVENT_GEN_GROVE_STREET4_1, GroveStreet4Trainer1SeenText, GroveStreet4Trainer1BeatenText, 0, GroveStreet4AfterScript
 
 GroveStreet4Trainer2SeenText:
-	text "My guru says"
-	line "restrictive"
-	para "boundaries are"
-	line "Ahrimanic. I'm"
-	para "still working out"
-	line "what that means."
-	para "Fight me about it."
+	text "I'm walking the"
+	line "Wheel. Spring"
+	para "Valley by lunch,"
+	line "Summer by supper,"
+	para "Winter by the time"
+	line "my boots dry."
+	para "Nobody here finds"
+	line "that remarkable."
 	done
 
 GroveStreet4Trainer2BeatenText:
-	text "We'll discuss this"
-	line "at the meeting."
-	para "The meeting is in"
-	line "a week. I'll bring"
-	para "snacks and a"
-	line "grudge."
+	text "Tell the Wheel I"
+	line "stopped. It will"
+	para "keep going. It"
+	line "always does."
 	done
 
 GroveStreet4Trainer2:
 	trainer G_HIKER, 131, EVENT_GEN_GROVE_STREET4_2, GroveStreet4Trainer2SeenText, GroveStreet4Trainer2BeatenText, 0, GroveStreet4AfterScript
 
 GroveStreet4Trainer3SeenText:
-	text "My Pokemon and I"
-	line "share a bed. Don't"
-	para "ask which of us"
-	line "snores."
+	text "The Elders say we"
+	line "share everything."
+	para "I shared my lunch."
+	line "Then I shared"
+	para "yours. We're"
+	line "already getting"
+	para "along."
 	done
 
 GroveStreet4Trainer3BeatenText:
-	text "I lost. The whole"
-	line "commune lost."
-	para "That's how we do"
-	line "it."
+	text "I only wanted a"
+	line "story. Now I'm in"
+	para "one."
 	done
 
+GroveStreet4Trainer3AfterText:
+	text "The Shaman gave me"
+	line "a root to chew. I"
+	para "saw three of me,"
+	line "from three"
+	para "centuries. They"
+	line "were all hungry."
+	done
+
+GroveStreet4Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet4Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet4Trainer3:
-	trainer G_SPROUT, 129, EVENT_GEN_GROVE_STREET4_3, GroveStreet4Trainer3SeenText, GroveStreet4Trainer3BeatenText, 0, GroveStreet4AfterScript
+	trainer G_SPROUT, 129, EVENT_GEN_GROVE_STREET4_3, GroveStreet4Trainer3SeenText, GroveStreet4Trainer3BeatenText, 0, GroveStreet4Trainer3AfterScript
 
 GroveStreet4Trainer4SeenText:
-	text "Everyone here is a"
-	line "poet. Mine's about"
-	para "hurting you. It"
-	line "rhymes."
+	text "My grandfather"
+	line "walked this trail"
+	para "with a flint"
+	line "knife. My grandson"
+	para "will walk it with"
+	line "a talking stone."
+	para "Same trail, same"
+	line "blisters."
 	done
 
 GroveStreet4Trainer4BeatenText:
-	text "The apples were"
-	line "right. They're"
-	para "always right. It's"
-	line "the pits."
+	text "I forgive you in"
+	line "advance. And also"
+	para "after. And during."
 	done
 
 GroveStreet4Trainer4:
 	trainer G_HIKER, 132, EVENT_GEN_GROVE_STREET4_4, GroveStreet4Trainer4SeenText, GroveStreet4Trainer4BeatenText, 0, GroveStreet4AfterScript
 
 GroveStreet4Trainer5SeenText:
-	text "My mother raised"
-	line "me on berries and"
-	para "spite. One of them"
-	line "ran out."
+	text "My last song was"
+	line "about a man who"
+	para "couldn't decide"
+	line "which century to"
+	para "die in. It ends"
+	line "well. He died in"
+	para "all of them."
 	done
 
 GroveStreet4Trainer5BeatenText:
-	text "Fine. You win. We"
-	line "share everything"
-	para "here, and now that"
-	line "includes the loss."
+	text "Make it a ballad."
+	line "Rhyme where you"
+	para "can. Don't rhyme"
+	line "dead."
 	done
 
+GroveStreet4Trainer5AfterText:
+	text "A song only"
+	line "matters if the"
+	para "dead sing it. The"
+	line "dead here sing"
+	para "very low."
+	done
+
+GroveStreet4Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet4Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet4Trainer5:
-	trainer G_BARD, 128, EVENT_GEN_GROVE_STREET4_5, GroveStreet4Trainer5SeenText, GroveStreet4Trainer5BeatenText, 0, GroveStreet4AfterScript
+	trainer G_BARD, 128, EVENT_GEN_GROVE_STREET4_5, GroveStreet4Trainer5SeenText, GroveStreet4Trainer5BeatenText, 0, GroveStreet4Trainer5AfterScript
 
 GroveStreet4Trainer6SeenText:
-	text "Anyone can join"
-	line "us. Provided they"
-	para "bring a goat and a"
-	line "grudge."
+	text "My mother is from"
+	line "before and my"
+	para "father is from"
+	line "after. The Commune"
+	para "says that's just a"
+	line "family. I say it's"
+	para "a headache."
 	done
 
 GroveStreet4Trainer6BeatenText:
-	text "Take what you"
-	line "need. I mean it. I"
-	para "can't stop you"
-	line "either way."
+	text "Ow. So that's what"
+	line "it feels like when"
+	para "somebody wins."
+	line "Nobody warned us."
 	done
 
 GroveStreet4Trainer6:

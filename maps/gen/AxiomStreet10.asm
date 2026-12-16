@@ -37,111 +37,111 @@ AxiomStreet10AfterScript:
 	end
 
 AxiomStreet10Trainer0SeenText:
-	text "Please hold still"
-	line "while I assess"
-	para "your genetic"
-	line "compatibility."
-	para "Hmm."
-	line "Disappointing."
+	text "Be advised: your"
+	line "death has been"
+	para "pre-approved. I am"
+	line "only the courier."
 	done
 
 AxiomStreet10Trainer0BeatenText:
-	text "I tried to compute"
-	line "a way out. The"
-	para "answer was a very"
-	line "long shrug."
+	text "The data point is"
+	line "submitted. Thank"
+	para "you for your"
+	line "service. I'd like"
+	para "a receipt."
 	done
 
 AxiomStreet10Trainer0:
 	trainer U_MATCHMAKER, 132, EVENT_GEN_AXIOM_STREET10_0, AxiomStreet10Trainer0SeenText, AxiomStreet10Trainer0BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer1SeenText:
-	text "No emotions"
-	line "detected. Wait."
-	para "There is one. It"
-	line "is fear. It is not"
-	para "mine."
+	text "I splice. Rats to"
+	line "bots, bots to men,"
+	para "men to the sorting"
+	line "table. The Union"
+	para "calls it"
+	line "improvement. I"
+	para "call it Tuesday."
 	done
 
 AxiomStreet10Trainer1BeatenText:
-	text "My handler will be"
-	line "disappointed. My"
-	para "handler is a wall"
-	line "socket."
+	text "Please file my"
+	line "complaint under:"
+	para "Everything."
 	done
 
 AxiomStreet10Trainer1:
 	trainer U_MADDOC, 134, EVENT_GEN_AXIOM_STREET10_1, AxiomStreet10Trainer1SeenText, AxiomStreet10Trainer1BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer2SeenText:
-	text "My death will be a"
-	line "data point."
-	para "FINNEGAN collects"
-	line "data points. He"
-	para "collects them in a"
-	line "very large and"
-	para "patient bucket."
+	text "I'm an expert in"
+	line "your kind. Bleed"
+	para "on this and I will"
+	line "cite you."
 	done
 
 AxiomStreet10Trainer2BeatenText:
-	text "My final words"
-	line "were pre-approved."
-	para "They are the"
-	line "following. Ow."
+	text "Nobody told me the"
+	line "fights were real."
+	para "I thought they"
+	line "were training"
+	para "scenarios."
 	done
 
 AxiomStreet10Trainer2:
 	trainer U_SERF, 133, EVENT_GEN_AXIOM_STREET10_2, AxiomStreet10Trainer2SeenText, AxiomStreet10Trainer2BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer3SeenText:
-	text "Your behaviour has"
-	line "been rated 2.1 out"
-	para "of 5. I am"
-	line "required to"
-	para "correct this."
+	text "I have stood at"
+	line "this gate nine"
+	para "years. I am told I"
+	line "will be relieved."
+	para "The relief shift"
+	line "is a robot from"
+	para "2090. It is late."
 	done
 
 AxiomStreet10Trainer3BeatenText:
-	text "Tell the Registry"
-	line "I was never here."
-	para "It will be easy."
-	line "They have no"
-	para "record."
+	text "The Mayor will"
+	line "hear of this. He"
+	para "will not care."
 	done
 
 AxiomStreet10Trainer3:
 	trainer U_GUARD, 131, EVENT_GEN_AXIOM_STREET10_3, AxiomStreet10Trainer3SeenText, AxiomStreet10Trainer3BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer4SeenText:
-	text "Your genome is a"
-	line "problem. I am the"
-	para "solution. I am not"
-	line "a very good"
-	para "solution."
+	text "Your family tree"
+	line "has been flagged."
+	para "Your family tree"
+	line "is a hedge."
 	done
 
 AxiomStreet10Trainer4BeatenText:
-	text "Aha. So this is"
-	line "where the"
-	para "checklist ends."
+	text "I thought I was a"
+	line "human. Apparently"
+	para "I'm a unit. Units"
+	line "lose."
 	done
 
 AxiomStreet10Trainer4:
 	trainer U_DRONE, 133, EVENT_GEN_AXIOM_STREET10_4, AxiomStreet10Trainer4SeenText, AxiomStreet10Trainer4BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer5SeenText:
-	text "This is the part"
-	line "where I explain"
-	para "the rules. The"
-	line "rule is that I"
-	para "win."
+	text "I have prescribed"
+	line "obedience to"
+	para "ninety thousand"
+	line "people. It is not"
+	para "sold over the"
+	line "counter. It is"
+	para "sold over"
+	line "everything else."
 	done
 
 AxiomStreet10Trainer5BeatenText:
-	text "I would like a"
-	line "moment of silence."
-	para "Please measure it"
-	line "precisely."
+	text "Statute 12: robots"
+	line "do not lose. I"
+	para "will amend it."
 	done
 
 AxiomStreet10Trainer5:
@@ -163,8 +163,8 @@ AxiomStreet10_MapEvents:
 	object_event  9, 17, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet10Hermit, -1
 	object_event  6, 32, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer0, -1
 	object_event 11, 32, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer1, -1
-	object_event 12, 26, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer2, -1
+	object_event 12, 26, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer2, -1
 	object_event 17, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer3, -1
 	object_event 18, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer4, -1
-	object_event 17, 14, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer5, -1
+	object_event 17, 14, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer5, -1
 

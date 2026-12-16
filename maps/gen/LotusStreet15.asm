@@ -31,100 +31,109 @@ LotusStreet15AfterScript:
 	end
 
 LotusStreet15Trainer0SeenText:
-	text "Hold my drink."
-	line "Hold it carefully."
-	para "Hold it until I'm"
-	line "done with you."
+	text "We of the wake are"
+	line "very relaxed about"
+	para "dying. We are also"
+	line "very relaxed about"
+	para "everything. Please"
+	line "begin."
 	done
 
 LotusStreet15Trainer0BeatenText:
-	text "Ha. Ha. Ha. Oh no,"
-	line "it's still"
-	para "working. Ha."
+	text "Bye, then. The"
+	line "tide will see to"
+	para "the rest."
 	done
 
 LotusStreet15Trainer0:
 	trainer L_SAILOR, 132, EVENT_GEN_LOTUS_STREET15_0, LotusStreet15Trainer0SeenText, LotusStreet15Trainer0BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer1SeenText:
-	text "I would offer you"
-	line "a drink, but I"
-	para "forgot how."
+	text "The ocean is"
+	line "lovely, the sand"
+	para "is lovely, and my"
+	line "fist will be"
+	para "lovely on your"
+	line "cheek."
 	done
 
 LotusStreet15Trainer1BeatenText:
-	text "Beautiful. Please"
-	line "tell the bartender"
-	para "I tipped in"
-	line "advance."
+	text "I'm not hurt. I'm"
+	line "just very, very"
+	para "horizontal."
 	done
 
 LotusStreet15Trainer1:
 	trainer L_SWIMMERM, 139, EVENT_GEN_LOTUS_STREET15_1, LotusStreet15Trainer1SeenText, LotusStreet15Trainer1BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer2SeenText:
-	text "I had a dream"
-	line "you'd show up. I"
-	para "woke up angry"
-	line "about it."
+	text "My yoga instructor"
+	line "says to breathe."
+	para "I'm breathing. Now"
+	line "you."
 	done
 
 LotusStreet15Trainer2BeatenText:
-	text "I should've stayed"
-	line "in the hammock."
-	para "The hammock never"
-	line "hit me."
+	text "My wife left me"
+	line "for the tide."
+	para "That's why I"
+	line "fight. Also, I was"
+	para "bored."
 	done
 
 LotusStreet15Trainer2:
 	trainer L_SUNBATHER, 138, EVENT_GEN_LOTUS_STREET15_2, LotusStreet15Trainer2SeenText, LotusStreet15Trainer2BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer3SeenText:
-	text "A sandcastle is"
-	line "the only thing I"
-	para "ever built. You're"
-	line "about to break it."
+	text "A crab told me to"
+	line "strike first. A"
+	para "crab has never"
+	line "been wrong."
 	done
 
 LotusStreet15Trainer3BeatenText:
-	text "My drink is"
-	line "spilled. That's"
-	para "the real tragedy."
+	text "Please be gentle."
+	line "This is my first"
+	para "time remembering"
+	line "anything."
 	done
 
 LotusStreet15Trainer3:
 	trainer L_CLINICIAN, 133, EVENT_GEN_LOTUS_STREET15_3, LotusStreet15Trainer3SeenText, LotusStreet15Trainer3BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer4SeenText:
-	text "My bathing suit is"
-	line "on backwards. I"
-	para "forgot. That's the"
-	line "whole point of"
-	para "this place."
+	text "Welcome to"
+	line "paradise! Have you"
+	para "tried forgetting?"
+	line "I forgot why I'm"
+	para "fighting you."
 	done
 
 LotusStreet15Trainer4BeatenText:
-	text "My towel is wet"
-	line "and so are my"
-	para "eyes."
+	text "Excuse me, I need"
+	line "to lie down in the"
+	para "sand and be"
+	line "forgotten."
 	done
 
 LotusStreet15Trainer4:
 	trainer L_BELLHOP, 132, EVENT_GEN_LOTUS_STREET15_4, LotusStreet15Trainer4SeenText, LotusStreet15Trainer4BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer5SeenText:
-	text "My sunscreen is"
-	line "SPF 50 and my"
-	para "morals are SPF 5."
-	line "One of them has"
-	para "failed."
+	text "I paid four"
+	line "hundred a month to"
+	para "forget my wife."
+	line "I'm very proud."
+	para "I'm also very"
+	line "confused."
 	done
 
 LotusStreet15Trainer5BeatenText:
-	text "That's a first."
-	line "I've never been"
-	para "interesting"
-	line "before."
+	text "You win. Take the"
+	line "towel. Take the"
+	para "robe. Take my"
+	line "soul, it's on the"
+	para "nightstand."
 	done
 
 LotusStreet15Trainer5:

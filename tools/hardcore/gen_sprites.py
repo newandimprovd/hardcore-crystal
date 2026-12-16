@@ -16,7 +16,7 @@ import npcs  # noqa: E402
 from cast import CAST  # noqa: E402
 
 MARK = "; HC-ART"
-FIRST_MON_SPRITE = 0xB0
+FIRST_MON_SPRITE = 0xBB
 
 
 def camel(slug):
@@ -45,7 +45,7 @@ def main():
     for n, (slug, rec) in enumerate(CAST.items()):
         if n % 30 == 0:  # 24 tiles = 384 bytes per sheet: 30 sheets fit a bank
             gfx += ["", f'SECTION "HC Sprites {n // 30 + 1}", ROMX', ""]
-        npcs.write_png(rec, os.path.join(ROOT, f"gfx/sprites/hc/{slug}.png"))
+        npcs.write_png(rec, os.path.join(ROOT, f"gfx/sprites/hc/{slug}.png"), slug)
         consts.append(f"\tconst {const(slug)}")
         gfx.append(f'Hc{camel(slug)}SpriteGFX:: INCBIN "gfx/sprites/hc/{slug}.2bpp"')
         rows.append(f"\toverworld_sprite Hc{camel(slug)}SpriteGFX, 12, STANDING_SPRITE, PAL_OW_BLUE")
@@ -58,7 +58,7 @@ def main():
     inc = f'INCLUDE "constants/hc_sprite_constants.asm" {MARK}\n'
     if inc not in s:
         s = s.replace("DEF NUM_OVERWORLD_SPRITES EQU const_value - 1", inc + "DEF NUM_OVERWORLD_SPRITES EQU const_value - 1")
-    s = re.sub(r"\tconst_next \$80\nDEF SPRITE_POKEMON", f"\tconst_next ${FIRST_MON_SPRITE:02x} {MARK}\nDEF SPRITE_POKEMON", s)
+    s = re.sub(r"\tconst_next \$[0-9a-fA-F]{2}[^\n]*\nDEF SPRITE_POKEMON", f"\tconst_next ${FIRST_MON_SPRITE:02x} {MARK}\nDEF SPRITE_POKEMON", s)
     assert f"const_next ${FIRST_MON_SPRITE:02x}" in s
     wr("constants/sprite_constants.asm", s)
 

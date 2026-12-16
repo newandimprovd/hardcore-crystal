@@ -22,102 +22,202 @@ TitheStreet9AfterScript:
 	end
 
 TitheStreet9Trainer0SeenText:
-	text "Heard a nutcase is"
-	line "walking around"
-	para "killing trainers."
-	line "Lucky for me,"
-	para "that's a rumor."
+	text "Mother Superior"
+	line "says every sin is"
+	para "one sin in"
+	line "different shoes."
+	para "The shoes from"
+	line "before squeak."
+	para "Those are the ones"
+	line "I'm after."
 	done
 
 TitheStreet9Trainer0BeatenText:
-	text "The city gave me"
-	line "nothing. I gave it"
-	para "everything. Fair"
-	line "trade."
+	text "Put me in the"
+	line "chapel. It's the"
+	para "one warm room in"
+	line "the city and God"
+	para "hates a cold"
+	line "corpse."
 	done
 
+TitheStreet9Trainer0AfterText:
+	text "They'll say I fell"
+	line "on a rosary. The"
+	para "record will say it"
+	line "in 1951 and in"
+	para "2040 and nobody"
+	line "will check either."
+	done
+
+TitheStreet9Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer0:
-	trainer T_NUN, 132, EVENT_GEN_TITHE_STREET9_0, TitheStreet9Trainer0SeenText, TitheStreet9Trainer0BeatenText, 0, TitheStreet9AfterScript
+	trainer T_NUN, 132, EVENT_GEN_TITHE_STREET9_0, TitheStreet9Trainer0SeenText, TitheStreet9Trainer0BeatenText, 0, TitheStreet9Trainer0AfterScript
 
 TitheStreet9Trainer1SeenText:
-	text "Oh good. Another"
-	line "witness for the"
-	para "fight. Wait,"
-	line "you're the fight."
+	text "Original sin is"
+	line "the best product"
+	para "ever launched."
+	line "Everyone here is"
+	para "born in debt, in"
+	line "whichever century"
+	para "they land in."
 	done
 
 TitheStreet9Trainer1BeatenText:
-	text "I can't feel my"
-	line "legs. It's the"
-	para "first honest thing"
-	line "to happen to me"
-	para "all year."
+	text "Heaven appears to"
+	line "be a long queue."
+	para "Here at least the"
+	line "queue has a roof"
+	para "and a clock. Three"
+	line "clocks."
 	done
 
+TitheStreet9Trainer1AfterText:
+	text "Mercy comes from"
+	line "the Latin for"
+	para "wages. I always"
+	line "found that very"
+	para "honest of it."
+	done
+
+TitheStreet9Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer1:
-	trainer T_PRIEST, 131, EVENT_GEN_TITHE_STREET9_1, TitheStreet9Trainer1SeenText, TitheStreet9Trainer1BeatenText, 0, TitheStreet9AfterScript
+	trainer T_PRIEST, 131, EVENT_GEN_TITHE_STREET9_1, TitheStreet9Trainer1SeenText, TitheStreet9Trainer1BeatenText, 0, TitheStreet9Trainer1AfterScript
 
 TitheStreet9Trainer2SeenText:
-	text "I've got a degree"
-	line "in theology and a"
-	para "debt of eighty"
-	line "grand. Hit me."
+	text "Sunday is the"
+	line "longest day in the"
+	para "Parish. Thirty"
+	line "hours. The"
+	para "collection plate"
+	line "is very full by"
+	para "hour twenty."
 	done
 
 TitheStreet9Trainer2BeatenText:
-	text "Please tell the"
-	line "sergeant I tried"
-	para "to resist arrest."
-	line "He'll understand."
+	text "It was God's will."
+	line "I like saying"
+	para "that. It means the"
+	line "blame has left the"
+	para "building, ideally"
+	line "by the old door."
 	done
 
+TitheStreet9Trainer2AfterText:
+	text "My predecessor was"
+	line "found at the"
+	para "bottom of the bell"
+	line "tower. The inquiry"
+	para "said gravity. The"
+	line "congregation said"
+	para "grace."
+	done
+
+TitheStreet9Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer2:
-	trainer T_PRIEST, 132, EVENT_GEN_TITHE_STREET9_2, TitheStreet9Trainer2SeenText, TitheStreet9Trainer2BeatenText, 0, TitheStreet9AfterScript
+	trainer T_PRIEST, 132, EVENT_GEN_TITHE_STREET9_2, TitheStreet9Trainer2SeenText, TitheStreet9Trainer2BeatenText, 0, TitheStreet9Trainer2AfterScript
 
 TitheStreet9Trainer3SeenText:
-	text "Do not make eye"
-	line "contact. Too late."
-	para "Now it's personal."
+	text "I keep a cup and"
+	line "the cup keeps me."
+	para "It's from 1930 and"
+	line "it takes coins"
+	para "from every"
+	line "century. Most"
+	para "reliable thing in"
+	line "Tithe."
 	done
 
 TitheStreet9Trainer3BeatenText:
-	text "That was a hell of"
-	line "a lot more than a"
-	para "donation."
+	text "Tell them I died"
+	line "in the open."
+	para "Outdoors costs the"
+	line "same in every"
+	para "century."
 	done
 
 TitheStreet9Trainer3:
 	trainer T_BEGGAR, 134, EVENT_GEN_TITHE_STREET9_3, TitheStreet9Trainer3SeenText, TitheStreet9Trainer3BeatenText, 0, TitheStreet9AfterScript
 
 TitheStreet9Trainer4SeenText:
-	text "Quiet, the tower"
-	line "next door is"
-	para "sleeping. Let me"
-	line "ruin that for you"
-	para "instead."
+	text "The Church"
+	line "survived Rome, the"
+	para "Reformation and"
+	line "the printing"
+	para "press. It will"
+	line "survive the Turn"
+	para "and invoice the"
+	line "estate."
 	done
 
 TitheStreet9Trainer4BeatenText:
-	text "My shoes were"
-	line "nice. Take them."
-	para "Take the socks."
-	line "I'm done."
+	text "I've heard ten"
+	line "thousand"
+	para "confessions across"
+	line "three zones and"
+	para "they were all the"
+	line "same one. Yours is"
+	para "just louder."
 	done
 
+TitheStreet9Trainer4AfterText:
+	text "I taught a hundred"
+	line "boys to pray."
+	para "Ninety were afraid"
+	line "and ten were"
+	para "ambitious. The"
+	line "ones from after"
+	para "were both."
+	done
+
+TitheStreet9Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet9Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet9Trainer4:
-	trainer T_PRIEST, 133, EVENT_GEN_TITHE_STREET9_4, TitheStreet9Trainer4SeenText, TitheStreet9Trainer4BeatenText, 0, TitheStreet9AfterScript
+	trainer T_PRIEST, 133, EVENT_GEN_TITHE_STREET9_4, TitheStreet9Trainer4SeenText, TitheStreet9Trainer4BeatenText, 0, TitheStreet9Trainer4AfterScript
 
 TitheStreet9Trainer5SeenText:
-	text "My shift ended an"
-	line "hour ago. You owe"
-	para "me for that hour."
+	text "My pitch is by the"
+	line "cathedral. Three"
+	para "bell times a day,"
+	line "so three rounds of"
+	para "the pious."
+	line "Business triples."
+	para "Charity doesn't."
 	done
 
 TitheStreet9Trainer5BeatenText:
-	text "Bless you. I mean"
-	line "it. It costs"
-	para "nothing. I"
-	line "checked."
+	text "Heaven rejected my"
+	line "application twice."
+	para "Maybe you can pull"
+	line "strings."
 	done
 
 TitheStreet9Trainer5:

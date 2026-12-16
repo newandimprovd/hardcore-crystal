@@ -22,102 +22,156 @@ DisStreet2AfterScript:
 	end
 
 DisStreet2Trainer0SeenText:
-	text "I'm here for lust."
-	line "It's cold down"
-	para "here. I'm very"
-	line "disappointed."
+	text "Every betrayal I"
+	line "committed was"
+	para "small. They add"
+	line "up. That's what"
+	para "the Lake is for."
 	done
 
 DisStreet2Trainer0BeatenText:
-	text "I did my time."
-	line "Then I was"
-	para "transferred. Then"
-	line "I was punched."
-	para "Fair."
+	text "Ah. At last. A"
+	line "hand to hold."
 	done
 
+DisStreet2Trainer0AfterText:
+	text "I used to count"
+	line "the days. Now I"
+	para "count the hours of"
+	line "the same day. It's"
+	para "a better pastime."
+	done
+
+DisStreet2Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet2Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet2Trainer0:
-	trainer D_CRONE, 128, EVENT_GEN_DIS_STREET2_0, DisStreet2Trainer0SeenText, DisStreet2Trainer0BeatenText, 0, DisStreet2AfterScript
+	trainer D_CRONE, 128, EVENT_GEN_DIS_STREET2_0, DisStreet2Trainer0SeenText, DisStreet2Trainer0BeatenText, 0, DisStreet2Trainer0AfterScript
 
 DisStreet2Trainer1SeenText:
-	text "I'm an intern. I'm"
-	line "eternal. Both are"
-	para "unpaid."
+	text "I brew a soup from"
+	line "the sorrows of the"
+	para "Lake. It's very"
+	line "filling. It's"
+	para "mostly water and a"
+	line "little regret."
 	done
 
 DisStreet2Trainer1BeatenText:
-	text "That's one hell of"
-	line "a beating. I mean"
-	para "that"
-	line "professionally."
+	text "Boil me. I'm"
+	line "tender. I'm from"
+	para "before."
 	done
 
+DisStreet2Trainer1AfterText:
+	text "The Sleeper has no"
+	line "witch. I've"
+	para "offered. He never"
+	line "replied. He's"
+	para "asleep."
+	done
+
+DisStreet2Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet2Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet2Trainer1:
-	trainer D_HAG, 128, EVENT_GEN_DIS_STREET2_1, DisStreet2Trainer1SeenText, DisStreet2Trainer1BeatenText, 0, DisStreet2AfterScript
+	trainer D_HAG, 128, EVENT_GEN_DIS_STREET2_1, DisStreet2Trainer1SeenText, DisStreet2Trainer1BeatenText, 0, DisStreet2Trainer1AfterScript
 
 DisStreet2Trainer2SeenText:
-	text "The sign said"
-	line "'abandon all"
-	para "hope'. I abandoned"
-	line "all my coupons"
-	para "too."
+	text "Don't look at my"
+	line "face. It's from"
+	para "before. It was"
+	line "lovelier then."
 	done
 
 DisStreet2Trainer2BeatenText:
-	text "I'm in the wrong"
-	line "pit. Please."
-	para "Reroute."
+	text "I'm lighter now."
+	line "Thank you. Don't"
+	para "tell the others."
+	line "They would all"
+	para "want one."
 	done
 
+DisStreet2Trainer2AfterText:
+	text "We're all very"
+	line "sorry in Dis. It's"
+	para "the one thing we"
+	line "do well. We do it"
+	para "all day. It's"
+	line "still always"
+	para "three."
+	done
+
+DisStreet2Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext DisStreet2Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 DisStreet2Trainer2:
-	trainer D_SHADE, 129, EVENT_GEN_DIS_STREET2_2, DisStreet2Trainer2SeenText, DisStreet2Trainer2BeatenText, 0, DisStreet2AfterScript
+	trainer D_SHADE, 129, EVENT_GEN_DIS_STREET2_2, DisStreet2Trainer2SeenText, DisStreet2Trainer2BeatenText, 0, DisStreet2Trainer2AfterScript
 
 DisStreet2Trainer3SeenText:
-	text "No one leaves Dis."
-	line "I'm checking the"
-	para "door in case you"
-	line "try."
+	text "I do customer"
+	line "relations. The"
+	para "customer is always"
+	line "damned. It makes"
+	para "the complaints"
+	line "easy to resolve."
 	done
 
 DisStreet2Trainer3BeatenText:
-	text "I'll be back as a"
-	line "gargoyle. I always"
-	para "wanted a view."
+	text "Fine. I have a"
+	line "seat reserved in"
+	para "the Lake. Please"
+	line "push."
 	done
 
 DisStreet2Trainer3:
 	trainer D_IMPF, 129, EVENT_GEN_DIS_STREET2_3, DisStreet2Trainer3SeenText, DisStreet2Trainer3BeatenText, 0, DisStreet2AfterScript
 
 DisStreet2Trainer4SeenText:
-	text "I'm very good at"
-	line "my job. My job is"
-	para "to prevent you"
-	line "from continuing."
+	text "People say I'm a"
+	line "traitor. I prefer"
+	para "pragmatist. The"
+	line "Lake doesn't take"
+	para "notes."
 	done
 
 DisStreet2Trainer4BeatenText:
-	text "Your technique is"
-	line "very good. Your"
-	para "soul is poorly"
-	line "maintained."
+	text "Betray me. It's"
+	line "only fair."
 	done
 
 DisStreet2Trainer4:
 	trainer D_SINNER, 129, EVENT_GEN_DIS_STREET2_4, DisStreet2Trainer4SeenText, DisStreet2Trainer4BeatenText, 0, DisStreet2AfterScript
 
 DisStreet2Trainer5SeenText:
-	text "The river runs to"
-	line "the start of the"
-	para "book. I'd like to"
-	line "arrive early. Take"
-	para "me, friend."
+	text "I was a bouncer in"
+	line "Tithe. Now I'm a"
+	para "bouncer in Hell."
+	line "The queue is just"
+	para "longer and nobody"
+	line "has a fake ID."
 	done
 
 DisStreet2Trainer5BeatenText:
-	text "Don't pity me. I"
-	line "pre-ordered this"
-	para "loss in the year"
-	line "of the plague."
+	text "Ugh. Good hit."
+	line "That's the first"
+	para "one I've felt"
+	line "since the Turn."
 	done
 
 DisStreet2Trainer5:
@@ -138,6 +192,6 @@ DisStreet2_MapEvents:
 	object_event 27, 32, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer1, -1
 	object_event 18, 26, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer2, -1
 	object_event 18, 20, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer3, -1
-	object_event 23, 20, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer4, -1
+	object_event 23, 20, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer4, -1
 	object_event 23, 14, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet2Trainer5, -1
 

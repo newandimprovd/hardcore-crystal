@@ -22,105 +22,185 @@ TitheStreet12AfterScript:
 	end
 
 TitheStreet12Trainer0SeenText:
-	text "They say whoever"
-	line "falls to you gets"
-	para "a glorious"
-	line "afterlife. I would"
-	para "like a glorious"
-	line "afterlife. Please."
+	text "I got a tattoo"
+	line "that says NO"
+	para "FUTURE. A guy from"
+	line "after told me I'm"
+	para "technically wrong."
+	line "I told him to get"
+	para "out."
 	done
 
 TitheStreet12Trainer0BeatenText:
-	text "Cough. Tell my"
-	line "landlord I left in"
-	para "a hurry."
+	text "Great. Now I'm a"
+	line "martyr for"
+	para "something and I"
+	line "don't even know"
+	para "what."
 	done
 
+TitheStreet12Trainer0AfterText:
+	text "Our first album"
+	line "was called"
+	para "Landlord. The"
+	line "second was"
+	para "Eviction. We"
+	line "peaked at the"
+	para "third, Condo. The"
+	line "fourth is from"
+	para "after and we"
+	line "haven't written"
+	para "it."
+	done
+
+TitheStreet12Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet12Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet12Trainer0:
-	trainer T_PUNK, 130, EVENT_GEN_TITHE_STREET12_0, TitheStreet12Trainer0SeenText, TitheStreet12Trainer0BeatenText, 0, TitheStreet12AfterScript
+	trainer T_PUNK, 130, EVENT_GEN_TITHE_STREET12_0, TitheStreet12Trainer0SeenText, TitheStreet12Trainer0BeatenText, 0, TitheStreet12Trainer0AfterScript
 
 TitheStreet12Trainer1SeenText:
-	text "Every man in this"
-	line "city has a price."
-	para "Yours looks small."
+	text "I wait in the dark"
+	line "because light"
+	para "costs money. Same"
+	line "reason I stay"
+	para "quiet. Quiet is"
+	line "free in every"
+	para "zone."
 	done
 
 TitheStreet12Trainer1BeatenText:
-	text "That was a clean"
-	line "loss. I'll frame"
-	para "it. The frame"
-	line "costs extra."
+	text "I'll take that as"
+	line "an answer. I"
+	para "didn't know there"
+	line "was a question."
 	done
 
+TitheStreet12Trainer1AfterText:
+	text "People from before"
+	line "say a hoodie is"
+	para "scary. People from"
+	line "after say it's"
+	para "retro. It's a"
+	line "cheap coat that"
+	para "says please don't"
+	line "ask. You asked."
+	done
+
+TitheStreet12Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet12Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet12Trainer1:
-	trainer T_HOODIE, 129, EVENT_GEN_TITHE_STREET12_1, TitheStreet12Trainer1SeenText, TitheStreet12Trainer1BeatenText, 0, TitheStreet12AfterScript
+	trainer T_HOODIE, 129, EVENT_GEN_TITHE_STREET12_1, TitheStreet12Trainer1SeenText, TitheStreet12Trainer1BeatenText, 0, TitheStreet12Trainer1AfterScript
 
 TitheStreet12Trainer2SeenText:
-	text "Hold it. The"
-	line "cathedral bell"
-	para "tolls for thee. I"
-	line "just paid it to."
+	text "Some Thursdays the"
+	line "Overlap opens a"
+	para "window on a plague"
+	line "year. Same smell,"
+	para "different century."
+	line "I keep the"
+	para "curtains drawn. It"
+	line "spares the"
+	para "patients."
 	done
 
 TitheStreet12Trainer2BeatenText:
-	text "Can I be buried"
-	line "near the vending"
-	para "machine? I like"
-	line "the hum."
+	text "Another one for"
+	line "the pile. At least"
+	para "I'm on top."
 	done
 
 TitheStreet12Trainer2:
 	trainer T_SISTER, 132, EVENT_GEN_TITHE_STREET12_2, TitheStreet12Trainer2SeenText, TitheStreet12Trainer2BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer3SeenText:
-	text "No loitering."
-	line "Fighting is"
-	para "encouraged."
+	text "The vault was dug"
+	line "in 1890 and has a"
+	para "door from 2040."
+	line "Nobody has ever"
+	para "found the middle."
+	line "I keep the key to"
+	para "both ends."
 	done
 
 TitheStreet12Trainer3BeatenText:
-	text "I only did it for"
-	line "the dental plan."
+	text "I've always"
+	line "believed in"
+	para "diversification."
+	line "Please check my"
+	para "other bodies."
 	done
 
 TitheStreet12Trainer3:
 	trainer T_BANKER, 133, EVENT_GEN_TITHE_STREET12_3, TitheStreet12Trainer3SeenText, TitheStreet12Trainer3BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer4SeenText:
-	text "I've been waiting"
-	line "here since the"
-	para "last rapture. Let"
-	line "me out of my"
-	para "misery."
+	text "I rent one flat to"
+	line "a man from before"
+	para "and a woman from"
+	line "after. Different"
+	para "decades, same"
+	line "rent. They've"
+	para "never met. It's"
+	line "the perfect"
+	para "tenancy."
 	done
 
 TitheStreet12Trainer4BeatenText:
-	text "You'll pay for"
-	line "this. Not me."
-	para "Someone. There's"
-	line "always someone."
+	text "You're the first"
+	line "honest person I've"
+	para "met here. It was"
+	line "terrifying."
 	done
 
 TitheStreet12Trainer4:
 	trainer T_SUIT, 139, EVENT_GEN_TITHE_STREET12_4, TitheStreet12Trainer4SeenText, TitheStreet12Trainer4BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer5SeenText:
-	text "I used to hear"
-	line "confessions. Now I"
-	para "hear excuses. They"
-	line "pay worse and"
-	para "taste the same."
+	text "Give me what's in"
+	line "your bag. Then"
+	para "I'll tell you"
+	line "what's in mine."
+	para "It's a better"
+	line "story, and it's"
+	para "from before."
 	done
 
 TitheStreet12Trainer5BeatenText:
-	text "Ha ha. You win."
-	line "I'm bleeding in"
-	para "the nicest"
-	line "possible way."
+	text "Don't tell the"
+	line "boss I went easy."
+	para "I did not go easy."
+	line "You just didn't."
 	done
 
+TitheStreet12Trainer5AfterText:
+	text "They say crime"
+	line "pays. Nobody says"
+	para "in which zone the"
+	line "payments clear."
+	done
+
+TitheStreet12Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet12Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet12Trainer5:
-	trainer T_THUG, 131, EVENT_GEN_TITHE_STREET12_5, TitheStreet12Trainer5SeenText, TitheStreet12Trainer5BeatenText, 0, TitheStreet12AfterScript
+	trainer T_THUG, 131, EVENT_GEN_TITHE_STREET12_5, TitheStreet12Trainer5SeenText, TitheStreet12Trainer5BeatenText, 0, TitheStreet12Trainer5AfterScript
 
 TitheStreet12_MapEvents:
 	db 0, 0 ; filler
@@ -135,7 +215,7 @@ TitheStreet12_MapEvents:
 	object_event  8, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet12Pickup, EVENT_GEN_TITHE_STREET12_PICKUP
 	object_event 14, 32, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer0, -1
 	object_event 19, 32, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer1, -1
-	object_event  8, 26, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer2, -1
+	object_event  8, 26, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer2, -1
 	object_event 13, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer3, -1
 	object_event  2, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer4, -1
 	object_event  9, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet12Trainer5, -1

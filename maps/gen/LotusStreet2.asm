@@ -36,128 +36,265 @@ LotusStreet2AfterScript:
 	end
 
 LotusStreet2Trainer0SeenText:
-	text "I'm a professional"
-	line "smiler. I smile at"
-	para "funerals. It pays"
-	line "well. Now fight."
+	text "I've rescued four"
+	line "hundred and eleven"
+	para "swimmers. Three"
+	line "hundred were in no"
+	para "trouble. They like"
+	line "the attention."
 	done
 
 LotusStreet2Trainer0BeatenText:
-	text "I'll blame it on"
-	line "the cocktails."
-	para "I'll blame"
-	line "everything on the"
-	para "cocktails. It's"
-	line "the Lotus way."
+	text "Blow the whistle"
+	line "for me. I've never"
+	para "heard it from this"
+	line "angle."
 	done
 
+LotusStreet2Trainer0AfterText:
+	text "People think the"
+	line "sea is the danger."
+	para "The sea is the"
+	line "least dangerous"
+	para "thing here. It's"
+	line "just honest."
+	done
+
+LotusStreet2Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer0:
-	trainer L_LIFEGUARD, 129, EVENT_GEN_LOTUS_STREET2_0, LotusStreet2Trainer0SeenText, LotusStreet2Trainer0BeatenText, 0, LotusStreet2AfterScript
+	trainer L_LIFEGUARD, 129, EVENT_GEN_LOTUS_STREET2_0, LotusStreet2Trainer0SeenText, LotusStreet2Trainer0BeatenText, 0, LotusStreet2Trainer0AfterScript
 
 LotusStreet2Trainer1SeenText:
-	text "My doctor says I'm"
-	line "a glowing example"
-	para "of recovery. I"
-	line "glow because I'm"
-	para "on fire."
+	text "I'm one of the"
+	line "Forgotten. The"
+	para "Season hasn't"
+	line "checked us out. We"
+	para "sit at the bar and"
+	line "wait for something"
+	para "to remember us."
 	done
 
 LotusStreet2Trainer1BeatenText:
-	text "Your violence has"
-	line "been absorbed into"
-	para "the ambience."
-	line "Please enjoy the"
-	para "sunset."
+	text "I'll go quietly."
+	line "I've been quiet"
+	para "since 1929."
 	done
 
+LotusStreet2Trainer1AfterText:
+	text "The sea forgets"
+	line "everything. The"
+	para "sand forgets less."
+	line "Together we've"
+	para "been forgetting me"
+	line "for ninety years."
+	done
+
+LotusStreet2Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer1:
-	trainer L_FORGOTTEN, 128, EVENT_GEN_LOTUS_STREET2_1, LotusStreet2Trainer1SeenText, LotusStreet2Trainer1BeatenText, 0, LotusStreet2AfterScript
+	trainer L_FORGOTTEN, 128, EVENT_GEN_LOTUS_STREET2_1, LotusStreet2Trainer1SeenText, LotusStreet2Trainer1BeatenText, 0, LotusStreet2Trainer1AfterScript
 
 LotusStreet2Trainer2SeenText:
-	text "I'm a happy"
-	line "person. Do you"
-	para "want to see how"
-	line "happy I get?"
+	text "A man from after"
+	line "told me the sea"
+	para "level. I told him"
+	line "I live at it. He"
+	para "tipped me anyway."
 	done
 
 LotusStreet2Trainer2BeatenText:
-	text "Everything is"
-	line "going dim. Turn"
-	para "the lights up. No."
-	line "Turn them off."
+	text "Tell the lifeguard"
+	line "he was late. He'll"
+	para "say he was early."
+	line "They're both"
+	para "right."
 	done
 
+LotusStreet2Trainer2AfterText:
+	text "There's a tide"
+	line "table on the wall."
+	para "It's wrong in"
+	line "three ways and"
+	para "every way is"
+	line "correct."
+	done
+
+LotusStreet2Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer2:
-	trainer L_SWIMMERM, 129, EVENT_GEN_LOTUS_STREET2_2, LotusStreet2Trainer2SeenText, LotusStreet2Trainer2BeatenText, 0, LotusStreet2AfterScript
+	trainer L_SWIMMERM, 129, EVENT_GEN_LOTUS_STREET2_2, LotusStreet2Trainer2SeenText, LotusStreet2Trainer2BeatenText, 0, LotusStreet2Trainer2AfterScript
 
 LotusStreet2Trainer3SeenText:
-	text "I'm not lazy. I'm"
-	line "conserving"
-	para "violence."
+	text "I came with a"
+	line "camera. It has"
+	para "photographs of me"
+	line "in three"
+	para "centuries. I look"
+	line "best in the first."
 	done
 
 LotusStreet2Trainer3BeatenText:
-	text "I'm very relaxed."
-	line "Nothing hurts."
-	para "Nothing is"
-	line "happening. Please"
-	para "keep it that way."
+	text "I'll just sit down"
+	line "for a moment. Wake"
+	para "me at the buffet."
 	done
 
+LotusStreet2Trainer3AfterText:
+	text "The all inclusive"
+	line "package was"
+	para "truthful. It does"
+	line "include"
+	para "everything."
+	done
+
+LotusStreet2Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer3:
-	trainer L_TOURISTM, 128, EVENT_GEN_LOTUS_STREET2_3, LotusStreet2Trainer3SeenText, LotusStreet2Trainer3BeatenText, 0, LotusStreet2AfterScript
+	trainer L_TOURISTM, 128, EVENT_GEN_LOTUS_STREET2_3, LotusStreet2Trainer3SeenText, LotusStreet2Trainer3BeatenText, 0, LotusStreet2Trainer3AfterScript
 
 LotusStreet2Trainer4SeenText:
-	text "I've spent the"
-	line "last month"
-	para "rehearsing this"
-	line "line. I forgot it."
-	para "Fight me."
+	text "I've swum the same"
+	line "lap since the"
+	para "Season began. The"
+	line "pool is Roman at"
+	para "one end and chrome"
+	line "at the other. I"
+	para "touch both walls"
+	line "and age neither."
 	done
 
 LotusStreet2Trainer4BeatenText:
-	text "The pool is"
-	line "heated. I can feel"
-	para "it. It's heaven."
-	line "It's also a pool."
+	text "Tell the pool I"
+	line "was a regular. It"
+	para "will know. It"
+	line "remembers"
+	para "everything with"
+	line "chlorine."
 	done
 
+LotusStreet2Trainer4AfterText:
+	text "The resort has all"
+	line "inclusive rates."
+	para "The end is"
+	line "included. They"
+	para "list it at the"
+	line "bottom in small"
+	para "print in four"
+	line "centuries of font."
+	done
+
+LotusStreet2Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer4:
-	trainer L_SWIMMERF, 129, EVENT_GEN_LOTUS_STREET2_4, LotusStreet2Trainer4SeenText, LotusStreet2Trainer4BeatenText, 0, LotusStreet2AfterScript
+	trainer L_SWIMMERF, 129, EVENT_GEN_LOTUS_STREET2_4, LotusStreet2Trainer4SeenText, LotusStreet2Trainer4BeatenText, 0, LotusStreet2Trainer4AfterScript
 
 LotusStreet2Trainer5SeenText:
-	text "A man once told me"
-	line "I'm too relaxed. I"
-	para "buried him in the"
-	line "sand to prove"
-	para "otherwise."
+	text "My doctor says I"
+	line "should rest. My"
+	para "doctor is a"
+	line "clinician on the"
+	para "third floor and he"
+	line "rests me against"
+	para "my will."
 	done
 
 LotusStreet2Trainer5BeatenText:
-	text "Excellent. I'm"
-	line "about to be turned"
-	para "into a cautionary"
-	line "brochure."
+	text "I always thought"
+	line "drowning would be"
+	para "more poetic. This"
+	line "is just wet."
 	done
 
+LotusStreet2Trainer5AfterText:
+	text "A man from before"
+	line "asked me what a"
+	para "bikini was. I"
+	line "explained. He"
+	para "fainted. I put him"
+	line "in the shade."
+	done
+
+LotusStreet2Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer5:
-	trainer L_SWIMMERM, 130, EVENT_GEN_LOTUS_STREET2_5, LotusStreet2Trainer5SeenText, LotusStreet2Trainer5BeatenText, 0, LotusStreet2AfterScript
+	trainer L_SWIMMERM, 130, EVENT_GEN_LOTUS_STREET2_5, LotusStreet2Trainer5SeenText, LotusStreet2Trainer5BeatenText, 0, LotusStreet2Trainer5AfterScript
 
 LotusStreet2Trainer6SeenText:
-	text "I got a tan, a"
-	line "divorce and an"
-	para "addiction. Fight"
-	line "for the second"
-	para "one."
+	text "The Villa pays my"
+	line "wages. The Villa"
+	para "is a very"
+	line "particular"
+	para "household. I don't"
+	line "say what's in the"
+	para "cellar. It's in"
+	line "the contract."
 	done
 
 LotusStreet2Trainer6BeatenText:
-	text "I'd cry, but it's"
-	line "an extra fee."
+	text "Bill my estate. It"
+	line "is considerable."
+	para "It's in three"
+	line "currencies and a"
+	para "very long nap."
 	done
 
+LotusStreet2Trainer6AfterText:
+	text "I keep a"
+	line "spreadsheet of"
+	para "every guest. The"
+	line "ones who've left"
+	para "are in red. The"
+	line "sheet is very red"
+	para "on the whole."
+	done
+
+LotusStreet2Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet2Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet2Trainer6:
-	trainer L_MANAGER, 129, EVENT_GEN_LOTUS_STREET2_6, LotusStreet2Trainer6SeenText, LotusStreet2Trainer6BeatenText, 0, LotusStreet2AfterScript
+	trainer L_MANAGER, 129, EVENT_GEN_LOTUS_STREET2_6, LotusStreet2Trainer6SeenText, LotusStreet2Trainer6BeatenText, 0, LotusStreet2Trainer6AfterScript
 
 LotusStreet2_MapEvents:
 	db 0, 0 ; filler

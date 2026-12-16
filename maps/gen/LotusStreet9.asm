@@ -36,102 +36,114 @@ LotusStreet9AfterScript:
 	end
 
 LotusStreet9Trainer0SeenText:
-	text "I make cocktails"
-	line "with fish. It's"
-	para "called a Mistake."
-	line "Want one?"
+	text "The water is warm"
+	line "because somebody"
+	para "has always just"
+	line "left it. I try not"
+	para "to think about"
+	line "who."
 	done
 
 LotusStreet9Trainer0BeatenText:
-	text "I never wanted to"
-	line "win. I just wanted"
-	para "to be near the"
-	line "water."
+	text "I think I'm"
+	line "bleeding. The"
+	para "staff will take"
+	line "care of it."
+	para "Smiling, as"
+	line "always."
 	done
 
 LotusStreet9Trainer0:
 	trainer L_SWIMMERF, 135, EVENT_GEN_LOTUS_STREET9_0, LotusStreet9Trainer0SeenText, LotusStreet9Trainer0BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer1SeenText:
-	text "I'm on holiday"
-	line "from my holiday."
-	para "It's a very"
-	line "stressful one."
+	text "Don't cry! Crying"
+	line "is a premium"
+	para "feature. Fight!"
 	done
 
 LotusStreet9Trainer1BeatenText:
-	text "I paid a lot to"
-	line "have no regrets. I"
-	para "feel something"
-	line "suspiciously like"
-	para "regret."
+	text "A good death, a"
+	line "good drink, a good"
+	para "light. Cheers,"
+	line "friend."
 	done
 
 LotusStreet9Trainer1:
 	trainer L_LIFEGUARD, 134, EVENT_GEN_LOTUS_STREET9_1, LotusStreet9Trainer1SeenText, LotusStreet9Trainer1BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer2SeenText:
-	text "I keep a lizard in"
-	line "my pocket. It's"
-	para "the only one who"
-	line "listens."
+	text "My chair has been"
+	line "taken. By you. In"
+	para "spirit. Let me"
+	line "punish the spirit."
 	done
 
 LotusStreet9Trainer2BeatenText:
-	text "Look at that. The"
-	line "sunset. I haven't"
-	para "seen one in years."
-	line "Thank you."
+	text "I'll be fine. A"
+	line "coconut will help."
+	para "A coconut to the"
+	line "head, perhaps."
 	done
 
 LotusStreet9Trainer2:
 	trainer L_TOURISTF, 133, EVENT_GEN_LOTUS_STREET9_2, LotusStreet9Trainer2SeenText, LotusStreet9Trainer2BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer3SeenText:
-	text "You're so tense."
-	line "Let me help you"
-	para "relax. With"
-	line "violence."
+	text "A man from after"
+	line "found me and asked"
+	para "what I was doing."
+	line "I said waiting. He"
+	para "said for what. I"
+	line "said it's hard to"
+	para "explain."
 	done
 
 LotusStreet9Trainer3BeatenText:
-	text "Bye, then. The"
-	line "tide will see to"
-	para "the rest."
+	text "Oh no. I can feel"
+	line "my feelings."
+	para "Somebody get the"
+	line "nurse. Wait, I'm"
+	para "already hurt."
 	done
 
 LotusStreet9Trainer3:
 	trainer L_FORGOTTEN, 131, EVENT_GEN_LOTUS_STREET9_3, LotusStreet9Trainer3SeenText, LotusStreet9Trainer3BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer4SeenText:
-	text "I came for the"
-	line "quiet. You are"
-	para "loud. I am quiet"
-	line "in a very loud"
-	para "way."
+	text "Our group is"
+	line "thirty strong and"
+	para "at least six of us"
+	line "are from different"
+	para "eras. We've been"
+	line "very civil. Mostly"
+	para "we've been quiet."
 	done
 
 LotusStreet9Trainer4BeatenText:
-	text "I'm not hurt. I'm"
-	line "just very, very"
-	para "horizontal."
+	text "That's okay. I was"
+	line "getting bored. I"
+	para "was also getting"
+	line "hit."
 	done
 
 LotusStreet9Trainer4:
 	trainer L_TOURISTG, 129, EVENT_GEN_LOTUS_STREET9_4, LotusStreet9Trainer4SeenText, LotusStreet9Trainer4BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer5SeenText:
-	text "I'd be at the pool"
-	line "but the pool is"
-	para "full of regrets."
+	text "Hospitality is the"
+	line "art of making you"
+	para "feel at home while"
+	line "taking everything"
+	para "you own. I am an"
+	line "artist."
 	done
 
 LotusStreet9Trainer5BeatenText:
-	text "My wife left me"
-	line "for the tide."
-	para "That's why I"
-	line "fight. Also, I was"
-	para "bored."
+	text "A negative review."
+	line "How rare. I shall"
+	para "file it under"
+	line "death."
 	done
 
 LotusStreet9Trainer5:

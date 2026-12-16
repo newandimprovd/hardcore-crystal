@@ -33,101 +33,159 @@ TitheStreet13AfterScript:
 	end
 
 TitheStreet13Trainer0SeenText:
-	text "My landlord is a"
-	line "cathedral. I pray"
-	para "to my landlord and"
-	line "he still raises"
-	para "the rent."
+	text "Camus said imagine"
+	line "Sisyphus happy."
+	para "I'm trying. The"
+	line "boulder is rent"
+	para "and the hill is"
+	line "this block. The"
+	para "hill moves every"
+	line "Overlap."
 	done
 
 TitheStreet13Trainer0BeatenText:
-	text "Oof. I feel"
-	line "strangely"
-	para "forgiven."
+	text "It's not so bad"
+	line "down here. About"
+	para "the same as up"
+	line "there in the"
+	para "Overlap. Quieter."
 	done
 
 TitheStreet13Trainer0:
 	trainer T_HOODIE, 130, EVENT_GEN_TITHE_STREET13_0, TitheStreet13Trainer0SeenText, TitheStreet13Trainer0BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer1SeenText:
-	text "You smell like the"
-	line "suburbs. That's a"
-	para "hate crime here."
+	text "Weber said the"
+	line "state holds the"
+	para "monopoly on"
+	line "legitimate"
+	para "violence. I'm a"
+	line "subsidiary. The"
+	para "franchise fee is"
+	line "reasonable in any"
+	para "zone."
 	done
 
 TitheStreet13Trainer1BeatenText:
-	text "I'm not dead. I'm"
-	line "just offline. I'll"
-	para "be back as a tax."
+	text "I always knew I'd"
+	line "be paid in kind."
 	done
 
+TitheStreet13Trainer1AfterText:
+	text "The thing about"
+	line "debt is the"
+	para "interest outlives"
+	line "the debtor across"
+	para "centuries. It's"
+	line "the closest thing"
+	para "I've seen to an"
+	line "immortal soul."
+	done
+
+TitheStreet13Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet13Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet13Trainer1:
-	trainer T_ENFORCER, 128, EVENT_GEN_TITHE_STREET13_1, TitheStreet13Trainer1SeenText, TitheStreet13Trainer1BeatenText, 0, TitheStreet13AfterScript
+	trainer T_ENFORCER, 128, EVENT_GEN_TITHE_STREET13_1, TitheStreet13Trainer1SeenText, TitheStreet13Trainer1BeatenText, 0, TitheStreet13Trainer1AfterScript
 
 TitheStreet13Trainer2SeenText:
-	text "That's a nice"
-	line "jacket. It'd look"
-	para "better on my side"
-	line "of the court."
+	text "I'm not corrupt."
+	line "I'm just very good"
+	para "at accepting"
+	line "gifts. Hand it"
+	para "over."
 	done
 
 TitheStreet13Trainer2BeatenText:
-	text "Please, no sermon."
-	line "I've had a"
-	para "lifetime of those."
+	text "Take my wallet."
+	line "It's empty. Take"
+	para "the receipt. It's"
+	line "worse."
 	done
 
 TitheStreet13Trainer2:
 	trainer T_COP, 143, EVENT_GEN_TITHE_STREET13_2, TitheStreet13Trainer2SeenText, TitheStreet13Trainer2BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer3SeenText:
-	text "I clean the"
-	line "cathedral at"
-	para "night. You would"
-	line "be amazed what"
-	para "people leave"
-	line "behind. You would"
-	para "be amazed what I"
-	line "take."
+	text "I know the hymns"
+	line "from before and"
+	para "the hymns from"
+	line "after. They're the"
+	para "same hymn. Nobody"
+	line "changed a word of"
+	para "the hopelessness."
 	done
 
 TitheStreet13Trainer3BeatenText:
-	text "Mother? Is that"
-	line "you? No. It's a"
-	para "pigeon. Hello,"
-	line "pigeon."
+	text "Can you sing"
+	line "something? I've"
+	para "only heard the"
+	line "loud ones. A man"
+	para "from after says"
+	line "there are quiet"
+	para "ones. He wouldn't"
+	line "hum any."
 	done
 
+TitheStreet13Trainer3AfterText:
+	text "Everyone in my row"
+	line "wants to be good."
+	para "I'd settle for"
+	line "being able to"
+	para "leave. In any"
+	line "century."
+	done
+
+TitheStreet13Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet13Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet13Trainer3:
-	trainer T_CHOIR, 131, EVENT_GEN_TITHE_STREET13_3, TitheStreet13Trainer3SeenText, TitheStreet13Trainer3BeatenText, 0, TitheStreet13AfterScript
+	trainer T_CHOIR, 131, EVENT_GEN_TITHE_STREET13_3, TitheStreet13Trainer3SeenText, TitheStreet13Trainer3BeatenText, 0, TitheStreet13Trainer3AfterScript
 
 TitheStreet13Trainer4SeenText:
-	text "I wanted to be a"
-	line "priest, but the"
-	para "pay was in"
-	line "prayers."
+	text "I was audited by a"
+	line "man from after. He"
+	para "read the books off"
+	line "the glass and said"
+	para "the books were"
+	line "clean and the man"
+	para "was not."
 	done
 
 TitheStreet13Trainer4BeatenText:
-	text "I took the oath."
-	line "The oath took me."
-	para "Hello, ground."
+	text "Eh. At least this"
+	line "ends the sermon."
 	done
 
 TitheStreet13Trainer4:
 	trainer T_BANKER, 134, EVENT_GEN_TITHE_STREET13_4, TitheStreet13Trainer4SeenText, TitheStreet13Trainer4BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer5SeenText:
-	text "I forgave myself"
-	line "for what I'm about"
-	para "to do. Saves time."
+	text "I was a clerk in a"
+	line "tram office from"
+	para "1911. I counted"
+	line "other people's"
+	para "money for thirty"
+	line "years. My own was"
+	para "always one digit"
+	line "short."
 	done
 
 TitheStreet13Trainer5BeatenText:
-	text "Note to self."
-	line "Never trust a man"
-	para "who tithes in"
-	line "advance."
+	text "I don't have the"
+	line "faith for a"
+	para "comeback. Or the"
+	line "cash."
 	done
 
 TitheStreet13Trainer5:
@@ -145,11 +203,11 @@ TitheStreet13_MapEvents:
 
 	def_object_events
 	object_event 20, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet13Pickup, EVENT_GEN_TITHE_STREET13_PICKUP
-	object_event 22, 25, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet13Hermit, -1
+	object_event 22, 25, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet13Hermit, -1
 	object_event  5,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer0, -1
 	object_event  5, 11, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer1, -1
 	object_event 11,  2, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer2, -1
-	object_event 11,  7, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer3, -1
+	object_event 11,  7, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer3, -1
 	object_event 17,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer4, -1
 	object_event 23,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer5, -1
 

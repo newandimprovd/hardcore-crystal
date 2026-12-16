@@ -36,116 +36,137 @@ GroveStreet12AfterScript:
 	end
 
 GroveStreet12Trainer0SeenText:
-	text "We don't believe"
-	line "in sin. We believe"
-	para "in consequences."
-	line "You are about to"
-	para "meet them."
+	text "I raised nine"
+	line "children in three"
+	para "seasons. The"
+	line "valleys made it"
+	para "easy. The valleys"
+	line "did not make them"
+	para "polite."
 	done
 
 GroveStreet12Trainer0BeatenText:
-	text "My goat saw"
-	line "everything. She'll"
-	para "never look at me"
-	line "the same."
+	text "There's a feast"
+	line "tonight. Eat"
+	para "something. Eat me,"
+	line "if it comes to"
+	para "that."
 	done
 
 GroveStreet12Trainer0:
 	trainer G_GRANNY, 132, EVENT_GEN_GROVE_STREET12_0, GroveStreet12Trainer0SeenText, GroveStreet12Trainer0BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer1SeenText:
-	text "I came here to"
-	line "find myself. Turns"
-	para "out I'm in a bush."
+	text "I keep the beat"
+	line "for the Commune."
+	para "Three of the four"
+	line "valleys march to"
+	para "it. The fourth"
+	line "drags."
 	done
 
 GroveStreet12Trainer1BeatenText:
-	text "My hands are tied."
-	line "By hemp. It's a"
-	para "lifestyle."
+	text "The stones have"
+	line "been telling me to"
+	para "sit this one out."
+	line "I don't speak"
+	para "stone."
 	done
 
 GroveStreet12Trainer1:
 	trainer G_DRUMMER, 129, EVENT_GEN_GROVE_STREET12_1, GroveStreet12Trainer1SeenText, GroveStreet12Trainer1BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer2SeenText:
-	text "I haven't bathed"
-	line "since the equinox."
-	para "It's called"
-	line "commitment."
+	text "I came to the"
+	line "Grove to find"
+	para "peace. FINNEGAN"
+	line "found me first."
+	para "Take my hand. Then"
+	line "my life."
 	done
 
 GroveStreet12Trainer2BeatenText:
-	text "The elders will"
-	line "hear about this."
-	para "They won't care."
-	line "They're asleep."
+	text "All things are"
+	line "shared. I hope you"
+	para "share the next one"
+	line "with a doctor."
 	done
 
 GroveStreet12Trainer2:
 	trainer G_NATURISTF, 133, EVENT_GEN_GROVE_STREET12_2, GroveStreet12Trainer2SeenText, GroveStreet12Trainer2BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer3SeenText:
-	text "They call me the"
-	line "Gatherer. I gather"
-	para "grievances mostly."
+	text "I haven't worn a"
+	line "stitch since the"
+	para "Turn. The sun"
+	line "tells me I look"
+	para "wonderful. The sun"
+	line "is a liar."
 	done
 
 GroveStreet12Trainer3BeatenText:
-	text "I was raised never"
-	line "to hate. Thank you"
-	para "for testing it."
+	text "That was a very"
+	line "unsustainable"
+	para "outcome."
 	done
 
 GroveStreet12Trainer3:
 	trainer G_NATURISTM, 130, EVENT_GEN_GROVE_STREET12_3, GroveStreet12Trainer3SeenText, GroveStreet12Trainer3BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer4SeenText:
-	text "The elders say a"
-	line "stranger brings"
-	para "change. You look"
-	line "like a lot of"
-	para "change."
+	text "The mushrooms"
+	line "don't show me the"
+	para "future. They show"
+	line "me every year at"
+	para "once, like a"
+	line "crowded room, and"
+	para "ask me to pick"
+	line "one."
 	done
 
 GroveStreet12Trainer4BeatenText:
-	text "Please don't tell"
-	line "the elders."
-	para "They'll make me"
-	line "share the loss."
+	text "The spirits warned"
+	line "me. They said a"
+	para "stranger comes and"
+	line "ends the drum. I"
+	para "told them I'd"
+	line "handle it."
 	done
 
 GroveStreet12Trainer4:
 	trainer G_SHAMAN, 130, EVENT_GEN_GROVE_STREET12_4, GroveStreet12Trainer4SeenText, GroveStreet12Trainer4BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer5SeenText:
-	text "The elders sleep"
-	line "in shifts. I'm on"
-	para "the shift where I"
-	line "punch strangers."
+	text "We have a policy"
+	line "of radical"
+	para "acceptance. Which"
+	line "means I accept"
+	para "that you're going"
+	line "to lose."
 	done
 
 GroveStreet12Trainer5BeatenText:
-	text "I gave away"
-	line "everything I"
-	para "owned. It was"
-	line "nothing. It's"
-	para "still nothing."
+	text "I'll be in the hot"
+	line "spring crying."
+	para "Join me, or don't."
+	line "Both are valid."
 	done
 
 GroveStreet12Trainer5:
 	trainer G_HIKER, 137, EVENT_GEN_GROVE_STREET12_5, GroveStreet12Trainer5SeenText, GroveStreet12Trainer5BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer6SeenText:
-	text "We hold all things"
-	line "in common. That"
-	para "includes your"
-	line "health points."
+	text "I'm technically on"
+	line "kitchen duty. But"
+	para "a fight is a kind"
+	line "of cooking."
 	done
 
 GroveStreet12Trainer6BeatenText:
-	text "I'll watch from"
-	line "the roots. Wave."
+	text "I trusted the"
+	line "mushroom. The"
+	para "mushroom said I'd"
+	line "win."
 	done
 
 GroveStreet12Trainer6:
@@ -165,7 +186,7 @@ GroveStreet12_MapEvents:
 	def_object_events
 	object_event 37, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet12Pickup, EVENT_GEN_GROVE_STREET12_PICKUP
 	object_event 36, 23, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet12Hermit, -1
-	object_event 38, 11, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer0, -1
+	object_event 38, 11, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer0, -1
 	object_event 32, 17, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer1, -1
 	object_event 32, 12, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer2, -1
 	object_event 26, 14, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer3, -1

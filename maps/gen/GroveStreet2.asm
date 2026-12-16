@@ -35,104 +35,227 @@ GroveStreet2AfterScript:
 	end
 
 GroveStreet2Trainer0SeenText:
-	text "I carved this"
-	line "staff myself, from"
-	para "a tree that"
-	line "annoyed me."
+	text "The sitters keep"
+	line "telling me to stay"
+	para "in one place. I"
+	line "keep telling them"
+	para "place is the thing"
+	line "that moves."
 	done
 
 GroveStreet2Trainer0BeatenText:
-	text "The forest heard"
-	line "that. The forest"
-	para "is judging you,"
-	line "too."
+	text "Well. That's the"
+	line "end of the trail."
+	para "It doesn't bend."
+	line "I'd have liked to"
+	para "see the Winter"
+	line "Valley once more."
 	done
 
+GroveStreet2Trainer0AfterText:
+	text "I've seen men from"
+	line "before and men"
+	para "from after share"
+	line "one fire and agree"
+	para "on nothing but the"
+	line "soup."
+	done
+
+GroveStreet2Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet2Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet2Trainer0:
-	trainer G_HIKER, 128, EVENT_GEN_GROVE_STREET2_0, GroveStreet2Trainer0SeenText, GroveStreet2Trainer0BeatenText, 0, GroveStreet2AfterScript
+	trainer G_HIKER, 128, EVENT_GEN_GROVE_STREET2_0, GroveStreet2Trainer0SeenText, GroveStreet2Trainer0BeatenText, 0, GroveStreet2Trainer0AfterScript
 
 GroveStreet2Trainer1SeenText:
-	text "Don't mind the"
-	line "smell. It's the"
-	para "compost. Also me."
+	text "At my age you stop"
+	line "being modest and"
+	para "start being"
+	line "accurate. Your"
+	para "hips are bad. Mine"
+	line "are worse. Shall"
+	para "we begin?"
 	done
 
 GroveStreet2Trainer1BeatenText:
-	text "I wanted to be a"
-	line "poet. I'm a"
-	para "fighter. The nouns"
-	line "got mixed up."
+	text "Tell the"
+	line "grandchildren I"
+	para "went out like a"
+	line "mammoth. Loud, and"
+	para "hard to carry."
 	done
 
+GroveStreet2Trainer1AfterText:
+	text "I'm told there's a"
+	line "place where the"
+	para "old are put in a"
+	line "home. We just put"
+	para "them in the sun."
+	line "It's cheaper and"
+	para "nobody complains."
+	done
+
+GroveStreet2Trainer1AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet2Trainer1AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet2Trainer1:
-	trainer G_GRANNY, 128, EVENT_GEN_GROVE_STREET2_1, GroveStreet2Trainer1SeenText, GroveStreet2Trainer1BeatenText, 0, GroveStreet2AfterScript
+	trainer G_GRANNY, 128, EVENT_GEN_GROVE_STREET2_1, GroveStreet2Trainer1SeenText, GroveStreet2Trainer1BeatenText, 0, GroveStreet2Trainer1AfterScript
 
 GroveStreet2Trainer2SeenText:
-	text "I left the city to"
-	line "find myself. Found"
-	para "a goat. Fight the"
-	line "goat. Fight me."
-	para "Whichever."
+	text "Dusk is long in"
+	line "the west valley."
+	para "Last Tuesday I ate"
+	line "three suppers. The"
+	para "fourth I was too"
+	line "full to fight you."
+	para "Now I'm hungry,"
+	line "so."
 	done
 
 GroveStreet2Trainer2BeatenText:
-	text "That wasn't a fair"
-	line "fight. It was an"
-	para "honest one, which"
-	line "is worse."
+	text "Leave my boots."
+	line "They've walked all"
+	para "four seasons. They"
+	line "deserve the quiet."
 	done
 
+GroveStreet2Trainer2AfterText:
+	text "The best map in"
+	line "the Commune is an"
+	para "old woman who"
+	line "remembers where"
+	para "summer was last"
+	line "month."
+	done
+
+GroveStreet2Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet2Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet2Trainer2:
-	trainer G_HIKER, 129, EVENT_GEN_GROVE_STREET2_2, GroveStreet2Trainer2SeenText, GroveStreet2Trainer2BeatenText, 0, GroveStreet2AfterScript
+	trainer G_HIKER, 129, EVENT_GEN_GROVE_STREET2_2, GroveStreet2Trainer2SeenText, GroveStreet2Trainer2BeatenText, 0, GroveStreet2Trainer2AfterScript
 
 GroveStreet2Trainer3SeenText:
-	text "A seed is a"
-	line "promise. A fight"
-	para "is also a promise."
-	line "Let's both keep"
-	para "ours."
+	text "My name is"
+	line "whatever the last"
+	para "person who fed me"
+	line "called me. This"
+	para "week it's Crumb."
 	done
 
 GroveStreet2Trainer3BeatenText:
-	text "I am one with the"
-	line "soil. It was a"
-	para "quick union."
+	text "I'm not crying."
+	line "It's the Long"
+	para "Dusk. It gets in"
+	line "the eyes."
 	done
 
+GroveStreet2Trainer3AfterText:
+	text "Everybody here"
+	line "shares everything."
+	para "I share my fleas."
+	line "It's a start."
+	done
+
+GroveStreet2Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet2Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet2Trainer3:
-	trainer G_URCHIN, 128, EVENT_GEN_GROVE_STREET2_3, GroveStreet2Trainer3SeenText, GroveStreet2Trainer3BeatenText, 0, GroveStreet2AfterScript
+	trainer G_URCHIN, 128, EVENT_GEN_GROVE_STREET2_3, GroveStreet2Trainer3SeenText, GroveStreet2Trainer3BeatenText, 0, GroveStreet2Trainer3AfterScript
 
 GroveStreet2Trainer4SeenText:
-	text "I like how you"
-	line "look at me. No,"
-	para "wait. That's fear."
+	text "A sparrow landed"
+	line "here on Monday and"
+	para "left on Thursday"
+	line "last week. I take"
+	para "notes. The notes"
+	line "are a mess and"
+	para "very happy."
 	done
 
 GroveStreet2Trainer4BeatenText:
-	text "I'll come back as"
-	line "a tomato. A very"
-	para "sorry tomato."
+	text "The last thing"
+	line "I'll see is a"
+	para "bird. I'd like it"
+	line "to be a heron."
+	para "Herons are very"
+	line "patient."
 	done
 
+GroveStreet2Trainer4AfterText:
+	text "I've started a"
+	line "list of the dead."
+	para "It's longer than"
+	line "my list of birds"
+	para "and much worse"
+	line "company."
+	done
+
+GroveStreet2Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet2Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet2Trainer4:
-	trainer G_BIRDER, 128, EVENT_GEN_GROVE_STREET2_4, GroveStreet2Trainer4SeenText, GroveStreet2Trainer4BeatenText, 0, GroveStreet2AfterScript
+	trainer G_BIRDER, 128, EVENT_GEN_GROVE_STREET2_4, GroveStreet2Trainer4SeenText, GroveStreet2Trainer4BeatenText, 0, GroveStreet2Trainer4AfterScript
 
 GroveStreet2Trainer5SeenText:
-	text "You walk like a"
-	line "man who owns"
-	para "shoes. Shoes are a"
-	line "bourgeois tool of"
-	para "oppression."
+	text "Rules of the"
+	line "trail. Don't wake"
+	para "the Shaman. Don't"
+	line "eat the red ones."
+	para "Don't stay in the"
+	line "same season twice."
 	done
 
 GroveStreet2Trainer5BeatenText:
-	text "You win. The goats"
-	line "will be so"
-	para "ashamed."
+	text "Nice work. Nobody"
+	line "scouted you. We"
+	para "should have."
 	done
 
+GroveStreet2Trainer5AfterText:
+	text "A man from before"
+	line "taught me to read"
+	para "the grass. A woman"
+	line "from after taught"
+	para "me to read the"
+	line "sky. Neither could"
+	para "read me."
+	done
+
+GroveStreet2Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext GroveStreet2Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 GroveStreet2Trainer5:
-	trainer G_SCOUT, 129, EVENT_GEN_GROVE_STREET2_5, GroveStreet2Trainer5SeenText, GroveStreet2Trainer5BeatenText, 0, GroveStreet2AfterScript
+	trainer G_SCOUT, 129, EVENT_GEN_GROVE_STREET2_5, GroveStreet2Trainer5SeenText, GroveStreet2Trainer5BeatenText, 0, GroveStreet2Trainer5AfterScript
 
 GroveStreet2_MapEvents:
 	db 0, 0 ; filler

@@ -69,124 +69,235 @@ TitheStreet6AfterScript:
 	end
 
 TitheStreet6Trainer0SeenText:
-	text "I only hit people"
-	line "who look like they"
-	para "can afford the"
-	line "dentist."
+	text "I sing about"
+	line "heaven because"
+	para "earth has no"
+	line "vacancies, in any"
+	para "century. The"
+	line "landlord says it's"
+	para "a metaphor. He"
+	line "sits in the front"
+	para "pew."
 	done
 
 TitheStreet6Trainer0BeatenText:
-	text "Write my name in"
-	line "the book. The big"
-	para "book. The one with"
-	line "the bad names."
+	text "Thank you for not"
+	line "being nicer. The"
+	para "nice ones are the"
+	line "ones who lie."
 	done
 
+TitheStreet6Trainer0AfterText:
+	text "I'll sing at your"
+	line "funeral. It's the"
+	para "only job in the"
+	line "parish with a"
+	para "regular wage."
+	done
+
+TitheStreet6Trainer0AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet6Trainer0AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet6Trainer0:
-	trainer T_CHOIR, 128, EVENT_GEN_TITHE_STREET6_0, TitheStreet6Trainer0SeenText, TitheStreet6Trainer0BeatenText, 0, TitheStreet6AfterScript
+	trainer T_CHOIR, 128, EVENT_GEN_TITHE_STREET6_0, TitheStreet6Trainer0SeenText, TitheStreet6Trainer0BeatenText, 0, TitheStreet6Trainer0AfterScript
 
 TitheStreet6Trainer1SeenText:
-	text "You look"
-	line "unaccompanied. Let"
-	para "me fix that with a"
-	line "bruise."
+	text "Spare change?"
+	line "Spare a century."
+	para "I'll take either."
+	line "Right now I've got"
+	para "neither and a very"
+	line "good view of both."
 	done
 
 TitheStreet6Trainer1BeatenText:
-	text "That was a clean"
-	line "hit. I'll give you"
-	para "a clean"
-	line "confession."
+	text "I'm warm. Isn't"
+	line "that funny. First"
+	para "time since the"
+	line "Turn."
 	done
 
 TitheStreet6Trainer1:
 	trainer T_BEGGAR, 133, EVENT_GEN_TITHE_STREET6_1, TitheStreet6Trainer1SeenText, TitheStreet6Trainer1BeatenText, 0, TitheStreet6AfterScript
 
 TitheStreet6Trainer2SeenText:
-	text "I confessed to"
-	line "everything this"
-	para "morning. I have a"
-	line "clean slate and a"
-	para "full tank."
+	text "Father says I've"
+	line "got the voice of"
+	para "an angel. A man"
+	line "from after told me"
+	para "the angels' pay is"
+	line "just as bad in his"
+	para "time."
 	done
 
 TitheStreet6Trainer2BeatenText:
-	text "A glorious"
-	line "afterlife, signed"
-	para "and stamped. I"
-	line "forgive you in"
-	para "advance. And in"
-	line "arrears."
+	text "I'm not sorry. I'm"
+	line "very tired of"
+	para "being sorry."
 	done
 
+TitheStreet6Trainer2AfterText:
+	text "The altar boy next"
+	line "to me sold his"
+	para "candles to a man"
+	line "from after for a"
+	para "coin of his own"
+	line "year. He's the"
+	para "only one who's"
+	line "learned how God"
+	para "works."
+	done
+
+TitheStreet6Trainer2AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet6Trainer2AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet6Trainer2:
-	trainer T_CHOIR, 129, EVENT_GEN_TITHE_STREET6_2, TitheStreet6Trainer2SeenText, TitheStreet6Trainer2BeatenText, 0, TitheStreet6AfterScript
+	trainer T_CHOIR, 129, EVENT_GEN_TITHE_STREET6_2, TitheStreet6Trainer2SeenText, TitheStreet6Trainer2BeatenText, 0, TitheStreet6Trainer2AfterScript
 
 TitheStreet6Trainer3SeenText:
-	text "I lost my faith in"
-	line "the elevator. It"
-	para "stopped between"
-	line "floors. So did my"
-	para "faith."
+	text "Sunday is the day"
+	line "of rest. Today is"
+	para "Tuesday. Rest in"
+	line "pieces."
 	done
 
 TitheStreet6Trainer3BeatenText:
-	text "Rest in peace, my"
-	line "pension."
+	text "Funny. I always"
+	line "thought the fall"
+	para "would hurt more."
 	done
 
 TitheStreet6Trainer3:
 	trainer T_COP, 140, EVENT_GEN_TITHE_STREET6_3, TitheStreet6Trainer3SeenText, TitheStreet6Trainer3BeatenText, 0, TitheStreet6AfterScript
 
 TitheStreet6Trainer4SeenText:
-	text "Citizen, you have"
-	line "been selected. Not"
-	para "for anything good."
-	line "Just selected."
+	text "We rehearse for"
+	line "Sunday. Sunday's"
+	para "thirty hours long"
+	line "in the Parish. We"
+	para "rehearse the whole"
+	line "time."
 	done
 
 TitheStreet6Trainer4BeatenText:
-	text "Fine. You win."
-	line "Please forget my"
-	para "face."
+	text "Tell the choir the"
+	line "last note was"
+	para "flat. I did it on"
+	line "purpose. It's the"
+	para "first thing I ever"
+	line "chose."
 	done
 
+TitheStreet6Trainer4AfterText:
+	text "The priest says"
+	line "the voice breaks"
+	para "at fourteen. In"
+	line "the Parish it"
+	para "breaks at nineteen"
+	line "because the years"
+	para "run longer. I'm"
+	line "moving."
+	done
+
+TitheStreet6Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet6Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet6Trainer4:
-	trainer T_CHOIR, 130, EVENT_GEN_TITHE_STREET6_4, TitheStreet6Trainer4SeenText, TitheStreet6Trainer4BeatenText, 0, TitheStreet6AfterScript
+	trainer T_CHOIR, 130, EVENT_GEN_TITHE_STREET6_4, TitheStreet6Trainer4SeenText, TitheStreet6Trainer4BeatenText, 0, TitheStreet6Trainer4AfterScript
 
 TitheStreet6Trainer5SeenText:
-	text "A cop told me to"
-	line "stand here and"
-	para "look scary. It's"
-	line "not working, is"
-	para "it."
+	text "I lend in Lowtown"
+	line "time and collect"
+	para "in Parish time."
+	line "The extra eighteen"
+	para "hours are called"
+	line "interest."
 	done
 
 TitheStreet6Trainer5BeatenText:
-	text "Mercy! I have"
-	line "children! Okay,"
-	para "one child, and"
-	line "he's a lawyer."
+	text "I always imagined"
+	line "someone would"
+	para "collect. I didn't"
+	line "think it would be"
+	para "so personal."
 	done
 
+TitheStreet6Trainer5AfterText:
+	text "I used to dream I"
+	line "was rich. Now I"
+	para "dream I'm audited"
+	line "by a man from"
+	para "after. It's a"
+	line "nicer dream. It"
+	para "ends with someone"
+	line "caring."
+	done
+
+TitheStreet6Trainer5AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet6Trainer5AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet6Trainer5:
-	trainer T_BANKER, 128, EVENT_GEN_TITHE_STREET6_5, TitheStreet6Trainer5SeenText, TitheStreet6Trainer5BeatenText, 0, TitheStreet6AfterScript
+	trainer T_BANKER, 128, EVENT_GEN_TITHE_STREET6_5, TitheStreet6Trainer5SeenText, TitheStreet6Trainer5BeatenText, 0, TitheStreet6Trainer5AfterScript
 
 TitheStreet6Trainer6SeenText:
-	text "The parish blesses"
-	line "this block. I just"
-	para "bill it."
+	text "I play for tips."
+	line "Last month I got"
+	para "eleven dollars, a"
+	line "button and a coin"
+	para "from the year"
+	line "2080. The coin was"
+	para "the most sincere"
+	line "thing anyone gave"
+	para "me."
 	done
 
 TitheStreet6Trainer6BeatenText:
-	text "My mom told me"
-	line "about people like"
-	para "you. She was too"
-	line "optimistic."
+	text "Play it at my"
+	line "funeral. Don't"
+	para "play it well."
+	line "Nobody ever has,"
+	para "in any century."
 	done
 
+TitheStreet6Trainer6AfterText:
+	text "Somebody dropped a"
+	line "button in my case"
+	para "again. It's from"
+	line "the year 2080. I'm"
+	para "keeping the"
+	line "button."
+	done
+
+TitheStreet6Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet6Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet6Trainer6:
-	trainer T_BUSKER, 128, EVENT_GEN_TITHE_STREET6_6, TitheStreet6Trainer6SeenText, TitheStreet6Trainer6BeatenText, 0, TitheStreet6AfterScript
+	trainer T_BUSKER, 128, EVENT_GEN_TITHE_STREET6_6, TitheStreet6Trainer6SeenText, TitheStreet6Trainer6BeatenText, 0, TitheStreet6Trainer6AfterScript
 
 TitheStreet6_MapEvents:
 	db 0, 0 ; filler

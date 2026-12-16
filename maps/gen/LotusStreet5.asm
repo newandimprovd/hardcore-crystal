@@ -37,119 +37,161 @@ LotusStreet5AfterScript:
 	end
 
 LotusStreet5Trainer0SeenText:
-	text "I drink to forget."
-	line "I'm now very good"
-	para "at forgetting the"
-	line "rules."
+	text "Rule one, never"
+	line "turn your back on"
+	para "the sea. Rule two,"
+	line "the sea is behind"
+	para "you. Please don't"
+	line "turn around."
 	done
 
 LotusStreet5Trainer0BeatenText:
-	text "No hard feelings."
-	line "No soft feelings."
-	para "No feelings. Ow."
+	text "Put me on the"
+	line "sand. Facing the"
+	para "sun. I want a tan"
+	line "for the funeral."
 	done
 
 LotusStreet5Trainer0:
 	trainer L_LIFEGUARD, 132, EVENT_GEN_LOTUS_STREET5_0, LotusStreet5Trainer0SeenText, LotusStreet5Trainer0BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer1SeenText:
-	text "We are all very"
-	line "relaxed here."
-	para "Relaxed people are"
-	line "very efficient"
-	para "fighters."
+	text "I'm told there's a"
+	line "fight on the"
+	para "beach. I'm told"
+	line "that for the third"
+	para "time. The third"
+	line "time I'm going to"
+	para "stand up."
 	done
 
 LotusStreet5Trainer1BeatenText:
-	text "Please cover me in"
-	line "sand. It's what I"
-	para "would have wanted."
+	text "I'll sleep. Wake"
+	line "me in the next"
+	para "century. I mean"
+	line "it. Don't wake me"
+	para "in this one."
 	done
 
 LotusStreet5Trainer1:
 	trainer L_LOUNGER, 130, EVENT_GEN_LOTUS_STREET5_1, LotusStreet5Trainer1SeenText, LotusStreet5Trainer1BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer2SeenText:
-	text "Don't mind me. I'm"
-	line "just tanned and"
-	para "furious."
+	text "I've achieved"
+	line "perfect rest."
+	para "Don't ruin it."
+	line "Move a little"
+	para "left, you're"
+	line "blocking my cabana"
+	para "boy from 1924."
 	done
 
 LotusStreet5Trainer2BeatenText:
-	text "I always wanted to"
-	line "lose beautifully."
-	para "This is not"
-	line "beautiful. But"
-	para "it's very fast."
+	text "I paid good money"
+	line "to forget how to"
+	para "lose. The refund"
+	line "desk is closed."
 	done
 
 LotusStreet5Trainer2:
 	trainer L_LOUNGER, 131, EVENT_GEN_LOTUS_STREET5_2, LotusStreet5Trainer2SeenText, LotusStreet5Trainer2BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer3SeenText:
-	text "Every day is"
-	line "Tuesday here. It's"
-	para "wonderful. I hate"
-	line "Tuesdays."
+	text "A man from before"
+	line "told me swimming"
+	para "isn't proper for a"
+	line "woman. A woman"
+	para "from after told me"
+	line "nothing is proper."
+	para "I'm drying off"
+	line "both of them."
 	done
 
 LotusStreet5Trainer3BeatenText:
-	text "You've ruined my"
-	line "chill. It was a"
-	para "delicate chill."
+	text "We have a no-pain"
+	line "policy on this"
+	para "coast."
+	line "Technically, you"
+	para "are now"
+	line "trespassing."
 	done
 
 LotusStreet5Trainer3:
 	trainer L_SWIMMERF, 132, EVENT_GEN_LOTUS_STREET5_3, LotusStreet5Trainer3SeenText, LotusStreet5Trainer3BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer4SeenText:
-	text "Another tourist."
-	line "Another reason to"
-	para "lower the room"
-	line "rate."
+	text "I've worked this"
+	line "hotel since the"
+	para "Turn. Same floor,"
+	line "same guests. The"
+	para "tips vary. They"
+	line "come in whatever"
+	para "year the guest is"
+	line "from."
 	done
 
 LotusStreet5Trainer4BeatenText:
-	text "That hurt in a"
-	line "place my memory"
-	para "used to live."
+	text "I'll never carry"
+	line "another bag. That"
+	para "one is going to be"
+	line "a relief."
 	done
 
+LotusStreet5Trainer4AfterText:
+	text "I know every room."
+	line "I've opened three"
+	para "hundred doors onto"
+	line "three hundred"
+	para "years. I stopped"
+	line "looking."
+	done
+
+LotusStreet5Trainer4AfterScript:
+	endifjustbattled
+	opentext
+	writetext LotusStreet5Trainer4AfterText
+	waitbutton
+	closetext
+	end
+
 LotusStreet5Trainer4:
-	trainer L_BELLHOP, 128, EVENT_GEN_LOTUS_STREET5_4, LotusStreet5Trainer4SeenText, LotusStreet5Trainer4BeatenText, 0, LotusStreet5AfterScript
+	trainer L_BELLHOP, 128, EVENT_GEN_LOTUS_STREET5_4, LotusStreet5Trainer4SeenText, LotusStreet5Trainer4BeatenText, 0, LotusStreet5Trainer4AfterScript
 
 LotusStreet5Trainer5SeenText:
-	text "We of the wake are"
-	line "very relaxed about"
-	para "dying. We are also"
-	line "very relaxed about"
-	para "everything. Please"
-	line "begin."
+	text "The lifeguards"
+	line "save everyone"
+	para "eventually. What"
+	line "they save you for"
+	para "is what bothers"
+	line "me."
 	done
 
 LotusStreet5Trainer5BeatenText:
-	text "The waves are"
-	line "lovely. They're"
-	para "counting me down."
+	text "I forgot to duck."
+	line "And I forgot to"
+	para "forgive you."
 	done
 
 LotusStreet5Trainer5:
 	trainer L_SWIMMERF, 133, EVENT_GEN_LOTUS_STREET5_5, LotusStreet5Trainer5SeenText, LotusStreet5Trainer5BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer6SeenText:
-	text "The ocean is"
-	line "lovely, the sand"
-	para "is lovely, and my"
-	line "fist will be"
-	para "lovely on your"
-	line "cheek."
+	text "I do laps at dawn."
+	line "Dawn is forty"
+	para "minutes in the"
+	line "Marina wing and"
+	para "eleven hours in"
+	line "the Baths. I pace"
+	para "myself."
 	done
 
 LotusStreet5Trainer6BeatenText:
-	text "Honestly, this is"
-	line "the most"
-	para "excitement I've"
-	line "had in a decade."
+	text "I'll blame it on"
+	line "the cocktails."
+	para "I'll blame"
+	line "everything on the"
+	para "cocktails. It's"
+	line "the Lotus way."
 	done
 
 LotusStreet5Trainer6:
@@ -169,7 +211,7 @@ LotusStreet5_MapEvents:
 	def_object_events
 	object_event 15, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet5Pickup, EVENT_GEN_LOTUS_STREET5_PICKUP
 	object_event  9, 23, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet5Hermit, -1
-	object_event  5,  6, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer0, -1
+	object_event  5,  6, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer0, -1
 	object_event 11,  7, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer1, -1
 	object_event 17,  6, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer2, -1
 	object_event 17, 11, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer3, -1

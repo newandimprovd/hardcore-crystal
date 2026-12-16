@@ -71,108 +71,116 @@ DisStreet5AfterScript:
 	end
 
 DisStreet5Trainer0SeenText:
-	text "The Pit has a gift"
-	line "shop. I own it."
-	para "The souvenirs are"
-	line "screaming."
+	text "I don't curse. I"
+	line "just remind people"
+	para "what they already"
+	line "are. It's the"
+	para "nastiest kind of"
+	line "spell."
 	done
 
 DisStreet5Trainer0BeatenText:
-	text "That was a cruel,"
-	line "honest,"
-	para "unremarkable"
-	line "beating. I commend"
-	para "you."
+	text "A fine hit. I'd"
+	line "like to say I'll"
+	para "haunt you. I'd"
+	line "rather not. You're"
+	para "too young for it."
 	done
 
 DisStreet5Trainer0:
 	trainer D_HAG, 129, EVENT_GEN_DIS_STREET5_0, DisStreet5Trainer0SeenText, DisStreet5Trainer0BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer1SeenText:
-	text "Please sign here."
-	line "It's an affidavit"
-	para "that you tried"
-	line "your best. You"
-	para "didn't. Sign"
-	line "anyway."
+	text "The Sleeper likes"
+	line "the show. I think."
+	para "He has never"
+	line "opened his eyes,"
+	para "but the ice gets"
+	line "warmer when I"
+	para "perform."
 	done
 
 DisStreet5Trainer1BeatenText:
-	text "The pit calls. I"
-	line "can't ignore it."
-	para "It has my number."
+	text "That's it. I'm"
+	line "out. The flame's"
+	para "gone out. It's"
+	line "fair."
 	done
 
 DisStreet5Trainer1:
 	trainer D_FIREEATER, 129, EVENT_GEN_DIS_STREET5_1, DisStreet5Trainer1SeenText, DisStreet5Trainer1BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer2SeenText:
-	text "I'm here for"
-	line "sloth. Let me"
-	para "finish my nap,"
-	line "then I'll kill"
-	para "you."
+	text "In Dis the day"
+	line "lasts as long as"
+	para "the betrayal. Mine"
+	line "is a long one. A"
+	para "man from the"
+	line "Florentine section"
+	para "never stops"
+	line "telling his."
 	done
 
 DisStreet5Trainer2BeatenText:
-	text "Guilt is an ice."
-	line "It melts."
-	para "Eventually."
-	line "Hopefully. Please."
+	text "Put me in a very"
+	line "cold lake. I'd"
+	para "like to think"
+	line "about my choices."
 	done
 
 DisStreet5Trainer2:
 	trainer D_IMPF, 130, EVENT_GEN_DIS_STREET5_2, DisStreet5Trainer2SeenText, DisStreet5Trainer2BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer3SeenText:
-	text "I signed a"
-	line "contract in blood."
-	para "The blood wasn't"
-	line "mine. Don't ask"
-	para "whose."
+	text "I fought in every"
+	line "war from before."
+	para "Now I fight in"
+	line "none. It's the"
+	para "longest ceasefire"
+	line "I've ever hated."
 	done
 
 DisStreet5Trainer3BeatenText:
-	text "That was my first"
-	line "fight in eight"
-	para "hundred years. It"
-	line "was disappointing"
-	para "for both of us."
+	text "Good one. Best"
+	line "I've had since the"
+	para "Turn."
 	done
 
 DisStreet5Trainer3:
 	trainer D_BRAWLER, 129, EVENT_GEN_DIS_STREET5_3, DisStreet5Trainer3SeenText, DisStreet5Trainer3BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer4SeenText:
-	text "I'm being punished"
-	line "for my sins by"
-	para "fighting you."
-	line "Seems like a poor"
-	para "use of resources."
+	text "People from before"
+	line "are easy. They"
+	para "pray. People from"
+	line "after are harder."
+	para "They file."
 	done
 
 DisStreet5Trainer4BeatenText:
-	text "This is the third"
-	line "circle I've lost"
-	para "in. I'm running"
-	line "out of circles."
+	text "My soul is the"
+	line "property of"
+	para "someone else. Take"
+	line "it up with him."
 	done
 
 DisStreet5Trainer4:
 	trainer D_BRUTE, 131, EVENT_GEN_DIS_STREET5_4, DisStreet5Trainer4SeenText, DisStreet5Trainer4BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer5SeenText:
-	text "What did you do?"
-	line "Oh, you're a"
-	para "killer. Love that"
-	line "for us."
+	text "Greed: I charge"
+	line "for this fight."
+	para "Hold on, I'm"
+	line "looking for the"
+	para "card reader."
 	done
 
 DisStreet5Trainer5BeatenText:
-	text "I'll see you in"
-	line "the bottom."
-	para "Everyone ends up"
-	line "there."
+	text "They'll send me"
+	line "back in a week,"
+	para "freshly burnt."
+	line "It's called"
+	para "customer service."
 	done
 
 DisStreet5Trainer5:

@@ -26,5 +26,5 @@ AxiomBendB3_MapEvents:
 	def_bg_events
 
 	def_object_events
-	object_event 23, 10, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
+	object_event 23, 10, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
 

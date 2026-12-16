@@ -10,7 +10,15 @@ Every line of the list now has a picture of yours. Ratking, Cordyceps and Sporek
 
 ## Status (12 December)
 
-Poliwraith (Poliwag line, stage 4): your front and your painted back view imported (`imports/poliwraith.png`, `imports/poliwraith_back.png`, 44 tiles). It is the first fourth stage whose back is your own picture and not a derived one. 17 species are still generated placeholders (`docs/SPRITE_STATUS.md`).
+Poliwraith (Poliwag line, stage 4): your front and your painted back view imported (`imports/poliwraith.png`, `imports/poliwraith_back.png`, 44 tiles). It is the first fourth stage whose back is your own picture and not a derived one. Later the same day the zip of 17 fourth stages arrived (Apparition, Beehemoth, Belladonna, Blacksheep, Cinderwing, Dandelion, Maeldra, Matriarch, Mawbloom, Megawatt, Monolith, Moonqueen, Omniscient, Ravenous, Soporific, Titanfist, Tyrant), each with a front and a `_back`, and all are imported (42 to 49 tiles each). The zip also held a different `poliwraith.png` (a blue Poliwrath with cyan ghost flames, no back). It was not used, the axolotl pair above stays. To fit the size ladder the earlier forms of 17 lines were shrunk (for example Raichu, Machoke, Machamp and the Hoppip line). No generated placeholders remain (`docs/SPRITE_STATUS.md`).
+
+## Still missing a back picture (13 December)
+
+Every species now has its own back picture. (Magnetron's front is your older six-magnet picture with three large eyes painted on by `tools/hardcore/sprites/edit_magnetron_eyes.py`; the six-magnet pixel picture you sent last is its back. Nosferatu is the new purple bat pair, replacing the older front.)
+
+One more picture has no species yet: the six-winged haloed figure with long silver hair that you called the Togepi line at level 75 (the roster has no Togepi line, Togetic is folded into the Cleffa line, whose last stage Moonqueen already has its own back). It is saved as `imports/unassigned/togepi_line_lvl75_back.png` until you say which species it is for.
+
+The Venomoth line (Candlemoth and Pyremoth) and the Muk line (Sludgelord and Superfund) were redone from your pictures on 13 December, fronts and backs. Solenoid (the UFO), Narcolept and Sandman followed on 14 December, then Kingcobra, Basilisk, Hellhound and Gatehound, then Professowl, Emeritus, Dreadbeak and Doomtalon, then Nosferatu. Venomoth is purple with crimson, Muk is two purples (Superfund keeps a lime accent).
 
 ## What to send back
 

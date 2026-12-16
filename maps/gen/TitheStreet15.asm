@@ -34,101 +34,120 @@ TitheStreet15AfterScript:
 	end
 
 TitheStreet15Trainer0SeenText:
-	text "Tithe's due. I"
-	line "take cash, cards"
-	para "or teeth."
+	text "I saw you stare at"
+	line "my Pokemon."
+	para "That'll be forty"
+	line "dollars."
 	done
 
 TitheStreet15Trainer0BeatenText:
-	text "Is it Sunday yet?"
-	line "I'd like to be"
-	para "forgiven early."
+	text "I used to be"
+	line "somebody's"
+	para "favorite altar"
+	line "boy. Now look."
 	done
 
 TitheStreet15Trainer0:
 	trainer T_BEGGAR, 137, EVENT_GEN_TITHE_STREET15_0, TitheStreet15Trainer0SeenText, TitheStreet15Trainer0BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer1SeenText:
-	text "I give charity. I"
-	line "give it to myself."
-	para "It has never been"
-	line "refused."
+	text "I collect for the"
+	line "parish. Not the"
+	para "tithes. The"
+	line "interest on the"
+	para "tithes. Parish"
+	line "interest runs"
+	para "thirty hours a"
+	line "day."
 	done
 
 TitheStreet15Trainer1BeatenText:
-	text "Ow. Ow. Don't"
-	line "worry, it's"
-	para "covered. By"
-	line "nobody."
+	text "Tell them the"
+	line "account is settled"
+	para "in all three"
+	line "zones. Tell them I"
+	para "closed it myself."
 	done
 
 TitheStreet15Trainer1:
 	trainer T_ENFORCER, 129, EVENT_GEN_TITHE_STREET15_1, TitheStreet15Trainer1SeenText, TitheStreet15Trainer1BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer2SeenText:
-	text "The only thing"
-	line "cheaper than a"
-	para "priest in this"
-	line "city is a promise"
-	para "from one."
+	text "Nobody sees my"
+	line "face. The ones"
+	para "from before think"
+	line "it's a monk's"
+	para "hood. The ones"
+	line "from after think"
+	para "it's a brand."
 	done
 
 TitheStreet15Trainer2BeatenText:
-	text "I meant to quit"
-	line "this morning. Now"
-	para "I've quit forever."
+	text "Good. Take the"
+	line "corner. It was"
+	para "never mine. I just"
+	line "stood on it the"
+	para "longest."
 	done
 
 TitheStreet15Trainer2:
 	trainer T_HOODIE, 131, EVENT_GEN_TITHE_STREET15_2, TitheStreet15Trainer2SeenText, TitheStreet15Trainer2BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer3SeenText:
-	text "The river runs"
-	line "backward at the"
-	para "end of the book."
-	line "I'd like to be the"
-	para "first in. Aim for"
-	line "the neck."
+	text "Quiet down. The"
+	line "choir is"
+	para "rehearsing the"
+	line "ransom note."
 	done
 
 TitheStreet15Trainer3BeatenText:
-	text "So this is the"
-	line "part where the"
-	para "choir goes quiet."
+	text "That wasn't in the"
+	line "lease."
 	done
 
 TitheStreet15Trainer3:
 	trainer T_SUIT, 140, EVENT_GEN_TITHE_STREET15_3, TitheStreet15Trainer3SeenText, TitheStreet15Trainer3BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer4SeenText:
-	text "Rain again. The"
-	line "sky is also a"
-	para "collection plate,"
-	line "and it is also"
-	para "empty."
+	text "I teach the"
+	line "children"
+	para "arithmetic and the"
+	line "catechism. The"
+	para "catechism is"
+	line "easier to pass."
+	para "The arithmetic"
+	line "changes with the"
+	para "zone."
 	done
 
 TitheStreet15Trainer4BeatenText:
-	text "I was going to"
-	line "retire this year."
-	para "Was. Grammar is"
-	line "cruel."
+	text "Tell the parish I"
+	line "tried. They'll"
+	para "still dock my pay."
 	done
 
 TitheStreet15Trainer4:
 	trainer T_NUN, 135, EVENT_GEN_TITHE_STREET15_4, TitheStreet15Trainer4SeenText, TitheStreet15Trainer4BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer5SeenText:
-	text "Rent's up again."
-	line "So is my temper."
+	text "The bells ring"
+	line "noon three times."
+	para "Lowtown noon,"
+	line "Midtown noon,"
+	para "Parish noon."
+	line "Nobody complains."
+	para "It triples the"
+	line "donations."
 	done
 
 TitheStreet15Trainer5BeatenText:
-	text "Take the next"
-	line "road. They pay"
-	para "worse. They fight"
-	line "worse. They're my"
-	para "cousins."
+	text "So the sermon ends"
+	line "the way every"
+	para "sermon does in"
+	line "every century."
+	para "Someone looking at"
+	line "the ceiling,"
+	para "waiting."
 	done
 
 TitheStreet15Trainer5:
@@ -146,11 +165,11 @@ TitheStreet15_MapEvents:
 
 	def_object_events
 	object_event 14,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet15Pickup, EVENT_GEN_TITHE_STREET15_PICKUP
-	object_event 17,  2, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet15Hermit, -1
-	object_event 32,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer0, -1
+	object_event 17,  2, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet15Hermit, -1
+	object_event 32,  9, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer0, -1
 	object_event 26, 11, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer1, -1
 	object_event 26,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer2, -1
 	object_event 20, 12, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer3, -1
-	object_event 14, 19, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer4, -1
+	object_event 14, 19, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer4, -1
 	object_event 14, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer5, -1
 

@@ -73,118 +73,131 @@ DisStreet13AfterScript:
 	end
 
 DisStreet13Trainer0SeenText:
-	text "Treachery is the"
-	line "lowest circle. I"
-	para "wasn't even trying"
-	line "that hard."
+	text "Gluttony! I will"
+	line "eat your team."
+	para "Slowly. With"
+	line "ketchup."
 	done
 
 DisStreet13Trainer0BeatenText:
-	text "The cold is in my"
-	line "bones. You are in"
-	para "my bones. Please"
-	line "leave."
+	text "The ice is cold."
+	line "The fire is hot."
+	para "You are somehow"
+	line "both. Please stop."
 	done
 
 DisStreet13Trainer0:
 	trainer D_SHADE, 135, EVENT_GEN_DIS_STREET13_0, DisStreet13Trainer0SeenText, DisStreet13Trainer0BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer1SeenText:
-	text "The furnace is out"
-	line "of coal. I'm using"
-	para "you."
+	text "I've been called a"
+	line "witch in four"
+	para "centuries. The"
+	line "word keeps"
+	para "changing. The pay"
+	line "doesn't."
 	done
 
 DisStreet13Trainer1BeatenText:
-	text "A soul for a soul."
-	line "Mine is cheap."
-	para "Please take it."
+	text "That's the third"
+	line "time I've died"
+	para "this month. I'm"
+	line "getting good at"
+	para "it."
 	done
 
 DisStreet13Trainer1:
 	trainer D_HAG, 131, EVENT_GEN_DIS_STREET13_1, DisStreet13Trainer1SeenText, DisStreet13Trainer1BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer2SeenText:
-	text "I haven't been"
-	line "burned in a week."
-	para "It's boring. Let's"
-	line "fix that."
+	text "Sin is a state of"
+	line "mind. Hell is a"
+	para "state of"
+	line "paperwork."
 	done
 
 DisStreet13Trainer2BeatenText:
-	text "I'm leaving. I'm"
-	line "not retreating."
-	para "I'm relocating to"
-	line "a quieter agony."
+	text "Tell the Warden I"
+	line "held the line. I"
+	para "held it for four"
+	line "seconds. That's my"
+	para "record."
 	done
 
 DisStreet13Trainer2:
 	trainer D_BRUTE, 137, EVENT_GEN_DIS_STREET13_2, DisStreet13Trainer2SeenText, DisStreet13Trainer2BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer3SeenText:
-	text "I serve at the"
-	line "pleasure of the"
-	para "Pit. It does not"
-	line "please me."
+	text "The Pit has a gift"
+	line "shop. I own it."
+	para "The souvenirs are"
+	line "screaming."
 	done
 
 DisStreet13Trainer3BeatenText:
-	text "I'm sorry for your"
-	line "loss. It's mine."
-	para "I'm very sorry."
+	text "Fire and ice. I"
+	line "begged for a"
+	para "middle ground."
+	line "They gave me the"
+	para "floor."
 	done
 
 DisStreet13Trainer3:
 	trainer D_IMP, 136, EVENT_GEN_DIS_STREET13_3, DisStreet13Trainer3SeenText, DisStreet13Trainer3BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer4SeenText:
-	text "Hell is already"
-	line "here. FINNEGAN"
-	para "says the exit is"
-	line "behind you. Send"
-	para "me through."
+	text "I eat fire against"
+	line "the cold. The Lake"
+	para "is freezing and"
+	line "fire is the only"
+	para "thing that makes"
+	line "anyone smile. I"
+	para "charge a coin."
+	line "They're all broke."
 	done
 
 DisStreet13Trainer4BeatenText:
-	text "Down here, a loss"
-	line "is a promotion."
-	para "Thank you."
+	text "Fine. Fine! I'll"
+	line "write an angry"
+	para "letter. It will"
+	line "arrive in a"
+	para "century."
 	done
 
 DisStreet13Trainer4:
 	trainer D_FIREEATER, 130, EVENT_GEN_DIS_STREET13_4, DisStreet13Trainer4SeenText, DisStreet13Trainer4BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer5SeenText:
-	text "Do you hear that?"
-	line "That's the lake."
-	para "It wants to be"
-	line "your friend. It's"
-	para "a frozen trap."
+	text "Please sign here."
+	line "It's an affidavit"
+	para "that you tried"
+	line "your best. You"
+	para "didn't. Sign"
+	line "anyway."
 	done
 
 DisStreet13Trainer5BeatenText:
-	text "Don't gloat. It's"
-	line "unbecoming. Also"
-	para "it's very hot."
+	text "I thought this was"
+	line "a dream. It's more"
+	para "of a reminder."
 	done
 
 DisStreet13Trainer5:
 	trainer D_IMPF, 132, EVENT_GEN_DIS_STREET13_5, DisStreet13Trainer5SeenText, DisStreet13Trainer5BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer6SeenText:
-	text "I did something"
-	line "bad in my last"
-	para "life. I forget"
-	line "what. I hope it"
-	para "was this."
+	text "I'm here for"
+	line "sloth. Let me"
+	para "finish my nap,"
+	line "then I'll kill"
+	para "you."
 	done
 
 DisStreet13Trainer6BeatenText:
-	text "My demon"
-	line "supervisor will be"
-	para "furious. He's"
-	line "always furious."
-	para "It's the climate."
+	text "That was"
+	line "cathartic. I'm"
+	para "going to cry now."
+	line "Then complain."
 	done
 
 DisStreet13Trainer6:
@@ -207,8 +220,8 @@ DisStreet13_MapEvents:
 	object_event 12, 38, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer0, -1
 	object_event 17, 38, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer1, -1
 	object_event 18, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer2, -1
-	object_event 20, 26, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer3, -1
+	object_event 20, 26, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer3, -1
 	object_event 25, 26, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer4, -1
-	object_event 23, 20, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer5, -1
+	object_event 23, 20, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer5, -1
 	object_event 16, 14, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer6, -1
 

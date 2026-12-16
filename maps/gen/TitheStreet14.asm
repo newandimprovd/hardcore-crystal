@@ -37,102 +37,144 @@ TitheStreet14AfterScript:
 	end
 
 TitheStreet14Trainer0SeenText:
-	text "My team and I have"
-	line "a union. You are"
-	para "the strike"
-	line "breaker."
+	text "I do violence"
+	line "because it's the"
+	para "only job where the"
+	line "manager doesn't"
+	para "pretend to like"
+	line "me. Same wage in"
+	para "every zone, mostly"
+	line "teeth."
 	done
 
 TitheStreet14Trainer0BeatenText:
-	text "Forgive me,"
-	line "Father. Oh. You're"
-	para "not him. Never"
-	line "mind."
+	text "My mother wanted"
+	line "me to be a priest."
+	para "She's from before"
+	line "and she'll be so"
+	para "pleased. It's a"
+	line "clean death."
+	para "Almost clerical."
 	done
 
 TitheStreet14Trainer0:
 	trainer T_THUG, 132, EVENT_GEN_TITHE_STREET14_0, TitheStreet14Trainer0SeenText, TitheStreet14Trainer0BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer1SeenText:
-	text "Every penny in"
-	line "that fountain is"
-	para "mine. Every wish"
-	line "too. Fight me for"
-	para "the change."
+	text "I've read the last"
+	line "page. It says you"
+	para "come for us. Make"
+	line "it quick. Make it"
+	para "theological."
 	done
 
 TitheStreet14Trainer1BeatenText:
-	text "Right. Now I owe"
-	line "the bank a fall"
-	para "down some stairs."
+	text "I should've taken"
+	line "the bribe."
 	done
 
 TitheStreet14Trainer1:
 	trainer T_COP, 144, EVENT_GEN_TITHE_STREET14_1, TitheStreet14Trainer1SeenText, TitheStreet14Trainer1BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer2SeenText:
-	text "Pay no attention"
-	line "to the stain"
-	para "behind me. It's a"
-	line "previous customer."
+	text "Interest is"
+	line "original sin,"
+	para "friend. Borrow at"
+	line "Lowtown noon,"
+	para "repay at Parish"
+	line "noon, and the"
+	para "hours between are"
+	line "the sin."
 	done
 
 TitheStreet14Trainer2BeatenText:
-	text "We were promised"
-	line "heaven. We got a"
-	para "parking fine."
+	text "My knees were the"
+	line "last thing I owned"
+	para "outright."
 	done
 
 TitheStreet14Trainer2:
 	trainer T_BANKER, 135, EVENT_GEN_TITHE_STREET14_2, TitheStreet14Trainer2SeenText, TitheStreet14Trainer2BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer3SeenText:
-	text "I own three"
-	line "buildings and none"
-	para "of them have heat."
-	line "Heat is a tenant's"
-	para "problem."
+	text "I carry the wine."
+	line "I've never carried"
+	para "all of it. Father"
+	line "pretends not to"
+	para "count and I"
+	line "pretend not to"
+	para "drink. It's the"
+	line "one thing all"
+	para "three zones agree"
+	line "on."
 	done
 
 TitheStreet14Trainer3BeatenText:
-	text "I tithed ten"
-	line "percent of my"
-	para "strength to the"
-	line "Church. Explains a"
-	para "lot."
+	text "Ow. Oh. So that's"
+	line "what that is. I"
+	para "thought Father was"
+	line "being poetic."
 	done
 
+TitheStreet14Trainer3AfterText:
+	text "I worked out what"
+	line "the sacrament"
+	para "costs. It's less"
+	line "than the wine."
+	para "Nobody reads the"
+	line "books. The books"
+	para "are in three"
+	line "calendars."
+	done
+
+TitheStreet14Trainer3AfterScript:
+	endifjustbattled
+	opentext
+	writetext TitheStreet14Trainer3AfterText
+	waitbutton
+	closetext
+	end
+
 TitheStreet14Trainer3:
-	trainer T_ALTARBOY, 129, EVENT_GEN_TITHE_STREET14_3, TitheStreet14Trainer3SeenText, TitheStreet14Trainer3BeatenText, 0, TitheStreet14AfterScript
+	trainer T_ALTARBOY, 129, EVENT_GEN_TITHE_STREET14_3, TitheStreet14Trainer3SeenText, TitheStreet14Trainer3BeatenText, 0, TitheStreet14Trainer3AfterScript
 
 TitheStreet14Trainer4SeenText:
-	text "I'm a deacon and a"
-	line "dealer. The hours"
-	para "are the same."
+	text "I'm eleven in the"
+	line "Parish and eleven"
+	para "in Midtown but"
+	line "nobody agrees how"
+	para "old that makes me"
+	line "in Lowtown. I feel"
+	para "dizzy every time I"
+	line "look at the"
+	para "ceiling."
 	done
 
 TitheStreet14Trainer4BeatenText:
-	text "I'll light a"
-	line "candle for you."
-	para "Maybe two. They're"
-	line "thirty bucks each."
+	text "Oh. So that's the"
+	line "part nobody"
+	para "rehearses."
 	done
 
 TitheStreet14Trainer4:
 	trainer T_CHOIR, 132, EVENT_GEN_TITHE_STREET14_4, TitheStreet14Trainer4SeenText, TitheStreet14Trainer4BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer5SeenText:
-	text "Brother, spare"
-	line "some change? No?"
-	para "Then spare some"
-	line "HP."
+	text "Anarchy means no"
+	line "rulers. In this"
+	para "city I get rulers"
+	line "from every century"
+	para "at once. It's a"
+	line "very crowded"
+	para "anarchy."
 	done
 
 TitheStreet14Trainer5BeatenText:
-	text "Put it on my tab."
-	line "Everything is on"
-	para "my tab. Even my"
-	line "death."
+	text "Okay, that's"
+	line "actually very"
+	para "punk. You weren't"
+	line "even in the band."
+	para "You just ended it."
 	done
 
 TitheStreet14Trainer5:
@@ -151,11 +193,11 @@ TitheStreet14_MapEvents:
 
 	def_object_events
 	object_event  7, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet14Pickup, EVENT_GEN_TITHE_STREET14_PICKUP
-	object_event  7, 29, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet14Hermit, -1
+	object_event  7, 29, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet14Hermit, -1
 	object_event 24, 32, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer0, -1
 	object_event 18, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer1, -1
 	object_event 23, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer2, -1
-	object_event 12, 20, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer3, -1
-	object_event 17, 20, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer4, -1
+	object_event 12, 20, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer3, -1
+	object_event 17, 20, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer4, -1
 	object_event 23, 14, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer5, -1
 

@@ -36,128 +36,152 @@ AxiomStreet8AfterScript:
 	end
 
 AxiomStreet8Trainer0SeenText:
-	text "I have three"
-	line "setting: obey,"
-	para "comply and punch."
-	line "Today is a punch"
-	para "day."
+	text "This sector was a"
+	line "factory in 1953"
+	para "until the skew. We"
+	line "keep the old rules"
+	para "for the old wall."
+	line "That is why you"
+	para "are under arrest,"
+	line "Citizen."
 	done
 
 AxiomStreet8Trainer0BeatenText:
-	text "Termination"
-	line "logged. Please"
-	para "enjoy your"
-	line "continued"
-	para "existence."
+	text "I will forward"
+	line "your grievances to"
+	para "the department"
+	line "that does not"
+	para "exist."
 	done
 
 AxiomStreet8Trainer0:
 	trainer U_BOTCOP, 135, EVENT_GEN_AXIOM_STREET8_0, AxiomStreet8Trainer0SeenText, AxiomStreet8Trainer0BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer1SeenText:
-	text "I have been"
-	line "standing at this"
-	para "post for six"
-	line "years. Please take"
-	para "my place. Or my"
-	line "head."
+	text "I have calculated"
+	line "your odds at three"
+	para "percent. I rounded"
+	line "up out of"
+	para "kindness."
 	done
 
 AxiomStreet8Trainer1BeatenText:
-	text "My shift ended."
-	line "Not just now."
-	para "Years ago. Why do"
-	line "I still work here?"
+	text "Please do not"
+	line "report this to my"
+	para "supervisor. I am"
+	line "my supervisor."
 	done
 
 AxiomStreet8Trainer1:
 	trainer U_BOT, 136, EVENT_GEN_AXIOM_STREET8_1, AxiomStreet8Trainer1SeenText, AxiomStreet8Trainer1BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer2SeenText:
-	text "My heart is a"
-	line "rubber stamp. Hi."
+	text "I have never lost"
+	line "a duel. I have"
+	para "never had one."
+	line "Today I'll find"
+	para "out."
 	done
 
 AxiomStreet8Trainer2BeatenText:
-	text "I wasn't built for"
-	line "this. I was built"
-	para "for spreadsheets."
-	line "Spreadsheets love"
-	para "me."
+	text "Defeat processed."
+	line "I would like a"
+	para "hug. A hug is not"
+	line "in scope."
 	done
 
 AxiomStreet8Trainer2:
 	trainer U_BOTCOP, 136, EVENT_GEN_AXIOM_STREET8_2, AxiomStreet8Trainer2SeenText, AxiomStreet8Trainer2BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer3SeenText:
-	text "Statistically, you"
-	line "will lose."
-	para "Statistically, so"
-	line "will I. Nobody"
-	para "told the"
-	line "statistics."
+	text "I once held a"
+	line "man's hand. It was"
+	para "legal for four"
+	line "seconds. We"
+	para "counted together."
 	done
 
 AxiomStreet8Trainer3BeatenText:
-	text "Executing last"
-	line "will. Executing"
-	para "last will. Last"
-	line "will contains a"
-	para "single line: ow."
+	text "Error 404. Dignity"
+	line "not found."
 	done
 
 AxiomStreet8Trainer3:
 	trainer U_SERFF, 132, EVENT_GEN_AXIOM_STREET8_3, AxiomStreet8Trainer3SeenText, AxiomStreet8Trainer3BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer4SeenText:
-	text "I run on spite and"
-	line "municipal"
-	para "electricity."
+	text "Prospective"
+	line "citizens bring us"
+	para "scans from the"
+	line "future. The scans"
+	para "never match the"
+	line "baby. The baby is"
+	para "blamed."
 	done
 
 AxiomStreet8Trainer4BeatenText:
-	text "I had a family. It"
-	line "was assigned. I"
-	para "would like to meet"
-	line "them."
+	text "Oh. So the scalpel"
+	line "goes the other"
+	para "way. I should have"
+	line "asked a nurse."
 	done
 
 AxiomStreet8Trainer4:
 	trainer U_DOCTOR, 131, EVENT_GEN_AXIOM_STREET8_4, AxiomStreet8Trainer4SeenText, AxiomStreet8Trainer4BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer5SeenText:
-	text "I am a member of"
-	line "FINNEGAN's wake."
-	para "Your kill count is"
-	line "a rounding error"
-	para "in my favor."
-	line "Proceed."
+	text "Legacy citizens"
+	line "from before refuse"
+	para "injections. We"
+	line "call it a belief."
+	para "The Union calls it"
+	line "an unpaid tax."
 	done
 
 AxiomStreet8Trainer5BeatenText:
-	text "Hostility"
-	line "depleted. Reboot"
-	para "unlikely."
+	text "My battery is low."
+	line "So is my"
+	para "self-esteem."
 	done
 
 AxiomStreet8Trainer5:
 	trainer U_DOCTOR, 132, EVENT_GEN_AXIOM_STREET8_5, AxiomStreet8Trainer5SeenText, AxiomStreet8Trainer5BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer6SeenText:
-	text "I was upgraded"
-	line "last night. I feel"
-	para "nothing. It is"
-	line "wonderful."
+	text "I am your"
+	line "Caseworker. You"
+	para "have been assigned"
+	line "a case. The case"
+	para "is you. We are"
+	line "very worried about"
+	para "the case."
 	done
 
 AxiomStreet8Trainer6BeatenText:
-	text "My warranty has"
-	line "expired. Thanks"
-	para "for that."
+	text "Please file a"
+	line "complaint. There"
+	para "is none. I am the"
+	line "complaint."
 	done
 
+AxiomStreet8Trainer6AfterText:
+	text "I asked for a"
+	line "transfer. They"
+	para "transferred me to"
+	line "another file. It"
+	para "is me."
+	done
+
+AxiomStreet8Trainer6AfterScript:
+	endifjustbattled
+	opentext
+	writetext AxiomStreet8Trainer6AfterText
+	waitbutton
+	closetext
+	end
+
 AxiomStreet8Trainer6:
-	trainer U_CASEWORKER, 128, EVENT_GEN_AXIOM_STREET8_6, AxiomStreet8Trainer6SeenText, AxiomStreet8Trainer6BeatenText, 0, AxiomStreet8AfterScript
+	trainer U_CASEWORKER, 128, EVENT_GEN_AXIOM_STREET8_6, AxiomStreet8Trainer6SeenText, AxiomStreet8Trainer6BeatenText, 0, AxiomStreet8Trainer6AfterScript
 
 AxiomStreet8_MapEvents:
 	db 0, 0 ; filler
