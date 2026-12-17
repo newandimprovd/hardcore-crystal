@@ -310,10 +310,17 @@ SECTION "Hardcore Area Pals", ROMX
 INCLUDE "engine/hardcore/area_pals.asm"
 
 
-SECTION "bank32", ROMX
+; HC: the bespoke animations in animations_hc.asm no longer fit the bank beside the BG effect code,
+; so the BG effect code (reached only through callfar ExecuteBGEffects and QueueBGEffect) has a bank of its own.
+SECTION "Battle BG Effects", ROMX
 
 INCLUDE "engine/battle_anims/bg_effects.asm"
+
+
+SECTION "bank32", ROMX
+
 INCLUDE "data/moves/animations.asm"
+INCLUDE "data/moves/animations_hc.asm"
 INCLUDE "engine/events/poisonstep_pals.asm"
 
 
