@@ -20,8 +20,17 @@ DisSpur4HutDweller:
 .Done:
 	writetext DisSpur4HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisSpur4HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisSpur4HutDwellerNoRoomText
@@ -47,11 +56,15 @@ DisSpur4HutDwellerAfterText:
 	done
 
 DisSpur4HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "The bag is full."
+	line "I'd say drop"
+	para "something, but"
+	line "things you drop"
+	para "here keep falling."
+	line "Drop a few things,"
+	para "if you dare. They"
+	line "keep them in the"
+	para "Ice."
 	done
 
 DisSpur4Hut_MapEvents:
@@ -67,4 +80,10 @@ DisSpur4Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisSpur4HutDweller, -1
+
+
+DisSpur4HutDwellerAfterLate:
+	text_far HC_WE_Dis_Late_16
+	text_far HC_WR_Dis_Late_hermit_00
+	text_end
 

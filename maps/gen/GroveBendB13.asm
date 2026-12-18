@@ -10,7 +10,28 @@ GroveBendB13Hidden:
 	hiddenitem ELIXER, EVENT_GEN_GROVE_BEND_B13_HIDDEN
 
 GroveBendB13Hermit:
-	jumptextfaceplayer GroveBendB13HermitText
+	faceplayer
+	opentext
+	writetext GroveBendB13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendB13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendB13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendB13HermitText:
 	text "A trainer came to"
@@ -34,4 +55,15 @@ GroveBendB13_MapEvents:
 
 	def_object_events
 	object_event 23,  5, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB13Hermit, -1
+
+
+GroveBendB13HermitMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveBendB13HermitLate:
+	text_far HC_WE_Grove_Late_15
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

@@ -12,7 +12,28 @@ TitheSchool_MapScripts:
 	def_callbacks
 
 TitheSchoolNpc0Script:
-	jumptextfaceplayer TitheSchoolNpc0Text
+	faceplayer
+	opentext
+	writetext TitheSchoolNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSchoolNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSchoolNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSchoolNpc0Text:
 	text "Class is in"
@@ -27,7 +48,28 @@ TitheSchoolNpc0Text:
 	done
 
 TitheSchoolNpc1Script:
-	jumptextfaceplayer TitheSchoolNpc1Text
+	faceplayer
+	opentext
+	writetext TitheSchoolNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSchoolNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSchoolNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSchoolNpc1Text:
 	text "I got an A in"
@@ -40,7 +82,28 @@ TitheSchoolNpc1Text:
 	done
 
 TitheSchoolNpc2Script:
-	jumptextfaceplayer TitheSchoolNpc2Text
+	faceplayer
+	opentext
+	writetext TitheSchoolNpc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSchoolNpc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSchoolNpc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSchoolNpc2Text:
 	text "Sister Agnes says"
@@ -53,7 +116,28 @@ TitheSchoolNpc2Text:
 	done
 
 TitheSchoolNpc3Script:
-	jumptextfaceplayer TitheSchoolNpc3Text
+	faceplayer
+	opentext
+	writetext TitheSchoolNpc3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSchoolNpc3ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSchoolNpc3ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSchoolNpc3Text:
 	text "My brother sings"
@@ -67,7 +151,28 @@ TitheSchoolNpc3Text:
 	done
 
 TitheSchoolNpc4Script:
-	jumptextfaceplayer TitheSchoolNpc4Text
+	faceplayer
+	opentext
+	writetext TitheSchoolNpc4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSchoolNpc4ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSchoolNpc4ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSchoolNpc4Text:
 	text "When I grow up I"
@@ -96,4 +201,59 @@ TitheSchool_MapEvents:
 	object_event  8,  4, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSchoolNpc2Script, -1
 	object_event  3,  8, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheSchoolNpc3Script, -1
 	object_event  8,  8, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSchoolNpc4Script, -1
+
+
+TitheSchoolNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_08
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheSchoolNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_01
+	text_far HC_WR_Tithe_Late_beggar_00
+	text_end
+
+
+TitheSchoolNpc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_00
+	text_far HC_WR_Tithe_Mid_choir_00
+	text_end
+
+TitheSchoolNpc1ScriptLate:
+	text_far HC_WE_Tithe_Late_09
+	text_far HC_WR_Tithe_Late_choir_01
+	text_end
+
+
+TitheSchoolNpc2ScriptMid:
+	text_far HC_WE_Tithe_Mid_13
+	text_far HC_WR_Tithe_Mid_beggar_03
+	text_end
+
+TitheSchoolNpc2ScriptLate:
+	text_far HC_WE_Tithe_Late_11
+	text_far HC_WR_Tithe_Late_beggar_02
+	text_end
+
+
+TitheSchoolNpc3ScriptMid:
+	text_far HC_WE_Tithe_Mid_12
+	text_far HC_WR_Tithe_Mid_choir_03
+	text_end
+
+TitheSchoolNpc3ScriptLate:
+	text_far HC_WE_Tithe_Late_07
+	text_far HC_WR_Tithe_Late_choir_00
+	text_end
+
+
+TitheSchoolNpc4ScriptMid:
+	text_far HC_WE_Tithe_Mid_06
+	text_far HC_WR_Tithe_Mid_beggar_01
+	text_end
+
+TitheSchoolNpc4ScriptLate:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
 

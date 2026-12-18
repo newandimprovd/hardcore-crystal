@@ -10,7 +10,28 @@ GroveBendB3Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_B3_HIDDEN
 
 GroveBendB3Hermit:
-	jumptextfaceplayer GroveBendB3HermitText
+	faceplayer
+	opentext
+	writetext GroveBendB3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendB3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendB3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendB3HermitText:
 	text "Have you tried not"
@@ -32,4 +53,15 @@ GroveBendB3_MapEvents:
 
 	def_object_events
 	object_event  7, 24, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB3Hermit, -1
+
+
+GroveBendB3HermitMid:
+	text_far HC_WE_Grove_Mid_08
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveBendB3HermitLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

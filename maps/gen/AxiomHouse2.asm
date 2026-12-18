@@ -9,7 +9,28 @@ AxiomHouse2_MapScripts:
 	def_callbacks
 
 AxiomHouse2Npc0Script:
-	jumptextfaceplayer AxiomHouse2Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomHouse2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse2Npc0Text:
 	text "My dog was"
@@ -22,7 +43,28 @@ AxiomHouse2Npc0Text:
 	done
 
 AxiomHouse2Npc1Script:
-	jumptextfaceplayer AxiomHouse2Npc1Text
+	faceplayer
+	opentext
+	writetext AxiomHouse2Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse2Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse2Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse2Npc1Text:
 	text "I'm a compliance"
@@ -46,4 +88,26 @@ AxiomHouse2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomHouse2Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomHouse2Npc1Script, -1
+
+
+AxiomHouse2Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_06
+	text_far HC_WR_Axiom_Mid_serf_00
+	text_end
+
+AxiomHouse2Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_07
+	text_far HC_WR_Axiom_Late_serf_02
+	text_end
+
+
+AxiomHouse2Npc1ScriptMid:
+	text_far HC_WE_Axiom_Mid_07
+	text_far HC_WR_Axiom_Mid_matchmaker_03
+	text_end
+
+AxiomHouse2Npc1ScriptLate:
+	text_far HC_WE_Axiom_Late_15
+	text_far HC_WR_Axiom_Late_matchmaker_01
+	text_end
 

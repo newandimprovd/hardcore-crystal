@@ -9,7 +9,28 @@ GroveHouse2_MapScripts:
 	def_callbacks
 
 GroveHouse2Npc0Script:
-	jumptextfaceplayer GroveHouse2Npc0Text
+	faceplayer
+	opentext
+	writetext GroveHouse2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse2Npc0Text:
 	text "I keep a diary of"
@@ -20,7 +41,28 @@ GroveHouse2Npc0Text:
 	done
 
 GroveHouse2Npc1Script:
-	jumptextfaceplayer GroveHouse2Npc1Text
+	faceplayer
+	opentext
+	writetext GroveHouse2Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse2Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse2Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse2Npc1Text:
 	text "My two husbands"
@@ -45,4 +87,26 @@ GroveHouse2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveHouse2Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHouse2Npc1Script, -1
+
+
+GroveHouse2Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_13
+	text_far HC_WR_Grove_Mid_elder_02
+	text_end
+
+GroveHouse2Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_02
+	text_far HC_WR_Grove_Late_elder_01
+	text_end
+
+
+GroveHouse2Npc1ScriptMid:
+	text_far HC_WE_Grove_Mid_01
+	text_far HC_WR_Grove_Mid_kid_00
+	text_end
+
+GroveHouse2Npc1ScriptLate:
+	text_far HC_WE_Grove_Late_12
+	text_far HC_WR_Grove_Late_kid_03
+	text_end
 

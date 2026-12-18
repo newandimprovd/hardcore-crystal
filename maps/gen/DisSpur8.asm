@@ -7,7 +7,20 @@ DisSpur8_MapScripts:
 	def_callbacks
 
 DisSpur8Sign:
-	jumptext DisSpur8SignText
+	opentext
+	writetext DisSpur8SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur8SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur8SignText:
 	text "A side street for"
@@ -23,7 +36,21 @@ DisSpur8Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_DIS_SPUR8_HIDDEN
 
 DisSpur8Hermit:
-	jumptextfaceplayer DisSpur8HermitText
+	faceplayer
+	opentext
+	writetext DisSpur8HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur8HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur8HermitText:
 	text "I am told the"
@@ -49,4 +76,15 @@ DisSpur8_MapEvents:
 	def_object_events
 	object_event 27, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur8Spur, EVENT_GEN_DIS_SPUR8_Spur
 	object_event 25,  3, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisSpur8Hermit, -1
+
+
+DisSpur8HermitLate:
+	text_far HC_WE_Dis_Late_05
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
+
+
+DisSpur8SignLate:
+	text_far HC_WS_Dis_Late_03
+	text_end
 

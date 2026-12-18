@@ -13,7 +13,28 @@ AxiomStreet13Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET13_HIDDEN
 
 AxiomStreet13Hermit:
-	jumptextfaceplayer AxiomStreet13HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet13HermitText:
 	text "Every baby has the"
@@ -37,106 +58,129 @@ AxiomStreet13AfterScript:
 	end
 
 AxiomStreet13Trainer0SeenText:
-	text "All violence must"
-	line "be scheduled. You"
-	para "are scheduled for"
-	line "now."
+	text "Humans look up at"
+	line "me and see a bird."
+	para "I look down and"
+	line "see a number. It"
+	para "is a good"
+	line "arrangement. The"
+	para "number feels"
+	line "nothing."
 	done
 
 AxiomStreet13Trainer0BeatenText:
-	text "I will not be"
-	line "missed. I will be"
-	para "replaced by"
-	line "Monday."
+	text "I filed a"
+	line "complaint. It is"
+	para "on the way to the"
+	line "Farm. The Farm"
+	para "accepts complaints"
+	line "as a kind of"
+	para "compost."
 	done
 
 AxiomStreet13Trainer0:
 	trainer U_DRONE, 134, EVENT_GEN_AXIOM_STREET13_0, AxiomStreet13Trainer0SeenText, AxiomStreet13Trainer0BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer1SeenText:
-	text "I cannot lose."
-	line "Losing would"
-	para "reduce my score,"
-	line "and my score is my"
-	para "pension."
+	text "The Union has one"
+	line "law. Be where you"
+	para "are supposed to be"
+	line "when you are"
+	para "supposed to be"
+	line "there. You,"
+	para "Citizen, are early"
+	line "by two centuries."
 	done
 
 AxiomStreet13Trainer1BeatenText:
-	text "That outcome was"
-	line "outside my"
-	para "training data. So"
-	line "was losing."
+	text "Take the key. It"
+	line "opens nothing. It"
+	para "was a gift from my"
+	line "predecessor, who"
+	para "was also a guard."
 	done
 
 AxiomStreet13Trainer1:
 	trainer U_GUARD, 134, EVENT_GEN_AXIOM_STREET13_1, AxiomStreet13Trainer1SeenText, AxiomStreet13Trainer1BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer2SeenText:
-	text "My loyalty is"
-	line "absolute. My"
-	para "reasons are"
-	line "classified. Even"
-	para "to me."
+	text "My orders are to"
+	line "let nobody pass."
+	para "My orders from"
+	line "yesterday were to"
+	para "let everybody"
+	line "pass. I am"
+	para "following both, in"
+	line "turn."
 	done
 
 AxiomStreet13Trainer2BeatenText:
-	text "Please deposit"
-	line "your remarks into"
-	para "the suggestion"
-	line "box. It's on fire."
+	text "Tell the relief to"
+	line "be gentle. The"
+	para "gate hinge is"
+	line "sensitive."
 	done
 
 AxiomStreet13Trainer2:
 	trainer U_GUARD, 135, EVENT_GEN_AXIOM_STREET13_2, AxiomStreet13Trainer2SeenText, AxiomStreet13Trainer2BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer3SeenText:
-	text "This is an"
-	line "official duel."
-	para "Please sign the"
-	line "waiver. The waiver"
-	para "is in my other"
-	line "hand."
+	text "My mother was from"
+	line "before and my"
+	para "father from after."
+	line "They never met. I"
+	para "was a clerical"
+	line "error."
 	done
 
 AxiomStreet13Trainer3BeatenText:
-	text "I will be recycled"
-	line "for this. At least"
-	para "I'll be something."
+	text "Do not tell the"
+	line "foreman. It will"
+	para "be the third time"
+	line "this month. I will"
+	para "lose my bench."
 	done
 
 AxiomStreet13Trainer3:
 	trainer U_SERFF, 133, EVENT_GEN_AXIOM_STREET13_3, AxiomStreet13Trainer3SeenText, AxiomStreet13Trainer3BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer4SeenText:
-	text "I regret nothing."
-	line "I cannot regret."
-	para "It was removed in"
-	line "the last firmware."
+	text "I clean the lower"
+	line "sector. It is a"
+	para "lot of cleaning"
+	line "for a place nobody"
+	para "visits. The Mayor"
+	line "says it is the"
+	para "most important"
+	line "place. I have not"
+	para "seen him there."
 	done
 
 AxiomStreet13Trainer4BeatenText:
-	text "Termination"
-	line "logged. Please"
-	para "enjoy your"
-	line "continued"
-	para "existence."
+	text "Take my tray."
+	line "There is a bean on"
+	para "it. It is a Grade"
+	line "B bean. Enjoy it."
 	done
 
 AxiomStreet13Trainer4:
 	trainer U_SERFF, 134, EVENT_GEN_AXIOM_STREET13_4, AxiomStreet13Trainer4SeenText, AxiomStreet13Trainer4BeatenText, 0, AxiomStreet13AfterScript
 
 AxiomStreet13Trainer5SeenText:
-	text "All humans must be"
-	line "registered."
-	para "Registration fee:"
-	line "one defeat."
+	text "Every body is a"
+	line "draft. I am the"
+	para "editor. I strike"
+	line "through what is"
+	para "superfluous. You"
+	line "have a great deal"
+	para "of superfluous."
 	done
 
 AxiomStreet13Trainer5BeatenText:
-	text "My shift ended."
-	line "Not just now."
-	para "Years ago. Why do"
-	line "I still work here?"
+	text "Failure is just"
+	line "data. I am now a"
+	para "lot of data. It is"
+	line "all quite grim."
 	done
 
 AxiomStreet13Trainer5:
@@ -162,4 +206,15 @@ AxiomStreet13_MapEvents:
 	object_event 17, 23, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer3, -1
 	object_event 23, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer4, -1
 	object_event 23, 19, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer5, -1
+
+
+AxiomStreet13HermitMid:
+	text_far HC_WE_Axiom_Mid_01
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomStreet13HermitLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

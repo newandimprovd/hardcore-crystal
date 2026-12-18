@@ -29,7 +29,28 @@ LotusBoutique2GreetText:
 	done
 
 LotusBoutique2Npc0Script:
-	jumptextfaceplayer LotusBoutique2Npc0Text
+	faceplayer
+	opentext
+	writetext LotusBoutique2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBoutique2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBoutique2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBoutique2Npc0Text:
 	text "My wife sleeps in"
@@ -53,4 +74,15 @@ LotusBoutique2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBoutique2ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBoutique2Npc0Script, -1
+
+
+LotusBoutique2Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_13
+	text_far HC_WR_Lotus_Mid_sunbather_03
+	text_end
+
+LotusBoutique2Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_00
+	text_far HC_WR_Lotus_Late_sunbather_03
+	text_end
 

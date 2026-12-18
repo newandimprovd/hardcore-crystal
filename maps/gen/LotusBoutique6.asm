@@ -30,7 +30,28 @@ LotusBoutique6GreetText:
 	done
 
 LotusBoutique6Npc0Script:
-	jumptextfaceplayer LotusBoutique6Npc0Text
+	faceplayer
+	opentext
+	writetext LotusBoutique6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBoutique6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBoutique6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBoutique6Npc0Text:
 	text "This is a suite."
@@ -54,4 +75,15 @@ LotusBoutique6_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBoutique6ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBoutique6Npc0Script, -1
+
+
+LotusBoutique6Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_sunbather_01
+	text_end
+
+LotusBoutique6Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_12
+	text_far HC_WR_Lotus_Late_sunbather_03
+	text_end
 

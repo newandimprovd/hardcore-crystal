@@ -10,7 +10,28 @@ LotusBendA8Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A8_HIDDEN
 
 LotusBendA8Hermit:
-	jumptextfaceplayer LotusBendA8HermitText
+	faceplayer
+	opentext
+	writetext LotusBendA8HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendA8HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendA8HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendA8HermitText:
 	text "I have forgotten"
@@ -33,4 +54,15 @@ LotusBendA8_MapEvents:
 
 	def_object_events
 	object_event 16, 23, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA8Hermit, -1
+
+
+LotusBendA8HermitMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusBendA8HermitLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

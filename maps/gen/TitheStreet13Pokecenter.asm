@@ -12,7 +12,28 @@ TitheStreet13PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 TitheStreet13PokecenterNpc0Script:
-	jumptextfaceplayer TitheStreet13PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext TitheStreet13PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet13PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet13PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet13PokecenterNpc0Text:
 	text "I used to be a"
@@ -36,4 +57,15 @@ TitheStreet13Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet13PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet13PokecenterNpc0Script, -1
+
+
+TitheStreet13PokecenterNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheStreet13PokecenterNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_beggar_02
+	text_end
 

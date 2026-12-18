@@ -8,7 +8,28 @@ TitheSpur12Home_MapScripts:
 	def_callbacks
 
 TitheSpur12HomeNpc0Script:
-	jumptextfaceplayer TitheSpur12HomeNpc0Text
+	faceplayer
+	opentext
+	writetext TitheSpur12HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur12HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur12HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur12HomeNpc0Text:
 	text "We pay the tithe"
@@ -32,4 +53,15 @@ TitheSpur12Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSpur12HomeNpc0Script, -1
+
+
+TitheSpur12HomeNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_08
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheSpur12HomeNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_06
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
 

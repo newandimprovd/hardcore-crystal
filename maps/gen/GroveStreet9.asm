@@ -25,8 +25,24 @@ GroveStreet9GiftHermit:
 .Done:
 	writetext GroveStreet9GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveStreet9GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet9GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveStreet9GiftHermitNoRoomText
@@ -52,11 +68,13 @@ GroveStreet9GiftHermitAfterText:
 	done
 
 GroveStreet9GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "Your pack is full."
+	line "The Wheel never"
+	para "asks that much."
+	line "Walk off some"
+	para "weight. Walk the"
+	line "Wheel. Return"
+	para "lighter."
 	done
 
 GroveStreet9AfterText:
@@ -72,108 +90,128 @@ GroveStreet9AfterScript:
 	end
 
 GroveStreet9Trainer0SeenText:
-	text "Clothes are a"
-	line "costume from the"
-	para "tithe folk. We"
-	line "wear weather."
-	para "Today it's a light"
-	line "drizzle and a"
-	para "decent breeze."
+	text "The Commune never"
+	line "taught me to be"
+	para "ashamed. It taught"
+	line "me to be cold. I'm"
+	para "cold, and I'm not"
+	line "ashamed, and"
+	para "you're staring at"
+	line "the wrong thing."
 	done
 
 GroveStreet9Trainer0BeatenText:
-	text "You didn't have to"
-	line "hit that hard."
-	para "We're all just a"
-	line "little hungry."
+	text "Cover me with the"
+	line "cloak. Not for"
+	para "shame. It's cold"
+	line "where I'm going."
 	done
 
 GroveStreet9Trainer0:
 	trainer G_NATURISTF, 130, EVENT_GEN_GROVE_STREET9_0, GroveStreet9Trainer0SeenText, GroveStreet9Trainer0BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer1SeenText:
-	text "You're wearing so"
-	line "many layers. Let"
-	para "me help with"
-	line "those. By force."
+	text "My name is"
+	line "whatever the last"
+	para "person who fed me"
+	line "called me. This"
+	para "week it's Crumb."
 	done
 
 GroveStreet9Trainer1BeatenText:
-	text "I knew I should"
-	line "have joined the"
-	para "pottery circle."
+	text "Go on, take what"
+	line "you want. I've got"
+	para "a cold and a"
+	line "stone. You can"
+	para "have the cold."
 	done
 
 GroveStreet9Trainer1:
 	trainer G_URCHIN, 132, EVENT_GEN_GROVE_STREET9_1, GroveStreet9Trainer1SeenText, GroveStreet9Trainer1BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer2SeenText:
-	text "The sitters say a"
-	line "man who plants has"
-	para "a home. I say a"
-	line "man who walks has"
-	para "a world. We've"
-	line "argued since"
-	para "before the Turn."
-	line "It's pleasant."
+	text "I've watched the"
+	line "Wheel turn since"
+	para "before the Long"
+	line "Dusk got long."
+	para "I've seen four"
+	line "hundred strangers"
+	para "pass. Most of them"
+	line "left."
 	done
 
 GroveStreet9Trainer2BeatenText:
-	text "A fair fight. I'm"
-	line "told it's fairer"
-	para "than a Council."
-	line "Put me down beside"
-	para "the fire."
+	text "A good fight is"
+	line "like a good soup."
+	para "It's best when"
+	line "nobody is sure how"
+	para "it will end."
 	done
 
 GroveStreet9Trainer2:
 	trainer G_ELDER, 130, EVENT_GEN_GROVE_STREET9_2, GroveStreet9Trainer2SeenText, GroveStreet9Trainer2BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer3SeenText:
-	text "I forage. I"
-	line "gather. I punch."
-	para "It's a cycle."
+	text "I heard a call at"
+	line "dawn that I"
+	para "couldn't place. It"
+	line "turned out to be"
+	para "me. I've been"
+	line "sleepwalking the"
+	para "Wheel again."
 	done
 
 GroveStreet9Trainer3BeatenText:
-	text "You're not from"
-	line "here. You hit like"
-	para "someone who's"
-	line "worried about"
-	para "rent."
+	text "A rare sighting"
+	line "indeed. A birder"
+	para "losing in the"
+	line "field. Put an"
+	para "asterisk by it."
 	done
 
 GroveStreet9Trainer3:
 	trainer G_BIRDER, 133, EVENT_GEN_GROVE_STREET9_3, GroveStreet9Trainer3SeenText, GroveStreet9Trainer3BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer4SeenText:
-	text "Come, break bread."
-	line "Or break something"
-	para "else. The bread is"
-	line "stale."
+	text "I'm the fastest in"
+	line "the Commune."
+	para "Faster than the"
+	line "Long Dusk. Slower"
+	para "than the Winter"
+	line "Valley's spring,"
+	para "but nobody beats"
+	line "that."
 	done
 
 GroveStreet9Trainer4BeatenText:
-	text "I was a banker. I"
-	line "feel so much"
-	para "better being"
-	line "beaten."
+	text "That's okay. I'll"
+	line "just grow up and"
+	para "win. I've got"
+	line "time. The valleys"
+	para "are long."
 	done
 
 GroveStreet9Trainer4:
 	trainer G_SPROUT, 135, EVENT_GEN_GROVE_STREET9_4, GroveStreet9Trainer4SeenText, GroveStreet9Trainer4BeatenText, 0, GroveStreet9AfterScript
 
 GroveStreet9Trainer5SeenText:
-	text "I carved this"
-	line "staff myself, from"
-	para "a tree that"
-	line "annoyed me."
+	text "I forage along the"
+	line "Wheel. Spring"
+	para "mushrooms in the"
+	line "east valley,"
+	para "winter roots in"
+	line "the west. The"
+	para "earth is generous."
+	line "It just has a"
+	para "nasty sense of"
+	line "humor."
 	done
 
 GroveStreet9Trainer5BeatenText:
-	text "That's it. I'm"
-	line "moving to the"
-	para "beach commune."
+	text "Spare my basket."
+	line "There's dinner in"
+	para "it for three"
+	line "valleys."
 	done
 
 GroveStreet9Trainer5:
@@ -190,12 +228,10 @@ GroveStreet9Trainer6SeenText:
 	done
 
 GroveStreet9Trainer6BeatenText:
-	text "We'll discuss this"
-	line "at the meeting."
-	para "The meeting is in"
-	line "a week. I'll bring"
-	para "snacks and a"
-	line "grudge."
+	text "Cut the line. I'll"
+	line "float. The river"
+	para "knows where I"
+	line "live."
 	done
 
 GroveStreet9Trainer6:
@@ -222,4 +258,15 @@ GroveStreet9_MapEvents:
 	object_event 23, 11, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet9Trainer4, -1
 	object_event 29, 12, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet9Trainer5, -1
 	object_event 29, 17, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet9Trainer6, -1
+
+
+GroveStreet9GiftHermitAfterMid:
+	text_far HC_WE_Grove_Mid_10
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveStreet9GiftHermitAfterLate:
+	text_far HC_WE_Grove_Late_01
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

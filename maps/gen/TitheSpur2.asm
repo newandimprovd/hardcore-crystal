@@ -7,7 +7,27 @@ TitheSpur2_MapScripts:
 	def_callbacks
 
 TitheSpur2Sign:
-	jumptext TitheSpur2SignText
+	opentext
+	writetext TitheSpur2SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur2SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur2SignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur2SignText:
 	text "SIDE PATH. Leads"
@@ -23,7 +43,28 @@ TitheSpur2Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_SPUR2_HIDDEN
 
 TitheSpur2Hermit:
-	jumptextfaceplayer TitheSpur2HermitText
+	faceplayer
+	opentext
+	writetext TitheSpur2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur2HermitText:
 	text "If a trainer asks,"
@@ -49,4 +90,24 @@ TitheSpur2_MapEvents:
 	def_object_events
 	object_event 19,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheSpur2Spur, EVENT_GEN_TITHE_SPUR2_Spur
 	object_event 10,  4, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSpur2Hermit, -1
+
+
+TitheSpur2HermitMid:
+	text_far HC_WE_Tithe_Mid_01
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheSpur2HermitLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
+
+
+TitheSpur2SignMid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TitheSpur2SignLate:
+	text_far HC_WS_Tithe_Late_04
+	text_end
 

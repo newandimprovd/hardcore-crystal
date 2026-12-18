@@ -15,7 +15,28 @@ AxiomMart5ClerkScript:
 	end
 
 AxiomMart5Npc0Script:
-	jumptextfaceplayer AxiomMart5Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomMart5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomMart5Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomMart5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomMart5Npc0Text:
 	text "Purchases are"
@@ -39,4 +60,15 @@ AxiomMart5_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomMart5ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomMart5Npc0Script, -1
+
+
+AxiomMart5Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_00
+	text_far HC_WR_Axiom_Mid_enforcer_02
+	text_end
+
+AxiomMart5Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_10
+	text_far HC_WR_Axiom_Late_enforcer_03
+	text_end
 

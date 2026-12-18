@@ -7,7 +7,28 @@ AxiomBendB3_MapScripts:
 	def_callbacks
 
 AxiomBendB3Hermit:
-	jumptextfaceplayer AxiomBendB3HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendB3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendB3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendB3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendB3HermitText:
 	text "The state says"
@@ -27,4 +48,15 @@ AxiomBendB3_MapEvents:
 
 	def_object_events
 	object_event 23, 10, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
+
+
+AxiomBendB3HermitMid:
+	text_far HC_WE_Axiom_Mid_09
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomBendB3HermitLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

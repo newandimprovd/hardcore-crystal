@@ -7,7 +7,20 @@ DisPlaza1_MapScripts:
 	def_callbacks
 
 DisPlaza1Fountain0:
-	jumptext DisPlaza1Fountain0Text
+	opentext
+	writetext DisPlaza1Fountain0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Fountain0Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Fountain0Text:
 	text "LETHEATRE"
@@ -20,7 +33,21 @@ DisPlaza1Fountain0Text:
 	done
 
 DisPlaza1DebateA:
-	jumptextfaceplayer DisPlaza1DebateAText
+	faceplayer
+	opentext
+	writetext DisPlaza1DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1DebateALate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1DebateAText:
 	text "Hell is other"
@@ -31,7 +58,21 @@ DisPlaza1DebateAText:
 	done
 
 DisPlaza1DebateB:
-	jumptextfaceplayer DisPlaza1DebateBText
+	faceplayer
+	opentext
+	writetext DisPlaza1DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1DebateBText:
 	text "Hell is the"
@@ -58,8 +99,17 @@ DisPlaza1Giver:
 .Done:
 	writetext DisPlaza1GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza1GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisPlaza1GiverNoRoomText
@@ -85,13 +135,31 @@ DisPlaza1GiverAfterText:
 	done
 
 DisPlaza1GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. The item is"
+	para "yours. The delay"
+	line "is mine. We'll"
+	para "call it even."
 	done
 
 DisPlaza1Persona0:
-	jumptextfaceplayer DisPlaza1Persona0Text
+	faceplayer
+	opentext
+	writetext DisPlaza1Persona0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Persona0Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Persona0Text:
 	text "CLERK MORTIMER:"
@@ -103,7 +171,21 @@ DisPlaza1Persona0Text:
 	done
 
 DisPlaza1Persona2:
-	jumptextfaceplayer DisPlaza1Persona2Text
+	faceplayer
+	opentext
+	writetext DisPlaza1Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Persona2Text:
 	text "FIRE EATER CINDER:"
@@ -114,7 +196,21 @@ DisPlaza1Persona2Text:
 	done
 
 DisPlaza1Persona3:
-	jumptextfaceplayer DisPlaza1Persona3Text
+	faceplayer
+	opentext
+	writetext DisPlaza1Persona3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Persona3Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Persona3Text:
 	text "JUDGE ROTH: I have"
@@ -124,7 +220,21 @@ DisPlaza1Persona3Text:
 	done
 
 DisPlaza1Persona5:
-	jumptextfaceplayer DisPlaza1Persona5Text
+	faceplayer
+	opentext
+	writetext DisPlaza1Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Persona5Text:
 	text "WARDEN KROLL: I"
@@ -136,7 +246,21 @@ DisPlaza1Persona5Text:
 	done
 
 DisPlaza1Persona7:
-	jumptextfaceplayer DisPlaza1Persona7Text
+	faceplayer
+	opentext
+	writetext DisPlaza1Persona7Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Persona7Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Persona7Text:
 	text "SHADE VERA: I was"
@@ -147,7 +271,21 @@ DisPlaza1Persona7Text:
 	done
 
 DisPlaza1Townie6:
-	jumptextfaceplayer DisPlaza1Townie6Text
+	faceplayer
+	opentext
+	writetext DisPlaza1Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza1Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza1Townie6Text:
 	text "I got a pamphlet"
@@ -183,8 +321,17 @@ DisPlaza1Duel:
 .After:
 	writetext DisPlaza1DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza1DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext DisPlaza1DuelNoText
@@ -212,9 +359,12 @@ DisPlaza1DuelBeatenText:
 	done
 
 DisPlaza1DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "A winner's token."
+	line "Dis insists on"
+	para "that much. I lost."
+	line "It happens. The"
+	para "Registry is used"
+	line "to it."
 	done
 
 DisPlaza1DuelAfterText:
@@ -225,15 +375,21 @@ DisPlaza1DuelAfterText:
 	done
 
 DisPlaza1DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Fine. The Queue"
+	line "will wait. Ask"
+	para "again. I'll say"
+	line "yes. I always say"
+	para "yes."
 	done
 
 DisPlaza1DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "I can't give you"
+	line "that. Your bag is"
+	para "already guilty of"
+	line "something. I've"
+	para "nothing better to"
+	line "do. In Dis that's"
+	para "a boast."
 	done
 
 DisPlaza1_MapEvents:
@@ -262,4 +418,64 @@ DisPlaza1_MapEvents:
 	object_event 14, 28, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza1Persona7, -1
 	object_event  6, 12, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza1Townie6, -1
 	object_event 10, 14, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza1Duel, -1
+
+
+DisPlaza1DebateALate:
+	text_far HC_WE_Dis_Late_06
+	text_far HC_WR_Dis_Late_witch_01
+	text_end
+
+
+DisPlaza1DebateBLate:
+	text_far HC_WE_Dis_Late_16
+	text_far HC_WR_Dis_Late_firebreather_03
+	text_end
+
+
+DisPlaza1Persona0Late:
+	text_far HC_WE_Dis_Late_13
+	text_end
+
+
+DisPlaza1Persona2Late:
+	text_far HC_WE_Dis_Late_01
+	text_end
+
+
+DisPlaza1Persona3Late:
+	text_far HC_WE_Dis_Late_15
+	text_end
+
+
+DisPlaza1Persona5Late:
+	text_far HC_WE_Dis_Late_08
+	text_end
+
+
+DisPlaza1Persona7Late:
+	text_far HC_WE_Dis_Late_10
+	text_end
+
+
+DisPlaza1Townie6Late:
+	text_far HC_WE_Dis_Late_05
+	text_far HC_WR_Dis_Late_shade_00
+	text_end
+
+
+DisPlaza1GiverAfterLate:
+	text_far HC_WE_Dis_Late_09
+	text_far HC_WR_Dis_Late_shade_01
+	text_end
+
+
+DisPlaza1DuelAfterLate:
+	text_far HC_WE_Dis_Late_14
+	text_far HC_WR_Dis_Late_judge_01
+	text_end
+
+
+DisPlaza1Fountain0Late:
+	text_far HC_WS_Dis_Late_03
+	text_end
 

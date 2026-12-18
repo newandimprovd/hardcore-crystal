@@ -12,7 +12,28 @@ AxiomPokecenter1NurseScript:
 	jumpstd PokecenterNurseScript
 
 AxiomPokecenter1Npc0Script:
-	jumptextfaceplayer AxiomPokecenter1Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomPokecenter1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPokecenter1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPokecenter1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomPokecenter1Npc0Text:
 	text "Sit. Don't touch"
@@ -36,4 +57,15 @@ AxiomPokecenter1_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1Npc0Script, -1
+
+
+AxiomPokecenter1Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_13
+	text_far HC_WR_Axiom_Mid_serf_03
+	text_end
+
+AxiomPokecenter1Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_serf_01
+	text_end
 

@@ -13,7 +13,21 @@ DisStreet4Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET4_HIDDEN
 
 DisStreet4Hermit:
-	jumptextfaceplayer DisStreet4HermitText
+	faceplayer
+	opentext
+	writetext DisStreet4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet4HermitText:
 	text "Hell is not other"
@@ -44,21 +58,22 @@ DisStreet4Trainer0SeenText:
 	done
 
 DisStreet4Trainer0BeatenText:
-	text "Next time bring"
-	line "something more"
-	para "flammable. We only"
-	line "offer ice in the"
-	para "afternoon."
+	text "A bit of mercy. A"
+	line "little. Anything"
+	para "the size of a"
+	line "coat."
 	done
 
 DisStreet4Trainer0:
 	trainer D_SINNER, 130, EVENT_GEN_DIS_STREET4_0, DisStreet4Trainer0SeenText, DisStreet4Trainer0BeatenText, 0, DisStreet4AfterScript
 
 DisStreet4Trainer1SeenText:
-	text "Boss says smash. I"
-	line "smash. Boss says"
-	para "think. I smash"
-	line "slower."
+	text "I'm the big imp. I"
+	line "do the heavy"
+	para "tasks. I get a"
+	line "small fork. It's"
+	para "an insult but it's"
+	line "also a fork."
 	done
 
 DisStreet4Trainer1BeatenText:
@@ -86,41 +101,38 @@ DisStreet4Trainer1:
 	trainer D_IMPB, 128, EVENT_GEN_DIS_STREET4_1, DisStreet4Trainer1SeenText, DisStreet4Trainer1BeatenText, 0, DisStreet4Trainer1AfterScript
 
 DisStreet4Trainer2SeenText:
-	text "I'm an imp, third"
-	line "class. I poke"
-	para "things. Mostly the"
-	line "damned. Sometimes"
-	para "the ice. It's the"
-	line "most meaningful"
-	para "poking I've done."
+	text "Every imp has a"
+	line "quota. Mine is"
+	para "forty screams a"
+	line "day. I'm at thirty"
+	para "nine. You will do"
+	line "nicely."
 	done
 
 DisStreet4Trainer2BeatenText:
-	text "Tell the Registry"
-	line "I'm out. I'll just"
-	para "be gone a moment."
+	text "Don't tell the"
+	line "other imps I lost."
+	para "I told them it was"
+	line "a promotion."
 	done
 
 DisStreet4Trainer2:
 	trainer D_IMP, 131, EVENT_GEN_DIS_STREET4_2, DisStreet4Trainer2SeenText, DisStreet4Trainer2BeatenText, 0, DisStreet4AfterScript
 
 DisStreet4Trainer3SeenText:
-	text "Why did the"
-	line "traitor cross the"
-	para "Lake? To get to"
-	line "the other side of"
-	para "the betrayal. It's"
-	line "the only joke the"
-	para "Sleeper ever"
-	line "laughed at."
+	text "The punch line is"
+	line "always the same."
+	para "It's the setup"
+	line "that changes by"
+	para "century. I keep"
+	line "the best ones from"
+	para "before."
 	done
 
 DisStreet4Trainer3BeatenText:
-	text "Ha. I knew you'd"
-	line "have a good punch"
-	para "line. I just"
-	line "didn't think it"
-	para "was my skull."
+	text "Ha. A knockout. No"
+	line "one told me you'd"
+	para "be the punchline."
 	done
 
 DisStreet4Trainer3AfterText:
@@ -142,20 +154,20 @@ DisStreet4Trainer3:
 	trainer D_JESTER, 129, EVENT_GEN_DIS_STREET4_3, DisStreet4Trainer3SeenText, DisStreet4Trainer3BeatenText, 0, DisStreet4Trainer3AfterScript
 
 DisStreet4Trainer4SeenText:
-	text "We queue by date"
-	line "of treachery. I'm"
-	para "in the Florentine"
-	line "section. The Roman"
-	para "section is three"
-	line "rows ahead and"
-	para "corrects our"
-	line "grammar."
+	text "I betrayed a"
+	line "friend for a"
+	para "promotion. The"
+	line "promotion was a"
+	para "coat. It was an"
+	line "ordinary coat. I'd"
+	para "like it back so I"
+	line "could be warm."
 	done
 
 DisStreet4Trainer4BeatenText:
-	text "Well, that's the"
-	line "end of my"
-	para "probation. And me."
+	text "Warmth. A little"
+	line "warmth. Thank you"
+	para "for the contact."
 	done
 
 DisStreet4Trainer4:
@@ -171,9 +183,12 @@ DisStreet4Trainer5SeenText:
 	done
 
 DisStreet4Trainer5BeatenText:
-	text "The cell was never"
-	line "locked. I was the"
-	para "only one in it."
+	text "I'll walk the ring"
+	line "once more. One"
+	para "lap. I'll count"
+	line "the cells. I know"
+	para "the number. I like"
+	line "counting anyway."
 	done
 
 DisStreet4Trainer5AfterText:
@@ -198,18 +213,19 @@ DisStreet4Trainer5:
 	trainer D_WARDEN, 129, EVENT_GEN_DIS_STREET4_5, DisStreet4Trainer5SeenText, DisStreet4Trainer5BeatenText, 0, DisStreet4Trainer5AfterScript
 
 DisStreet4Trainer6SeenText:
-	text "I swallowed the"
-	line "sun once. It's"
-	para "still in me. It's"
-	line "the only warm spot"
-	para "in Dis. People"
-	line "stand near me in"
-	para "lines."
+	text "I light the"
+	line "torches for the"
+	para "Queue. It's the"
+	line "only warmth the"
+	para "damned get. I"
+	line "charge a tear."
+	para "They pay in full."
 	done
 
 DisStreet4Trainer6BeatenText:
-	text "Hot. Finally. A"
-	line "bit of heat."
+	text "My flame is out."
+	line "I'm cold now. I'll"
+	para "be one of them."
 	done
 
 DisStreet4Trainer6AfterText:
@@ -253,4 +269,10 @@ DisStreet4_MapEvents:
 	object_event 23, 18, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer4, -1
 	object_event 23, 23, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer5, -1
 	object_event 29, 12, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer6, -1
+
+
+DisStreet4HermitLate:
+	text_far HC_WE_Dis_Late_15
+	text_far HC_WR_Dis_Late_hermit_00
+	text_end
 

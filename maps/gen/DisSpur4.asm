@@ -7,7 +7,20 @@ DisSpur4_MapScripts:
 	def_callbacks
 
 DisSpur4Sign:
-	jumptext DisSpur4SignText
+	opentext
+	writetext DisSpur4SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur4SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur4SignText:
 	text "THE ICE REMEMBERS"
@@ -20,7 +33,21 @@ DisSpur4Spur:
 	itemball BIG_PEARL
 
 DisSpur4Hermit:
-	jumptextfaceplayer DisSpur4HermitText
+	faceplayer
+	opentext
+	writetext DisSpur4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur4HermitText:
 	text "The only company"
@@ -43,4 +70,15 @@ DisSpur4_MapEvents:
 	def_object_events
 	object_event  8,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur4Spur, EVENT_GEN_DIS_SPUR4_Spur
 	object_event  9,  6, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisSpur4Hermit, -1
+
+
+DisSpur4HermitLate:
+	text_far HC_WE_Dis_Late_00
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
+
+
+DisSpur4SignLate:
+	text_far HC_WS_Dis_Late_03
+	text_end
 

@@ -8,7 +8,28 @@ AxiomStreet3Home_MapScripts:
 	def_callbacks
 
 AxiomStreet3HomeNpc0Script:
-	jumptextfaceplayer AxiomStreet3HomeNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet3HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet3HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet3HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet3HomeNpc0Text:
 	text "The city optimizes"
@@ -33,4 +54,15 @@ AxiomStreet3Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet3HomeNpc0Script, -1
+
+
+AxiomStreet3HomeNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_serf_02
+	text_end
+
+AxiomStreet3HomeNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
 

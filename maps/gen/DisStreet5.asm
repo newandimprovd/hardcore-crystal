@@ -22,8 +22,17 @@ DisStreet5GiftHermit:
 .Done:
 	writetext DisStreet5GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisStreet5GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisStreet5GiftHermitNoRoomText
@@ -51,11 +60,15 @@ DisStreet5GiftHermitAfterText:
 	done
 
 DisStreet5GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "I'll hold it till"
+	line "the Stillness"
+	para "ends. Which is"
+	line "never. So I'll"
+	para "hold it."
 	done
 
 DisStreet5AfterText:
@@ -71,61 +84,57 @@ DisStreet5AfterScript:
 	end
 
 DisStreet5Trainer0SeenText:
-	text "I don't curse. I"
-	line "just remind people"
-	para "what they already"
-	line "are. It's the"
-	para "nastiest kind of"
-	line "spell."
+	text "I brew a soup from"
+	line "the sorrows of the"
+	para "Lake. It's very"
+	line "filling. It's"
+	para "mostly water and a"
+	line "little regret."
 	done
 
 DisStreet5Trainer0BeatenText:
-	text "A fine hit. I'd"
-	line "like to say I'll"
-	para "haunt you. I'd"
-	line "rather not. You're"
-	para "too young for it."
+	text "A fine fight. I"
+	line "hope your"
+	para "grandchildren have"
+	line "warts."
 	done
 
 DisStreet5Trainer0:
 	trainer D_HAG, 129, EVENT_GEN_DIS_STREET5_0, DisStreet5Trainer0SeenText, DisStreet5Trainer0BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer1SeenText:
-	text "The Sleeper likes"
-	line "the show. I think."
-	para "He has never"
-	line "opened his eyes,"
-	para "but the ice gets"
-	line "warmer when I"
-	para "perform."
+	text "Fire is how I make"
+	line "friends. They"
+	para "stand near, they"
+	line "glow, and they"
+	para "leave. I am used"
+	line "to it. It's a very"
+	para "bright loneliness."
 	done
 
 DisStreet5Trainer1BeatenText:
-	text "That's it. I'm"
-	line "out. The flame's"
-	para "gone out. It's"
-	line "fair."
+	text "Hot. Finally. A"
+	line "bit of heat."
 	done
 
 DisStreet5Trainer1:
 	trainer D_FIREEATER, 129, EVENT_GEN_DIS_STREET5_1, DisStreet5Trainer1SeenText, DisStreet5Trainer1BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer2SeenText:
-	text "In Dis the day"
-	line "lasts as long as"
-	para "the betrayal. Mine"
-	line "is a long one. A"
-	para "man from the"
-	line "Florentine section"
-	para "never stops"
-	line "telling his."
+	text "I'm a lady imp. I"
+	line "wear heels."
+	para "They're very"
+	line "sharp. They have a"
+	para "lot of history in"
+	line "them."
 	done
 
 DisStreet5Trainer2BeatenText:
-	text "Put me in a very"
-	line "cold lake. I'd"
-	para "like to think"
-	line "about my choices."
+	text "Don't tell my"
+	line "mother. She's from"
+	para "the Roman section."
+	line "She'd never get"
+	para "over it."
 	done
 
 DisStreet5Trainer2:
@@ -141,46 +150,49 @@ DisStreet5Trainer3SeenText:
 	done
 
 DisStreet5Trainer3BeatenText:
-	text "Good one. Best"
-	line "I've had since the"
-	para "Turn."
+	text "Good. That was"
+	line "good. Nobody has"
+	para "been that rude to"
+	line "me since my"
+	para "mother."
 	done
 
 DisStreet5Trainer3:
 	trainer D_BRAWLER, 129, EVENT_GEN_DIS_STREET5_3, DisStreet5Trainer3SeenText, DisStreet5Trainer3BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer4SeenText:
-	text "People from before"
-	line "are easy. They"
-	para "pray. People from"
-	line "after are harder."
-	para "They file."
+	text "The wall is tall."
+	line "The wall is long."
+	para "The wall is mostly"
+	line "me. I hold it up"
+	para "with my back and"
+	line "my bad temper."
 	done
 
 DisStreet5Trainer4BeatenText:
-	text "My soul is the"
-	line "property of"
-	para "someone else. Take"
-	line "it up with him."
+	text "You are strong. I"
+	line "am glad. It means"
+	para "my loss has a"
+	line "reason."
 	done
 
 DisStreet5Trainer4:
 	trainer D_BRUTE, 131, EVENT_GEN_DIS_STREET5_4, DisStreet5Trainer4SeenText, DisStreet5Trainer4BeatenText, 0, DisStreet5AfterScript
 
 DisStreet5Trainer5SeenText:
-	text "Greed: I charge"
-	line "for this fight."
-	para "Hold on, I'm"
-	line "looking for the"
-	para "card reader."
+	text "I do not think"
+	line "about the Sleeper."
+	para "Thinking is for"
+	line "the Magistrates. I"
+	para "just lift what"
+	line "they point at."
 	done
 
 DisStreet5Trainer5BeatenText:
-	text "They'll send me"
-	line "back in a week,"
-	para "freshly burnt."
-	line "It's called"
-	para "customer service."
+	text "Ow. That is a pain"
+	line "I had forgotten. I"
+	para "enjoy remembering"
+	line "it."
 	done
 
 DisStreet5Trainer5:
@@ -204,4 +216,10 @@ DisStreet5_MapEvents:
 	object_event 17, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer3, -1
 	object_event 23,  6, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer4, -1
 	object_event 23, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer5, -1
+
+
+DisStreet5GiftHermitAfterLate:
+	text_far HC_WE_Dis_Late_01
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

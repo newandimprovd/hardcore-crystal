@@ -9,7 +9,28 @@ AxiomHouse6_MapScripts:
 	def_callbacks
 
 AxiomHouse6Npc0Script:
-	jumptextfaceplayer AxiomHouse6Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomHouse6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse6Npc0Text:
 	text "We were assigned"
@@ -21,7 +42,28 @@ AxiomHouse6Npc0Text:
 	done
 
 AxiomHouse6Npc1Script:
-	jumptextfaceplayer AxiomHouse6Npc1Text
+	faceplayer
+	opentext
+	writetext AxiomHouse6Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse6Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse6Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse6Npc1Text:
 	text "The Mayor lives"
@@ -46,4 +88,26 @@ AxiomHouse6_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomHouse6Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomHouse6Npc1Script, -1
+
+
+AxiomHouse6Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_12
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomHouse6Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_02
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
+
+
+AxiomHouse6Npc1ScriptMid:
+	text_far HC_WE_Axiom_Mid_01
+	text_far HC_WR_Axiom_Mid_matchmaker_02
+	text_end
+
+AxiomHouse6Npc1ScriptLate:
+	text_far HC_WE_Axiom_Late_05
+	text_far HC_WR_Axiom_Late_matchmaker_02
+	text_end
 

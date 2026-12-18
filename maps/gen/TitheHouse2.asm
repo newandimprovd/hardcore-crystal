@@ -10,7 +10,28 @@ TitheHouse2_MapScripts:
 	def_callbacks
 
 TitheHouse2Npc0Script:
-	jumptextfaceplayer TitheHouse2Npc0Text
+	faceplayer
+	opentext
+	writetext TitheHouse2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse2Npc0Text:
 	text "I paint miniature"
@@ -21,7 +42,28 @@ TitheHouse2Npc0Text:
 	done
 
 TitheHouse2Npc1Script:
-	jumptextfaceplayer TitheHouse2Npc1Text
+	faceplayer
+	opentext
+	writetext TitheHouse2Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse2Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse2Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse2Npc1Text:
 	text "My father was a"
@@ -32,7 +74,28 @@ TitheHouse2Npc1Text:
 	done
 
 TitheHouse2Npc2Script:
-	jumptextfaceplayer TitheHouse2Npc2Text
+	faceplayer
+	opentext
+	writetext TitheHouse2Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse2Npc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse2Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse2Npc2Text:
 	text "The cathedral bell"
@@ -55,4 +118,37 @@ TitheHouse2_MapEvents:
 	object_event  8,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheHouse2Npc0Script, -1
 	object_event  2,  2, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheHouse2Npc1Script, -1
 	object_event 10,  8, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheHouse2Npc2Script, -1
+
+
+TitheHouse2Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheHouse2Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
+
+
+TitheHouse2Npc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_choir_00
+	text_end
+
+TitheHouse2Npc1ScriptLate:
+	text_far HC_WE_Tithe_Late_01
+	text_far HC_WR_Tithe_Late_choir_02
+	text_end
+
+
+TitheHouse2Npc2ScriptMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_beggar_01
+	text_end
+
+TitheHouse2Npc2ScriptLate:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_beggar_02
+	text_end
 

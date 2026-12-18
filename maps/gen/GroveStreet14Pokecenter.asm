@@ -12,7 +12,28 @@ GroveStreet14PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 GroveStreet14PokecenterNpc0Script:
-	jumptextfaceplayer GroveStreet14PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext GroveStreet14PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet14PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet14PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet14PokecenterNpc0Text:
 	text "I walk around"
@@ -37,4 +58,15 @@ GroveStreet14Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet14PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet14PokecenterNpc0Script, -1
+
+
+GroveStreet14PokecenterNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_fisher_03
+	text_end
+
+GroveStreet14PokecenterNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_08
+	text_far HC_WR_Grove_Late_fisher_01
+	text_end
 

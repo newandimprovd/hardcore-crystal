@@ -13,6 +13,22 @@ from .voices_tithe import VOICES as VOICES_A1
 VOICES = {"A1": VOICES_A1, "A2": VOICES_A2, "A3": VOICES_A3, "A4": VOICES_A4, "A5": VOICES_A5}  # class voices per area pool (voices_*.py)
 
 
+def _merge_more():
+    """voices_<area>_more.py (MORE) adds the lines a class was short of, so that every fighter has a line of the class's own and none falls back to the shared pool."""
+    import importlib
+    for pool, name in (("A1", "tithe"), ("A2", "grove"), ("A3", "axiom"), ("A4", "lotus"), ("A5", "dis")):
+        try:
+            more = importlib.import_module(f".voices_{name}_more", __package__).MORE
+        except ModuleNotFoundError:
+            continue
+        for cls, kinds in more.items():
+            for kind, lines in kinds.items():
+                VOICES[pool][cls][kind] = list(VOICES[pool][cls].get(kind, [])) + list(lines)
+
+
+_merge_more()
+
+
 def voice(w, pool, cls, kind):
     """The next line of this class's own voice for `kind`, each line once; None when the class has none (left) so the caller falls back to the pool."""
     v = VOICES.get(pool, {}).get(cls, {}).get(kind)

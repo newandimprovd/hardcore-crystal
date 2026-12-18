@@ -12,7 +12,28 @@ AxiomStreet9PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 AxiomStreet9PokecenterNpc0Script:
-	jumptextfaceplayer AxiomStreet9PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet9PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet9PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet9PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet9PokecenterNpc0Text:
 	text "My circuits are"
@@ -36,4 +57,15 @@ AxiomStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterNpc0Script, -1
+
+
+AxiomStreet9PokecenterNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_10
+	text_far HC_WR_Axiom_Mid_serf_03
+	text_end
+
+AxiomStreet9PokecenterNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_07
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
 

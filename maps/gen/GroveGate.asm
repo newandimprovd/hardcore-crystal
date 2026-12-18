@@ -8,7 +8,28 @@ GroveGate_MapScripts:
 	def_callbacks
 
 GroveGateNpc0Script:
-	jumptextfaceplayer GroveGateNpc0Text
+	faceplayer
+	opentext
+	writetext GroveGateNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveGateNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveGateNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveGateNpc0Text:
 	text "Welcome to the"
@@ -35,4 +56,15 @@ GroveGate_MapEvents:
 
 	def_object_events
 	object_event  0,  4, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveGateNpc0Script, -1
+
+
+GroveGateNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_shaman_03
+	text_end
+
+GroveGateNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_shaman_00
+	text_end
 

@@ -10,7 +10,28 @@ LotusBendA13Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_BEND_A13_HIDDEN
 
 LotusBendA13Hermit:
-	jumptextfaceplayer LotusBendA13HermitText
+	faceplayer
+	opentext
+	writetext LotusBendA13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendA13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendA13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendA13HermitText:
 	text "The sunset here is"
@@ -31,4 +52,15 @@ LotusBendA13_MapEvents:
 
 	def_object_events
 	object_event 20, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
+
+
+LotusBendA13HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusBendA13HermitLate:
+	text_far HC_WE_Lotus_Late_04
+	text_far HC_WR_Lotus_Late_hermit_00
+	text_end
 

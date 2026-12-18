@@ -7,7 +7,27 @@ TitheSpur5_MapScripts:
 	def_callbacks
 
 TitheSpur5Sign:
-	jumptext TitheSpur5SignText
+	opentext
+	writetext TitheSpur5SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur5SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur5SignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur5SignText:
 	text "NO LOITERING."
@@ -24,7 +44,28 @@ TitheSpur5Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_SPUR5_HIDDEN
 
 TitheSpur5Hermit:
-	jumptextfaceplayer TitheSpur5HermitText
+	faceplayer
+	opentext
+	writetext TitheSpur5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur5HermitText:
 	text "I buried my"
@@ -49,4 +90,24 @@ TitheSpur5_MapEvents:
 	def_object_events
 	object_event 13,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheSpur5Spur, EVENT_GEN_TITHE_SPUR5_Spur
 	object_event  6, 14, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheSpur5Hermit, -1
+
+
+TitheSpur5HermitMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheSpur5HermitLate:
+	text_far HC_WE_Tithe_Late_04
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
+
+
+TitheSpur5SignMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TitheSpur5SignLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
 

@@ -10,7 +10,28 @@ GroveBendA12Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A12_HIDDEN
 
 GroveBendA12Hermit:
-	jumptextfaceplayer GroveBendA12HermitText
+	faceplayer
+	opentext
+	writetext GroveBendA12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendA12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendA12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendA12HermitText:
 	text "I am meditating."
@@ -31,4 +52,15 @@ GroveBendA12_MapEvents:
 
 	def_object_events
 	object_event 12, 15, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA12Hermit, -1
+
+
+GroveBendA12HermitMid:
+	text_far HC_WE_Grove_Mid_03
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveBendA12HermitLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

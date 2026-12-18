@@ -11,7 +11,28 @@ TitheAlmshouse_MapScripts:
 	def_callbacks
 
 TitheAlmshouseNpc0Script:
-	jumptextfaceplayer TitheAlmshouseNpc0Text
+	faceplayer
+	opentext
+	writetext TitheAlmshouseNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheAlmshouseNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmshouseNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheAlmshouseNpc0Text:
 	text "Soup is free for"
@@ -26,7 +47,28 @@ TitheAlmshouseNpc0Text:
 	done
 
 TitheAlmshouseNpc1Script:
-	jumptextfaceplayer TitheAlmshouseNpc1Text
+	faceplayer
+	opentext
+	writetext TitheAlmshouseNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheAlmshouseNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmshouseNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheAlmshouseNpc1Text:
 	text "I gave this parish"
@@ -39,7 +81,28 @@ TitheAlmshouseNpc1Text:
 	done
 
 TitheAlmshouseNpc2Script:
-	jumptextfaceplayer TitheAlmshouseNpc2Text
+	faceplayer
+	opentext
+	writetext TitheAlmshouseNpc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheAlmshouseNpc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmshouseNpc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheAlmshouseNpc2Text:
 	text "I come for the"
@@ -52,7 +115,28 @@ TitheAlmshouseNpc2Text:
 	done
 
 TitheAlmshouseNpc3Script:
-	jumptextfaceplayer TitheAlmshouseNpc3Text
+	faceplayer
+	opentext
+	writetext TitheAlmshouseNpc3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheAlmshouseNpc3ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmshouseNpc3ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheAlmshouseNpc3Text:
 	text "The officer"
@@ -80,4 +164,48 @@ TitheAlmshouse_MapEvents:
 	object_event  2,  3, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheAlmshouseNpc1Script, -1
 	object_event  7,  5, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheAlmshouseNpc2Script, -1
 	object_event 11,  5, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheAlmshouseNpc3Script, -1
+
+
+TitheAlmshouseNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_05
+	text_far HC_WR_Tithe_Mid_beggar_00
+	text_end
+
+TitheAlmshouseNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_13
+	text_far HC_WR_Tithe_Late_beggar_02
+	text_end
+
+
+TitheAlmshouseNpc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_03
+	text_far HC_WR_Tithe_Mid_choir_01
+	text_end
+
+TitheAlmshouseNpc1ScriptLate:
+	text_far HC_WE_Tithe_Late_05
+	text_far HC_WR_Tithe_Late_choir_00
+	text_end
+
+
+TitheAlmshouseNpc2ScriptMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_beggar_01
+	text_end
+
+TitheAlmshouseNpc2ScriptLate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
+
+
+TitheAlmshouseNpc3ScriptMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_choir_02
+	text_end
+
+TitheAlmshouseNpc3ScriptLate:
+	text_far HC_WE_Tithe_Late_09
+	text_far HC_WR_Tithe_Late_choir_03
+	text_end
 

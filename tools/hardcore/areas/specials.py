@@ -7,6 +7,7 @@ the cap is 650 battles in all).  The proposal and the rest of the 74 free slots:
 from .cameos import find, free_cells
 from .layout import FACE
 from .party import make_party
+from . import utility_lines
 from .text import Text
 
 AREA_OF = {"Tithe": "AREA1", "Grove": "AREA2", "Axiom": "AREA3", "Lotus": "AREA4", "Dis": "AREA5"}
@@ -114,10 +115,10 @@ def add_area(w, g, tag, spec, roster, rng):
             f".NoRoom:\n\twritetext {label}NoRoomText\n\twaitbutton\n\tclosetext\n\tend\n")
         m.scripts.append(Text(f"{name}: {seen} Fight?").emit(f"{label}SeenText"))
         m.scripts.append(Text(beaten).emit(f"{label}BeatenText"))
-        m.scripts.append(Text("A prize for the winner. Keep it. I'd only lose it.").emit(f"{label}PayText"))
+        m.scripts.append(Text(utility_lines.line(m, "pay")).emit(f"{label}PayText"))
         m.scripts.append(Text(after).emit(f"{label}AfterText"))
-        m.scripts.append(Text("Fine. Another day. I'll be here. I'm always here.").emit(f"{label}NoText"))
-        m.scripts.append(Text("Your bag is full. The prize will wait. So will I.").emit(f"{label}NoRoomText"))
+        m.scripts.append(Text(utility_lines.line(m, "no")).emit(f"{label}NoText"))
+        m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
         m.obj(x, y, f"SPRITE_HC_{sprite}", FACE[face], label, pal="PAL_NPC_RED")
 
 

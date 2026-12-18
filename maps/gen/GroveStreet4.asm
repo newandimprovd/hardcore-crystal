@@ -13,7 +13,28 @@ GroveStreet4Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_STREET4_HIDDEN
 
 GroveStreet4Hermit:
-	jumptextfaceplayer GroveStreet4HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet4HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet4HermitText:
 	text "I tried to hunt a"
@@ -37,21 +58,19 @@ GroveStreet4AfterScript:
 	end
 
 GroveStreet4Trainer0SeenText:
-	text "I'm seven springs"
-	line "old, or nineteen"
-	para "winters, nobody's"
-	line "sure. The valleys"
-	para "count differently."
-	line "I'm either very"
-	para "young or extremely"
-	line "overdue."
+	text "My mother is from"
+	line "before and my"
+	para "father is from"
+	line "after. The Commune"
+	para "says that's just a"
+	line "family. I say it's"
+	para "a headache."
 	done
 
 GroveStreet4Trainer0BeatenText:
-	text "Tell Mother I was"
-	line "brave. Tell Father"
-	para "I was early. He'll"
-	line "understand."
+	text "I only wanted a"
+	line "story. Now I'm in"
+	para "one."
 	done
 
 GroveStreet4Trainer0AfterText:
@@ -75,59 +94,62 @@ GroveStreet4Trainer0:
 	trainer G_SPROUT, 128, EVENT_GEN_GROVE_STREET4_0, GroveStreet4Trainer0SeenText, GroveStreet4Trainer0BeatenText, 0, GroveStreet4Trainer0AfterScript
 
 GroveStreet4Trainer1SeenText:
-	text "We hold hands with"
-	line "the first fire"
-	para "people at dusk."
-	line "They think it's a"
-	para "hunting ritual. We"
-	line "let them."
+	text "Free love isn't a"
+	line "slogan here. It's"
+	para "a roster. Somebody"
+	line "keeps it on a"
+	para "stone."
 	done
 
 GroveStreet4Trainer1BeatenText:
-	text "I'm not dead. I'm"
-	line "just sharing"
-	para "myself with the"
-	line "earth."
+	text "Peace, man. Make"
+	line "it quick, though."
+	para "My mother's from"
+	line "1968 and she's"
+	para "calling me for"
+	line "supper."
 	done
 
 GroveStreet4Trainer1:
 	trainer G_FLOWERKID, 130, EVENT_GEN_GROVE_STREET4_1, GroveStreet4Trainer1SeenText, GroveStreet4Trainer1BeatenText, 0, GroveStreet4AfterScript
 
 GroveStreet4Trainer2SeenText:
-	text "I'm walking the"
-	line "Wheel. Spring"
-	para "Valley by lunch,"
-	line "Summer by supper,"
-	para "Winter by the time"
-	line "my boots dry."
-	para "Nobody here finds"
-	line "that remarkable."
+	text "I met a man from"
+	line "after on the"
+	para "Autumn trail. He"
+	line "had a device that"
+	para "said where he was."
+	line "It said Autumn. He"
+	para "was thrilled."
 	done
 
 GroveStreet4Trainer2BeatenText:
-	text "Tell the Wheel I"
-	line "stopped. It will"
-	para "keep going. It"
-	line "always does."
+	text "Another mile."
+	line "Another valley."
+	para "Another stranger"
+	line "who's better at"
+	para "this than I am."
 	done
 
 GroveStreet4Trainer2:
 	trainer G_HIKER, 131, EVENT_GEN_GROVE_STREET4_2, GroveStreet4Trainer2SeenText, GroveStreet4Trainer2BeatenText, 0, GroveStreet4AfterScript
 
 GroveStreet4Trainer3SeenText:
-	text "The Elders say we"
-	line "share everything."
-	para "I shared my lunch."
-	line "Then I shared"
-	para "yours. We're"
-	line "already getting"
-	para "along."
+	text "A tithe folk man"
+	line "gave me a hat"
+	para "once. I wore it"
+	line "for a day and felt"
+	para "strange. Like"
+	line "carrying a roof."
 	done
 
 GroveStreet4Trainer3BeatenText:
-	text "I only wanted a"
-	line "story. Now I'm in"
-	para "one."
+	text "That wasn't fair."
+	line "I wasn't ready."
+	para "Can I have another"
+	line "turn? I'll go"
+	para "fifteen steps"
+	line "back."
 	done
 
 GroveStreet4Trainer3AfterText:
@@ -151,20 +173,22 @@ GroveStreet4Trainer3:
 	trainer G_SPROUT, 129, EVENT_GEN_GROVE_STREET4_3, GroveStreet4Trainer3SeenText, GroveStreet4Trainer3BeatenText, 0, GroveStreet4Trainer3AfterScript
 
 GroveStreet4Trainer4SeenText:
-	text "My grandfather"
-	line "walked this trail"
-	para "with a flint"
-	line "knife. My grandson"
-	para "will walk it with"
-	line "a talking stone."
-	para "Same trail, same"
-	line "blisters."
+	text "I'm walking the"
+	line "Wheel. Spring"
+	para "Valley by lunch,"
+	line "Summer by supper,"
+	para "Winter by the time"
+	line "my boots dry."
+	para "Nobody here finds"
+	line "that remarkable."
 	done
 
 GroveStreet4Trainer4BeatenText:
-	text "I forgive you in"
-	line "advance. And also"
-	para "after. And during."
+	text "Tell the Wheel"
+	line "I'll be back."
+	para "It'll just have to"
+	line "roll without me"
+	para "for a bit."
 	done
 
 GroveStreet4Trainer4:
@@ -181,10 +205,12 @@ GroveStreet4Trainer5SeenText:
 	done
 
 GroveStreet4Trainer5BeatenText:
-	text "Make it a ballad."
-	line "Rhyme where you"
-	para "can. Don't rhyme"
-	line "dead."
+	text "A bad ending. I"
+	line "wrote it that way"
+	para "on purpose. I"
+	line "didn't think it"
+	para "would be so"
+	line "literal."
 	done
 
 GroveStreet4Trainer5AfterText:
@@ -207,13 +233,12 @@ GroveStreet4Trainer5:
 	trainer G_BARD, 128, EVENT_GEN_GROVE_STREET4_5, GroveStreet4Trainer5SeenText, GroveStreet4Trainer5BeatenText, 0, GroveStreet4Trainer5AfterScript
 
 GroveStreet4Trainer6SeenText:
-	text "My mother is from"
-	line "before and my"
-	para "father is from"
-	line "after. The Commune"
-	para "says that's just a"
-	line "family. I say it's"
-	para "a headache."
+	text "I can name forty"
+	line "plants and every"
+	para "one of them can"
+	line "kill you. That's a"
+	para "good start for a"
+	line "person my size."
 	done
 
 GroveStreet4Trainer6BeatenText:
@@ -247,4 +272,15 @@ GroveStreet4_MapEvents:
 	object_event 17, 26, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer4, -1
 	object_event 17, 20, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer5, -1
 	object_event 16, 14, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer6, -1
+
+
+GroveStreet4HermitMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveStreet4HermitLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

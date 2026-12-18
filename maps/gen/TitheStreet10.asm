@@ -10,7 +10,28 @@ TitheStreet10Pickup:
 	itemball TM_MUD_SLAP
 
 TitheStreet10Hermit:
-	jumptextfaceplayer TitheStreet10HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet10HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet10HermitText:
 	text "The Mayor promised"
@@ -46,11 +67,12 @@ TitheStreet10Trainer0SeenText:
 	done
 
 TitheStreet10Trainer0BeatenText:
-	text "Bury me by the old"
-	line "wall. It's the"
-	para "only place in the"
-	line "city that stays"
-	para "the same age."
+	text "It was God's will."
+	line "I like saying"
+	para "that. It means the"
+	line "blame has left the"
+	para "building, ideally"
+	line "by the old door."
 	done
 
 TitheStreet10Trainer0:
@@ -68,14 +90,12 @@ TitheStreet10Trainer1SeenText:
 	done
 
 TitheStreet10Trainer1BeatenText:
-	text "Write it off."
-	line "Everything gets"
-	para "written off"
-	line "eventually, in"
-	para "every zone. It's"
-	line "the one thing the"
-	para "bank and the grave"
-	line "agree on."
+	text "The interesting"
+	line "thing about dying"
+	para "is there's no"
+	line "overdraft. It's"
+	para "refreshingly"
+	line "final."
 	done
 
 TitheStreet10Trainer1AfterText:
@@ -244,4 +264,15 @@ TitheStreet10_MapEvents:
 	object_event 13, 20, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer3, -1
 	object_event  8, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer4, -1
 	object_event 13, 14, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer5, -1
+
+
+TitheStreet10HermitMid:
+	text_far HC_WE_Tithe_Mid_01
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheStreet10HermitLate:
+	text_far HC_WE_Tithe_Late_13
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

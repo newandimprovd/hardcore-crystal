@@ -10,7 +10,21 @@ DisHouse3_MapScripts:
 	def_callbacks
 
 DisHouse3Npc0Script:
-	jumptextfaceplayer DisHouse3Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse3Npc0Text:
 	text "I'm a mapmaker."
@@ -21,7 +35,21 @@ DisHouse3Npc0Text:
 	done
 
 DisHouse3Npc1Script:
-	jumptextfaceplayer DisHouse3Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse3Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse3Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse3Npc1Text:
 	text "I'm the Warden's"
@@ -32,7 +60,21 @@ DisHouse3Npc1Text:
 	done
 
 DisHouse3Npc2Script:
-	jumptextfaceplayer DisHouse3Npc2Text
+	faceplayer
+	opentext
+	writetext DisHouse3Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse3Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse3Npc2Text:
 	text "I was a priest."
@@ -59,4 +101,22 @@ DisHouse3_MapEvents:
 	object_event  3,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse3Npc0Script, -1
 	object_event  7,  2, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse3Npc1Script, -1
 	object_event  9,  9, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse3Npc2Script, -1
+
+
+DisHouse3Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_18
+	text_far HC_WR_Dis_Late_damned_02
+	text_end
+
+
+DisHouse3Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_07
+	text_far HC_WR_Dis_Late_imp_00
+	text_end
+
+
+DisHouse3Npc2ScriptLate:
+	text_far HC_WE_Dis_Late_14
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
 

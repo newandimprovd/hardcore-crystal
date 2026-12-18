@@ -10,7 +10,21 @@ DisBendA4Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_DIS_BEND_A4_HIDDEN
 
 DisBendA4Hermit:
-	jumptextfaceplayer DisBendA4HermitText
+	faceplayer
+	opentext
+	writetext DisBendA4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendA4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendA4HermitText:
 	text "I forgave my"
@@ -32,4 +46,10 @@ DisBendA4_MapEvents:
 
 	def_object_events
 	object_event 20, 15, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisBendA4Hermit, -1
+
+
+DisBendA4HermitLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_01
+	text_end
 

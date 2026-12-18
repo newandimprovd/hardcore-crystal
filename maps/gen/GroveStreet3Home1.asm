@@ -8,7 +8,28 @@ GroveStreet3Home1_MapScripts:
 	def_callbacks
 
 GroveStreet3Home1Npc0Script:
-	jumptextfaceplayer GroveStreet3Home1Npc0Text
+	faceplayer
+	opentext
+	writetext GroveStreet3Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet3Home1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet3Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet3Home1Npc0Text:
 	text "We share"
@@ -33,4 +54,15 @@ GroveStreet3Home1_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet3Home1Npc0Script, -1
+
+
+GroveStreet3Home1Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_09
+	text_far HC_WR_Grove_Mid_elder_02
+	text_end
+
+GroveStreet3Home1Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_elder_02
+	text_end
 

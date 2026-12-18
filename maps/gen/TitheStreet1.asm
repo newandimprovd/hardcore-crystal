@@ -13,7 +13,28 @@ TitheStreet1Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET1_HIDDEN
 
 TitheStreet1Hermit:
-	jumptextfaceplayer TitheStreet1HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet1HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet1HermitText:
 	text "A trainer called"
@@ -48,12 +69,11 @@ TitheStreet1Trainer0SeenText:
 	done
 
 TitheStreet1Trainer0BeatenText:
-	text "My bonus is"
-	line "cancelled. I"
-	para "understand. It's"
-	line "an unusual way to"
-	para "read a performance"
-	line "review."
+	text "Please withdraw my"
+	line "last offer. It was"
+	para "generous. It was"
+	line "also from the"
+	para "Turn."
 	done
 
 TitheStreet1Trainer0AfterText:
@@ -80,23 +100,21 @@ TitheStreet1Trainer0:
 	trainer T_SUIT, 128, EVENT_GEN_TITHE_STREET1_0, TitheStreet1Trainer0SeenText, TitheStreet1Trainer0BeatenText, 0, TitheStreet1Trainer0AfterScript
 
 TitheStreet1Trainer1SeenText:
-	text "Corruption is"
-	line "tradition. My"
-	para "grandfather took"
-	line "envelopes from the"
-	para "gas company. My"
-	line "son takes them"
-	para "from the glass. We"
-	line "call it"
-	para "continuity."
+	text "I patrol three"
+	line "zones in a shift."
+	para "By Parish time I'm"
+	line "on day two and my"
+	para "feet were not"
+	line "consulted."
 	done
 
 TitheStreet1Trainer1BeatenText:
-	text "Put me down as"
-	line "resisting. It's"
-	para "the only thing I"
-	line "did right in two"
-	para "eras."
+	text "Tell the Precinct"
+	line "I went down"
+	para "fighting. Then"
+	line "tell the Precinct"
+	para "to stop asking"
+	line "questions."
 	done
 
 TitheStreet1Trainer1AfterText:
@@ -134,11 +152,12 @@ TitheStreet1Trainer2SeenText:
 	done
 
 TitheStreet1Trainer2BeatenText:
-	text "Don't pity me."
-	line "I've rationed it"
-	para "for forty years"
-	line "and there isn't"
-	para "any left."
+	text "Please close my"
+	line "eyes. I've closed"
+	para "so many. It's a"
+	line "very small favour,"
+	para "from the other"
+	line "side."
 	done
 
 TitheStreet1Trainer2AfterText:
@@ -172,9 +191,12 @@ TitheStreet1Trainer3SeenText:
 	done
 
 TitheStreet1Trainer3BeatenText:
-	text "I'd like to speak"
-	line "to a manager. Oh."
-	para "That was me."
+	text "My bonus is"
+	line "cancelled. I"
+	para "understand. It's"
+	line "an unusual way to"
+	para "read a performance"
+	line "review."
 	done
 
 TitheStreet1Trainer3AfterText:
@@ -209,11 +231,11 @@ TitheStreet1Trainer4SeenText:
 	done
 
 TitheStreet1Trainer4BeatenText:
-	text "You're the first"
-	line "person who looked"
-	para "at me in months. A"
-	line "bit rough, the"
-	para "introduction."
+	text "Keep the change. I"
+	line "do not have any."
+	para "You are very kind"
+	line "to make the"
+	para "gesture."
 	done
 
 TitheStreet1Trainer4AfterText:
@@ -278,23 +300,21 @@ TitheStreet1Trainer5:
 	trainer T_ACCOUNTANT, 128, EVENT_GEN_TITHE_STREET1_5, TitheStreet1Trainer5SeenText, TitheStreet1Trainer5BeatenText, 0, TitheStreet1Trainer5AfterScript
 
 TitheStreet1Trainer6SeenText:
-	text "Quota is eleven"
-	line "arrests a week."
-	para "Thursdays the"
-	line "Overlap brings a"
-	para "few extras from"
-	line "the old century,"
-	para "so don't feel"
-	line "special."
+	text "I don't hit"
+	line "people. I escort"
+	para "them into pain."
+	line "This way. Mind the"
+	para "tram, it's from"
+	line "1911 and won't"
+	para "stop for you."
 	done
 
 TitheStreet1Trainer6BeatenText:
-	text "Line of duty."
-	line "Which one? The one"
-	para "with overtime."
-	line "Which clock was I"
-	para "on? Put me down"
-	line "for all three."
+	text "I always wondered"
+	line "who would arrest"
+	para "me. It's a relief"
+	line "to find out it's"
+	para "weather."
 	done
 
 TitheStreet1Trainer6AfterText:
@@ -339,4 +359,15 @@ TitheStreet1_MapEvents:
 	object_event 25, 26, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer4, -1
 	object_event 23, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer5, -1
 	object_event 12, 14, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer6, -1
+
+
+TitheStreet1HermitMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheStreet1HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

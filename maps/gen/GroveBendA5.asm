@@ -10,7 +10,28 @@ GroveBendA5Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A5_HIDDEN
 
 GroveBendA5Hermit:
-	jumptextfaceplayer GroveBendA5HermitText
+	faceplayer
+	opentext
+	writetext GroveBendA5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendA5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendA5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendA5HermitText:
 	text "The mushrooms here"
@@ -32,4 +53,15 @@ GroveBendA5_MapEvents:
 
 	def_object_events
 	object_event 14, 23, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveBendA5Hermit, -1
+
+
+GroveBendA5HermitMid:
+	text_far HC_WE_Grove_Mid_11
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveBendA5HermitLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

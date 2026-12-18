@@ -7,7 +7,27 @@ GroveSpur5_MapScripts:
 	def_callbacks
 
 GroveSpur5Sign:
-	jumptext GroveSpur5SignText
+	opentext
+	writetext GroveSpur5SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur5SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur5SignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur5SignText:
 	text "NO MAP. The"
@@ -23,7 +43,28 @@ GroveSpur5Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_SPUR5_HIDDEN
 
 GroveSpur5Hermit:
-	jumptextfaceplayer GroveSpur5HermitText
+	faceplayer
+	opentext
+	writetext GroveSpur5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur5HermitText:
 	text "I sleep outside"
@@ -47,4 +88,24 @@ GroveSpur5_MapEvents:
 	def_object_events
 	object_event 13, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveSpur5Spur, EVENT_GEN_GROVE_SPUR5_Spur
 	object_event 15, 27, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveSpur5Hermit, -1
+
+
+GroveSpur5HermitMid:
+	text_far HC_WE_Grove_Mid_13
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveSpur5HermitLate:
+	text_far HC_WE_Grove_Late_01
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
+
+
+GroveSpur5SignMid:
+	text_far HC_WS_Grove_Mid_03
+	text_end
+
+GroveSpur5SignLate:
+	text_far HC_WS_Grove_Late_02
+	text_end
 

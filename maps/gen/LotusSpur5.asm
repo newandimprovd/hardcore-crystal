@@ -7,7 +7,27 @@ LotusSpur5_MapScripts:
 	def_callbacks
 
 LotusSpur5Sign:
-	jumptext LotusSpur5SignText
+	opentext
+	writetext LotusSpur5SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur5SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur5SignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur5SignText:
 	text "Please leave the"
@@ -25,7 +45,28 @@ LotusSpur5Hidden:
 	hiddenitem ELIXER, EVENT_GEN_LOTUS_SPUR5_HIDDEN
 
 LotusSpur5Hermit:
-	jumptextfaceplayer LotusSpur5HermitText
+	faceplayer
+	opentext
+	writetext LotusSpur5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur5HermitText:
 	text "I sold my soul for"
@@ -50,4 +91,24 @@ LotusSpur5_MapEvents:
 	def_object_events
 	object_event  5,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusSpur5Spur, EVENT_GEN_LOTUS_SPUR5_Spur
 	object_event  3,  9, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusSpur5Hermit, -1
+
+
+LotusSpur5HermitMid:
+	text_far HC_WE_Lotus_Mid_00
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusSpur5HermitLate:
+	text_far HC_WE_Lotus_Late_09
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
+
+
+LotusSpur5SignMid:
+	text_far HC_WS_Lotus_Mid_04
+	text_end
+
+LotusSpur5SignLate:
+	text_far HC_WS_Lotus_Late_03
+	text_end
 

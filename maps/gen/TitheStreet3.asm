@@ -13,7 +13,28 @@ TitheStreet3Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET3_HIDDEN
 
 TitheStreet3Hermit:
-	jumptextfaceplayer TitheStreet3HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet3HermitText:
 	text "I have a theory"
@@ -38,21 +59,21 @@ TitheStreet3AfterScript:
 	end
 
 TitheStreet3Trainer0SeenText:
-	text "Look at that"
-	line "skyline. Glass"
-	para "tower, cathedral,"
-	line "gas lamp, glass"
-	para "tower. Every light"
-	line "is a family I"
-	para "could ruin before"
-	line "breakfast."
+	text "Every window in"
+	line "this tower is a"
+	para "slot for a person"
+	line "or a plant. The"
+	para "plants are from"
+	line "after. They never"
+	para "complain."
 	done
 
 TitheStreet3Trainer0BeatenText:
-	text "You're fired. No"
-	line "wait, that's me."
-	para "I've been doing it"
-	line "backwards."
+	text "I'm going into"
+	line "administration. It"
+	para "is a very quiet"
+	line "room. There's a"
+	para "plant."
 	done
 
 TitheStreet3Trainer0AfterText:
@@ -78,23 +99,22 @@ TitheStreet3Trainer0:
 	trainer T_SUIT, 130, EVENT_GEN_TITHE_STREET3_0, TitheStreet3Trainer0SeenText, TitheStreet3Trainer0BeatenText, 0, TitheStreet3Trainer0AfterScript
 
 TitheStreet3Trainer1SeenText:
-	text "Philanthropy is"
-	line "rent paid to your"
-	para "conscience. Mine's"
-	line "current through"
-	para "March. Which"
-	line "March, nobody has"
-	para "checked."
+	text "Look at that"
+	line "skyline. Glass"
+	para "tower, cathedral,"
+	line "gas lamp, glass"
+	para "tower. Every light"
+	line "is a family I"
+	para "could ruin before"
+	line "breakfast."
 	done
 
 TitheStreet3Trainer1BeatenText:
-	text "My lawyers will"
-	line "call yours. Yours"
-	para "is dead. Mine is"
-	line "from after and"
-	para "calling from"
-	line "there, so it'll"
-	para "take a while."
+	text "My lawyer will"
+	line "hear about this."
+	para "My lawyer is dead."
+	line "He will hear about"
+	para "it eventually."
 	done
 
 TitheStreet3Trainer1AfterText:
@@ -118,23 +138,23 @@ TitheStreet3Trainer1:
 	trainer T_SUIT, 131, EVENT_GEN_TITHE_STREET3_1, TitheStreet3Trainer1SeenText, TitheStreet3Trainer1BeatenText, 0, TitheStreet3Trainer1AfterScript
 
 TitheStreet3Trainer2SeenText:
-	text "Foucault says the"
-	line "prison makes the"
-	para "criminals it"
-	line "claims to cure. We"
-	para "keep his book on"
-	line "the desk as a"
-	para "mission statement,"
-	line "next to the horse."
+	text "My badge is from"
+	line "1974. My gun is"
+	para "from 2031. My"
+	line "lunch is from"
+	para "before. Everything"
+	line "on me is a"
+	para "different century."
+	line "I'm a very"
+	para "inclusive man."
 	done
 
 TitheStreet3Trainer2BeatenText:
-	text "Tell my wife the"
-	line "car's in the"
-	para "impound. It was"
-	line "always going to"
-	para "be, in one zone or"
-	line "another."
+	text "Put me down as"
+	line "resisting. It's"
+	para "the only thing I"
+	line "did right in two"
+	para "eras."
 	done
 
 TitheStreet3Trainer2AfterText:
@@ -159,19 +179,22 @@ TitheStreet3Trainer2:
 	trainer T_COP, 134, EVENT_GEN_TITHE_STREET3_2, TitheStreet3Trainer2SeenText, TitheStreet3Trainer2BeatenText, 0, TitheStreet3Trainer2AfterScript
 
 TitheStreet3Trainer3SeenText:
-	text "A man from after"
-	line "gave me a coin"
-	para "once. It said a"
-	line "year I haven't"
-	para "reached. I'm"
-	line "saving it for the"
-	para "day I do."
+	text "I beg in all three"
+	line "zones. Lowtown"
+	para "gives coins,"
+	line "Midtown gives"
+	para "advice, the Parish"
+	line "gives blessings. I"
+	para "have a lot of"
+	line "blessings. They do"
+	para "not buy bread."
 	done
 
 TitheStreet3Trainer3BeatenText:
-	text "I'll take the"
-	line "blow. Free things"
-	para "are scarce."
+	text "I forgive you."
+	line "It's a luxury I"
+	para "never had to pay"
+	line "for."
 	done
 
 TitheStreet3Trainer3AfterText:
@@ -218,21 +241,22 @@ TitheStreet3Trainer4:
 	trainer T_ACCOUNTANT, 129, EVENT_GEN_TITHE_STREET3_4, TitheStreet3Trainer4SeenText, TitheStreet3Trainer4BeatenText, 0, TitheStreet3AfterScript
 
 TitheStreet3Trainer5SeenText:
-	text "My partner's from"
-	line "after. He knows"
-	para "how every case"
-	line "ends and files the"
-	para "report anyway."
-	line "That's"
-	para "professionalism."
+	text "I'd say I'm"
+	line "corrupt, but that"
+	para "implies I was"
+	line "honest once."
+	para "That's a rumor"
+	line "from before the"
+	para "Turn."
 	done
 
 TitheStreet3Trainer5BeatenText:
-	text "Write it up."
-	line "Nobody will read"
-	para "it, but it has to"
-	line "exist in at least"
-	para "one timeline."
+	text "Please inform my"
+	line "wife. In the three"
+	para "zones where she"
+	line "lives. She'll be"
+	para "very different in"
+	line "each."
 	done
 
 TitheStreet3Trainer5AfterText:
@@ -276,4 +300,15 @@ TitheStreet3_MapEvents:
 	object_event 17, 25, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer3, -1
 	object_event 23, 20, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer4, -1
 	object_event 23, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer5, -1
+
+
+TitheStreet3HermitMid:
+	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet3HermitLate:
+	text_far HC_WE_Tithe_Late_04
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

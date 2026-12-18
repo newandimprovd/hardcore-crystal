@@ -13,7 +13,28 @@ LotusStreet14Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET14_HIDDEN
 
 LotusStreet14Hermit:
-	jumptextfaceplayer LotusStreet14HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet14HermitText:
 	text "The waves keep"
@@ -36,124 +57,141 @@ LotusStreet14AfterScript:
 	end
 
 LotusStreet14Trainer0SeenText:
-	text "The towels are"
-	line "free. The robes"
-	para "are free. The"
-	line "shame is on the"
-	para "house."
+	text "I'm working on my"
+	line "tan in the"
+	para "Season's sun. Same"
+	line "sun as last year,"
+	para "same as next. It's"
+	line "the one thing here"
+	para "that keeps its"
+	line "word."
 	done
 
 LotusStreet14Trainer0BeatenText:
-	text "Oh no. I'm fading."
-	line "Please move the"
-	para "umbrella."
+	text "My tan is ruined."
+	line "Also my plans."
+	para "They will return"
+	line "in the morning."
 	done
 
 LotusStreet14Trainer0:
 	trainer L_SUNBATHER, 136, EVENT_GEN_LOTUS_STREET14_0, LotusStreet14Trainer0SeenText, LotusStreet14Trainer0BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer1SeenText:
-	text "I drink to forget."
-	line "I'm now very good"
-	para "at forgetting the"
-	line "rules."
+	text "The water is from"
+	line "the Roman baths"
+	para "and the Romans are"
+	line "still in it. They"
+	para "leave you alone if"
+	line "you keep to the"
+	para "left."
 	done
 
 LotusStreet14Trainer1BeatenText:
-	text "This is why I"
-	line "stopped"
-	para "remembering"
-	line "things. They keep"
-	para "happening."
+	text "Throw me a rope."
+	line "Not a rope. A"
+	para "towel. A very big"
+	line "towel."
 	done
 
 LotusStreet14Trainer1:
 	trainer L_SWIMMERM, 138, EVENT_GEN_LOTUS_STREET14_1, LotusStreet14Trainer1SeenText, LotusStreet14Trainer1BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer2SeenText:
-	text "We are all very"
-	line "relaxed here."
-	para "Relaxed people are"
-	line "very efficient"
-	para "fighters."
+	text "I have a ticket"
+	line "home. It's dated"
+	para "1931. I'm saving"
+	line "it for the day I"
+	para "stop liking it"
+	line "here. I'm early."
 	done
 
 LotusStreet14Trainer2BeatenText:
-	text "Oof. I'm moving to"
-	line "the mountains."
-	para "Forever. Starting"
-	line "after this nap."
+	text "I'm sinking. Don't"
+	line "rescue me. It is"
+	para "the best I have"
+	line "felt in years."
 	done
 
 LotusStreet14Trainer2:
 	trainer L_SWIMMERF, 142, EVENT_GEN_LOTUS_STREET14_2, LotusStreet14Trainer2SeenText, LotusStreet14Trainer2BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer3SeenText:
-	text "Don't mind me. I'm"
-	line "just tanned and"
-	para "furious."
+	text "I have been to the"
+	line "Baths, the Marina"
+	para "and the Grand"
+	line "Hotel. I have been"
+	para "to all three at"
+	line "once. It was the"
+	para "best holiday I"
+	line "have never had."
 	done
 
 LotusStreet14Trainer3BeatenText:
-	text "My last wish is a"
-	line "mango. Somebody. A"
-	para "mango."
+	text "I should have gone"
+	line "to the mountains."
+	para "But the mountains"
+	line "are not in the"
+	para "brochure."
 	done
 
 LotusStreet14Trainer3:
 	trainer L_TOURISTF, 135, EVENT_GEN_LOTUS_STREET14_3, LotusStreet14Trainer3SeenText, LotusStreet14Trainer3BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer4SeenText:
-	text "I carry bags. In"
-	line "the Marina wing"
-	para "they're from 2060"
-	line "and weigh nothing."
-	para "In the Baths"
-	line "they're from 40 AD"
-	para "and weigh what"
-	line "you'd think."
+	text "Your bag, sir? You"
+	line "do not have a bag."
+	para "We will find one."
+	line "It will arrive"
+	para "before you do."
+	line "Please tip in"
+	para "advance."
 	done
 
 LotusStreet14Trainer4BeatenText:
-	text "I never wanted to"
-	line "win. I just wanted"
-	para "to be near the"
-	line "water."
+	text "Put me down. I am"
+	line "a bag. I am a"
+	para "heavy bag. Handle"
+	line "with respect."
 	done
 
 LotusStreet14Trainer4:
 	trainer L_BELLHOP, 131, EVENT_GEN_LOTUS_STREET14_4, LotusStreet14Trainer4SeenText, LotusStreet14Trainer4BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer5SeenText:
-	text "Every day is"
-	line "Tuesday here. It's"
-	para "wonderful. I hate"
-	line "Tuesdays."
+	text "Do not stand in my"
+	line "light. It is the"
+	para "only light I have."
+	line "It is also the"
+	para "only light I will"
+	line "ever have."
 	done
 
 LotusStreet14Trainer5BeatenText:
-	text "I paid a lot to"
-	line "have no regrets. I"
-	para "feel something"
-	line "suspiciously like"
-	para "regret."
+	text "That was"
+	line "refreshing. In the"
+	para "wrong way. I feel"
+	line "less refreshed."
 	done
 
 LotusStreet14Trainer5:
 	trainer L_SUNBATHER, 137, EVENT_GEN_LOTUS_STREET14_5, LotusStreet14Trainer5SeenText, LotusStreet14Trainer5BeatenText, 0, LotusStreet14AfterScript
 
 LotusStreet14Trainer6SeenText:
-	text "Another tourist."
-	line "Another reason to"
-	para "lower the room"
-	line "rate."
+	text "Our group is"
+	line "thirty strong and"
+	para "at least six of us"
+	line "are from different"
+	para "eras. We've been"
+	line "very civil. Mostly"
+	para "we've been quiet."
 	done
 
 LotusStreet14Trainer6BeatenText:
-	text "Look at that. The"
-	line "sunset. I haven't"
-	para "seen one in years."
-	line "Thank you."
+	text "Group! Group,"
+	line "please disperse."
+	para "I'm not leading"
+	line "this any more."
 	done
 
 LotusStreet14Trainer6:
@@ -180,4 +218,15 @@ LotusStreet14_MapEvents:
 	object_event  6, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer4, -1
 	object_event 11, 20, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer5, -1
 	object_event  4, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer6, -1
+
+
+LotusStreet14HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet14HermitLate:
+	text_far HC_WE_Lotus_Late_07
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

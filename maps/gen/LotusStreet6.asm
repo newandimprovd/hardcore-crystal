@@ -47,7 +47,28 @@ LotusStreet6Pickup:
 	itemball MAX_REPEL
 
 LotusStreet6Hermit:
-	jumptextfaceplayer LotusStreet6HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet6HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet6HermitText:
 	text "I saw a trainer"
@@ -70,16 +91,18 @@ LotusStreet6AfterScript:
 	end
 
 LotusStreet6Trainer0SeenText:
-	text "The shade moves in"
-	line "the afternoon. It"
-	para "moves faster if"
-	line "you complain."
+	text "I applied"
+	line "sunscreen in the"
+	para "Roman wing and it"
+	line "came out in the"
+	para "Marina wing. It"
+	line "was SPF 40 and AD"
+	para "40. Both worked."
 	done
 
 LotusStreet6Trainer0BeatenText:
-	text "Oh good. A shadow."
-	line "I've been waiting"
-	para "for one."
+	text "Turn me. I'd like"
+	line "to be even."
 	done
 
 LotusStreet6Trainer0AfterText:
@@ -103,20 +126,21 @@ LotusStreet6Trainer0:
 	trainer L_SUNBATHER, 128, EVENT_GEN_LOTUS_STREET6_0, LotusStreet6Trainer0SeenText, LotusStreet6Trainer0BeatenText, 0, LotusStreet6Trainer0AfterScript
 
 LotusStreet6Trainer1SeenText:
-	text "I came for the sun"
-	line "and stayed for the"
-	para "lack of"
-	line "consequences. The"
-	para "Season doesn't"
-	line "keep score."
+	text "I do laps at dawn."
+	line "Dawn is forty"
+	para "minutes in the"
+	line "Marina wing and"
+	para "eleven hours in"
+	line "the Baths. I pace"
+	para "myself."
 	done
 
 LotusStreet6Trainer1BeatenText:
-	text "Your violence has"
-	line "been absorbed into"
-	para "the ambience."
-	line "Please enjoy the"
-	para "sunset."
+	text "Tell the lifeguard"
+	line "he was late. He'll"
+	para "say he was early."
+	line "They're both"
+	para "right."
 	done
 
 LotusStreet6Trainer1:
@@ -134,67 +158,72 @@ LotusStreet6Trainer2SeenText:
 	done
 
 LotusStreet6Trainer2BeatenText:
-	text "Everything is"
-	line "going dim. Turn"
-	para "the lights up. No."
-	line "Turn them off."
+	text "Please say it was"
+	line "a"
+	para "misunderstanding."
+	line "I'm so bad at"
+	para "conflict. And at"
+	line "breathing."
 	done
 
 LotusStreet6Trainer2:
 	trainer L_TOURISTF, 131, EVENT_GEN_LOTUS_STREET6_2, LotusStreet6Trainer2SeenText, LotusStreet6Trainer2BeatenText, 0, LotusStreet6AfterScript
 
 LotusStreet6Trainer3SeenText:
-	text "A man brings me a"
-	line "drink every hour."
-	para "Last week he was a"
-	line "robot. The week"
-	para "before he was a"
-	line "monk. It's the"
-	para "same drink."
+	text "A waiter brings me"
+	line "a drink every"
+	para "twenty minutes."
+	line "The drink changes"
+	para "decades. The"
+	line "waiter does not. I"
+	para "do not ask."
 	done
 
 LotusStreet6Trainer3BeatenText:
-	text "I'm very relaxed."
-	line "Nothing hurts."
-	para "Nothing is"
-	line "happening. Please"
-	para "keep it that way."
+	text "Do not be sorry. I"
+	line "was only waiting"
+	para "for a better"
+	line "offer."
 	done
 
 LotusStreet6Trainer3:
 	trainer L_LOUNGER, 132, EVENT_GEN_LOTUS_STREET6_3, LotusStreet6Trainer3SeenText, LotusStreet6Trainer3BeatenText, 0, LotusStreet6AfterScript
 
 LotusStreet6Trainer4SeenText:
-	text "I came for a long"
-	line "weekend. It's been"
-	para "three decades. The"
-	line "weekend has been"
-	para "extremely"
-	line "thorough."
+	text "I've swum the same"
+	line "lap since the"
+	para "Season began. The"
+	line "pool is Roman at"
+	para "one end and chrome"
+	line "at the other. I"
+	para "touch both walls"
+	line "and age neither."
 	done
 
 LotusStreet6Trainer4BeatenText:
-	text "The pool is"
-	line "heated. I can feel"
-	para "it. It's heaven."
-	line "It's also a pool."
+	text "The tide is"
+	line "rising. Ask it"
+	para "politely for me."
 	done
 
 LotusStreet6Trainer4:
 	trainer L_SWIMMERF, 134, EVENT_GEN_LOTUS_STREET6_4, LotusStreet6Trainer4SeenText, LotusStreet6Trainer4BeatenText, 0, LotusStreet6AfterScript
 
 LotusStreet6Trainer5SeenText:
-	text "Nobody remembers"
-	line "my name. I don't"
-	para "either. I'm the"
-	line "man by the third"
-	para "palm. Everyone"
-	line "knows the palm."
+	text "I came here in"
+	line "1929 for a"
+	para "weekend. My family"
+	line "is gone. The hotel"
+	para "never noticed. It"
+	line "still sends me the"
+	para "bill."
 	done
 
 LotusStreet6Trainer5BeatenText:
-	text "Finally. Someone"
-	line "noticed."
+	text "Thank you. Nobody"
+	line "has touched me in"
+	para "decades. It was a"
+	line "lovely bruise."
 	done
 
 LotusStreet6Trainer5:
@@ -221,4 +250,15 @@ LotusStreet6_MapEvents:
 	object_event 23, 20, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer3, -1
 	object_event 16, 14, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer4, -1
 	object_event 21, 14, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer5, -1
+
+
+LotusStreet6HermitMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusStreet6HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

@@ -12,7 +12,28 @@ AxiomStreet1PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 AxiomStreet1PokecenterNpc0Script:
-	jumptextfaceplayer AxiomStreet1PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet1PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet1PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet1PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet1PokecenterNpc0Text:
 	text "My daughter was"
@@ -37,4 +58,15 @@ AxiomStreet1Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet1PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet1PokecenterNpc0Script, -1
+
+
+AxiomStreet1PokecenterNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_02
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomStreet1PokecenterNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_15
+	text_far HC_WR_Axiom_Late_serf_02
+	text_end
 

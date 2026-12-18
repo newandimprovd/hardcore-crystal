@@ -12,7 +12,28 @@ TithePokecenter4NurseScript:
 	jumpstd PokecenterNurseScript
 
 TithePokecenter4Npc0Script:
-	jumptextfaceplayer TithePokecenter4Npc0Text
+	faceplayer
+	opentext
+	writetext TithePokecenter4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePokecenter4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePokecenter4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TithePokecenter4Npc0Text:
 	text "Don't use the"
@@ -36,4 +57,15 @@ TithePokecenter4_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter4NurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter4Npc0Script, -1
+
+
+TithePokecenter4Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_beggar_00
+	text_end
+
+TithePokecenter4Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_07
+	text_far HC_WR_Tithe_Late_beggar_00
+	text_end
 

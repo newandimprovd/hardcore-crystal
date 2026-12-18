@@ -22,124 +22,134 @@ DisStreet10AfterScript:
 	end
 
 DisStreet10Trainer0SeenText:
-	text "Hell isn't hot"
-	line "here. It's the ice"
-	para "that hurts. It's"
-	line "an honest cold."
-	para "The fire eaters"
-	line "are the only warm"
-	para "ones and they"
-	line "charge."
+	text "I'm an imp, first"
+	line "class, which is"
+	para "the lowest class"
+	line "there is. We were"
+	para "told the numbers"
+	line "were reversed. We"
+	para "were not told by"
+	line "whom."
 	done
 
 DisStreet10Trainer0BeatenText:
-	text "Thank you. I'll"
-	line "save you a seat at"
-	para "the wake. Bring"
-	line "snacks."
+	text "A decent fight for"
+	line "a Wednesday. It's"
+	para "always Wednesday."
+	line "It's always three."
 	done
 
 DisStreet10Trainer0:
 	trainer D_IMP, 133, EVENT_GEN_DIS_STREET10_0, DisStreet10Trainer0SeenText, DisStreet10Trainer0BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer1SeenText:
-	text "I'm an intern. I'm"
-	line "eternal. Both are"
-	para "unpaid."
+	text "Boss says smash. I"
+	line "smash. Boss says"
+	para "think. I smash"
+	line "slower."
 	done
 
 DisStreet10Trainer1BeatenText:
-	text "That was a cruel,"
-	line "honest,"
-	para "unremarkable"
-	line "beating. I commend"
-	para "you."
+	text "Big imp go sleep"
+	line "now. Big imp wake"
+	para "up next century."
 	done
 
 DisStreet10Trainer1:
 	trainer D_IMPB, 131, EVENT_GEN_DIS_STREET10_1, DisStreet10Trainer1SeenText, DisStreet10Trainer1BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer2SeenText:
-	text "The sign said"
-	line "'abandon all"
-	para "hope'. I abandoned"
-	line "all my coupons"
-	para "too."
+	text "The Lake freezes"
+	line "at three. I punch"
+	para "it. It doesn't"
+	line "mind. It's the"
+	para "only thing I've"
+	line "ever hit that"
+	para "didn't hit back."
 	done
 
 DisStreet10Trainer2BeatenText:
-	text "The pit calls. I"
-	line "can't ignore it."
-	para "It has my number."
+	text "Good one. Best"
+	line "I've had since the"
+	para "Turn."
 	done
 
 DisStreet10Trainer2:
 	trainer D_BRAWLER, 132, EVENT_GEN_DIS_STREET10_2, DisStreet10Trainer2SeenText, DisStreet10Trainer2BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer3SeenText:
-	text "No one leaves Dis."
-	line "I'm checking the"
-	para "door in case you"
-	line "try."
+	text "I give warnings."
+	line "Nobody hears them."
+	para "It is a lot like"
+	line "being a"
+	para "government."
 	done
 
 DisStreet10Trainer3BeatenText:
-	text "Guilt is an ice."
-	line "It melts."
-	para "Eventually."
-	line "Hopefully. Please."
+	text "Do not weep. I'm"
+	line "not worth it. I am"
+	para "barely a draught."
 	done
 
 DisStreet10Trainer3:
 	trainer D_SHADE, 133, EVENT_GEN_DIS_STREET10_3, DisStreet10Trainer3SeenText, DisStreet10Trainer3BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer4SeenText:
-	text "I'm very good at"
-	line "my job. My job is"
-	para "to prevent you"
-	line "from continuing."
+	text "People from before"
+	line "are easy. They"
+	para "pray. People from"
+	line "after are harder."
+	para "They file."
 	done
 
 DisStreet10Trainer4BeatenText:
-	text "That was my first"
-	line "fight in eight"
-	para "hundred years. It"
-	line "was disappointing"
-	para "for both of us."
+	text "I'll lie down. The"
+	line "wall can wait."
+	para "It's been waiting"
+	line "longer than me."
 	done
 
 DisStreet10Trainer4:
 	trainer D_BRUTE, 136, EVENT_GEN_DIS_STREET10_4, DisStreet10Trainer4SeenText, DisStreet10Trainer4BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer5SeenText:
-	text "The river runs to"
-	line "the start of the"
-	para "book. I'd like to"
-	line "arrive early. Take"
-	para "me, friend."
+	text "I'm on duty. I'm"
+	line "always on duty."
+	para "It's three"
+	line "o'clock. I'm told"
+	para "it was five"
+	line "minutes ago. I'm"
+	para "told it'll be five"
+	line "minutes from now."
 	done
 
 DisStreet10Trainer5BeatenText:
-	text "This is the third"
-	line "circle I've lost"
-	para "in. I'm running"
-	line "out of circles."
+	text "Mother said I'd"
+	line "amount to"
+	para "something. I did."
+	line "I'm a stain."
 	done
 
 DisStreet10Trainer5:
 	trainer D_IMP, 134, EVENT_GEN_DIS_STREET10_5, DisStreet10Trainer5SeenText, DisStreet10Trainer5BeatenText, 0, DisStreet10AfterScript
 
 DisStreet10Trainer6SeenText:
-	text "The ice is cold."
-	line "The coffee is not."
-	para "The fight is hot."
+	text "I tell jokes in"
+	line "the court of Dis."
+	para "The audience is"
+	line "damned. They laugh"
+	para "at everything."
+	line "It's the worst"
+	para "crowd in the"
+	line "world."
 	done
 
 DisStreet10Trainer6BeatenText:
-	text "I'll see you in"
-	line "the bottom."
-	para "Everyone ends up"
-	line "there."
+	text "Ha. I knew you'd"
+	line "have a good punch"
+	para "line. I just"
+	line "didn't think it"
+	para "was my skull."
 	done
 
 DisStreet10Trainer6:

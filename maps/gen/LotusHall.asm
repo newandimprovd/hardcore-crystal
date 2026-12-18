@@ -15,7 +15,28 @@ LotusHall_MapScripts:
 	def_callbacks
 
 LotusHallMaid0Script:
-	jumptextfaceplayer LotusHallMaid0Text
+	faceplayer
+	opentext
+	writetext LotusHallMaid0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallMaid0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallMaid0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallMaid0Text:
 	text "Welcome home,"
@@ -28,7 +49,28 @@ LotusHallMaid0Text:
 	done
 
 LotusHallMaid1Script:
-	jumptextfaceplayer LotusHallMaid1Text
+	faceplayer
+	opentext
+	writetext LotusHallMaid1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallMaid1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallMaid1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallMaid1Text:
 	text "I was the previous"
@@ -42,7 +84,28 @@ LotusHallMaid1Text:
 	done
 
 LotusHallMaid2Script:
-	jumptextfaceplayer LotusHallMaid2Text
+	faceplayer
+	opentext
+	writetext LotusHallMaid2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallMaid2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallMaid2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallMaid2Text:
 	text "The old master"
@@ -58,7 +121,28 @@ LotusHallMaid2Text:
 	done
 
 LotusHallMaid3Script:
-	jumptextfaceplayer LotusHallMaid3Text
+	faceplayer
+	opentext
+	writetext LotusHallMaid3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallMaid3ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallMaid3ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallMaid3Text:
 	text "I'm here to serve."
@@ -69,7 +153,28 @@ LotusHallMaid3Text:
 	done
 
 LotusHallMaid4Script:
-	jumptextfaceplayer LotusHallMaid4Text
+	faceplayer
+	opentext
+	writetext LotusHallMaid4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallMaid4ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallMaid4ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallMaid4Text:
 	text "There's a lot of"
@@ -82,7 +187,28 @@ LotusHallMaid4Text:
 	done
 
 LotusHallMaid5Script:
-	jumptextfaceplayer LotusHallMaid5Text
+	faceplayer
+	opentext
+	writetext LotusHallMaid5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallMaid5ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallMaid5ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallMaid5Text:
 	text "We have a staff"
@@ -96,7 +222,28 @@ LotusHallMaid5Text:
 	done
 
 LotusHallButlerScript:
-	jumptextfaceplayer LotusHallButlerText
+	faceplayer
+	opentext
+	writetext LotusHallButlerText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHallButlerScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHallButlerScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHallButlerText:
 	text "The house has"
@@ -175,4 +322,81 @@ LotusHall_MapEvents:
 	object_event 11,  5, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusHallMaid5Script, -1
 	object_event  9,  4, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusHallButlerScript, -1
 	object_event  8,  9, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusHallChauffeurScript, -1
+
+
+LotusHallMaid0ScriptMid:
+	text_far HC_WE_Lotus_Mid_00
+	text_far HC_WR_Lotus_Mid_sunbather_02
+	text_end
+
+LotusHallMaid0ScriptLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_sunbather_00
+	text_end
+
+
+LotusHallMaid1ScriptMid:
+	text_far HC_WE_Lotus_Mid_06
+	text_far HC_WR_Lotus_Mid_tourist_00
+	text_end
+
+LotusHallMaid1ScriptLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_tourist_02
+	text_end
+
+
+LotusHallMaid2ScriptMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_sunbather_03
+	text_end
+
+LotusHallMaid2ScriptLate:
+	text_far HC_WE_Lotus_Late_05
+	text_far HC_WR_Lotus_Late_sunbather_01
+	text_end
+
+
+LotusHallMaid3ScriptMid:
+	text_far HC_WE_Lotus_Mid_03
+	text_far HC_WR_Lotus_Mid_tourist_03
+	text_end
+
+LotusHallMaid3ScriptLate:
+	text_far HC_WE_Lotus_Late_06
+	text_far HC_WR_Lotus_Late_tourist_01
+	text_end
+
+
+LotusHallMaid4ScriptMid:
+	text_far HC_WE_Lotus_Mid_12
+	text_far HC_WR_Lotus_Mid_sunbather_00
+	text_end
+
+LotusHallMaid4ScriptLate:
+	text_far HC_WE_Lotus_Late_01
+	text_far HC_WR_Lotus_Late_sunbather_02
+	text_end
+
+
+LotusHallMaid5ScriptMid:
+	text_far HC_WE_Lotus_Mid_08
+	text_far HC_WR_Lotus_Mid_tourist_01
+	text_end
+
+LotusHallMaid5ScriptLate:
+	text_far HC_WE_Lotus_Late_10
+	text_far HC_WR_Lotus_Late_tourist_00
+	text_end
+
+
+LotusHallButlerScriptMid:
+	text_far HC_WE_Lotus_Mid_01
+	text_far HC_WR_Lotus_Mid_waiter_00
+	text_end
+
+LotusHallButlerScriptLate:
+	text_far HC_WE_Lotus_Late_07
+	text_far HC_WR_Lotus_Late_waiter_03
+	text_end
 

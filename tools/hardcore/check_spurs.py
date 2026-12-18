@@ -60,7 +60,7 @@ for name, mp in sorted(w.maps.items()):
     src = open(os.path.join(ROOT, "maps/gen", name + ".asm")).read()
     if "itemball" not in src:
         problems.append(f"{name}: no item ball")
-    if "jumptext" not in src or "Sign" not in src:
+    if ("jumptext" not in src and f"writetext {name}SignText" not in src) or "Sign" not in src:  # signs say a second thing by kill tier (areas/world.py), so no plain jumptext
         problems.append(f"{name}: no sign")
     if re.search(r"^\s*trainer ", src, re.M) or re.search(r"OBJECTTYPE_TRAINER", src):
         problems.append(f"{name}: has a trainer")

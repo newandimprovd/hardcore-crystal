@@ -49,7 +49,28 @@ LotusStreet11Hidden:
 	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET11_HIDDEN
 
 LotusStreet11Hermit:
-	jumptextfaceplayer LotusStreet11HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet11HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet11HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet11HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet11HermitText:
 	text "I used to be a"
@@ -73,104 +94,125 @@ LotusStreet11AfterScript:
 	end
 
 LotusStreet11Trainer0SeenText:
-	text "I'm not lazy. I'm"
-	line "conserving"
-	para "violence."
+	text "I swim in the"
+	line "Baths at dawn and"
+	para "the Marina at"
+	line "dusk. The Baths"
+	para "are warm. The"
+	line "Marina is"
+	para "expensive. I"
+	line "prefer the Baths."
 	done
 
 LotusStreet11Trainer0BeatenText:
-	text "That hurt in a"
-	line "place my memory"
-	para "used to live."
+	text "I did a hundred"
+	line "laps for this. It"
+	para "did not help."
 	done
 
 LotusStreet11Trainer0:
 	trainer L_SWIMMERF, 137, EVENT_GEN_LOTUS_STREET11_0, LotusStreet11Trainer0SeenText, LotusStreet11Trainer0BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer1SeenText:
-	text "I've spent the"
-	line "last month"
-	para "rehearsing this"
-	line "line. I forgot it."
-	para "Fight me."
+	text "I have been"
+	line "waiting for the"
+	para "tide for six"
+	line "hours. It is not"
+	para "coming. I will"
+	line "wait another six."
+	para "The Season has"
+	line "plenty."
 	done
 
 LotusStreet11Trainer1BeatenText:
-	text "The waves are"
-	line "lovely. They're"
-	para "counting me down."
+	text "Fine. Bury me in"
+	line "the sand. It's"
+	para "warm, and the view"
+	line "is the same."
 	done
 
 LotusStreet11Trainer1:
 	trainer L_LOUNGER, 136, EVENT_GEN_LOTUS_STREET11_1, LotusStreet11Trainer1SeenText, LotusStreet11Trainer1BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer2SeenText:
-	text "A man once told me"
-	line "I'm too relaxed. I"
-	para "buried him in the"
-	line "sand to prove"
-	para "otherwise."
+	text "Rule one, never"
+	line "turn your back on"
+	para "the sea. Rule two,"
+	line "the sea is behind"
+	para "you. Please don't"
+	line "turn around."
 	done
 
 LotusStreet11Trainer2BeatenText:
-	text "Honestly, this is"
-	line "the most"
-	para "excitement I've"
-	line "had in a decade."
+	text "Blow the whistle"
+	line "for me. I'm out of"
+	para "breath."
 	done
 
 LotusStreet11Trainer2:
 	trainer L_LIFEGUARD, 135, EVENT_GEN_LOTUS_STREET11_2, LotusStreet11Trainer2SeenText, LotusStreet11Trainer2BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer3SeenText:
-	text "I got a tan, a"
-	line "divorce and an"
-	para "addiction. Fight"
-	line "for the second"
-	para "one."
+	text "I have saved eight"
+	line "hundred guests."
+	para "Eleven hundred"
+	line "more were beyond"
+	para "saving. It is a"
+	line "rate I am quite"
+	para "proud of."
 	done
 
 LotusStreet11Trainer3BeatenText:
-	text "Don't put me in a"
-	line "box. Put me in a"
-	para "boat. Push it out."
+	text "Tell the sea I did"
+	line "my best. It will"
+	para "say I did, and"
+	line "then take me"
+	para "anyway."
 	done
 
 LotusStreet11Trainer3:
 	trainer L_LIFEGUARD, 136, EVENT_GEN_LOTUS_STREET11_3, LotusStreet11Trainer3SeenText, LotusStreet11Trainer3BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer4SeenText:
-	text "They told me"
-	line "paradise had no"
-	para "violence. They"
-	line "didn't say I"
-	para "wasn't violence."
+	text "We saw the"
+	line "brochure. Three"
+	para "nights, sun and"
+	line "sea. We have been"
+	para "here three"
+	line "decades. The"
+	para "brochure was not"
+	line "lying. It just"
+	para "underplayed the"
+	line "sea."
 	done
 
 LotusStreet11Trainer4BeatenText:
-	text "I want a spa day."
-	line "And a lawyer. And"
-	para "a spa lawyer."
+	text "Please tell my"
+	line "husband I fought"
+	para "bravely. Then tell"
+	line "him I want a"
+	para "drink."
 	done
 
 LotusStreet11Trainer4:
 	trainer L_TOURISTF, 134, EVENT_GEN_LOTUS_STREET11_4, LotusStreet11Trainer4SeenText, LotusStreet11Trainer4BeatenText, 0, LotusStreet11AfterScript
 
 LotusStreet11Trainer5SeenText:
-	text "A man from before"
-	line "asked me what a"
-	para "lift is. I showed"
-	line "him. He's still in"
-	para "it. He's very"
-	line "happy and fairly"
-	para "dizzy."
+	text "Guest Services"
+	line "reminds you that"
+	para "checking out is a"
+	line "privilege, not a"
+	para "right. The"
+	line "management"
+	para "reserves the right"
+	line "to extend it."
 	done
 
 LotusStreet11Trainer5BeatenText:
-	text "Put my cap on the"
-	line "desk. It was a"
-	para "good cap. It was"
-	line "my father's."
+	text "The bags are going"
+	line "to miss me. They"
+	para "have always been a"
+	line "little needy."
 	done
 
 LotusStreet11Trainer5:
@@ -186,10 +228,10 @@ LotusStreet11Trainer6SeenText:
 	done
 
 LotusStreet11Trainer6BeatenText:
-	text "My wife is going"
-	line "to hear about"
-	para "this. Which wife?"
-	line "I'll ask later."
+	text "Rub some oil on my"
+	line "back. It's the"
+	para "last thing I'll"
+	line "ever ask."
 	done
 
 LotusStreet11Trainer6:
@@ -219,4 +261,15 @@ LotusStreet11_MapEvents:
 	object_event  6, 20, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer4, -1
 	object_event 11, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer5, -1
 	object_event  6, 14, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer6, -1
+
+
+LotusStreet11HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusStreet11HermitLate:
+	text_far HC_WE_Lotus_Late_12
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

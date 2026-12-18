@@ -7,7 +7,27 @@ GroveSpur14_MapScripts:
 	def_callbacks
 
 GroveSpur14Sign:
-	jumptext GroveSpur14SignText
+	opentext
+	writetext GroveSpur14SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur14SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur14SignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur14SignText:
 	text "THIS WAY TO THE"
@@ -24,7 +44,28 @@ GroveSpur14Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_SPUR14_HIDDEN
 
 GroveSpur14Hermit:
-	jumptextfaceplayer GroveSpur14HermitText
+	faceplayer
+	opentext
+	writetext GroveSpur14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur14HermitText:
 	text "I was promised an"
@@ -48,4 +89,24 @@ GroveSpur14_MapEvents:
 	def_object_events
 	object_event 27, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveSpur14Spur, EVENT_GEN_GROVE_SPUR14_Spur
 	object_event  8,  8, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveSpur14Hermit, -1
+
+
+GroveSpur14HermitMid:
+	text_far HC_WE_Grove_Mid_07
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveSpur14HermitLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
+
+
+GroveSpur14SignMid:
+	text_far HC_WS_Grove_Mid_05
+	text_end
+
+GroveSpur14SignLate:
+	text_far HC_WS_Grove_Late_05
+	text_end
 

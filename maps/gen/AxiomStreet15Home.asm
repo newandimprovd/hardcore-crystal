@@ -8,7 +8,28 @@ AxiomStreet15Home_MapScripts:
 	def_callbacks
 
 AxiomStreet15HomeNpc0Script:
-	jumptextfaceplayer AxiomStreet15HomeNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet15HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet15HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet15HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet15HomeNpc0Text:
 	text "The drone scans"
@@ -33,4 +54,15 @@ AxiomStreet15Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet15HomeNpc0Script, -1
+
+
+AxiomStreet15HomeNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_09
+	text_far HC_WR_Axiom_Mid_serf_00
+	text_end
+
+AxiomStreet15HomeNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_11
+	text_far HC_WR_Axiom_Late_serf_00
+	text_end
 

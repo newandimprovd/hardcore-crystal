@@ -13,7 +13,28 @@ AxiomStreet2Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET2_HIDDEN
 
 AxiomStreet2Hermit:
-	jumptextfaceplayer AxiomStreet2HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet2HermitText:
 	text "I am a human"
@@ -38,23 +59,18 @@ AxiomStreet2AfterScript:
 	end
 
 AxiomStreet2Trainer0SeenText:
-	text "Humans look up at"
-	line "me and see a bird."
-	para "I look down and"
-	line "see a number. It"
-	para "is a good"
-	line "arrangement. The"
-	para "number feels"
-	line "nothing."
+	text "I am the eyes of"
+	line "the Union. I have"
+	para "eleven. They are"
+	line "all bored."
 	done
 
 AxiomStreet2Trainer0BeatenText:
-	text "I am falling. This"
-	line "is not in my"
-	para "manual. It is,"
-	line "however, a very"
-	para "pleasant"
-	line "sensation."
+	text "Drone down. The"
+	line "Union has plenty"
+	para "of drones. This is"
+	line "both a comfort and"
+	para "a problem."
 	done
 
 AxiomStreet2Trainer0AfterText:
@@ -78,19 +94,21 @@ AxiomStreet2Trainer0:
 	trainer U_DRONE, 128, EVENT_GEN_AXIOM_STREET2_0, AxiomStreet2Trainer0SeenText, AxiomStreet2Trainer0BeatenText, 0, AxiomStreet2Trainer0AfterScript
 
 AxiomStreet2Trainer1SeenText:
-	text "I have never been"
-	line "loved. I have been"
-	para "sorted. They feel"
-	line "similar if you are"
-	para "sleepy."
+	text "I am a Grade D"
+	line "laborer. I carry"
+	para "the walls. The"
+	line "walls are from"
+	para "1953. They weigh"
+	line "the same as the"
+	para "walls from 2090."
 	done
 
 AxiomStreet2Trainer1BeatenText:
-	text "I will rest. The"
-	line "Union says rest is"
-	para "a form of work."
-	line "Fine. I will work"
-	para "at it for a while."
+	text "Do not mind me. I"
+	line "am a Grade D. The"
+	para "Union has a place"
+	line "for all of us. It"
+	para "is the ground."
 	done
 
 AxiomStreet2Trainer1AfterText:
@@ -113,19 +131,22 @@ AxiomStreet2Trainer1:
 	trainer U_SERF, 129, EVENT_GEN_AXIOM_STREET2_1, AxiomStreet2Trainer1SeenText, AxiomStreet2Trainer1BeatenText, 0, AxiomStreet2Trainer1AfterScript
 
 AxiomStreet2Trainer2SeenText:
-	text "I am the Ward Bot."
-	line "I turn patients, I"
-	para "feed patients and"
-	line "I file patients."
-	para "The third is the"
-	line "one that matters."
+	text "This ward holds"
+	line "three centuries of"
+	para "ill. The legacy"
+	line "ones whisper to"
+	para "saints. The"
+	line "prospective ones"
+	para "whisper to apps. I"
+	line "just wheel them"
+	para "out."
 	done
 
 AxiomStreet2Trainer2BeatenText:
-	text "The hallway is"
-	line "long. I would like"
-	para "to lie down in it,"
-	line "finally."
+	text "I regret nothing."
+	line "I regret the bed"
+	para "linen. It was not"
+	line "up to code."
 	done
 
 AxiomStreet2Trainer2AfterText:
@@ -149,20 +170,21 @@ AxiomStreet2Trainer2:
 	trainer U_WARDBOT, 129, EVENT_GEN_AXIOM_STREET2_2, AxiomStreet2Trainer2SeenText, AxiomStreet2Trainer2BeatenText, 0, AxiomStreet2Trainer2AfterScript
 
 AxiomStreet2Trainer3SeenText:
-	text "Your cough is a"
-	line "Grade C cough. It"
-	para "will be treated at"
-	line "the gene level."
-	para "You may keep the"
-	line "cough. It was"
-	para "never yours."
+	text "I run a surgery in"
+	line "the lower sector."
+	para "The patients"
+	line "arrive Grade C and"
+	para "leave Grade B. It"
+	line "is not always the"
+	para "same patient. It"
+	line "is not always the"
+	para "same body."
 	done
 
 AxiomStreet2Trainer3BeatenText:
-	text "Please sign here."
-	line "It is not a"
-	para "consent form. It"
-	line "is a tradition."
+	text "Take my bag. There"
+	line "is a skull inside."
+	para "It is not a prop."
 	done
 
 AxiomStreet2Trainer3AfterText:
@@ -186,22 +208,21 @@ AxiomStreet2Trainer3:
 	trainer U_DOCTOR, 129, EVENT_GEN_AXIOM_STREET2_3, AxiomStreet2Trainer3SeenText, AxiomStreet2Trainer3BeatenText, 0, AxiomStreet2Trainer3AfterScript
 
 AxiomStreet2Trainer4SeenText:
-	text "I have no"
-	line "feelings, Citizen."
-	para "This is a relief."
-	line "My manufacturer"
-	para "says humans need"
-	line "feelings the most"
-	para "and use them the"
-	line "least."
+	text "Welcome, Citizen."
+	line "This unit is a"
+	para "Class Two Greeter."
+	line "Greeting complete."
+	para "Please proceed to"
+	line "be fought."
 	done
 
 AxiomStreet2Trainer4BeatenText:
-	text "Please forward my"
-	line "parts to my"
-	para "brother unit. He"
-	line "needs a better"
-	para "left arm."
+	text "I have been"
+	line "decommissioned."
+	para "The Farm will take"
+	line "my parts. The Farm"
+	para "takes everything,"
+	line "in the end."
 	done
 
 AxiomStreet2Trainer4AfterText:
@@ -236,12 +257,12 @@ AxiomStreet2Trainer5SeenText:
 	done
 
 AxiomStreet2Trainer5BeatenText:
-	text "Parcel"
-	line "undeliverable."
-	para "Courier"
-	line "undeliverable."
-	para "Please forward to"
-	line "next of kin."
+	text "Take the letter in"
+	line "my pocket. It is"
+	para "addressed to me."
+	line "It is from after."
+	para "It says I will"
+	line "lose."
 	done
 
 AxiomStreet2Trainer5AfterText:
@@ -266,21 +287,17 @@ AxiomStreet2Trainer5:
 	trainer U_COURIER, 128, EVENT_GEN_AXIOM_STREET2_5, AxiomStreet2Trainer5SeenText, AxiomStreet2Trainer5BeatenText, 0, AxiomStreet2Trainer5AfterScript
 
 AxiomStreet2Trainer6SeenText:
-	text "The Farm grows"
-	line "citizens. I just"
-	para "prune. You have a"
-	line "bad branch. I will"
-	para "prune you gently,"
-	line "from the neck."
+	text "A skew is just"
+	line "extra data. I keep"
+	para "a jar of 1953. It"
+	line "hums."
 	done
 
 AxiomStreet2Trainer6BeatenText:
-	text "The experiment"
-	line "concludes. The"
-	para "subject is"
-	line "unharmed. The"
-	para "scientist is not."
-	line "Publish it."
+	text "No. Do not open"
+	line "the jar. It is not"
+	para "1953 in there. It"
+	line "is the next one."
 	done
 
 AxiomStreet2Trainer6AfterText:
@@ -325,4 +342,15 @@ AxiomStreet2_MapEvents:
 	object_event 20, 15, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer4, -1
 	object_event 20, 10, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer5, -1
 	object_event 14, 21, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer6, -1
+
+
+AxiomStreet2HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet2HermitLate:
+	text_far HC_WE_Axiom_Late_11
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

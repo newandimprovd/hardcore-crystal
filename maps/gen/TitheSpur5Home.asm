@@ -9,7 +9,28 @@ TitheSpur5Home_MapScripts:
 	def_callbacks
 
 TitheSpur5HomeNpc0Script:
-	jumptextfaceplayer TitheSpur5HomeNpc0Text
+	faceplayer
+	opentext
+	writetext TitheSpur5HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur5HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur5HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur5HomeNpc0Text:
 	text "The Mayor says the"
@@ -20,7 +41,28 @@ TitheSpur5HomeNpc0Text:
 	done
 
 TitheSpur5HomeNpc1Script:
-	jumptextfaceplayer TitheSpur5HomeNpc1Text
+	faceplayer
+	opentext
+	writetext TitheSpur5HomeNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur5HomeNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur5HomeNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur5HomeNpc1Text:
 	text "I asked the saint"
@@ -43,4 +85,26 @@ TitheSpur5Home_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSpur5HomeNpc0Script, -1
 	object_event  5,  5, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheSpur5HomeNpc1Script, -1
+
+
+TitheSpur5HomeNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheSpur5HomeNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_12
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
+
+
+TitheSpur5HomeNpc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_beggar_03
+	text_end
+
+TitheSpur5HomeNpc1ScriptLate:
+	text_far HC_WE_Tithe_Late_07
+	text_far HC_WR_Tithe_Late_beggar_01
+	text_end
 

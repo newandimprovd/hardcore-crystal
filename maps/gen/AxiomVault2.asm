@@ -160,8 +160,24 @@ AxiomVault2Hermit0:
 .Done:
 	writetext AxiomVault2Hermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomVault2Hermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomVault2Hermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomVault2Hermit0NoRoomText
@@ -202,10 +218,15 @@ AxiomVault2Hermit0AfterText:
 	done
 
 AxiomVault2Hermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Citizen, your"
+	line "inventory is at"
+	para "capacity. Please"
+	line "dispose of"
+	para "something. The"
+	line "item will wait."
+	para "All things wait in"
+	line "the Union. It is a"
+	para "core service."
 	done
 
 AxiomVault2Hermit1:
@@ -233,8 +254,24 @@ AxiomVault2Hermit1:
 .Done:
 	writetext AxiomVault2Hermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomVault2Hermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomVault2Hermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomVault2Hermit1NoRoomText
@@ -275,10 +312,13 @@ AxiomVault2Hermit1AfterText:
 	done
 
 AxiomVault2Hermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Your pack is full."
+	line "I would offer a"
+	para "form but it would"
+	line "not fit. Return"
+	para "when your pack is"
+	line "lighter. I will be"
+	para "in the same pose."
 	done
 
 AxiomVault2BALL0:
@@ -310,4 +350,26 @@ AxiomVault2_MapEvents:
 	object_event 24, 38, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomVault2Hermit1, -1
 	object_event 18, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault2BALL0, EVENT_GEN_AXIOM_VAULT2_BALL0
 	object_event 34, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault2BALL1, EVENT_GEN_AXIOM_VAULT2_BALL1
+
+
+AxiomVault2Hermit0AfterMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomVault2Hermit0AfterLate:
+	text_far HC_WE_Axiom_Late_07
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
+
+
+AxiomVault2Hermit1AfterMid:
+	text_far HC_WE_Axiom_Mid_00
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomVault2Hermit1AfterLate:
+	text_far HC_WE_Axiom_Late_14
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

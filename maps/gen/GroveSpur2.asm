@@ -7,7 +7,27 @@ GroveSpur2_MapScripts:
 	def_callbacks
 
 GroveSpur2Sign:
-	jumptext GroveSpur2SignText
+	opentext
+	writetext GroveSpur2SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur2SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur2SignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur2SignText:
 	text "Step lightly. The"
@@ -24,7 +44,28 @@ GroveSpur2Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_SPUR2_HIDDEN
 
 GroveSpur2Hermit:
-	jumptextfaceplayer GroveSpur2HermitText
+	faceplayer
+	opentext
+	writetext GroveSpur2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur2HermitText:
 	text "The forest is"
@@ -50,4 +91,24 @@ GroveSpur2_MapEvents:
 	def_object_events
 	object_event 10, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveSpur2Spur, EVENT_GEN_GROVE_SPUR2_Spur
 	object_event  9, 20, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveSpur2Hermit, -1
+
+
+GroveSpur2HermitMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveSpur2HermitLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
+
+
+GroveSpur2SignMid:
+	text_far HC_WS_Grove_Mid_01
+	text_end
+
+GroveSpur2SignLate:
+	text_far HC_WS_Grove_Late_02
+	text_end
 

@@ -10,7 +10,28 @@ TitheBendB5Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B5_HIDDEN
 
 TitheBendB5Hermit:
-	jumptextfaceplayer TitheBendB5HermitText
+	faceplayer
+	opentext
+	writetext TitheBendB5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendB5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendB5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendB5HermitText:
 	text "The bishop blessed"
@@ -32,4 +53,15 @@ TitheBendB5_MapEvents:
 
 	def_object_events
 	object_event 22, 23, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
+
+
+TitheBendB5HermitMid:
+	text_far HC_WE_Tithe_Mid_08
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheBendB5HermitLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
 

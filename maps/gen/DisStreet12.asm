@@ -22,125 +22,134 @@ DisStreet12AfterScript:
 	end
 
 DisStreet12Trainer0SeenText:
-	text "I was a landlord."
-	line "I have a special"
-	para "circle. It has"
-	line "rent."
+	text "I betrayed my"
+	line "brother for a"
+	para "coat. The coat was"
+	line "ugly. The brother"
+	para "was ugly. I regret"
+	line "both. I regret"
+	para "only the coat."
 	done
 
 DisStreet12Trainer0BeatenText:
-	text "I came to this"
-	line "city to forget."
-	para "You've been very"
-	line "helpful."
+	text "I deserve this. I"
+	line "also deserve a bit"
+	para "of kindness."
+	line "Please give me one"
+	para "of them."
 	done
 
 DisStreet12Trainer0:
 	trainer D_SINNER, 132, EVENT_GEN_DIS_STREET12_0, DisStreet12Trainer0SeenText, DisStreet12Trainer0BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer1SeenText:
-	text "The cold is so bad"
-	line "that I've started"
-	para "to enjoy it. I'm"
-	line "very worried about"
-	para "me."
+	text "A good judge is a"
+	line "kind of weather."
+	para "You can't argue"
+	line "with it. You can"
+	para "only dress for it."
 	done
 
 DisStreet12Trainer1BeatenText:
-	text "I'm out. Oh, I'm"
-	line "out. It's so warm"
-	para "and it's all so"
-	line "far away."
+	text "The court finds"
+	line "itself in"
+	para "contempt. The"
+	line "sentence is"
+	para "whatever you like."
 	done
 
 DisStreet12Trainer1:
 	trainer D_JUDGE, 134, EVENT_GEN_DIS_STREET12_1, DisStreet12Trainer1SeenText, DisStreet12Trainer1BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer2SeenText:
-	text "If you win you go"
-	line "on. If you lose"
-	para "you stay. Either"
-	line "way I'm still"
-	para "here."
+	text "I got a promotion."
+	line "I'm now an imp,"
+	para "second class. The"
+	line "pay is identical."
+	para "The fork is"
+	line "slightly longer."
 	done
 
 DisStreet12Trainer2BeatenText:
-	text "There's a joke"
-	line "here somewhere."
-	para "I'd tell it, but"
-	line "I'm out of breath."
+	text "I got stabbed with"
+	line "my own fork. It's"
+	para "a classic. It's in"
+	line "the training"
+	para "handbook."
 	done
 
 DisStreet12Trainer2:
 	trainer D_IMP, 135, EVENT_GEN_DIS_STREET12_2, DisStreet12Trainer2SeenText, DisStreet12Trainer2BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer3SeenText:
-	text "I never believed"
-	line "in this place. I'd"
-	para "like a word with"
-	line "whoever didn't"
-	para "warn me."
+	text "A man walks into"
+	line "the Lake. He does"
+	para "not walk out. That"
+	line "is the joke. It"
+	para "killed. It is"
+	line "still killing."
 	done
 
 DisStreet12Trainer3BeatenText:
-	text "Lord. Lord. Is"
-	line "anyone here the"
-	para "lord? No? Typical."
+	text "Don't clap. It's"
+	line "the last thing I"
+	para "need."
 	done
 
 DisStreet12Trainer3:
 	trainer D_JESTER, 135, EVENT_GEN_DIS_STREET12_3, DisStreet12Trainer3SeenText, DisStreet12Trainer3BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer4SeenText:
-	text "I guard the third"
-	line "ring. Nothing"
-	para "escapes. Nobody"
-	line "tries. The wall is"
-	para "mostly for show."
-	line "The ice does the"
-	para "work."
+	text "The rule is"
+	line "simple. Stay in"
+	para "your cell. The"
+	line "cell is the Ice."
+	para "You are in it."
+	line "Well done."
 	done
 
 DisStreet12Trainer4BeatenText:
-	text "Tell the demons I"
-	line "tried. They won't"
-	para "care. They'll note"
-	line "it."
+	text "The cell was never"
+	line "locked. I was the"
+	para "only one in it."
 	done
 
 DisStreet12Trainer4:
 	trainer D_WARDEN, 132, EVENT_GEN_DIS_STREET12_4, DisStreet12Trainer4SeenText, DisStreet12Trainer4BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer5SeenText:
-	text "I was a"
-	line "politician."
-	para "Everyone thought"
-	line "it'd be worse than"
-	para "this. It is."
+	text "My gavel is made"
+	line "of a damned soul."
+	para "It is very"
+	line "effective. It"
+	para "screams on"
+	line "contact."
 	done
 
 DisStreet12Trainer5BeatenText:
-	text "My ledger is"
-	line "wrong. I'm sure of"
-	para "it. Please check."
+	text "My verdict was"
+	line "wrong. I will"
+	para "reflect on that"
+	line "for a very long"
+	para "time. I have a lot"
+	line "of time."
 	done
 
 DisStreet12Trainer5:
 	trainer D_JUDGE, 135, EVENT_GEN_DIS_STREET12_5, DisStreet12Trainer5SeenText, DisStreet12Trainer5BeatenText, 0, DisStreet12AfterScript
 
 DisStreet12Trainer6SeenText:
-	text "I fell asleep at"
-	line "my desk. Woke up"
-	para "here. It's the"
-	line "same office."
+	text "I sold out my"
+	line "brother for a"
+	para "coat. The coat is"
+	line "long gone. He's in"
+	para "the next row. We"
+	line "share the ice."
 	done
 
 DisStreet12Trainer6BeatenText:
-	text "Ha. I'd forgotten"
-	line "what losing felt"
-	para "like. It tastes"
-	line "like pennies and"
-	para "old snow."
+	text "Betray me. It's"
+	line "only fair."
 	done
 
 DisStreet12Trainer6:

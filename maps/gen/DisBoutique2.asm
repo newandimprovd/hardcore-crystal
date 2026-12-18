@@ -29,7 +29,21 @@ DisBoutique2GreetText:
 	done
 
 DisBoutique2Npc0Script:
-	jumptextfaceplayer DisBoutique2Npc0Text
+	faceplayer
+	opentext
+	writetext DisBoutique2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBoutique2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisBoutique2Npc0Text:
 	text "I keep demons as"
@@ -53,4 +67,10 @@ DisBoutique2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBoutique2ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisBoutique2Npc0Script, -1
+
+
+DisBoutique2Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_00
+	text_far HC_WR_Dis_Late_imp_03
+	text_end
 

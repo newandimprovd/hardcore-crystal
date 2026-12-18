@@ -13,7 +13,28 @@ AxiomStreet15Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET15_HIDDEN
 
 AxiomStreet15Hermit:
-	jumptextfaceplayer AxiomStreet15HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet15HermitText:
 	text "The sensors here"
@@ -37,127 +58,146 @@ AxiomStreet15AfterScript:
 	end
 
 AxiomStreet15Trainer0SeenText:
-	text "Dying by your"
-	line "hands is a"
-	para "promotion. HR"
-	line "confirmed. It's in"
-	para "writing and signed"
-	line "by the river."
+	text "Your pulse is"
+	line "high. Your Grade"
+	para "is low. I can fix"
+	line "one of them. Which"
+	para "one are you more"
+	line "attached to?"
 	done
 
 AxiomStreet15Trainer0BeatenText:
-	text "Result logged."
-	line "Emotional impact:"
-	para "pending. Will"
-	line "revert within five"
-	para "to seven business"
-	line "years."
+	text "I swore an oath. I"
+	line "did not swear it"
+	para "very loudly."
+	line "Perhaps that is"
+	para "why it failed."
 	done
 
 AxiomStreet15Trainer0:
 	trainer U_DOCTOR, 139, EVENT_GEN_AXIOM_STREET15_0, AxiomStreet15Trainer0SeenText, AxiomStreet15Trainer0BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer1SeenText:
-	text "The Mayor sees"
-	line "all. The Mayor is"
-	para "also bored."
-	line "Entertain him by"
-	para "losing."
+	text "I have logged you"
+	line "at the market, at"
+	para "the crossing and"
+	line "at this moment. In"
+	para "every log you"
+	line "appear to be"
+	para "looking at me."
+	line "That is not a"
+	para "coincidence."
 	done
 
 AxiomStreet15Trainer1BeatenText:
-	text "Efficiency"
-	line "measured. You were"
-	para "very efficient. I"
-	line "am deprecated."
+	text "Altitude lost."
+	line "Please file the"
+	para "wreckage under"
+	line "sky."
 	done
 
 AxiomStreet15Trainer1:
 	trainer U_DRONE, 135, EVENT_GEN_AXIOM_STREET15_1, AxiomStreet15Trainer1SeenText, AxiomStreet15Trainer1BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer2SeenText:
-	text "I once loved a"
-	line "vending machine."
-	para "They scrapped her."
-	line "Fight me."
+	text "You are under"
+	line "investigation for"
+	para "being near the"
+	line "scene. Which scene"
+	para "is a matter for"
+	line "Records. Please"
+	para "remain near it."
 	done
 
 AxiomStreet15Trainer2BeatenText:
-	text "My circuits are"
-	line "warm. Is this"
-	para "grief or a bad"
-	line "fan?"
+	text "Badge number"
+	line "withheld. Badge"
+	para "number is also a"
+	line "haiku. It does not"
+	para "rhyme."
 	done
 
 AxiomStreet15Trainer2:
 	trainer U_BOTCOP, 142, EVENT_GEN_AXIOM_STREET15_2, AxiomStreet15Trainer2SeenText, AxiomStreet15Trainer2BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer3SeenText:
-	text "I'd say it's"
-	line "nothing personal,"
-	para "but I'm programmed"
-	line "to say that."
+	text "I was a lamp. I"
+	line "was promoted. I am"
+	para "still a bit of a"
+	line "lamp. Please do"
+	para "not look into my"
+	line "eyes."
 	done
 
 AxiomStreet15Trainer3BeatenText:
-	text "I knew the odds."
-	line "The odds were"
-	para "displayed above my"
-	line "head the entire"
-	para "time."
+	text "System shutting"
+	line "down. Tell the"
+	para "Mayor I was loyal."
+	line "Tell the Mayor I"
+	para "was also afraid."
 	done
 
 AxiomStreet15Trainer3:
 	trainer U_BOT, 140, EVENT_GEN_AXIOM_STREET15_3, AxiomStreet15Trainer3SeenText, AxiomStreet15Trainer3BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer4SeenText:
-	text "Your paperwork is"
-	line "incomplete. Also"
-	para "you. You are"
-	line "incomplete."
+	text "I am your"
+	line "Caseworker. You"
+	para "have been assigned"
+	line "a case. The case"
+	para "is you. We are"
+	line "very worried about"
+	para "the case."
 	done
 
 AxiomStreet15Trainer4BeatenText:
-	text "Well. There goes"
-	line "my promotion. And"
-	para "my left arm."
+	text "Your case is"
+	line "closed. Your case"
+	para "has always been"
+	line "closed. It was"
+	para "just waiting for"
+	line "you to notice."
 	done
 
 AxiomStreet15Trainer4:
 	trainer U_CASEWORKER, 131, EVENT_GEN_AXIOM_STREET15_4, AxiomStreet15Trainer4SeenText, AxiomStreet15Trainer4BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer5SeenText:
-	text "You are the"
-	line "instrument of a"
-	para "grander process."
-	line "I'd like to thank"
-	para "you in advance."
-	line "Form 17 is"
-	para "attached."
+	text "I once held a"
+	line "man's hand. It was"
+	para "legal for four"
+	line "seconds. We"
+	para "counted together."
 	done
 
 AxiomStreet15Trainer5BeatenText:
-	text "I tried to compute"
-	line "a way out. The"
-	para "answer was a very"
-	line "long shrug."
+	text "I am not angry. I"
+	line "am Grade C. Grade"
+	para "C does not get"
+	line "angry. It gets"
+	para "reassigned."
 	done
 
 AxiomStreet15Trainer5:
 	trainer U_SERFF, 135, EVENT_GEN_AXIOM_STREET15_5, AxiomStreet15Trainer5SeenText, AxiomStreet15Trainer5BeatenText, 0, AxiomStreet15AfterScript
 
 AxiomStreet15Trainer6SeenText:
-	text "My emotional range"
-	line "is a spreadsheet."
-	para "Today's cell"
-	line "reads: irritated."
+	text "I look after the"
+	line "sick. I turn them"
+	para "on their side"
+	line "every four hours."
+	para "It is the only"
+	line "exercise most of"
+	para "them get. I"
+	line "recommend it."
 	done
 
 AxiomStreet15Trainer6BeatenText:
-	text "My handler will be"
-	line "disappointed. My"
-	para "handler is a wall"
-	line "socket."
+	text "Patient Bot is"
+	line "stable. Ward is"
+	para "not. Ward is on"
+	line "fire. Please send"
+	para "a nurse."
 	done
 
 AxiomStreet15Trainer6:
@@ -184,4 +224,15 @@ AxiomStreet15_MapEvents:
 	object_event 10, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer4, -1
 	object_event 12, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer5, -1
 	object_event 17, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer6, -1
+
+
+AxiomStreet15HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet15HermitLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

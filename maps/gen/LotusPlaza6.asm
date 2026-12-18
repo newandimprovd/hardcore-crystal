@@ -7,7 +7,28 @@ LotusPlaza6_MapScripts:
 	def_callbacks
 
 LotusPlaza6DebateA:
-	jumptextfaceplayer LotusPlaza6DebateAText
+	faceplayer
+	opentext
+	writetext LotusPlaza6DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6DebateAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6DebateALate
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6DebateAText:
 	text "Tantra is the slow"
@@ -19,7 +40,28 @@ LotusPlaza6DebateAText:
 	done
 
 LotusPlaza6DebateB:
-	jumptextfaceplayer LotusPlaza6DebateBText
+	faceplayer
+	opentext
+	writetext LotusPlaza6DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6DebateBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6DebateBText:
 	text "A quickie is fast"
@@ -46,8 +88,24 @@ LotusPlaza6Giver:
 .Done:
 	writetext LotusPlaza6GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusPlaza6GiverAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusPlaza6GiverNoRoomText
@@ -74,13 +132,40 @@ LotusPlaza6GiverAfterText:
 	done
 
 LotusPlaza6GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. Come"
+	line "back after your"
+	para "swim. I'm always"
+	line "here. It's the"
+	para "Season."
 	done
 
 LotusPlaza6Persona1:
-	jumptextfaceplayer LotusPlaza6Persona1Text
+	faceplayer
+	opentext
+	writetext LotusPlaza6Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Persona1Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6Persona1Text:
 	text "LIFEGUARD KAI: The"
@@ -91,7 +176,28 @@ LotusPlaza6Persona1Text:
 	done
 
 LotusPlaza6Persona2:
-	jumptextfaceplayer LotusPlaza6Persona2Text
+	faceplayer
+	opentext
+	writetext LotusPlaza6Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Persona2Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6Persona2Text:
 	text "TOURIST DONNA: I"
@@ -102,7 +208,28 @@ LotusPlaza6Persona2Text:
 	done
 
 LotusPlaza6Persona3:
-	jumptextfaceplayer LotusPlaza6Persona3Text
+	faceplayer
+	opentext
+	writetext LotusPlaza6Persona3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Persona3Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Persona3Late
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6Persona3Text:
 	text "BARTENDER JOSE: I"
@@ -113,7 +240,28 @@ LotusPlaza6Persona3Text:
 	done
 
 LotusPlaza6Persona6:
-	jumptextfaceplayer LotusPlaza6Persona6Text
+	faceplayer
+	opentext
+	writetext LotusPlaza6Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Persona6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6Persona6Text:
 	text "THE FORGOTTEN: I"
@@ -124,7 +272,28 @@ LotusPlaza6Persona6Text:
 	done
 
 LotusPlaza6Persona7:
-	jumptextfaceplayer LotusPlaza6Persona7Text
+	faceplayer
+	opentext
+	writetext LotusPlaza6Persona7Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Persona7Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Persona7Late
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6Persona7Text:
 	text "DR LOTUS: I have"
@@ -137,7 +306,28 @@ LotusPlaza6Persona7Text:
 	done
 
 LotusPlaza6Townie6:
-	jumptextfaceplayer LotusPlaza6Townie6Text
+	faceplayer
+	opentext
+	writetext LotusPlaza6Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Townie6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 LotusPlaza6Townie6Text:
 	text "The tide brought a"
@@ -173,8 +363,24 @@ LotusPlaza6Steiner4DuelScript:
 .After:
 	writetext LotusPlaza6Steiner4DuelScriptAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusPlaza6Steiner4DuelScriptAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Steiner4DuelScriptAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext LotusPlaza6Steiner4DuelScriptNoText
@@ -287,18 +493,20 @@ LotusPlaza6Steiner4DuelScriptMoreText2:
 	done
 
 LotusPlaza6Steiner4DuelScriptNoText:
-	text "Another day. I"
-	line "will be here. The"
-	para "road will wait"
-	line "too. The road has"
-	para "nothing else to"
-	line "do."
+	text "Plenty of time. We"
+	line "have the Season."
+	para "Come back after"
+	line "your swim."
 	done
 
 LotusPlaza6Steiner4DuelScriptNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "The Season is"
+	line "generous. Your bag"
+	para "less so. No hurry."
+	line "It's Friday"
+	para "evening. It's"
+	line "always Friday"
+	para "evening."
 	done
 
 LotusPlaza6Duel:
@@ -327,8 +535,24 @@ LotusPlaza6Duel:
 .After:
 	writetext LotusPlaza6DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusPlaza6DuelAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext LotusPlaza6DuelNoText
@@ -356,9 +580,10 @@ LotusPlaza6DuelBeatenText:
 	done
 
 LotusPlaza6DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "Here. Courtesy of"
+	line "the resort. Don't"
+	para "thank me. Tip the"
+	line "bar."
 	done
 
 LotusPlaza6DuelAfterText:
@@ -367,15 +592,23 @@ LotusPlaza6DuelAfterText:
 	done
 
 LotusPlaza6DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Suit yourself."
+	line "I'll sit in the"
+	para "shade. It's the"
+	line "Long Weekend."
+	para "We'll fight on"
+	line "Monday."
 	done
 
 LotusPlaza6DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "A full bag is a"
+	line "happy tourist."
+	para "Check one item"
+	line "out, though. Check"
+	para "something out and"
+	line "come back. Not"
+	para "like that. The"
+	line "other way."
 	done
 
 LotusPlaza6_MapEvents:
@@ -404,4 +637,115 @@ LotusPlaza6_MapEvents:
 	object_event 33, 17, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Townie6, -1
 	object_event 11, 20, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Steiner4DuelScript, -1
 	object_event  8, 10, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Duel, -1
+
+
+LotusPlaza6DebateAMid:
+	text_far HC_WE_Lotus_Mid_07
+	text_far HC_WR_Lotus_Mid_waiter_00
+	text_end
+
+LotusPlaza6DebateALate:
+	text_far HC_WE_Lotus_Late_08
+	text_far HC_WR_Lotus_Late_waiter_00
+	text_end
+
+
+LotusPlaza6DebateBMid:
+	text_far HC_WE_Lotus_Mid_03
+	text_far HC_WR_Lotus_Mid_waiter_03
+	text_end
+
+LotusPlaza6DebateBLate:
+	text_far HC_WE_Lotus_Late_12
+	text_far HC_WR_Lotus_Late_waiter_01
+	text_end
+
+
+LotusPlaza6Persona1Mid:
+	text_far HC_WE_Lotus_Mid_13
+	text_end
+
+LotusPlaza6Persona1Late:
+	text_far HC_WE_Lotus_Late_01
+	text_end
+
+
+LotusPlaza6Persona2Mid:
+	text_far HC_WE_Lotus_Mid_06
+	text_end
+
+LotusPlaza6Persona2Late:
+	text_far HC_WE_Lotus_Late_04
+	text_end
+
+
+LotusPlaza6Persona3Mid:
+	text_far HC_WE_Lotus_Mid_12
+	text_end
+
+LotusPlaza6Persona3Late:
+	text_far HC_WE_Lotus_Late_15
+	text_end
+
+
+LotusPlaza6Persona6Mid:
+	text_far HC_WE_Lotus_Mid_01
+	text_end
+
+LotusPlaza6Persona6Late:
+	text_far HC_WE_Lotus_Late_05
+	text_end
+
+
+LotusPlaza6Persona7Mid:
+	text_far HC_WE_Lotus_Mid_14
+	text_end
+
+LotusPlaza6Persona7Late:
+	text_far HC_WE_Lotus_Late_13
+	text_end
+
+
+LotusPlaza6Townie6Mid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_forgotten_02
+	text_end
+
+LotusPlaza6Townie6Late:
+	text_far HC_WE_Lotus_Late_03
+	text_far HC_WR_Lotus_Late_forgotten_03
+	text_end
+
+
+LotusPlaza6GiverAfterMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_waiter_02
+	text_end
+
+LotusPlaza6GiverAfterLate:
+	text_far HC_WE_Lotus_Late_10
+	text_far HC_WR_Lotus_Late_waiter_02
+	text_end
+
+
+LotusPlaza6Steiner4DuelScriptAfterMid:
+	text_far HC_WE_Lotus_Mid_10
+	text_far HC_WR_Lotus_Mid_plain_02
+	text_end
+
+LotusPlaza6Steiner4DuelScriptAfterLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_plain_03
+	text_end
+
+
+LotusPlaza6DuelAfterMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_forgotten_01
+	text_end
+
+LotusPlaza6DuelAfterLate:
+	text_far HC_WE_Lotus_Late_09
+	text_far HC_WR_Lotus_Late_forgotten_00
+	text_end
 

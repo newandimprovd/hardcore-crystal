@@ -22,107 +22,118 @@ LotusStreet12AfterScript:
 	end
 
 LotusStreet12Trainer0SeenText:
-	text "Sorry, I can't"
-	line "hear you. Over the"
-	para "sound of my own"
-	line "bliss."
+	text "I have been here"
+	line "since 1931. Every"
+	para "guest who checks"
+	line "out tells me they"
+	para "will remember me."
+	line "I have a list of"
+	para "them. It is a"
+	line "short list."
 	done
 
 LotusStreet12Trainer0BeatenText:
-	text "Oof. I just"
-	line "remembered my"
-	para "mother. She was"
-	line "pretty angry. Hit"
-	para "me again."
+	text "Finally. Someone"
+	line "noticed."
 	done
 
 LotusStreet12Trainer0:
 	trainer L_FORGOTTEN, 132, EVENT_GEN_LOTUS_STREET12_0, LotusStreet12Trainer0SeenText, LotusStreet12Trainer0BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer1SeenText:
-	text "A death in the"
-	line "afternoon. A river"
-	para "at dusk. That's"
-	line "all I want,"
-	para "friend. Spare the"
-	line "face."
+	text "My doctor says I"
+	line "should rest. My"
+	para "doctor is a"
+	line "clinician on the"
+	para "third floor and he"
+	line "rests me against"
+	para "my will."
 	done
 
 LotusStreet12Trainer1BeatenText:
-	text "I will remember"
-	line "this. For about"
-	para "eight minutes."
-	line "It'll be fine."
+	text "I have lost my"
+	line "goggles. I have"
+	para "lost my cap. I"
+	line "have lost the"
+	para "argument. A"
+	line "thorough lesson."
 	done
 
 LotusStreet12Trainer1:
 	trainer L_SWIMMERM, 135, EVENT_GEN_LOTUS_STREET12_1, LotusStreet12Trainer1SeenText, LotusStreet12Trainer1BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer2SeenText:
-	text "Sunscreen is"
-	line "optional. Sunburn"
-	para "is a subscription"
-	line "tier."
+	text "Sun is the only"
+	line "religion that"
+	para "gives something"
+	line "back. It isn't"
+	para "much. It's a glow."
 	done
 
 LotusStreet12Trainer2BeatenText:
-	text "My vacation is"
-	line "over. I never got"
-	para "to ask for the"
-	line "cocktail umbrella."
+	text "I'm too baked for"
+	line "this. Let the sand"
+	para "have me."
 	done
 
 LotusStreet12Trainer2:
 	trainer L_SUNBATHER, 134, EVENT_GEN_LOTUS_STREET12_2, LotusStreet12Trainer2SeenText, LotusStreet12Trainer2BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer3SeenText:
-	text "This beach was a"
-	line "gift from my ex."
-	para "It has since been"
-	line "repossessed. I'm"
-	para "fighting for"
-	line "squatters' rights."
+	text "Nobody wears much"
+	line "on the Coast. The"
+	para "sun is a very fair"
+	line "landlord. It"
+	para "charges everyone"
+	line "the same."
 	done
 
 LotusStreet12Trainer3BeatenText:
-	text "You win. I'll"
-	line "forget it by"
-	para "lunch. You won't."
+	text "A towel, please. A"
+	line "big one. It's the"
+	para "only dignity I'm"
+	line "owed."
 	done
 
 LotusStreet12Trainer3:
 	trainer L_SWIMMERF, 138, EVENT_GEN_LOTUS_STREET12_3, LotusStreet12Trainer3SeenText, LotusStreet12Trainer3BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer4SeenText:
-	text "I came here to"
-	line "relax. You are a"
-	para "threat to my"
-	line "relaxation. En"
-	para "garde, on a towel."
+	text "A woman from"
+	line "before brought a"
+	para "parasol. A woman"
+	line "from after brought"
+	para "SPF a hundred and"
+	line "ninety. We'll all"
+	para "be fine,"
+	line "eventually."
 	done
 
 LotusStreet12Trainer4BeatenText:
-	text "I felt something."
-	line "I did not like it."
-	para "Subscribe me to"
-	line "the other thing."
+	text "You are a cloud."
+	line "You are a very"
+	para "large, very"
+	line "efficient cloud."
 	done
 
 LotusStreet12Trainer4:
 	trainer L_SUNBATHER, 135, EVENT_GEN_LOTUS_STREET12_4, LotusStreet12Trainer4SeenText, LotusStreet12Trainer4BeatenText, 0, LotusStreet12AfterScript
 
 LotusStreet12Trainer5SeenText:
-	text "I'm so happy. I'm"
-	line "so happy. Why am I"
-	para "so happy? I'm so"
-	line "happy."
+	text "I come here for"
+	line "the lengths. Forty"
+	para "lengths a day. It"
+	line "is a sensible"
+	para "number. It is also"
+	line "the number of fish"
+	para "I have swallowed."
 	done
 
 LotusStreet12Trainer5BeatenText:
-	text "Sorry, who are"
-	line "you? Why am I on"
-	para "the ground? This"
-	line "is fantastic."
+	text "Wring me out. Hang"
+	line "me up. I will be"
+	para "dry by the next"
+	line "Season."
 	done
 
 LotusStreet12Trainer5:

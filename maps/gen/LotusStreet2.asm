@@ -13,7 +13,28 @@ LotusStreet2Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET2_HIDDEN
 
 LotusStreet2Hermit:
-	jumptextfaceplayer LotusStreet2HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet2HermitText:
 	text "Nobody here"
@@ -36,19 +57,21 @@ LotusStreet2AfterScript:
 	end
 
 LotusStreet2Trainer0SeenText:
-	text "I've rescued four"
-	line "hundred and eleven"
-	para "swimmers. Three"
-	line "hundred were in no"
-	para "trouble. They like"
-	line "the attention."
+	text "I am on duty from"
+	line "dawn to Friday"
+	para "evening. The shift"
+	line "never ends. I eat"
+	para "lunch on the"
+	line "tower. The sea has"
+	para "learned to wait."
 	done
 
 LotusStreet2Trainer0BeatenText:
-	text "Blow the whistle"
-	line "for me. I've never"
-	para "heard it from this"
-	line "angle."
+	text "I wasn't expecting"
+	line "to need rescuing."
+	para "That will be the"
+	line "thing I'm"
+	para "remembered for."
 	done
 
 LotusStreet2Trainer0AfterText:
@@ -82,9 +105,8 @@ LotusStreet2Trainer1SeenText:
 	done
 
 LotusStreet2Trainer1BeatenText:
-	text "I'll go quietly."
-	line "I've been quiet"
-	para "since 1929."
+	text "Tell the palm. It"
+	line "will know."
 	done
 
 LotusStreet2Trainer1AfterText:
@@ -108,19 +130,23 @@ LotusStreet2Trainer1:
 	trainer L_FORGOTTEN, 128, EVENT_GEN_LOTUS_STREET2_1, LotusStreet2Trainer1SeenText, LotusStreet2Trainer1BeatenText, 0, LotusStreet2Trainer1AfterScript
 
 LotusStreet2Trainer2SeenText:
-	text "A man from after"
-	line "told me the sea"
-	para "level. I told him"
-	line "I live at it. He"
-	para "tipped me anyway."
+	text "I swim between"
+	line "wings. The Baths"
+	para "to the Marina is a"
+	line "one kilometre"
+	para "length. The Baths"
+	line "to the Marina is"
+	para "also two thousand"
+	line "years. I take"
+	para "both."
 	done
 
 LotusStreet2Trainer2BeatenText:
-	text "Tell the lifeguard"
-	line "he was late. He'll"
-	para "say he was early."
-	line "They're both"
-	para "right."
+	text "Fine. I will float"
+	line "on my back and"
+	para "look at the sun."
+	line "It is a perfectly"
+	para "good way to lose."
 	done
 
 LotusStreet2Trainer2AfterText:
@@ -144,18 +170,18 @@ LotusStreet2Trainer2:
 	trainer L_SWIMMERM, 129, EVENT_GEN_LOTUS_STREET2_2, LotusStreet2Trainer2SeenText, LotusStreet2Trainer2BeatenText, 0, LotusStreet2Trainer2AfterScript
 
 LotusStreet2Trainer3SeenText:
-	text "I came with a"
-	line "camera. It has"
-	para "photographs of me"
-	line "in three"
-	para "centuries. I look"
-	line "best in the first."
+	text "Don't talk to me"
+	line "about the Union."
+	para "I've been to the"
+	line "Union. They gave"
+	para "me a form. I'm"
+	line "still on the form."
 	done
 
 LotusStreet2Trainer3BeatenText:
-	text "I'll just sit down"
-	line "for a moment. Wake"
-	para "me at the buffet."
+	text "That was not on"
+	line "the itinerary."
+	para "Please refund me."
 	done
 
 LotusStreet2Trainer3AfterText:
@@ -178,23 +204,20 @@ LotusStreet2Trainer3:
 	trainer L_TOURISTM, 128, EVENT_GEN_LOTUS_STREET2_3, LotusStreet2Trainer3SeenText, LotusStreet2Trainer3BeatenText, 0, LotusStreet2Trainer3AfterScript
 
 LotusStreet2Trainer4SeenText:
-	text "I've swum the same"
-	line "lap since the"
-	para "Season began. The"
-	line "pool is Roman at"
-	para "one end and chrome"
-	line "at the other. I"
-	para "touch both walls"
-	line "and age neither."
+	text "The water is warm"
+	line "because somebody"
+	para "has always just"
+	line "left it. I try not"
+	para "to think about"
+	line "who."
 	done
 
 LotusStreet2Trainer4BeatenText:
-	text "Tell the pool I"
-	line "was a regular. It"
-	para "will know. It"
-	line "remembers"
-	para "everything with"
-	line "chlorine."
+	text "My lungs are full."
+	line "It is a bad time"
+	para "to tell you I"
+	line "forgot how to"
+	para "float."
 	done
 
 LotusStreet2Trainer4AfterText:
@@ -220,20 +243,19 @@ LotusStreet2Trainer4:
 	trainer L_SWIMMERF, 129, EVENT_GEN_LOTUS_STREET2_4, LotusStreet2Trainer4SeenText, LotusStreet2Trainer4BeatenText, 0, LotusStreet2Trainer4AfterScript
 
 LotusStreet2Trainer5SeenText:
-	text "My doctor says I"
-	line "should rest. My"
-	para "doctor is a"
-	line "clinician on the"
-	para "third floor and he"
-	line "rests me against"
-	para "my will."
+	text "I do laps to"
+	line "forget. Forty"
+	para "laps, forty"
+	line "thoughts, one"
+	para "empty head. The"
+	line "head fills up"
+	para "again by supper."
 	done
 
 LotusStreet2Trainer5BeatenText:
-	text "I always thought"
-	line "drowning would be"
-	para "more poetic. This"
-	line "is just wet."
+	text "I'd like to say it"
+	line "was the water. It"
+	para "was not the water."
 	done
 
 LotusStreet2Trainer5AfterText:
@@ -257,22 +279,22 @@ LotusStreet2Trainer5:
 	trainer L_SWIMMERM, 130, EVENT_GEN_LOTUS_STREET2_5, LotusStreet2Trainer5SeenText, LotusStreet2Trainer5BeatenText, 0, LotusStreet2Trainer5AfterScript
 
 LotusStreet2Trainer6SeenText:
-	text "The Villa pays my"
-	line "wages. The Villa"
-	para "is a very"
-	line "particular"
-	para "household. I don't"
-	line "say what's in the"
-	para "cellar. It's in"
-	line "the contract."
+	text "I manage the Villa"
+	line "wing. I have never"
+	para "met the owner. I"
+	line "have met the"
+	para "owner's bills."
+	line "They are very"
+	para "polite and very"
+	line "long."
 	done
 
 LotusStreet2Trainer6BeatenText:
-	text "Bill my estate. It"
-	line "is considerable."
-	para "It's in three"
-	line "currencies and a"
-	para "very long nap."
+	text "Please take the"
+	line "room key. The room"
+	para "is on the sea. The"
+	line "sea is in the"
+	para "room."
 	done
 
 LotusStreet2Trainer6AfterText:
@@ -317,4 +339,15 @@ LotusStreet2_MapEvents:
 	object_event 20, 17, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer4, -1
 	object_event 14, 19, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer5, -1
 	object_event 14, 14, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer6, -1
+
+
+LotusStreet2HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusStreet2HermitLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

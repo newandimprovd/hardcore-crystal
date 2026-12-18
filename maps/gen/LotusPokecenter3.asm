@@ -12,7 +12,28 @@ LotusPokecenter3NurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusPokecenter3Npc0Script:
-	jumptextfaceplayer LotusPokecenter3Npc0Text
+	faceplayer
+	opentext
+	writetext LotusPokecenter3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPokecenter3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPokecenter3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusPokecenter3Npc0Text:
 	text "Do you remember"
@@ -35,4 +56,15 @@ LotusPokecenter3_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3Npc0Script, -1
+
+
+LotusPokecenter3Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_lifeguard_02
+	text_end
+
+LotusPokecenter3Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_04
+	text_far HC_WR_Lotus_Late_lifeguard_03
+	text_end
 

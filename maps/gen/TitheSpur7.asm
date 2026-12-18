@@ -7,7 +7,27 @@ TitheSpur7_MapScripts:
 	def_callbacks
 
 TitheSpur7Sign:
-	jumptext TitheSpur7SignText
+	opentext
+	writetext TitheSpur7SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur7SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur7SignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur7SignText:
 	text "BLESSED SHORTCUT."
@@ -23,7 +43,28 @@ TitheSpur7Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_SPUR7_HIDDEN
 
 TitheSpur7Hermit:
-	jumptextfaceplayer TitheSpur7HermitText
+	faceplayer
+	opentext
+	writetext TitheSpur7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur7HermitText:
 	text "Out here nobody"
@@ -49,4 +90,24 @@ TitheSpur7_MapEvents:
 	def_object_events
 	object_event  9, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheSpur7Spur, EVENT_GEN_TITHE_SPUR7_Spur
 	object_event  2, 22, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheSpur7Hermit, -1
+
+
+TitheSpur7HermitMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheSpur7HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
+
+
+TitheSpur7SignMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TitheSpur7SignLate:
+	text_far HC_WS_Tithe_Late_02
+	text_end
 

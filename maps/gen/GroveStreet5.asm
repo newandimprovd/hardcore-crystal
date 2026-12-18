@@ -10,7 +10,28 @@ GroveStreet5Pickup:
 	itemball TM_ROLLOUT
 
 GroveStreet5Hermit:
-	jumptextfaceplayer GroveStreet5HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet5HermitText:
 	text "I quit the hunt."
@@ -42,65 +63,70 @@ GroveStreet5Trainer0SeenText:
 	done
 
 GroveStreet5Trainer0BeatenText:
-	text "Tell the Wheel the"
-	line "trail ends here. I"
-	para "don't like it"
-	line "either."
+	text "I'll write it up."
+	line "Under the heading"
+	para "Unavoidable"
+	line "Losses."
 	done
 
 GroveStreet5Trainer0:
 	trainer G_SCOUT, 130, EVENT_GEN_GROVE_STREET5_0, GroveStreet5Trainer0SeenText, GroveStreet5Trainer0BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer1SeenText:
-	text "They say if you"
-	line "fight fair the"
-	para "berries taste"
-	line "sweeter. I'd like"
-	para "them to taste very"
-	line "sweet."
+	text "The Elders say we"
+	line "share everything."
+	para "I shared my lunch."
+	line "Then I shared"
+	para "yours. We're"
+	line "already getting"
+	para "along."
 	done
 
 GroveStreet5Trainer1BeatenText:
-	text "Is the ground"
-	line "supposed to be"
-	para "this close?"
+	text "I want to go home."
+	line "Where's home? It's"
+	para "the one with the"
+	line "soup."
 	done
 
 GroveStreet5Trainer1:
 	trainer G_SPROUT, 131, EVENT_GEN_GROVE_STREET5_1, GroveStreet5Trainer1SeenText, GroveStreet5Trainer1BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer2SeenText:
-	text "I knew where"
-	line "summer was last"
-	para "night. Now it's on"
-	line "the other side of"
-	para "the ridge. The"
-	line "ridge doesn't say"
-	para "why."
+	text "My orders are to"
+	line "report anything"
+	para "that moves. You"
+	line "move. You move"
+	para "like a problem."
+	line "Prepare to be"
+	para "reported."
 	done
 
 GroveStreet5Trainer2BeatenText:
-	text "I wanted to be a"
-	line "poet. I'm only a"
-	para "pile now."
+	text "Nice work. Nobody"
+	line "scouted you. We"
+	para "should have."
 	done
 
 GroveStreet5Trainer2:
 	trainer G_SCOUT, 131, EVENT_GEN_GROVE_STREET5_2, GroveStreet5Trainer2SeenText, GroveStreet5Trainer2BeatenText, 0, GroveStreet5AfterScript
 
 GroveStreet5Trainer3SeenText:
-	text "A tithe folk man"
-	line "gave me a hat"
-	para "once. I wore it"
-	line "for a day and felt"
-	para "strange. Like"
-	line "carrying a roof."
+	text "I'm going to be"
+	line "the greatest on"
+	para "the Wheel. After"
+	line "lunch. Before"
+	para "supper. Around the"
+	line "time of the Long"
+	para "Dusk."
 	done
 
 GroveStreet5Trainer3BeatenText:
-	text "Everyone sees me"
-	line "lose. That's a bad"
-	para "side of no walls."
+	text "Wait. I want to"
+	line "tell my cat. It'll"
+	para "be so impressed."
+	line "It's not very"
+	para "bright."
 	done
 
 GroveStreet5Trainer3:
@@ -118,11 +144,12 @@ GroveStreet5Trainer4SeenText:
 	done
 
 GroveStreet5Trainer4BeatenText:
-	text "Please record this"
-	line "in my notebook."
-	para "Unusual sightings."
-	line "The defeat of a"
-	para "birder."
+	text "Take my life list."
+	line "The last line is"
+	para "empty. Write"
+	line "yourself in. I'll"
+	para "pretend I never"
+	line "met you."
 	done
 
 GroveStreet5Trainer4:
@@ -139,10 +166,11 @@ GroveStreet5Trainer5SeenText:
 	done
 
 GroveStreet5Trainer5BeatenText:
-	text "I think I learned"
-	line "something. Mostly"
-	para "about hospital"
-	line "food."
+	text "Don't tell them."
+	line "If they find out"
+	para "they'll feed me"
+	line "and I'll have to"
+	para "stop fighting."
 	done
 
 GroveStreet5Trainer5:
@@ -167,4 +195,15 @@ GroveStreet5_MapEvents:
 	object_event 20, 10, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet5Trainer3, -1
 	object_event 14, 17, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet5Trainer4, -1
 	object_event 14, 12, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet5Trainer5, -1
+
+
+GroveStreet5HermitMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet5HermitLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

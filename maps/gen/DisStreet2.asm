@@ -54,18 +54,21 @@ DisStreet2Trainer0:
 	trainer D_CRONE, 128, EVENT_GEN_DIS_STREET2_0, DisStreet2Trainer0SeenText, DisStreet2Trainer0BeatenText, 0, DisStreet2Trainer0AfterScript
 
 DisStreet2Trainer1SeenText:
-	text "I brew a soup from"
-	line "the sorrows of the"
-	para "Lake. It's very"
-	line "filling. It's"
-	para "mostly water and a"
-	line "little regret."
+	text "I brew in the"
+	line "cauldron by the"
+	para "Lake. It's mostly"
+	line "sulphur and"
+	para "gossip. The gossip"
+	line "does most of the"
+	para "work."
 	done
 
 DisStreet2Trainer1BeatenText:
-	text "Boil me. I'm"
-	line "tender. I'm from"
-	para "before."
+	text "Take the broom. It"
+	line "has a mind of its"
+	para "own. It will take"
+	line "you where you"
+	para "least want to go."
 	done
 
 DisStreet2Trainer1AfterText:
@@ -88,18 +91,20 @@ DisStreet2Trainer1:
 	trainer D_HAG, 128, EVENT_GEN_DIS_STREET2_1, DisStreet2Trainer1SeenText, DisStreet2Trainer1BeatenText, 0, DisStreet2Trainer1AfterScript
 
 DisStreet2Trainer2SeenText:
-	text "Don't look at my"
-	line "face. It's from"
-	para "before. It was"
-	line "lovelier then."
+	text "The Ice kept my"
+	line "shape and took my"
+	para "face. I can tell"
+	line "you what I wore. I"
+	para "cannot tell you"
+	line "who I was."
 	done
 
 DisStreet2Trainer2BeatenText:
-	text "I'm lighter now."
-	line "Thank you. Don't"
-	para "tell the others."
-	line "They would all"
-	para "want one."
+	text "I am fading. I"
+	line "have been fading"
+	para "for a century."
+	line "This is a little"
+	para "faster."
 	done
 
 DisStreet2Trainer2AfterText:
@@ -133,45 +138,51 @@ DisStreet2Trainer3SeenText:
 	done
 
 DisStreet2Trainer3BeatenText:
-	text "Fine. I have a"
-	line "seat reserved in"
-	para "the Lake. Please"
-	line "push."
+	text "I'll just go to"
+	line "the staff room."
+	para "It's empty. It has"
+	line "a plant. The plant"
+	para "is damned."
 	done
 
 DisStreet2Trainer3:
 	trainer D_IMPF, 129, EVENT_GEN_DIS_STREET2_3, DisStreet2Trainer3SeenText, DisStreet2Trainer3BeatenText, 0, DisStreet2AfterScript
 
 DisStreet2Trainer4SeenText:
-	text "People say I'm a"
-	line "traitor. I prefer"
-	para "pragmatist. The"
-	line "Lake doesn't take"
-	para "notes."
+	text "I'm not damned for"
+	line "what I did. I'm"
+	para "damned for the"
+	line "excuse. It was"
+	para "very elaborate."
 	done
 
 DisStreet2Trainer4BeatenText:
-	text "Betray me. It's"
-	line "only fair."
+	text "I'm sorry. I said"
+	line "it. It's on the"
+	para "record. Please do"
+	line "not use it against"
+	para "me."
 	done
 
 DisStreet2Trainer4:
 	trainer D_SINNER, 129, EVENT_GEN_DIS_STREET2_4, DisStreet2Trainer4SeenText, DisStreet2Trainer4BeatenText, 0, DisStreet2AfterScript
 
 DisStreet2Trainer5SeenText:
-	text "I was a bouncer in"
-	line "Tithe. Now I'm a"
-	para "bouncer in Hell."
-	line "The queue is just"
-	para "longer and nobody"
-	line "has a fake ID."
+	text "I'm strong. I'm"
+	line "very strong. I"
+	para "lifted a whole"
+	line "century once. It"
+	para "was heavier than"
+	line "it looked. It had"
+	para "a body in it."
 	done
 
 DisStreet2Trainer5BeatenText:
-	text "Ugh. Good hit."
-	line "That's the first"
-	para "one I've felt"
-	line "since the Turn."
+	text "I never asked for"
+	line "the muscles. They"
+	para "were the only"
+	line "thing in the"
+	para "package."
 	done
 
 DisStreet2Trainer5:

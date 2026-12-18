@@ -13,7 +13,28 @@ AxiomStreet9Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET9_HIDDEN
 
 AxiomStreet9Hermit:
-	jumptextfaceplayer AxiomStreet9HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet9HermitText:
 	text "I knit a flag from"
@@ -38,135 +59,146 @@ AxiomStreet9AfterScript:
 	end
 
 AxiomStreet9Trainer0SeenText:
-	text "You can't flee the"
-	line "Union. The Union"
-	para "is an idea. Also a"
-	line "very big wall."
+	text "I am in perfect"
+	line "working order."
+	para "This is what the"
+	line "manual says. The"
+	para "manual is from the"
+	line "old district. The"
+	para "old district is"
+	line "lovely."
 	done
 
 AxiomStreet9Trainer0BeatenText:
-	text "My circuits are"
-	line "warm. Is this what"
-	para "it means to be a"
-	line "person?"
+	text "Memory purged."
+	line "Last recorded"
+	para "image: you. Please"
+	line "delete it before I"
+	para "wake up."
 	done
 
 AxiomStreet9Trainer0:
 	trainer U_BOT, 137, EVENT_GEN_AXIOM_STREET9_0, AxiomStreet9Trainer0SeenText, AxiomStreet9Trainer0BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer1SeenText:
-	text "Scanning... human"
-	line "detected. Neat."
-	para "Prepare for"
-	line "processing."
+	text "Union efficiency"
+	line "is kindness. The"
+	para "Union therefore"
+	line "intends to be"
+	para "extremely kind to"
+	line "you, starting now."
 	done
 
 AxiomStreet9Trainer1BeatenText:
-	text "You win. File a"
-	line "claim at window 6."
-	para "Window 6 does not"
-	line "exist."
+	text "My warranty has"
+	line "expired. So have"
+	para "I. Please file the"
+	line "paperwork under"
+	para "Closure."
 	done
 
 AxiomStreet9Trainer1:
 	trainer U_BOT, 138, EVENT_GEN_AXIOM_STREET9_1, AxiomStreet9Trainer1SeenText, AxiomStreet9Trainer1BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer2SeenText:
-	text "Initialising"
-	line "hostility."
-	para "Hostility"
-	line "initialised."
-	para "Please remain"
-	line "still for the"
-	para "hostility."
+	text "I do not fight. I"
+	line "carry. If you want"
+	para "to fight, you must"
+	line "carry me first. It"
+	para "is how I settle"
+	line "things."
 	done
 
 AxiomStreet9Trainer2BeatenText:
-	text "That was a"
-	line "violation of at"
-	para "least seven codes."
-	line "I only know six."
-	para "I'm learning."
+	text "Tell them I stood"
+	line "up. They will file"
+	para "it under incident."
+	line "That is all right."
 	done
 
 AxiomStreet9Trainer2:
 	trainer U_SERF, 132, EVENT_GEN_AXIOM_STREET9_2, AxiomStreet9Trainer2SeenText, AxiomStreet9Trainer2BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer3SeenText:
-	text "Citizen, your file"
-	line "has two birthdays,"
-	para "three addresses"
-	line "and an alibi from"
-	para "1953. I have never"
-	line "seen such a"
-	para "complete person."
+	text "The Union cares."
+	line "It cares enough to"
+	para "have a form. The"
+	line "form is eighty"
+	para "pages. The care is"
+	line "on page eighty."
 	done
 
 AxiomStreet9Trainer3BeatenText:
-	text "My caseload ends"
-	line "here. It is quite"
-	para "a relief. I will"
-	line "miss the forms."
+	text "Please remember to"
+	line "book your next"
+	para "appointment. I"
+	line "will be dead by"
+	para "then. Please book"
+	line "it anyway."
 	done
 
 AxiomStreet9Trainer3:
 	trainer U_CASEWORKER, 129, EVENT_GEN_AXIOM_STREET9_3, AxiomStreet9Trainer3SeenText, AxiomStreet9Trainer3BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer4SeenText:
-	text "I was a person"
-	line "before the update."
-	para "Now I'm a better"
-	line "person with more"
-	para "bugs."
+	text "Citizen, I have"
+	line "your file. It is"
+	para "thin. It has been"
+	line "thin since the"
+	para "last skew."
+	line "Fortunately I have"
+	para "time to thicken"
+	line "it."
 	done
 
 AxiomStreet9Trainer4BeatenText:
-	text "My programming"
-	line "says goodbye. My"
-	para "feelings say"
-	line "hello. Both are"
-	para "very confused."
+	text "My records will"
+	line "show I resisted."
+	para "My records will"
+	line "show I resisted in"
+	para "the correct"
+	line "manner."
 	done
 
 AxiomStreet9Trainer4:
 	trainer U_BOTCOP, 137, EVENT_GEN_AXIOM_STREET9_4, AxiomStreet9Trainer4SeenText, AxiomStreet9Trainer4BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer5SeenText:
-	text "I deliver babies,"
-	line "Citizen. Sixty"
-	para "percent go to the"
-	line "nursery. The rest"
-	para "are Dispositioned"
-	line "before the"
-	para "paperwork. It is"
-	line "very tidy."
+	text "Your cough is a"
+	line "Grade C cough. It"
+	para "will be treated at"
+	line "the gene level."
+	para "You may keep the"
+	line "cough. It was"
+	para "never yours."
 	done
 
 AxiomStreet9Trainer5BeatenText:
-	text "My warranty covers"
-	line "acts of defeat."
-	para "Please wait on"
-	line "hold. The hold is"
-	para "forever."
+	text "Next patient,"
+	line "please. I am the"
+	para "next patient. I am"
+	line "very impatient."
 	done
 
 AxiomStreet9Trainer5:
 	trainer U_DOCTOR, 133, EVENT_GEN_AXIOM_STREET9_5, AxiomStreet9Trainer5SeenText, AxiomStreet9Trainer5BeatenText, 0, AxiomStreet9AfterScript
 
 AxiomStreet9Trainer6SeenText:
-	text "I check Citizens"
-	line "at the Ninth Gate."
-	para "Eleven hundred a"
-	line "day. One of them"
-	para "is always from the"
-	line "wrong century."
+	text "I have stood at"
+	line "this gate nine"
+	para "years. I am told I"
+	line "will be relieved."
+	para "The relief shift"
+	line "is a robot from"
+	para "2090. It is late."
 	done
 
 AxiomStreet9Trainer6BeatenText:
-	text "Tell the relief to"
-	line "be gentle. The"
-	para "gate hinge is"
-	line "sensitive."
+	text "I was told to hold"
+	line "the line. It was a"
+	para "very short line. I"
+	line "held it for two"
+	para "minutes."
 	done
 
 AxiomStreet9Trainer6:
@@ -193,4 +225,15 @@ AxiomStreet9_MapEvents:
 	object_event 20, 15, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet9Trainer4, -1
 	object_event 14, 21, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet9Trainer5, -1
 	object_event 14, 16, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet9Trainer6, -1
+
+
+AxiomStreet9HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet9HermitLate:
+	text_far HC_WE_Axiom_Late_10
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

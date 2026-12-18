@@ -15,7 +15,21 @@ DisMart1ClerkScript:
 	end
 
 DisMart1Npc0Script:
-	jumptextfaceplayer DisMart1Npc0Text
+	faceplayer
+	opentext
+	writetext DisMart1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisMart1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisMart1Npc0Text:
 	text "Everything is"
@@ -40,4 +54,10 @@ DisMart1_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisMart1ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisMart1Npc0Script, -1
+
+
+DisMart1Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_imp_00
+	text_end
 

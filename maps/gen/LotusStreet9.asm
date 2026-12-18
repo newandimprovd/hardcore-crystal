@@ -13,7 +13,28 @@ LotusStreet9Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET9_HIDDEN
 
 LotusStreet9Hermit:
-	jumptextfaceplayer LotusStreet9HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet9HermitText:
 	text "I lie so still the"
@@ -36,107 +57,111 @@ LotusStreet9AfterScript:
 	end
 
 LotusStreet9Trainer0SeenText:
-	text "The water is warm"
-	line "because somebody"
-	para "has always just"
-	line "left it. I try not"
-	para "to think about"
-	line "who."
+	text "I came for a long"
+	line "weekend. It's been"
+	para "three decades. The"
+	line "weekend has been"
+	para "extremely"
+	line "thorough."
 	done
 
 LotusStreet9Trainer0BeatenText:
-	text "I think I'm"
-	line "bleeding. The"
-	para "staff will take"
-	line "care of it."
-	para "Smiling, as"
-	line "always."
+	text "Dry me off. It's"
+	line "the first thing"
+	para "anyone has offered"
+	line "me in years."
 	done
 
 LotusStreet9Trainer0:
 	trainer L_SWIMMERF, 135, EVENT_GEN_LOTUS_STREET9_0, LotusStreet9Trainer0SeenText, LotusStreet9Trainer0BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer1SeenText:
-	text "Don't cry! Crying"
-	line "is a premium"
-	para "feature. Fight!"
+	text "Please swim"
+	line "between the flags."
+	para "Between the flags"
+	line "is where I can see"
+	para "you. I am watching"
+	line "you very closely"
+	para "right now."
 	done
 
 LotusStreet9Trainer1BeatenText:
-	text "A good death, a"
-	line "good drink, a good"
-	para "light. Cheers,"
-	line "friend."
+	text "The tide is coming"
+	line "in. Please go."
+	para "Please also leave"
+	line "my towel."
 	done
 
 LotusStreet9Trainer1:
 	trainer L_LIFEGUARD, 134, EVENT_GEN_LOTUS_STREET9_1, LotusStreet9Trainer1SeenText, LotusStreet9Trainer1BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer2SeenText:
-	text "My chair has been"
-	line "taken. By you. In"
-	para "spirit. Let me"
-	line "punish the spirit."
+	text "I'm a tourist. I"
+	line "don't believe in"
+	para "danger. It's a"
+	line "very successful"
+	para "business model."
 	done
 
 LotusStreet9Trainer2BeatenText:
-	text "I'll be fine. A"
-	line "coconut will help."
-	para "A coconut to the"
-	line "head, perhaps."
+	text "I'd like a refund."
+	line "For the fight. For"
+	para "the weekend. For"
+	line "the decade."
 	done
 
 LotusStreet9Trainer2:
 	trainer L_TOURISTF, 133, EVENT_GEN_LOTUS_STREET9_2, LotusStreet9Trainer2SeenText, LotusStreet9Trainer2BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer3SeenText:
-	text "A man from after"
-	line "found me and asked"
-	para "what I was doing."
-	line "I said waiting. He"
-	para "said for what. I"
-	line "said it's hard to"
-	para "explain."
+	text "Nobody remembers"
+	line "my name. I don't"
+	para "either. I'm the"
+	line "man by the third"
+	para "palm. Everyone"
+	line "knows the palm."
 	done
 
 LotusStreet9Trainer3BeatenText:
-	text "Oh no. I can feel"
-	line "my feelings."
-	para "Somebody get the"
-	line "nurse. Wait, I'm"
-	para "already hurt."
+	text "I'll go quietly."
+	line "I've been quiet"
+	para "since 1929."
 	done
 
 LotusStreet9Trainer3:
 	trainer L_FORGOTTEN, 131, EVENT_GEN_LOTUS_STREET9_3, LotusStreet9Trainer3SeenText, LotusStreet9Trainer3BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer4SeenText:
-	text "Our group is"
-	line "thirty strong and"
-	para "at least six of us"
-	line "are from different"
-	para "eras. We've been"
-	line "very civil. Mostly"
-	para "we've been quiet."
+	text "Welcome to the"
+	line "Tour of the Coast!"
+	para "On your left, the"
+	line "Baths. On your"
+	para "right, a different"
+	line "century. Please"
+	para "don't touch"
+	line "either."
 	done
 
 LotusStreet9Trainer4BeatenText:
-	text "That's okay. I was"
-	line "getting bored. I"
-	para "was also getting"
-	line "hit."
+	text "That concludes the"
+	line "tour. Please"
+	para "remember to tip"
+	line "your guide. I will"
+	para "be unavailable for"
+	line "comment."
 	done
 
 LotusStreet9Trainer4:
 	trainer L_TOURISTG, 129, EVENT_GEN_LOTUS_STREET9_4, LotusStreet9Trainer4SeenText, LotusStreet9Trainer4BeatenText, 0, LotusStreet9AfterScript
 
 LotusStreet9Trainer5SeenText:
-	text "Hospitality is the"
-	line "art of making you"
-	para "feel at home while"
-	line "taking everything"
-	para "you own. I am an"
-	line "artist."
+	text "I'm the Manager. I"
+	line "manage what the"
+	para "Season gives and"
+	line "nothing it"
+	para "doesn't. Your"
+	line "complaint has been"
+	para "filed under sea."
 	done
 
 LotusStreet9Trainer5BeatenText:
@@ -169,4 +194,15 @@ LotusStreet9_MapEvents:
 	object_event 26,  8, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer3, -1
 	object_event 20, 17, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer4, -1
 	object_event 14, 12, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer5, -1
+
+
+LotusStreet9HermitMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet9HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

@@ -10,7 +10,28 @@ TitheStreet13Pickup:
 	itemball TM_ENDURE
 
 TitheStreet13Hermit:
-	jumptextfaceplayer TitheStreet13HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet13HermitText:
 	text "Shh. The trainers"
@@ -94,18 +115,22 @@ TitheStreet13Trainer1:
 	trainer T_ENFORCER, 128, EVENT_GEN_TITHE_STREET13_1, TitheStreet13Trainer1SeenText, TitheStreet13Trainer1BeatenText, 0, TitheStreet13Trainer1AfterScript
 
 TitheStreet13Trainer2SeenText:
-	text "I'm not corrupt."
-	line "I'm just very good"
-	para "at accepting"
-	line "gifts. Hand it"
-	para "over."
+	text "A man from after"
+	line "reported himself"
+	para "as a crime scene."
+	line "I took notes. He"
+	para "was the best"
+	line "witness I ever"
+	para "had. He is also"
+	line "the culprit."
 	done
 
 TitheStreet13Trainer2BeatenText:
-	text "Take my wallet."
-	line "It's empty. Take"
-	para "the receipt. It's"
-	line "worse."
+	text "My partner from"
+	line "after said I'd"
+	para "lose today. He was"
+	line "kind enough not to"
+	para "say how."
 	done
 
 TitheStreet13Trainer2:
@@ -163,29 +188,32 @@ TitheStreet13Trainer4SeenText:
 	done
 
 TitheStreet13Trainer4BeatenText:
-	text "Eh. At least this"
-	line "ends the sermon."
+	text "My assets are"
+	line "frozen. My"
+	para "liabilities are in"
+	line "an uproar. It is a"
+	para "very quiet room."
 	done
 
 TitheStreet13Trainer4:
 	trainer T_BANKER, 134, EVENT_GEN_TITHE_STREET13_4, TitheStreet13Trainer4SeenText, TitheStreet13Trainer4BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer5SeenText:
-	text "I was a clerk in a"
-	line "tram office from"
-	para "1911. I counted"
-	line "other people's"
-	para "money for thirty"
-	line "years. My own was"
-	para "always one digit"
-	line "short."
+	text "My pitch is by the"
+	line "cathedral. Three"
+	para "bell times a day,"
+	line "so three rounds of"
+	para "the pious."
+	line "Business triples."
+	para "Charity doesn't."
 	done
 
 TitheStreet13Trainer5BeatenText:
-	text "I don't have the"
-	line "faith for a"
-	para "comeback. Or the"
-	line "cash."
+	text "You're the first"
+	line "person who looked"
+	para "at me in months. A"
+	line "bit rough, the"
+	para "introduction."
 	done
 
 TitheStreet13Trainer5:
@@ -210,4 +238,15 @@ TitheStreet13_MapEvents:
 	object_event 11,  7, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer3, -1
 	object_event 17,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer4, -1
 	object_event 23,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer5, -1
+
+
+TitheStreet13HermitMid:
+	text_far HC_WE_Tithe_Mid_06
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheStreet13HermitLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

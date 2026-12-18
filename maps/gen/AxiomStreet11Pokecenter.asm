@@ -12,7 +12,28 @@ AxiomStreet11PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 AxiomStreet11PokecenterNpc0Script:
-	jumptextfaceplayer AxiomStreet11PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet11PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet11PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet11PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet11PokecenterNpc0Text:
 	text "The mayor is a"
@@ -38,4 +59,15 @@ AxiomStreet11Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterNpc0Script, -1
+
+
+AxiomStreet11PokecenterNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_03
+	text_far HC_WR_Axiom_Mid_serf_03
+	text_end
+
+AxiomStreet11PokecenterNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_10
+	text_far HC_WR_Axiom_Late_serf_02
+	text_end
 

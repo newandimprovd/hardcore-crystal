@@ -13,7 +13,21 @@ DisStreet7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_STREET7_HIDDEN
 
 DisStreet7Hermit:
-	jumptextfaceplayer DisStreet7HermitText
+	faceplayer
+	opentext
+	writetext DisStreet7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet7HermitText:
 	text "I came to Judecca"
@@ -37,53 +51,50 @@ DisStreet7AfterScript:
 	end
 
 DisStreet7Trainer0SeenText:
-	text "I betrayed a"
-	line "friend for a"
-	para "promotion. The"
-	line "promotion was a"
-	para "coat. It was an"
-	line "ordinary coat. I'd"
-	para "like it back so I"
-	line "could be warm."
+	text "The cold has"
+	line "gotten into my"
+	para "bones. I have no"
+	line "bones. It's still"
+	para "in them."
 	done
 
 DisStreet7Trainer0BeatenText:
-	text "I'll be back as a"
-	line "gargoyle. I always"
-	para "wanted a view."
+	text "Take my shape."
+	line "It's not much."
+	para "It's the only"
+	line "thing I have to"
+	para "leave."
 	done
 
 DisStreet7Trainer0:
 	trainer D_SHADE, 132, EVENT_GEN_DIS_STREET7_0, DisStreet7Trainer0SeenText, DisStreet7Trainer0BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer1SeenText:
-	text "I tell jokes in"
-	line "the court of Dis."
-	para "The audience is"
-	line "damned. They laugh"
-	para "at everything."
-	line "It's the worst"
-	para "crowd in the"
-	line "world."
+	text "Why did the"
+	line "traitor cross the"
+	para "Lake? To get to"
+	line "the other side of"
+	para "the betrayal. It's"
+	line "the only joke the"
+	para "Sleeper ever"
+	line "laughed at."
 	done
 
 DisStreet7Trainer1BeatenText:
-	text "Your technique is"
-	line "very good. Your"
-	para "soul is poorly"
-	line "maintained."
+	text "And scene. I'll"
+	line "lie down. It's"
+	para "part of the act."
 	done
 
 DisStreet7Trainer1:
 	trainer D_JESTER, 130, EVENT_GEN_DIS_STREET7_1, DisStreet7Trainer1SeenText, DisStreet7Trainer1BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer2SeenText:
-	text "Visitors aren't"
-	line "allowed. Neither"
-	para "are residents."
-	line "You'd be surprised"
-	para "how few complaints"
-	line "we receive."
+	text "I have keys to"
+	line "every cell. None"
+	para "of the locks work."
+	line "It keeps the gates"
+	para "honest."
 	done
 
 DisStreet7Trainer2BeatenText:
@@ -113,38 +124,38 @@ DisStreet7Trainer2:
 	trainer D_WARDEN, 130, EVENT_GEN_DIS_STREET7_2, DisStreet7Trainer2SeenText, DisStreet7Trainer2BeatenText, 0, DisStreet7Trainer2AfterScript
 
 DisStreet7Trainer3SeenText:
-	text "The charge is"
-	line "betrayal. The plea"
-	para "is irrelevant. The"
-	line "verdict is already"
-	para "written. The only"
-	line "question is the"
-	para "handwriting."
+	text "Time in Dis is"
+	line "paperwork. Every"
+	para "ward keeps its own"
+	line "hour. I keep the"
+	para "master clock. It's"
+	line "wrong in all of"
+	para "them."
 	done
 
 DisStreet7Trainer3BeatenText:
-	text "Case dismissed."
-	line "The defendant is"
-	para "the court."
+	text "Strike that from"
+	line "the record. Strike"
+	para "all of it."
 	done
 
 DisStreet7Trainer3:
 	trainer D_MAGISTRATE, 129, EVENT_GEN_DIS_STREET7_3, DisStreet7Trainer3SeenText, DisStreet7Trainer3BeatenText, 0, DisStreet7AfterScript
 
 DisStreet7Trainer4SeenText:
-	text "Everyone here is"
-	line "very polite about"
-	para "being damned. It's"
-	line "a courtesy. It"
-	para "makes the cold"
-	line "easier."
+	text "I'm damned. It's a"
+	line "technical term. It"
+	para "means listed. They"
+	line "misspelled my"
+	para "name."
 	done
 
 DisStreet7Trainer4BeatenText:
-	text "Don't pity me. I"
-	line "pre-ordered this"
-	para "loss in the year"
-	line "of the plague."
+	text "Another day,"
+	line "another century,"
+	para "another beating."
+	line "It's the same one."
+	para "Please come back."
 	done
 
 DisStreet7Trainer4:
@@ -187,15 +198,17 @@ DisStreet7Trainer5:
 	trainer D_SPECTRE, 128, EVENT_GEN_DIS_STREET7_5, DisStreet7Trainer5SeenText, DisStreet7Trainer5BeatenText, 0, DisStreet7Trainer5AfterScript
 
 DisStreet7Trainer6SeenText:
-	text "Wrath! Mostly"
-	line "about the traffic."
-	para "Fight me!"
+	text "Don't talk. Just"
+	line "hit. Talking is"
+	para "what got us here."
+	line "Hitting just gets"
+	para "us the next round."
 	done
 
 DisStreet7Trainer6BeatenText:
-	text "I deserve that."
-	line "All of that."
-	para "Sorry. Thank you."
+	text "Pour a bucket of"
+	line "ice on me. I'm"
+	para "used to it."
 	done
 
 DisStreet7Trainer6:
@@ -221,4 +234,10 @@ DisStreet7_MapEvents:
 	object_event 26, 13, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer4, -1
 	object_event 20,  8, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer5, -1
 	object_event 14, 13, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer6, -1
+
+
+DisStreet7HermitLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
 

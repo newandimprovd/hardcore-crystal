@@ -20,8 +20,24 @@ GroveStreet15HutDweller:
 .Done:
 	writetext GroveStreet15HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveStreet15HutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet15HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveStreet15HutDwellerNoRoomText
@@ -46,11 +62,13 @@ GroveStreet15HutDwellerAfterText:
 	done
 
 GroveStreet15HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "Your bag is"
+	line "stuffed like a"
+	para "sitter's larder."
+	line "Walk off some"
+	para "weight. Walk the"
+	line "Wheel. Return"
+	para "lighter."
 	done
 
 GroveStreet15Hut_MapEvents:
@@ -66,4 +84,15 @@ GroveStreet15Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet15HutDweller, -1
+
+
+GroveStreet15HutDwellerAfterMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveStreet15HutDwellerAfterLate:
+	text_far HC_WE_Grove_Late_00
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

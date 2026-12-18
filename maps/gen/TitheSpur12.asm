@@ -7,7 +7,27 @@ TitheSpur12_MapScripts:
 	def_callbacks
 
 TitheSpur12Sign:
-	jumptext TitheSpur12SignText
+	opentext
+	writetext TitheSpur12SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur12SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur12SignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur12SignText:
 	text "NOTICE: the parish"
@@ -24,7 +44,28 @@ TitheSpur12Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_SPUR12_HIDDEN
 
 TitheSpur12Hermit:
-	jumptextfaceplayer TitheSpur12HermitText
+	faceplayer
+	opentext
+	writetext TitheSpur12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur12HermitText:
 	text "Sin is cheap now."
@@ -49,4 +90,24 @@ TitheSpur12_MapEvents:
 	def_object_events
 	object_event 26, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheSpur12Spur, EVENT_GEN_TITHE_SPUR12_Spur
 	object_event 27, 10, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheSpur12Hermit, -1
+
+
+TitheSpur12HermitMid:
+	text_far HC_WE_Tithe_Mid_06
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheSpur12HermitLate:
+	text_far HC_WE_Tithe_Late_05
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
+
+
+TitheSpur12SignMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TitheSpur12SignLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
 

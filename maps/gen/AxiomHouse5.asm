@@ -9,7 +9,28 @@ AxiomHouse5_MapScripts:
 	def_callbacks
 
 AxiomHouse5Npc0Script:
-	jumptextfaceplayer AxiomHouse5Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomHouse5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse5Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse5Npc0Text:
 	text "My father sold me"
@@ -20,7 +41,28 @@ AxiomHouse5Npc0Text:
 	done
 
 AxiomHouse5Npc1Script:
-	jumptextfaceplayer AxiomHouse5Npc1Text
+	faceplayer
+	opentext
+	writetext AxiomHouse5Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse5Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse5Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse5Npc1Text:
 	text "I keep every"
@@ -45,4 +87,26 @@ AxiomHouse5_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomHouse5Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomHouse5Npc1Script, -1
+
+
+AxiomHouse5Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_08
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomHouse5Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_12
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
+
+
+AxiomHouse5Npc1ScriptMid:
+	text_far HC_WE_Axiom_Mid_04
+	text_far HC_WR_Axiom_Mid_matchmaker_01
+	text_end
+
+AxiomHouse5Npc1ScriptLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_matchmaker_00
+	text_end
 

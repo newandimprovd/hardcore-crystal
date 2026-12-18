@@ -29,7 +29,28 @@ LotusBoutique4GreetText:
 	done
 
 LotusBoutique4Npc0Script:
-	jumptextfaceplayer LotusBoutique4Npc0Text
+	faceplayer
+	opentext
+	writetext LotusBoutique4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBoutique4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBoutique4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBoutique4Npc0Text:
 	text "I sell postcards"
@@ -54,4 +75,15 @@ LotusBoutique4_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBoutique4ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBoutique4Npc0Script, -1
+
+
+LotusBoutique4Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_sunbather_02
+	text_end
+
+LotusBoutique4Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_05
+	text_far HC_WR_Lotus_Late_sunbather_03
+	text_end
 

@@ -22,18 +22,24 @@ DisStreet11AfterScript:
 	end
 
 DisStreet11Trainer0SeenText:
-	text "A man once asked"
-	line "for directions. I"
-	para "killed him. I'm"
-	line "told that's why"
-	para "I'm here."
+	text "I tell the Judge a"
+	line "joke before every"
+	para "sentence. It"
+	line "softens the"
+	para "sentence by one"
+	line "second. Over a"
+	para "century, that adds"
+	line "up."
 	done
 
 DisStreet11Trainer0BeatenText:
-	text "I'm filing a"
-	line "complaint. In"
-	para "triplicate. In a"
-	line "very small hell."
+	text "I told a joke."
+	line "Nobody laughed."
+	para "It's the end of"
+	line "the road. It's"
+	para "also the end of"
+	line "the road to the"
+	para "end of the road."
 	done
 
 DisStreet11Trainer0:
@@ -49,80 +55,95 @@ DisStreet11Trainer1SeenText:
 	done
 
 DisStreet11Trainer1BeatenText:
-	text "My mother used to"
-	line "say I'd end up"
-	para "here. I wish she'd"
-	line "been wrong about"
-	para "the details."
+	text "Tell the queue I'm"
+	line "taking a very long"
+	para "nap. They'll never"
+	line "notice."
 	done
 
 DisStreet11Trainer1:
 	trainer D_CRONE, 129, EVENT_GEN_DIS_STREET11_1, DisStreet11Trainer1SeenText, DisStreet11Trainer1BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer2SeenText:
-	text "My team comes from"
-	line "the lower circles."
-	para "They're not mean."
-	line "They're just from"
-	para "the lower circles."
+	text "I was a general"
+	line "for a king, then a"
+	para "traitor for a"
+	line "king, then a ghost"
+	para "for no one. I now"
+	line "guard a hole in"
+	para "the ground. It is"
+	line "a very large hole."
 	done
 
 DisStreet11Trainer2BeatenText:
-	text "My team is"
-	line "pathetic. Like me."
-	para "Like everyone"
-	line "here."
+	text "I pass through the"
+	line "ground. I fall. I"
+	para "keep falling."
+	line "There is a very"
+	para "long way to go."
 	done
 
 DisStreet11Trainer2:
 	trainer D_SPECTRE, 130, EVENT_GEN_DIS_STREET11_2, DisStreet11Trainer2SeenText, DisStreet11Trainer2BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer3SeenText:
-	text "We don't do"
-	line "apologies. We do"
-	para "appointments."
-	line "Yours is now."
+	text "Every Magistrate"
+	line "has a stamp. Mine"
+	para "says Denied. It is"
+	line "the only stamp I"
+	para "ever use. The ink"
+	line "never runs out."
 	done
 
 DisStreet11Trainer3BeatenText:
-	text "It's a good thing"
-	line "I'm already dead."
-	para "Otherwise that"
-	line "would've hurt."
+	text "The court"
+	line "adjourns. The"
+	para "court always"
+	line "adjourns. It never"
+	para "reconvenes. It has"
+	line "been adjourned for"
+	para "a thousand years."
 	done
 
 DisStreet11Trainer3:
 	trainer D_MAGISTRATE, 131, EVENT_GEN_DIS_STREET11_3, DisStreet11Trainer3SeenText, DisStreet11Trainer3BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer4SeenText:
-	text "We have a policy"
-	line "of fairness. It's"
-	para "fair that everyone"
-	line "gets hit."
+	text "I walk the Queue"
+	line "to watch people."
+	para "They don't see me."
+	line "It's a very good"
+	para "job, in a way."
+	line "It's mostly spite."
 	done
 
 DisStreet11Trainer4BeatenText:
-	text "You hit like a"
-	line "landlord. That's"
-	para "not a compliment."
-	line "It's a diagnosis."
+	text "I'm lighter now."
+	line "Thank you. Don't"
+	para "tell the others."
+	line "They would all"
+	para "want one."
 	done
 
 DisStreet11Trainer4:
 	trainer D_SHADE, 134, EVENT_GEN_DIS_STREET11_4, DisStreet11Trainer4SeenText, DisStreet11Trainer4BeatenText, 0, DisStreet11AfterScript
 
 DisStreet11Trainer5SeenText:
-	text "I'm with the"
-	line "sullen. We sulk in"
-	para "mud. It's the best"
-	line "part of the day."
+	text "In Dis the day"
+	line "lasts as long as"
+	para "the betrayal. Mine"
+	line "is a long one. A"
+	para "man from the"
+	line "Florentine section"
+	para "never stops"
+	line "telling his."
 	done
 
 DisStreet11Trainer5BeatenText:
-	text "Even in Hell,"
-	line "there's a last"
-	para "word. Mine is:"
-	line "oops."
+	text "Take a number. I'm"
+	line "sure there's a"
+	para "number. I'm sure"
+	line "it's high."
 	done
 
 DisStreet11Trainer5:

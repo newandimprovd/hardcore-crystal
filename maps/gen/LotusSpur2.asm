@@ -7,7 +7,27 @@ LotusSpur2_MapScripts:
 	def_callbacks
 
 LotusSpur2Sign:
-	jumptext LotusSpur2SignText
+	opentext
+	writetext LotusSpur2SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur2SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur2SignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur2SignText:
 	text "The path forgets"
@@ -20,7 +40,28 @@ LotusSpur2Spur:
 	itemball NUGGET
 
 LotusSpur2Hermit:
-	jumptextfaceplayer LotusSpur2HermitText
+	faceplayer
+	opentext
+	writetext LotusSpur2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur2HermitText:
 	text "Do not mention the"
@@ -44,4 +85,24 @@ LotusSpur2_MapEvents:
 	def_object_events
 	object_event  9, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusSpur2Spur, EVENT_GEN_LOTUS_SPUR2_Spur
 	object_event  6, 13, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusSpur2Hermit, -1
+
+
+LotusSpur2HermitMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusSpur2HermitLate:
+	text_far HC_WE_Lotus_Late_09
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
+
+
+LotusSpur2SignMid:
+	text_far HC_WS_Lotus_Mid_03
+	text_end
+
+LotusSpur2SignLate:
+	text_far HC_WS_Lotus_Late_01
+	text_end
 

@@ -12,7 +12,21 @@ DisPokecenter1NurseScript:
 	jumpstd PokecenterNurseScript
 
 DisPokecenter1Npc0Script:
-	jumptextfaceplayer DisPokecenter1Npc0Text
+	faceplayer
+	opentext
+	writetext DisPokecenter1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPokecenter1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisPokecenter1Npc0Text:
 	text "Healing in Dis is"
@@ -36,4 +50,10 @@ DisPokecenter1_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter1NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter1Npc0Script, -1
+
+
+DisPokecenter1Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_13
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
 

@@ -20,8 +20,24 @@ TitheSpur7HutDweller:
 .Done:
 	writetext TitheSpur7HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheSpur7HutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur7HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheSpur7HutDwellerNoRoomText
@@ -47,11 +63,13 @@ TitheSpur7HutDwellerAfterText:
 	done
 
 TitheSpur7HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "You can't carry"
+	line "another thing. The"
+	para "Overlap would take"
+	line "it, but I"
+	para "wouldn't. No"
+	line "hurry. Time here"
+	para "is a rumor."
 	done
 
 TitheSpur7Hut_MapEvents:
@@ -67,4 +85,15 @@ TitheSpur7Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSpur7HutDweller, -1
+
+
+TitheSpur7HutDwellerAfterMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheSpur7HutDwellerAfterLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
 

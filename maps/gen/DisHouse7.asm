@@ -10,7 +10,21 @@ DisHouse7_MapScripts:
 	def_callbacks
 
 DisHouse7Npc0Script:
-	jumptextfaceplayer DisHouse7Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse7Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse7Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse7Npc0Text:
 	text "My neighbor is a"
@@ -20,7 +34,21 @@ DisHouse7Npc0Text:
 	done
 
 DisHouse7Npc1Script:
-	jumptextfaceplayer DisHouse7Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse7Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse7Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse7Npc1Text:
 	text "I run a bar. The"
@@ -31,7 +59,21 @@ DisHouse7Npc1Text:
 	done
 
 DisHouse7Npc2Script:
-	jumptextfaceplayer DisHouse7Npc2Text
+	faceplayer
+	opentext
+	writetext DisHouse7Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse7Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse7Npc2Text:
 	text "I'm a damned soul"
@@ -56,4 +98,22 @@ DisHouse7_MapEvents:
 	object_event  3,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse7Npc0Script, -1
 	object_event  7,  2, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse7Npc1Script, -1
 	object_event  9,  9, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse7Npc2Script, -1
+
+
+DisHouse7Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_05
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
+
+
+DisHouse7Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_01
+	text_far HC_WR_Dis_Late_imp_00
+	text_end
+
+
+DisHouse7Npc2ScriptLate:
+	text_far HC_WE_Dis_Late_16
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
 

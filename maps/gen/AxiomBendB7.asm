@@ -10,7 +10,28 @@ AxiomBendB7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_BEND_B7_HIDDEN
 
 AxiomBendB7Hermit:
-	jumptextfaceplayer AxiomBendB7HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendB7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendB7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendB7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendB7HermitText:
 	text "Do not tell them"
@@ -33,4 +54,15 @@ AxiomBendB7_MapEvents:
 
 	def_object_events
 	object_event 12, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
+
+
+AxiomBendB7HermitMid:
+	text_far HC_WE_Axiom_Mid_05
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomBendB7HermitLate:
+	text_far HC_WE_Axiom_Late_11
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

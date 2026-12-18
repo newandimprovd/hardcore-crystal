@@ -170,8 +170,24 @@ AxiomVault3Hermit0:
 .Done:
 	writetext AxiomVault3Hermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomVault3Hermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomVault3Hermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomVault3Hermit0NoRoomText
@@ -212,10 +228,13 @@ AxiomVault3Hermit0AfterText:
 	done
 
 AxiomVault3Hermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Your carry"
+	line "allowance has been"
+	para "exceeded. It is a"
+	line "small allowance. I"
+	para "will hold it for"
+	line "you. The hold fee"
+	para "is a smile."
 	done
 
 AxiomVault3Hermit1:
@@ -243,8 +262,24 @@ AxiomVault3Hermit1:
 .Done:
 	writetext AxiomVault3Hermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomVault3Hermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomVault3Hermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomVault3Hermit1NoRoomText
@@ -285,10 +320,17 @@ AxiomVault3Hermit1AfterText:
 	done
 
 AxiomVault3Hermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "I cannot issue"
+	line "this to a full"
+	para "bag. It would"
+	line "violate nothing,"
+	para "but I will still"
+	line "stop. This is"
+	para "logged as a"
+	line "pending transfer."
+	para "Please do not make"
+	line "it pending"
+	para "forever."
 	done
 
 AxiomVault3BALL0:
@@ -319,4 +361,26 @@ AxiomVault3_MapEvents:
 	object_event 42, 12, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomVault3Hermit1, -1
 	object_event 25, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault3BALL0, EVENT_GEN_AXIOM_VAULT3_BALL0
 	object_event 25, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault3BALL1, EVENT_GEN_AXIOM_VAULT3_BALL1
+
+
+AxiomVault3Hermit0AfterMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomVault3Hermit0AfterLate:
+	text_far HC_WE_Axiom_Late_03
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
+
+
+AxiomVault3Hermit1AfterMid:
+	text_far HC_WE_Axiom_Mid_12
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomVault3Hermit1AfterLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

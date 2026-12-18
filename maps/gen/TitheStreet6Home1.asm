@@ -9,7 +9,28 @@ TitheStreet6Home1_MapScripts:
 	def_callbacks
 
 TitheStreet6Home1Npc0Script:
-	jumptextfaceplayer TitheStreet6Home1Npc0Text
+	faceplayer
+	opentext
+	writetext TitheStreet6Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet6Home1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet6Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet6Home1Npc0Text:
 	text "The bell rings at"
@@ -21,7 +42,28 @@ TitheStreet6Home1Npc0Text:
 	done
 
 TitheStreet6Home1Npc1Script:
-	jumptextfaceplayer TitheStreet6Home1Npc1Text
+	faceplayer
+	opentext
+	writetext TitheStreet6Home1Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet6Home1Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet6Home1Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet6Home1Npc1Text:
 	text "My dog is"
@@ -45,4 +87,26 @@ TitheStreet6Home1_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet6Home1Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet6Home1Npc1Script, -1
+
+
+TitheStreet6Home1Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheStreet6Home1Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
+
+
+TitheStreet6Home1Npc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_00
+	text_far HC_WR_Tithe_Mid_clergy_03
+	text_end
+
+TitheStreet6Home1Npc1ScriptLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_clergy_02
+	text_end
 

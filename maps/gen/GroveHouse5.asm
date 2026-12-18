@@ -9,7 +9,28 @@ GroveHouse5_MapScripts:
 	def_callbacks
 
 GroveHouse5Npc0Script:
-	jumptextfaceplayer GroveHouse5Npc0Text
+	faceplayer
+	opentext
+	writetext GroveHouse5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse5Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse5Npc0Text:
 	text "There are no doors"
@@ -20,7 +41,28 @@ GroveHouse5Npc0Text:
 	done
 
 GroveHouse5Npc1Script:
-	jumptextfaceplayer GroveHouse5Npc1Text
+	faceplayer
+	opentext
+	writetext GroveHouse5Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse5Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse5Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse5Npc1Text:
 	text "I'm a critic. I"
@@ -46,4 +88,26 @@ GroveHouse5_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveHouse5Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHouse5Npc1Script, -1
+
+
+GroveHouse5Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_06
+	text_far HC_WR_Grove_Mid_elder_03
+	text_end
+
+GroveHouse5Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_14
+	text_far HC_WR_Grove_Late_elder_00
+	text_end
+
+
+GroveHouse5Npc1ScriptMid:
+	text_far HC_WE_Grove_Mid_09
+	text_far HC_WR_Grove_Mid_kid_00
+	text_end
+
+GroveHouse5Npc1ScriptLate:
+	text_far HC_WE_Grove_Late_03
+	text_far HC_WR_Grove_Late_kid_00
+	text_end
 

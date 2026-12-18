@@ -52,7 +52,28 @@ GroveStreet6Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET6_HIDDEN
 
 GroveStreet6Hermit:
-	jumptextfaceplayer GroveStreet6HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet6HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet6HermitText:
 	text "I grow my own"
@@ -74,12 +95,15 @@ GroveStreet6AfterScript:
 	end
 
 GroveStreet6Trainer0SeenText:
-	text "I've been old in"
-	line "the Spring Valley"
-	para "and young in the"
-	line "Winter. Spring was"
-	para "more fun. Winter"
-	line "was more honest."
+	text "I buried my"
+	line "husband three"
+	para "times. Once in"
+	line "each valley that"
+	para "would have him. He"
+	line "keeps returning."
+	para "He's very stubborn"
+	line "and very polite"
+	para "about it."
 	done
 
 GroveStreet6Trainer0BeatenText:
@@ -110,53 +134,52 @@ GroveStreet6Trainer0:
 	trainer G_GRANNY, 129, EVENT_GEN_GROVE_STREET6_0, GroveStreet6Trainer0SeenText, GroveStreet6Trainer0BeatenText, 0, GroveStreet6Trainer0AfterScript
 
 GroveStreet6Trainer1SeenText:
-	text "My partners and I"
-	line "are in an open"
-	para "relationship with"
-	line "the whole forest."
-	para "Mostly the"
-	line "squirrels."
+	text "I steal berries"
+	line "from the Elders."
+	para "They know. It's a"
+	line "game. I won't tell"
+	para "them I know they"
+	line "know."
 	done
 
 GroveStreet6Trainer1BeatenText:
-	text "Take what you"
-	line "need. We never"
-	para "lock anything."
-	line "You'll understand"
-	para "soon."
+	text "I'm hungry."
+	line "Winning would've"
+	para "been nice. Food"
+	line "would've been"
+	para "nicer."
 	done
 
 GroveStreet6Trainer1:
 	trainer G_URCHIN, 131, EVENT_GEN_GROVE_STREET6_1, GroveStreet6Trainer1SeenText, GroveStreet6Trainer1BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer2SeenText:
-	text "The Four Valleys"
-	line "never share a"
-	para "season. I pack for"
-	line "all four and wear"
-	para "none of it, like"
-	line "everyone here."
+	text "A tithe folk woman"
+	line "asked why we don't"
+	para "build roads. I"
+	line "said the roads are"
+	para "built, they just"
+	line "don't stay in the"
+	para "same place."
 	done
 
 GroveStreet6Trainer2BeatenText:
-	text "The forest heard"
-	line "that. The forest"
-	para "is judging you,"
-	line "too."
+	text "I was only passing"
+	line "through. It's more"
+	para "or less what I do."
 	done
 
 GroveStreet6Trainer2:
 	trainer G_HIKER, 133, EVENT_GEN_GROVE_STREET6_2, GroveStreet6Trainer2SeenText, GroveStreet6Trainer2BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer3SeenText:
-	text "I sit on the"
-	line "Council of the"
-	para "Fire. We decide"
-	line "things. Mostly we"
-	para "decide who sits"
-	line "where. It matters"
-	para "more than it"
-	line "sounds."
+	text "People from after"
+	line "bring lessons."
+	para "People from before"
+	line "bring tools."
+	para "People from here"
+	line "bring supper. We"
+	para "take everything."
 	done
 
 GroveStreet6Trainer3BeatenText:
@@ -188,53 +211,63 @@ GroveStreet6Trainer3:
 	trainer G_ELDER, 129, EVENT_GEN_GROVE_STREET6_3, GroveStreet6Trainer3SeenText, GroveStreet6Trainer3BeatenText, 0, GroveStreet6Trainer3AfterScript
 
 GroveStreet6Trainer4SeenText:
-	text "I can name forty"
-	line "plants and every"
-	para "one of them can"
-	line "kill you. That's a"
-	para "good start for a"
-	line "person my size."
+	text "I'm seven springs"
+	line "old, or nineteen"
+	para "winters, nobody's"
+	line "sure. The valleys"
+	para "count differently."
+	line "I'm either very"
+	para "young or extremely"
+	line "overdue."
 	done
 
 GroveStreet6Trainer4BeatenText:
-	text "I wanted to be a"
-	line "poet. I'm a"
-	para "fighter. The nouns"
-	line "got mixed up."
+	text "I'm not crying."
+	line "It's the weather."
+	para "It's always the"
+	line "weather in the"
+	para "Commune."
 	done
 
 GroveStreet6Trainer4:
 	trainer G_SPROUT, 133, EVENT_GEN_GROVE_STREET6_4, GroveStreet6Trainer4SeenText, GroveStreet6Trainer4BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer5SeenText:
-	text "I'm a pacifist. I"
-	line "have been all"
-	para "morning. Don't"
-	line "ruin my streak."
-	para "Actually, ruin it."
+	text "I count the"
+	line "strangers who come"
+	para "and the ones who"
+	line "leave. The second"
+	para "number is smaller"
+	line "than it should be."
+	para "I'm worried about"
+	line "that."
 	done
 
 GroveStreet6Trainer5BeatenText:
-	text "That wasn't a fair"
-	line "fight. It was an"
-	para "honest one, which"
-	line "is worse."
+	text "I scouted you. I"
+	line "didn't scout you"
+	para "well enough."
 	done
 
 GroveStreet6Trainer5:
 	trainer G_SCOUT, 132, EVENT_GEN_GROVE_STREET6_5, GroveStreet6Trainer5SeenText, GroveStreet6Trainer5BeatenText, 0, GroveStreet6AfterScript
 
 GroveStreet6Trainer6SeenText:
-	text "No names here. No"
-	line "property. No"
-	para "sleep. It's all"
-	line "very freeing."
+	text "I scout the Wheel"
+	line "before dawn. The"
+	para "valleys have a way"
+	line "of changing in the"
+	para "night. Yesterday"
+	line "the Winter Valley"
+	para "had a lake. Today"
+	line "it has a very"
+	para "embarrassed man."
 	done
 
 GroveStreet6Trainer6BeatenText:
-	text "I am one with the"
-	line "soil. It was a"
-	para "quick union."
+	text "Report: stranger"
+	line "won. Tell the"
+	para "Council I said so."
 	done
 
 GroveStreet6Trainer6:
@@ -264,4 +297,15 @@ GroveStreet6_MapEvents:
 	object_event 10, 20, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer4, -1
 	object_event 12, 14, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer5, -1
 	object_event 17, 14, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer6, -1
+
+
+GroveStreet6HermitMid:
+	text_far HC_WE_Grove_Mid_12
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet6HermitLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

@@ -7,7 +7,28 @@ TitheBendA9_MapScripts:
 	def_callbacks
 
 TitheBendA9Hermit:
-	jumptextfaceplayer TitheBendA9HermitText
+	faceplayer
+	opentext
+	writetext TitheBendA9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendA9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendA9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendA9HermitText:
 	text "I keep an empty"
@@ -29,4 +50,15 @@ TitheBendA9_MapEvents:
 
 	def_object_events
 	object_event  5, 23, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
+
+
+TitheBendA9HermitMid:
+	text_far HC_WE_Tithe_Mid_05
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheBendA9HermitLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
 

@@ -13,7 +13,28 @@ TitheStreet14Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_STREET14_HIDDEN
 
 TitheStreet14Hermit:
-	jumptextfaceplayer TitheStreet14HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet14HermitText:
 	text "They offered me a"
@@ -61,16 +82,23 @@ TitheStreet14Trainer0:
 	trainer T_THUG, 132, EVENT_GEN_TITHE_STREET14_0, TitheStreet14Trainer0SeenText, TitheStreet14Trainer0BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer1SeenText:
-	text "I've read the last"
-	line "page. It says you"
-	para "come for us. Make"
-	line "it quick. Make it"
-	para "theological."
+	text "I patrol Church"
+	line "Street. It has a"
+	para "different name in"
+	line "every zone. I give"
+	para "out tickets in all"
+	line "three. Nobody has"
+	para "ever paid."
 	done
 
 TitheStreet14Trainer1BeatenText:
-	text "I should've taken"
-	line "the bribe."
+	text "You hit like"
+	line "you're on"
+	para "commission. Don't"
+	line "worry. I've been"
+	para "dead inside longer"
+	line "than I've been on"
+	para "the force."
 	done
 
 TitheStreet14Trainer1:
@@ -88,9 +116,11 @@ TitheStreet14Trainer2SeenText:
 	done
 
 TitheStreet14Trainer2BeatenText:
-	text "My knees were the"
-	line "last thing I owned"
-	para "outright."
+	text "I am overdrawn. In"
+	line "every zone. At"
+	para "every hour. Kindly"
+	line "mark it as a fair"
+	para "settlement."
 	done
 
 TitheStreet14Trainer2:
@@ -200,4 +230,15 @@ TitheStreet14_MapEvents:
 	object_event 12, 20, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer3, -1
 	object_event 17, 20, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer4, -1
 	object_event 23, 14, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer5, -1
+
+
+TitheStreet14HermitMid:
+	text_far HC_WE_Tithe_Mid_06
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheStreet14HermitLate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
 

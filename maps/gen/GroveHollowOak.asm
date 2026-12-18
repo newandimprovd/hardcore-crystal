@@ -124,8 +124,24 @@ GroveHollowOakHermit0:
 .Done:
 	writetext GroveHollowOakHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveHollowOakHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHollowOakHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveHollowOakHermit0NoRoomText
@@ -167,10 +183,12 @@ GroveHollowOakHermit0AfterText:
 	done
 
 GroveHollowOakHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "A stone would"
+	line "carry less. Drop"
+	para "something and come"
+	line "back. I'll be"
+	para "here. The seasons"
+	line "are in no hurry."
 	done
 
 GroveHollowOakHermit1:
@@ -198,8 +216,24 @@ GroveHollowOakHermit1:
 .Done:
 	writetext GroveHollowOakHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveHollowOakHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHollowOakHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveHollowOakHermit1NoRoomText
@@ -243,10 +277,12 @@ GroveHollowOakHermit1AfterText:
 	done
 
 GroveHollowOakHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "That pack is"
+	line "heavy. It will"
+	para "teach you the"
+	line "Wheel the hard"
+	para "way. It'll keep. I"
+	line "keep. We're alike."
 	done
 
 GroveHollowOakBALL0:
@@ -256,7 +292,27 @@ GroveHollowOakBALL1:
 	itemball HYPER_POTION
 
 GroveHollowOakSign:
-	jumptext GroveHollowOakSignText
+	opentext
+	writetext GroveHollowOakSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHollowOakSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHollowOakSignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHollowOakSignText:
 	text "THE HOLLOW OAK."
@@ -265,7 +321,27 @@ GroveHollowOakSignText:
 	done
 
 GroveHollowOakPlaque:
-	jumptext GroveHollowOakPlaqueText
+	opentext
+	writetext GroveHollowOakPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHollowOakPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHollowOakPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHollowOakPlaqueText:
 	text "Carved into the"
@@ -303,4 +379,44 @@ GroveHollowOak_MapEvents:
 	object_event 42, 44, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHollowOakHermit1, -1
 	object_event 11, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveHollowOakBALL0, EVENT_GEN_GROVE_HOLLOW_OAK_BALL0
 	object_event 44, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveHollowOakBALL1, EVENT_GEN_GROVE_HOLLOW_OAK_BALL1
+
+
+GroveHollowOakHermit0AfterMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveHollowOakHermit0AfterLate:
+	text_far HC_WE_Grove_Late_07
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
+
+
+GroveHollowOakHermit1AfterMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveHollowOakHermit1AfterLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
+
+
+GroveHollowOakSignMid:
+	text_far HC_WS_Grove_Mid_05
+	text_end
+
+GroveHollowOakSignLate:
+	text_far HC_WS_Grove_Late_00
+	text_end
+
+
+GroveHollowOakPlaqueMid:
+	text_far HC_WS_Grove_Mid_01
+	text_end
+
+GroveHollowOakPlaqueLate:
+	text_far HC_WS_Grove_Late_03
+	text_end
 

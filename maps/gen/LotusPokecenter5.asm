@@ -12,7 +12,28 @@ LotusPokecenter5NurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusPokecenter5Npc0Script:
-	jumptextfaceplayer LotusPokecenter5Npc0Text
+	faceplayer
+	opentext
+	writetext LotusPokecenter5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPokecenter5Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPokecenter5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusPokecenter5Npc0Text:
 	text "The nurse erased"
@@ -38,4 +59,15 @@ LotusPokecenter5_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5Npc0Script, -1
+
+
+LotusPokecenter5Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_03
+	text_far HC_WR_Lotus_Mid_lifeguard_02
+	text_end
+
+LotusPokecenter5Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_lifeguard_03
+	text_end
 

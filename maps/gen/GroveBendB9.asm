@@ -10,7 +10,28 @@ GroveBendB9Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_B9_HIDDEN
 
 GroveBendB9Hermit:
-	jumptextfaceplayer GroveBendB9HermitText
+	faceplayer
+	opentext
+	writetext GroveBendB9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendB9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendB9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendB9HermitText:
 	text "Everyone here is"
@@ -33,4 +54,15 @@ GroveBendB9_MapEvents:
 
 	def_object_events
 	object_event 12, 24, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
+
+
+GroveBendB9HermitMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveBendB9HermitLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

@@ -17,7 +17,28 @@ GrovePlaza2_MapScripts:
 	def_callbacks
 
 GrovePlaza2DebateA:
-	jumptextfaceplayer GrovePlaza2DebateAText
+	faceplayer
+	opentext
+	writetext GrovePlaza2DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2DebateAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2DebateALate
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2DebateAText:
 	text "Is it ethical to"
@@ -28,7 +49,28 @@ GrovePlaza2DebateAText:
 	done
 
 GrovePlaza2DebateB:
-	jumptextfaceplayer GrovePlaza2DebateBText
+	faceplayer
+	opentext
+	writetext GrovePlaza2DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2DebateBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2DebateBText:
 	text "They watch us"
@@ -55,8 +97,24 @@ GrovePlaza2Giver:
 .Done:
 	writetext GrovePlaza2GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GrovePlaza2GiverAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GrovePlaza2GiverNoRoomText
@@ -83,13 +141,38 @@ GrovePlaza2GiverAfterText:
 	done
 
 GrovePlaza2GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "No room in your"
+	line "bag. The valleys"
+	para "have a rule about"
+	line "hoarding. Walk off"
+	para "some weight. Walk"
+	line "the Wheel. Return"
+	para "lighter."
 	done
 
 GrovePlaza2Persona1:
-	jumptextfaceplayer GrovePlaza2Persona1Text
+	faceplayer
+	opentext
+	writetext GrovePlaza2Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Persona1Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2Persona1Text:
 	text "GREG: That"
@@ -101,7 +184,28 @@ GrovePlaza2Persona1Text:
 	done
 
 GrovePlaza2Persona2:
-	jumptextfaceplayer GrovePlaza2Persona2Text
+	faceplayer
+	opentext
+	writetext GrovePlaza2Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Persona2Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2Persona2Text:
 	text "MAMA FERN: The"
@@ -111,7 +215,28 @@ GrovePlaza2Persona2Text:
 	done
 
 GrovePlaza2Persona4:
-	jumptextfaceplayer GrovePlaza2Persona4Text
+	faceplayer
+	opentext
+	writetext GrovePlaza2Persona4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Persona4Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Persona4Late
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2Persona4Text:
 	text "OLD HAZEL: I"
@@ -123,7 +248,28 @@ GrovePlaza2Persona4Text:
 	done
 
 GrovePlaza2Persona6:
-	jumptextfaceplayer GrovePlaza2Persona6Text
+	faceplayer
+	opentext
+	writetext GrovePlaza2Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Persona6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2Persona6Text:
 	text "SKEPTIC MORROW: A"
@@ -134,7 +280,28 @@ GrovePlaza2Persona6Text:
 	done
 
 GrovePlaza2Townie5:
-	jumptextfaceplayer GrovePlaza2Townie5Text
+	faceplayer
+	opentext
+	writetext GrovePlaza2Townie5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Townie5Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Townie5Late
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2Townie5Text:
 	text "Everyone here is"
@@ -146,7 +313,28 @@ GrovePlaza2Townie5Text:
 	done
 
 GrovePlaza2Townie6:
-	jumptextfaceplayer GrovePlaza2Townie6Text
+	faceplayer
+	opentext
+	writetext GrovePlaza2Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Townie6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 GrovePlaza2Townie6Text:
 	text "The Heart of the"
@@ -265,8 +453,24 @@ GrovePlaza2Duel:
 .After:
 	writetext GrovePlaza2DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GrovePlaza2DuelAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext GrovePlaza2DuelNoText
@@ -294,9 +498,11 @@ GrovePlaza2DuelBeatenText:
 	done
 
 GrovePlaza2DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "A winner's gift."
+	line "The Wheel gives,"
+	para "the Wheel takes. A"
+	line "fair trade. Skill"
+	para "for a thing."
 	done
 
 GrovePlaza2DuelAfterText:
@@ -306,15 +512,23 @@ GrovePlaza2DuelAfterText:
 	done
 
 GrovePlaza2DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Fine. Think it"
+	line "over by the fire."
+	para "A stone will tell"
+	line "me when you"
+	para "return."
 	done
 
 GrovePlaza2DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "Full already."
+	line "Spring would say"
+	para "give. Winter would"
+	line "say keep. I say"
+	para "empty. It's not"
+	line "going anywhere."
+	para "Neither am I."
+	line "We're sitters"
+	para "today."
 	done
 
 GrovePlaza2_MapEvents:
@@ -355,4 +569,106 @@ GrovePlaza2_MapEvents:
 	object_event 32, 13, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Townie6, -1
 	object_event 17, 26, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Rival2RivalScript, EVENT_NAMED_RIVAL2_DONE
 	object_event  4, 19, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Duel, -1
+
+
+GrovePlaza2DebateAMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_bather_01
+	text_end
+
+GrovePlaza2DebateALate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_bather_01
+	text_end
+
+
+GrovePlaza2DebateBMid:
+	text_far HC_WE_Grove_Mid_01
+	text_far HC_WR_Grove_Mid_hippie_03
+	text_end
+
+GrovePlaza2DebateBLate:
+	text_far HC_WE_Grove_Late_13
+	text_far HC_WR_Grove_Late_hippie_01
+	text_end
+
+
+GrovePlaza2Persona1Mid:
+	text_far HC_WE_Grove_Mid_09
+	text_end
+
+GrovePlaza2Persona1Late:
+	text_far HC_WE_Grove_Late_01
+	text_end
+
+
+GrovePlaza2Persona2Mid:
+	text_far HC_WE_Grove_Mid_07
+	text_end
+
+GrovePlaza2Persona2Late:
+	text_far HC_WE_Grove_Late_07
+	text_end
+
+
+GrovePlaza2Persona4Mid:
+	text_far HC_WE_Grove_Mid_08
+	text_end
+
+GrovePlaza2Persona4Late:
+	text_far HC_WE_Grove_Late_05
+	text_end
+
+
+GrovePlaza2Persona6Mid:
+	text_far HC_WE_Grove_Mid_04
+	text_end
+
+GrovePlaza2Persona6Late:
+	text_far HC_WE_Grove_Late_14
+	text_end
+
+
+GrovePlaza2Townie5Mid:
+	text_far HC_WE_Grove_Mid_10
+	text_far HC_WR_Grove_Mid_kid_00
+	text_end
+
+GrovePlaza2Townie5Late:
+	text_far HC_WE_Grove_Late_11
+	text_far HC_WR_Grove_Late_kid_00
+	text_end
+
+
+GrovePlaza2Townie6Mid:
+	text_far HC_WE_Grove_Mid_15
+	text_far HC_WR_Grove_Mid_kid_02
+	text_end
+
+GrovePlaza2Townie6Late:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_kid_02
+	text_end
+
+
+GrovePlaza2GiverAfterMid:
+	text_far HC_WE_Grove_Mid_13
+	text_far HC_WR_Grove_Mid_forager_01
+	text_end
+
+GrovePlaza2GiverAfterLate:
+	text_far HC_WE_Grove_Late_03
+	text_far HC_WR_Grove_Late_forager_00
+	text_end
+
+
+GrovePlaza2DuelAfterMid:
+	text_far HC_WE_Grove_Mid_11
+	text_far HC_WR_Grove_Mid_hippie_01
+	text_end
+
+GrovePlaza2DuelAfterLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hippie_02
+	text_end
 

@@ -25,8 +25,24 @@ TitheRoadGiftHermit:
 .Done:
 	writetext TitheRoadGiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheRoadGiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRoadGiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheRoadGiftHermitNoRoomText
@@ -55,15 +71,37 @@ TitheRoadGiftHermitAfterText:
 	done
 
 TitheRoadGiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "That bag is"
+	line "stuffed like a"
+	para "collection plate."
+	line "I'm not going"
+	para "anywhere. The"
+	line "street won't let"
+	para "me."
 	done
 
 TitheRoadTipsSign:
-	jumptext TitheRoadTipsSignText
+	opentext
+	writetext TitheRoadTipsSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheRoadTipsSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRoadTipsSignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheRoadTipsSignText:
 	text "TRAINER TIPS. The"
@@ -123,23 +161,22 @@ TitheRoadAfterScript:
 	end
 
 TitheRoadTrainer0SeenText:
-	text "I don't hit"
-	line "people. I escort"
-	para "them into pain."
-	line "This way. Mind the"
-	para "tram, it's from"
-	line "1911 and won't"
-	para "stop for you."
+	text "Foucault says the"
+	line "prison makes the"
+	para "criminals it"
+	line "claims to cure. We"
+	para "keep his book on"
+	line "the desk as a"
+	para "mission statement,"
+	line "next to the horse."
 	done
 
 TitheRoadTrainer0BeatenText:
-	text "The strange thing"
-	line "is I feel nothing."
-	para "I assumed the"
-	line "pension would be"
-	para "in there"
-	line "somewhere, in 1974"
-	para "or 2031."
+	text "I forgive you. It"
+	line "is in the manual."
+	para "Page forty. It is"
+	line "the only page I"
+	para "read."
 	done
 
 TitheRoadTrainer0AfterText:
@@ -206,22 +243,24 @@ TitheRoadTrainer1:
 	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadTrainer1AfterScript
 
 TitheRoadTrainer2SeenText:
-	text "I seize your"
-	line "property in"
-	para "Lowtown time and"
-	line "write the receipt"
-	para "in Midtown time."
-	line "The receipt is"
-	para "dated before I met"
-	line "you. Very clean."
+	text "Corruption is"
+	line "tradition. My"
+	para "grandfather took"
+	line "envelopes from the"
+	para "gas company. My"
+	line "son takes them"
+	para "from the glass. We"
+	line "call it"
+	para "continuity."
 	done
 
 TitheRoadTrainer2BeatenText:
-	text "I always wondered"
-	line "who would arrest"
-	para "me. It's a relief"
-	line "to find out it's"
-	para "weather."
+	text "There's a body in"
+	line "the alley. It's"
+	para "mine. File it"
+	line "under unsolved."
+	para "It's very"
+	line "solvable."
 	done
 
 TitheRoadTrainer2AfterText:
@@ -390,4 +429,24 @@ TitheRoad_MapEvents:
 	object_event 21, 20, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer3, -1
 	object_event 18, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer4, -1
 	object_event 23, 14, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer5, -1
+
+
+TitheRoadGiftHermitAfterMid:
+	text_far HC_WE_Tithe_Mid_01
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheRoadGiftHermitAfterLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
+
+
+TitheRoadTipsSignMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TitheRoadTipsSignLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
 

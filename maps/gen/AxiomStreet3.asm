@@ -13,7 +13,28 @@ AxiomStreet3Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET3_HIDDEN
 
 AxiomStreet3Hermit:
-	jumptextfaceplayer AxiomStreet3HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet3HermitText:
 	text "I keep a plant. It"
@@ -37,15 +58,12 @@ AxiomStreet3AfterScript:
 	end
 
 AxiomStreet3Trainer0SeenText:
-	text "This ward holds"
-	line "three centuries of"
-	para "ill. The legacy"
-	line "ones whisper to"
-	para "saints. The"
-	line "prospective ones"
-	para "whisper to apps. I"
-	line "just wheel them"
-	para "out."
+	text "I have no beds. I"
+	line "have a long"
+	para "hallway and a"
+	line "system of"
+	para "kindness. Both are"
+	line "ending."
 	done
 
 AxiomStreet3Trainer0BeatenText:
@@ -77,38 +95,41 @@ AxiomStreet3Trainer0:
 	trainer U_WARDBOT, 130, EVENT_GEN_AXIOM_STREET3_0, AxiomStreet3Trainer0SeenText, AxiomStreet3Trainer0BeatenText, 0, AxiomStreet3Trainer0AfterScript
 
 AxiomStreet3Trainer1SeenText:
-	text "Union efficiency"
-	line "is kindness. The"
-	para "Union therefore"
-	line "intends to be"
-	para "extremely kind to"
-	line "you, starting now."
+	text "Skew detected in"
+	line "aisle three."
+	para "Everything is"
+	line "calm. A man from"
+	para "1957 is buying a"
+	line "toaster that has"
+	para "not been invented."
 	done
 
 AxiomStreet3Trainer1BeatenText:
-	text "Unit damaged. I"
-	line "regret to inform"
-	para "you that I regret"
-	line "nothing."
+	text "Please recycle me."
+	line "I would like to"
+	para "become a lamp"
+	line "again."
 	done
 
 AxiomStreet3Trainer1:
 	trainer U_BOT, 131, EVENT_GEN_AXIOM_STREET3_1, AxiomStreet3Trainer1SeenText, AxiomStreet3Trainer1BeatenText, 0, AxiomStreet3AfterScript
 
 AxiomStreet3Trainer2SeenText:
-	text "I am Grade C. My"
-	line "sister is Grade A."
-	para "We are not allowed"
-	line "to share a bench."
-	para "We share the"
-	line "shadow of one."
+	text "I work the Union"
+	line "loom, nine to nine"
+	para "in both timelines."
+	line "The skew gives us"
+	para "an extra hour. It"
+	line "is the only gift I"
+	para "have received."
 	done
 
 AxiomStreet3Trainer2BeatenText:
-	text "Tell my sister I"
-	line "fought. Tell her I"
-	para "fought in the"
-	line "wrong shift."
+	text "Look after the"
+	line "mop. It has served"
+	para "longer than I"
+	line "have. It is a"
+	para "Grade A mop."
 	done
 
 AxiomStreet3Trainer2AfterText:
@@ -134,22 +155,23 @@ AxiomStreet3Trainer2:
 	trainer U_SERFF, 128, EVENT_GEN_AXIOM_STREET3_2, AxiomStreet3Trainer2SeenText, AxiomStreet3Trainer2BeatenText, 0, AxiomStreet3Trainer2AfterScript
 
 AxiomStreet3Trainer3SeenText:
-	text "Please hold still."
-	line "Your sentence is"
-	para "being calculated."
-	line "It is eleven"
-	para "years, or eleven"
-	line "minutes, depending"
-	para "on how this goes."
+	text "I am authorised to"
+	line "use proportionate"
+	para "force."
+	line "Proportionate to"
+	para "what is under"
+	line "review."
+	para "Proportionate to"
+	line "you is"
+	para "considerable."
 	done
 
 AxiomStreet3Trainer3BeatenText:
-	text "Please do not"
-	line "recycle me. I had"
-	para "a dog in a"
-	line "previous firmware."
-	para "I would like to"
-	line "see him."
+	text "Backup unit"
+	line "requested. Backup"
+	para "unit declined."
+	line "Backup unit says"
+	para "it is on a break."
 	done
 
 AxiomStreet3Trainer3AfterText:
@@ -181,11 +203,12 @@ AxiomStreet3Trainer4SeenText:
 	done
 
 AxiomStreet3Trainer4BeatenText:
-	text "I am not angry. I"
-	line "am Grade C. Grade"
-	para "C does not get"
-	line "angry. It gets"
-	para "reassigned."
+	text "I will wash the"
+	line "floor after. I"
+	para "always do. It is"
+	line "the one thing in"
+	para "this city that"
+	line "stays clean."
 	done
 
 AxiomStreet3Trainer4AfterText:
@@ -208,19 +231,19 @@ AxiomStreet3Trainer4:
 	trainer U_SERFF, 129, EVENT_GEN_AXIOM_STREET3_4, AxiomStreet3Trainer4SeenText, AxiomStreet3Trainer4BeatenText, 0, AxiomStreet3Trainer4AfterScript
 
 AxiomStreet3Trainer5SeenText:
-	text "I never wanted to"
-	line "be a mad doctor."
-	para "The Union had no"
-	line "opening for a sane"
-	para "one."
+	text "I have discovered"
+	line "a new organ. It"
+	para "has no function. I"
+	line "have named it"
+	para "after myself. It"
+	line "is not"
+	para "recommended."
 	done
 
 AxiomStreet3Trainer5BeatenText:
-	text "I should have used"
-	line "a different"
-	para "species. I mean on"
-	line "myself. I mean it"
-	para "was hypothetical."
+	text "Take my toolbox."
+	line "Be careful with"
+	para "the one that hums."
 	done
 
 AxiomStreet3Trainer5AfterText:
@@ -243,22 +266,22 @@ AxiomStreet3Trainer5:
 	trainer U_MADDOC, 131, EVENT_GEN_AXIOM_STREET3_5, AxiomStreet3Trainer5SeenText, AxiomStreet3Trainer5BeatenText, 0, AxiomStreet3Trainer5AfterScript
 
 AxiomStreet3Trainer6SeenText:
-	text "I am a Class Two"
-	line "enforcement unit."
-	para "I run on gratitude"
-	line "and low grade"
-	para "coolant. You are"
-	line "about to"
-	para "experience both."
+	text "Citizen, this is a"
+	line "polite arrest. If"
+	para "it were an"
+	line "impolite arrest"
+	para "you would already"
+	line "be in custody."
+	para "Please be"
+	line "flattered."
 	done
 
 AxiomStreet3Trainer6BeatenText:
-	text "My last log reads,"
-	line "It was an honour."
-	para "Please delete the"
-	line "word honour. It is"
-	para "not in my"
-	line "vocabulary."
+	text "Do not forget to"
+	line "file the incident."
+	para "Forms are in the"
+	line "lobby. The lobby"
+	para "is closed."
 	done
 
 AxiomStreet3Trainer6AfterText:
@@ -303,4 +326,15 @@ AxiomStreet3_MapEvents:
 	object_event 20, 13, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer4, -1
 	object_event 14, 15, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer5, -1
 	object_event 14, 10, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer6, -1
+
+
+AxiomStreet3HermitMid:
+	text_far HC_WE_Axiom_Mid_04
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet3HermitLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

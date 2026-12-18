@@ -10,7 +10,28 @@ GroveBendB15Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_BEND_B15_HIDDEN
 
 GroveBendB15Hermit:
-	jumptextfaceplayer GroveBendB15HermitText
+	faceplayer
+	opentext
+	writetext GroveBendB15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendB15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendB15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendB15HermitText:
 	text "I tried to hunt a"
@@ -33,4 +54,15 @@ GroveBendB15_MapEvents:
 
 	def_object_events
 	object_event  8,  4, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB15Hermit, -1
+
+
+GroveBendB15HermitMid:
+	text_far HC_WE_Grove_Mid_11
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveBendB15HermitLate:
+	text_far HC_WE_Grove_Late_12
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

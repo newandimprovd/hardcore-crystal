@@ -7,7 +7,28 @@ AxiomBendB9_MapScripts:
 	def_callbacks
 
 AxiomBendB9Hermit:
-	jumptextfaceplayer AxiomBendB9HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendB9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendB9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendB9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendB9HermitText:
 	text "The state counts"
@@ -29,4 +50,15 @@ AxiomBendB9_MapEvents:
 
 	def_object_events
 	object_event 21, 16, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
+
+
+AxiomBendB9HermitMid:
+	text_far HC_WE_Axiom_Mid_13
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomBendB9HermitLate:
+	text_far HC_WE_Axiom_Late_10
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

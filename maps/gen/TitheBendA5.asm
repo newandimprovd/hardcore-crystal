@@ -7,7 +7,28 @@ TitheBendA5_MapScripts:
 	def_callbacks
 
 TitheBendA5Hermit:
-	jumptextfaceplayer TitheBendA5HermitText
+	faceplayer
+	opentext
+	writetext TitheBendA5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendA5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendA5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendA5HermitText:
 	text "If you meet the"
@@ -28,4 +49,15 @@ TitheBendA5_MapEvents:
 
 	def_object_events
 	object_event  3, 17, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA5Hermit, -1
+
+
+TitheBendA5HermitMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheBendA5HermitLate:
+	text_far HC_WE_Tithe_Late_12
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
 

@@ -8,7 +8,21 @@ DisGate_MapScripts:
 	def_callbacks
 
 DisGateNpc0Script:
-	jumptextfaceplayer DisGateNpc0Text
+	faceplayer
+	opentext
+	writetext DisGateNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisGateNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisGateNpc0Text:
 	text "Abandon all hope,"
@@ -34,4 +48,10 @@ DisGate_MapEvents:
 
 	def_object_events
 	object_event  0,  4, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisGateNpc0Script, -1
+
+
+DisGateNpc0ScriptLate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_warden_03
+	text_end
 

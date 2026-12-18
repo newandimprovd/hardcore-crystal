@@ -15,7 +15,28 @@ TitheMart6ClerkScript:
 	end
 
 TitheMart6Npc0Script:
-	jumptextfaceplayer TitheMart6Npc0Text
+	faceplayer
+	opentext
+	writetext TitheMart6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheMart6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheMart6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheMart6Npc0Text:
 	text "The clerk blessed"
@@ -39,4 +60,15 @@ TitheMart6_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheMart6ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheMart6Npc0Script, -1
+
+
+TitheMart6Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_04
+	text_far HC_WR_Tithe_Mid_street_00
+	text_end
+
+TitheMart6Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_11
+	text_far HC_WR_Tithe_Late_street_01
+	text_end
 

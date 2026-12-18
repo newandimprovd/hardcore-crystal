@@ -123,8 +123,24 @@ TitheAlmsCellarHermit0:
 .Done:
 	writetext TitheAlmsCellarHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheAlmsCellarHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmsCellarHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheAlmsCellarHermit0NoRoomText
@@ -163,10 +179,12 @@ TitheAlmsCellarHermit0AfterText:
 	done
 
 TitheAlmsCellarHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Full again. You"
+	line "collect like a"
+	para "Cathar landlord."
+	line "Go on, drop"
+	para "something. The"
+	line "gutter is hungry."
 	done
 
 TitheAlmsCellarHermit1:
@@ -194,8 +212,24 @@ TitheAlmsCellarHermit1:
 .Done:
 	writetext TitheAlmsCellarHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheAlmsCellarHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmsCellarHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheAlmsCellarHermit1NoRoomText
@@ -235,10 +269,14 @@ TitheAlmsCellarHermit1AfterText:
 	done
 
 TitheAlmsCellarHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "You can't carry"
+	line "another thing. The"
+	para "Overlap would take"
+	line "it, but I"
+	para "wouldn't. The gift"
+	line "will wait. It's"
+	para "very patient. It's"
+	line "from before."
 	done
 
 TitheAlmsCellarBALL0:
@@ -248,7 +286,27 @@ TitheAlmsCellarBALL1:
 	itemball SUPER_POTION
 
 TitheAlmsCellarSign:
-	jumptext TitheAlmsCellarSignText
+	opentext
+	writetext TitheAlmsCellarSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheAlmsCellarSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmsCellarSignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheAlmsCellarSignText:
 	text "THE ALMS CELLAR."
@@ -258,7 +316,27 @@ TitheAlmsCellarSignText:
 	done
 
 TitheAlmsCellarPlaque:
-	jumptext TitheAlmsCellarPlaqueText
+	opentext
+	writetext TitheAlmsCellarPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheAlmsCellarPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheAlmsCellarPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 TitheAlmsCellarPlaqueText:
 	text "Chalk on the wall,"
@@ -299,4 +377,44 @@ TitheAlmsCellar_MapEvents:
 	object_event 36,  8, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheAlmsCellarHermit1, -1
 	object_event 43, 43, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheAlmsCellarBALL0, EVENT_GEN_TITHE_ALMS_CELLAR_BALL0
 	object_event 30, 47, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheAlmsCellarBALL1, EVENT_GEN_TITHE_ALMS_CELLAR_BALL1
+
+
+TitheAlmsCellarHermit0AfterMid:
+	text_far HC_WE_Tithe_Mid_11
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheAlmsCellarHermit0AfterLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
+
+
+TitheAlmsCellarHermit1AfterMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheAlmsCellarHermit1AfterLate:
+	text_far HC_WE_Tithe_Late_12
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
+
+
+TitheAlmsCellarSignMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TitheAlmsCellarSignLate:
+	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TitheAlmsCellarPlaqueMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TitheAlmsCellarPlaqueLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
 

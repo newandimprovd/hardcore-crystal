@@ -15,7 +15,28 @@ AxiomMart7ClerkScript:
 	end
 
 AxiomMart7Npc0Script:
-	jumptextfaceplayer AxiomMart7Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomMart7Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomMart7Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomMart7Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomMart7Npc0Text:
 	text "The clerk is a"
@@ -38,4 +59,15 @@ AxiomMart7_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomMart7ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomMart7Npc0Script, -1
+
+
+AxiomMart7Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_06
+	text_far HC_WR_Axiom_Mid_enforcer_01
+	text_end
+
+AxiomMart7Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_11
+	text_far HC_WR_Axiom_Late_enforcer_02
+	text_end
 

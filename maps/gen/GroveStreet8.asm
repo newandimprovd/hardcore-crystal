@@ -10,7 +10,28 @@ GroveStreet8Pickup:
 	itemball ETHER
 
 GroveStreet8Hermit:
-	jumptextfaceplayer GroveStreet8HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet8HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet8HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet8HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet8HermitText:
 	text "There is no"
@@ -47,108 +68,117 @@ GroveStreet8Trainer0SeenText:
 	done
 
 GroveStreet8Trainer0BeatenText:
-	text "Ow ow ow. Sorry."
-	line "Ow."
+	text "I'll see you on"
+	line "the other side."
+	para "The other side of"
+	line "what, I don't"
+	para "know. There's a"
+	line "lot of sides."
 	done
 
 GroveStreet8Trainer0:
 	trainer G_FLOWERKID, 131, EVENT_GEN_GROVE_STREET8_0, GroveStreet8Trainer0SeenText, GroveStreet8Trainer0BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer1SeenText:
-	text "Fishing is"
-	line "patience. In this"
-	para "world patience"
-	line "takes about two"
-	para "seasons. I've"
-	line "learned to do it"
-	para "in one."
+	text "I fish the Summer"
+	line "Valley river at"
+	para "noon and the same"
+	line "river in the"
+	para "Winter Valley at"
+	line "midnight. Same"
+	para "fish. It's started"
+	line "to recognise my"
+	para "hook."
 	done
 
 GroveStreet8Trainer1BeatenText:
-	text "They said violence"
-	line "was a bourgeois"
-	para "habit. I'd like to"
-	line "speak to the"
-	para "bourgeoisie."
+	text "Throw me back. I'm"
+	line "too small to keep"
+	para "and too stubborn"
+	line "to stay down."
 	done
 
 GroveStreet8Trainer1:
 	trainer G_ANGLER, 130, EVENT_GEN_GROVE_STREET8_1, GroveStreet8Trainer1SeenText, GroveStreet8Trainer1BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer2SeenText:
-	text "I knew your"
-	line "grandmother. In"
-	para "some valley, in"
-	line "some year. She had"
-	para "a nice laugh and a"
-	line "very small knife."
+	text "I baked bread in"
+	line "the Summer Valley"
+	para "and ate it in"
+	line "Winter. It's still"
+	para "warm. That's the"
+	line "Commune for you."
+	para "Do you want a"
+	line "slice before I"
+	para "flatten you?"
 	done
 
 GroveStreet8Trainer2BeatenText:
-	text "Fine. I've"
-	line "outlived worse."
-	para "I'll just outlive"
-	line "this a little"
-	para "less."
+	text "Tell the"
+	line "grandchildren I"
+	para "went out like a"
+	line "mammoth. Loud, and"
+	para "hard to carry."
 	done
 
 GroveStreet8Trainer2:
 	trainer G_GRANNY, 130, EVENT_GEN_GROVE_STREET8_2, GroveStreet8Trainer2SeenText, GroveStreet8Trainer2BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer3SeenText:
-	text "The weather is the"
-	line "only thing I fear."
-	para "A fierce wind is a"
-	line "very honest"
-	para "critic."
+	text "I left the city"
+	line "because I was"
+	para "tired of pockets."
+	line "A man with pockets"
+	para "has things to"
+	line "hide. A man"
+	para "without them is"
+	line "just a man."
 	done
 
 GroveStreet8Trainer3BeatenText:
-	text "Cover my face. The"
-	line "rest of me doesn't"
-	para "mind."
+	text "Fine. Take my"
+	line "boots. They were"
+	para "the only thing I"
+	line "was wearing."
 	done
 
 GroveStreet8Trainer3:
 	trainer G_NATURISTM, 129, EVENT_GEN_GROVE_STREET8_3, GroveStreet8Trainer3SeenText, GroveStreet8Trainer3BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer4SeenText:
-	text "Eleven kinds of"
-	line "bird nest in the"
-	para "Long Dusk. I'd"
-	line "like to count them"
-	para "before it ends. It"
-	line "never ends. I've"
-	para "counted them"
-	line "nineteen times."
+	text "The birds from"
+	line "after have bigger"
+	para "beaks and no fear"
+	line "of us. I find that"
+	para "honest."
 	done
 
 GroveStreet8Trainer4BeatenText:
-	text "That was a very"
-	line "honest fight."
-	para "Honestly, I hated"
-	line "it."
+	text "My binoculars"
+	line "cracked. I can see"
+	para "everything now."
+	line "It's rather"
+	para "unkind."
 	done
 
 GroveStreet8Trainer4:
 	trainer G_BIRDER, 132, EVENT_GEN_GROVE_STREET8_4, GroveStreet8Trainer4SeenText, GroveStreet8Trainer4BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer5SeenText:
-	text "People from before"
-	line "stare. People from"
-	para "after don't look"
-	line "up from their"
-	para "talking stones. I"
-	line "prefer the"
-	para "staring. It's an"
-	line "honest hobby."
+	text "Clothes are a"
+	line "costume from the"
+	para "tithe folk. We"
+	line "wear weather."
+	para "Today it's a light"
+	line "drizzle and a"
+	para "decent breeze."
 	done
 
 GroveStreet8Trainer5BeatenText:
-	text "Cover me with the"
-	line "cloak. Not for"
-	para "shame. It's cold"
-	line "where I'm going."
+	text "A fine fight. It's"
+	line "good to be seen."
+	para "It's even better"
+	line "to be seen losing."
 	done
 
 GroveStreet8Trainer5:
@@ -173,4 +203,15 @@ GroveStreet8_MapEvents:
 	object_event 19, 20, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer3, -1
 	object_event 12, 14, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer4, -1
 	object_event 17, 14, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer5, -1
+
+
+GroveStreet8HermitMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveStreet8HermitLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

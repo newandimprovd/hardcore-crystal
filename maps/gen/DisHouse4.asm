@@ -9,7 +9,21 @@ DisHouse4_MapScripts:
 	def_callbacks
 
 DisHouse4Npc0Script:
-	jumptextfaceplayer DisHouse4Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse4Npc0Text:
 	text "My husband is in"
@@ -21,7 +35,21 @@ DisHouse4Npc0Text:
 	done
 
 DisHouse4Npc1Script:
-	jumptextfaceplayer DisHouse4Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse4Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse4Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse4Npc1Text:
 	text "I make soup out of"
@@ -46,4 +74,16 @@ DisHouse4_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse4Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse4Npc1Script, -1
+
+
+DisHouse4Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_15
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisHouse4Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_19
+	text_far HC_WR_Dis_Late_imp_01
+	text_end
 

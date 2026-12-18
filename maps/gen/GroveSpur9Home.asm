@@ -8,7 +8,28 @@ GroveSpur9Home_MapScripts:
 	def_callbacks
 
 GroveSpur9HomeNpc0Script:
-	jumptextfaceplayer GroveSpur9HomeNpc0Text
+	faceplayer
+	opentext
+	writetext GroveSpur9HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur9HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur9HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur9HomeNpc0Text:
 	text "The tea is"
@@ -31,4 +52,15 @@ GroveSpur9Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveSpur9HomeNpc0Script, -1
+
+
+GroveSpur9HomeNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_10
+	text_far HC_WR_Grove_Mid_elder_00
+	text_end
+
+GroveSpur9HomeNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_15
+	text_far HC_WR_Grove_Late_elder_01
+	text_end
 

@@ -10,7 +10,21 @@ DisBendB7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_BEND_B7_HIDDEN
 
 DisBendB7Hermit:
-	jumptextfaceplayer DisBendB7HermitText
+	faceplayer
+	opentext
+	writetext DisBendB7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendB7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendB7HermitText:
 	text "The ice here is"
@@ -32,4 +46,10 @@ DisBendB7_MapEvents:
 
 	def_object_events
 	object_event 20, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB7Hermit, -1
+
+
+DisBendB7HermitLate:
+	text_far HC_WE_Dis_Late_04
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

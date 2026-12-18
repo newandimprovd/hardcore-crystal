@@ -12,7 +12,28 @@ LotusStreet8PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusStreet8PokecenterNpc0Script:
-	jumptextfaceplayer LotusStreet8PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext LotusStreet8PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet8PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet8PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet8PokecenterNpc0Text:
 	text "I wanted to be"
@@ -34,4 +55,15 @@ LotusStreet8Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterNpc0Script, -1
+
+
+LotusStreet8PokecenterNpc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_06
+	text_far HC_WR_Lotus_Mid_lifeguard_00
+	text_end
+
+LotusStreet8PokecenterNpc0ScriptLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_lifeguard_01
+	text_end
 

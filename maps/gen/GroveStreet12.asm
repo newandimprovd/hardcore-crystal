@@ -13,7 +13,28 @@ GroveStreet12Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET12_HIDDEN
 
 GroveStreet12Hermit:
-	jumptextfaceplayer GroveStreet12HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet12HermitText:
 	text "The ancestors"
@@ -36,21 +57,21 @@ GroveStreet12AfterScript:
 	end
 
 GroveStreet12Trainer0SeenText:
-	text "I raised nine"
-	line "children in three"
-	para "seasons. The"
-	line "valleys made it"
-	para "easy. The valleys"
-	line "did not make them"
-	para "polite."
+	text "I knew your"
+	line "grandmother. In"
+	para "some valley, in"
+	line "some year. She had"
+	para "a nice laugh and a"
+	line "very small knife."
 	done
 
 GroveStreet12Trainer0BeatenText:
-	text "There's a feast"
-	line "tonight. Eat"
-	para "something. Eat me,"
-	line "if it comes to"
-	para "that."
+	text "I saw this coming"
+	line "from a long way"
+	para "off. Longer than"
+	line "you'd think. I'm"
+	para "not a quick"
+	line "walker."
 	done
 
 GroveStreet12Trainer0:
@@ -66,107 +87,113 @@ GroveStreet12Trainer1SeenText:
 	done
 
 GroveStreet12Trainer1BeatenText:
-	text "The stones have"
-	line "been telling me to"
-	para "sit this one out."
-	line "I don't speak"
-	para "stone."
+	text "Hit it. Hit the"
+	line "drum. Please. One"
+	para "more."
 	done
 
 GroveStreet12Trainer1:
 	trainer G_DRUMMER, 129, EVENT_GEN_GROVE_STREET12_1, GroveStreet12Trainer1SeenText, GroveStreet12Trainer1BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer2SeenText:
-	text "I came to the"
-	line "Grove to find"
-	para "peace. FINNEGAN"
-	line "found me first."
-	para "Take my hand. Then"
-	line "my life."
+	text "The wind is on my"
+	line "side today. It's"
+	para "pushing from the"
+	line "east. That's the"
+	para "direction your"
+	line "defeat is coming"
+	para "from."
 	done
 
 GroveStreet12Trainer2BeatenText:
-	text "All things are"
-	line "shared. I hope you"
-	para "share the next one"
-	line "with a doctor."
+	text "I'll be at the"
+	line "stream. The stream"
+	para "doesn't judge. It"
+	line "only reflects."
 	done
 
 GroveStreet12Trainer2:
 	trainer G_NATURISTF, 133, EVENT_GEN_GROVE_STREET12_2, GroveStreet12Trainer2SeenText, GroveStreet12Trainer2BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer3SeenText:
-	text "I haven't worn a"
-	line "stitch since the"
-	para "Turn. The sun"
-	line "tells me I look"
-	para "wonderful. The sun"
-	line "is a liar."
+	text "Nobody in the"
+	line "Commune owns a"
+	para "pair of trousers."
+	line "A man from before"
+	para "tried to sell some"
+	line "for a flint. We"
+	para "gave him a berry."
 	done
 
 GroveStreet12Trainer3BeatenText:
-	text "That was a very"
-	line "unsustainable"
-	para "outcome."
+	text "A fair loss."
+	line "Nothing to take,"
+	para "nothing to hide,"
+	line "nothing to"
+	para "complain about."
 	done
 
 GroveStreet12Trainer3:
 	trainer G_NATURISTM, 130, EVENT_GEN_GROVE_STREET12_3, GroveStreet12Trainer3SeenText, GroveStreet12Trainer3BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer4SeenText:
-	text "The mushrooms"
-	line "don't show me the"
-	para "future. They show"
-	line "me every year at"
-	para "once, like a"
-	line "crowded room, and"
-	para "ask me to pick"
-	line "one."
+	text "I keep the Long"
+	line "Dusk. Without me"
+	para "it would fall into"
+	line "night, or into"
+	para "noon. I've"
+	line "forgotten which"
+	para "one I was warned"
+	line "about."
 	done
 
 GroveStreet12Trainer4BeatenText:
-	text "The spirits warned"
-	line "me. They said a"
-	para "stranger comes and"
-	line "ends the drum. I"
-	para "told them I'd"
-	line "handle it."
+	text "The drum is"
+	line "silent. I'd like"
+	para "it to stay that"
+	line "way, for a while."
 	done
 
 GroveStreet12Trainer4:
 	trainer G_SHAMAN, 130, EVENT_GEN_GROVE_STREET12_4, GroveStreet12Trainer4SeenText, GroveStreet12Trainer4BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer5SeenText:
-	text "We have a policy"
-	line "of radical"
-	para "acceptance. Which"
-	line "means I accept"
-	para "that you're going"
-	line "to lose."
+	text "My grandfather"
+	line "walked this trail"
+	para "with a flint"
+	line "knife. My grandson"
+	para "will walk it with"
+	line "a talking stone."
+	para "Same trail, same"
+	line "blisters."
 	done
 
 GroveStreet12Trainer5BeatenText:
-	text "I'll be in the hot"
-	line "spring crying."
-	para "Join me, or don't."
-	line "Both are valid."
+	text "My feet will"
+	line "remember this."
+	para "They remember"
+	line "everything."
 	done
 
 GroveStreet12Trainer5:
 	trainer G_HIKER, 137, EVENT_GEN_GROVE_STREET12_5, GroveStreet12Trainer5SeenText, GroveStreet12Trainer5BeatenText, 0, GroveStreet12AfterScript
 
 GroveStreet12Trainer6SeenText:
-	text "I'm technically on"
-	line "kitchen duty. But"
-	para "a fight is a kind"
-	line "of cooking."
+	text "I walk with a"
+	line "stick, a canteen"
+	para "and a stone that"
+	line "talks. The stone"
+	para "says the trail"
+	line "ahead is long and"
+	para "you're standing in"
+	line "it."
 	done
 
 GroveStreet12Trainer6BeatenText:
-	text "I trusted the"
-	line "mushroom. The"
-	para "mushroom said I'd"
-	line "win."
+	text "Down here the"
+	line "ground is warm."
+	para "Odd. I thought I'd"
+	line "be cold."
 	done
 
 GroveStreet12Trainer6:
@@ -193,4 +220,15 @@ GroveStreet12_MapEvents:
 	object_event 20, 17, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer4, -1
 	object_event 14, 11, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer5, -1
 	object_event 14,  6, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer6, -1
+
+
+GroveStreet12HermitMid:
+	text_far HC_WE_Grove_Mid_15
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet12HermitLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

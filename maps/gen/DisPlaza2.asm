@@ -7,7 +7,21 @@ DisPlaza2_MapScripts:
 	def_callbacks
 
 DisPlaza2DebateA:
-	jumptextfaceplayer DisPlaza2DebateAText
+	faceplayer
+	opentext
+	writetext DisPlaza2DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2DebateALate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2DebateAText:
 	text "It would have been"
@@ -19,7 +33,21 @@ DisPlaza2DebateAText:
 	done
 
 DisPlaza2DebateB:
-	jumptextfaceplayer DisPlaza2DebateBText
+	faceplayer
+	opentext
+	writetext DisPlaza2DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2DebateBText:
 	text "Then you're still"
@@ -46,8 +74,17 @@ DisPlaza2Giver:
 .Done:
 	writetext DisPlaza2GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza2GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisPlaza2GiverNoRoomText
@@ -76,13 +113,32 @@ DisPlaza2GiverAfterText:
 	done
 
 DisPlaza2GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "No room in that"
+	line "pack. The Queue is"
+	para "full of such"
+	line "people. I'll hold"
+	para "it till the"
+	line "Stillness ends."
+	para "Which is never. So"
+	line "I'll hold it."
 	done
 
 DisPlaza2Persona1:
-	jumptextfaceplayer DisPlaza2Persona1Text
+	faceplayer
+	opentext
+	writetext DisPlaza2Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2Persona1Text:
 	text "IMP SNIX: Hee hee."
@@ -94,7 +150,21 @@ DisPlaza2Persona1Text:
 	done
 
 DisPlaza2Persona2:
-	jumptextfaceplayer DisPlaza2Persona2Text
+	faceplayer
+	opentext
+	writetext DisPlaza2Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2Persona2Text:
 	text "FIRE EATER CINDER:"
@@ -105,7 +175,21 @@ DisPlaza2Persona2Text:
 	done
 
 DisPlaza2Persona4:
-	jumptextfaceplayer DisPlaza2Persona4Text
+	faceplayer
+	opentext
+	writetext DisPlaza2Persona4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Persona4Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2Persona4Text:
 	text "HAG BERTA: A"
@@ -118,7 +202,21 @@ DisPlaza2Persona4Text:
 	done
 
 DisPlaza2Persona6:
-	jumptextfaceplayer DisPlaza2Persona6Text
+	faceplayer
+	opentext
+	writetext DisPlaza2Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2Persona6Text:
 	text "JESTER JAPE: Why"
@@ -132,7 +230,21 @@ DisPlaza2Persona6Text:
 	done
 
 DisPlaza2Townie5:
-	jumptextfaceplayer DisPlaza2Townie5Text
+	faceplayer
+	opentext
+	writetext DisPlaza2Townie5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Townie5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2Townie5Text:
 	text "The fountain is"
@@ -143,7 +255,21 @@ DisPlaza2Townie5Text:
 	done
 
 DisPlaza2Townie6:
-	jumptextfaceplayer DisPlaza2Townie6Text
+	faceplayer
+	opentext
+	writetext DisPlaza2Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza2Townie6Text:
 	text "Read the fountain"
@@ -178,8 +304,17 @@ DisPlaza2Duel:
 .After:
 	writetext DisPlaza2DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza2DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext DisPlaza2DuelNoText
@@ -206,9 +341,11 @@ DisPlaza2DuelBeatenText:
 	done
 
 DisPlaza2DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "A winner's token."
+	line "Dis insists on"
+	para "that much. Go on."
+	line "It'll vanish if I"
+	para "hold on."
 	done
 
 DisPlaza2DuelAfterText:
@@ -218,15 +355,20 @@ DisPlaza2DuelAfterText:
 	done
 
 DisPlaza2DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Take your time. It"
+	line "doesn't pass. Come"
+	para "back when you're"
+	line "colder."
 	done
 
 DisPlaza2DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. Go lighten"
+	para "up. It's the one"
+	line "weight the dead"
+	para "can't hold."
 	done
 
 DisPlaza2_MapEvents:
@@ -254,4 +396,60 @@ DisPlaza2_MapEvents:
 	object_event 34, 19, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Townie5, -1
 	object_event 24,  8, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza2Townie6, -1
 	object_event  9, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Duel, -1
+
+
+DisPlaza2DebateALate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisPlaza2DebateBLate:
+	text_far HC_WE_Dis_Late_02
+	text_far HC_WR_Dis_Late_brute_03
+	text_end
+
+
+DisPlaza2Persona1Late:
+	text_far HC_WE_Dis_Late_00
+	text_end
+
+
+DisPlaza2Persona2Late:
+	text_far HC_WE_Dis_Late_06
+	text_end
+
+
+DisPlaza2Persona4Late:
+	text_far HC_WE_Dis_Late_05
+	text_end
+
+
+DisPlaza2Persona6Late:
+	text_far HC_WE_Dis_Late_10
+	text_end
+
+
+DisPlaza2Townie5Late:
+	text_far HC_WE_Dis_Late_17
+	text_far HC_WR_Dis_Late_jester_03
+	text_end
+
+
+DisPlaza2Townie6Late:
+	text_far HC_WE_Dis_Late_08
+	text_far HC_WR_Dis_Late_shade_02
+	text_end
+
+
+DisPlaza2GiverAfterLate:
+	text_far HC_WE_Dis_Late_04
+	text_far HC_WR_Dis_Late_firebreather_01
+	text_end
+
+
+DisPlaza2DuelAfterLate:
+	text_far HC_WE_Dis_Late_15
+	text_far HC_WR_Dis_Late_judge_02
+	text_end
 

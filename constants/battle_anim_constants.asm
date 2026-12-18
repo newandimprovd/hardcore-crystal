@@ -220,6 +220,47 @@ DEF BATTLEANIM_BASE_TILE EQU 7 * 7  ; Maximum size of a pokemon picture
 	const BATTLE_ANIM_OBJ_PLAYERHEAD_1ROW     ; b9
 	const BATTLE_ANIM_OBJ_ENEMYFEET_2ROW      ; ba
 	const BATTLE_ANIM_OBJ_PLAYERHEAD_2ROW     ; bb
+	const BATTLE_ANIM_OBJ_CUT_DOWN_LEFT_RED             ; bc
+	const BATTLE_ANIM_OBJ_CUT_DOWN_LEFT_BLUE            ; bd
+	const BATTLE_ANIM_OBJ_CUT_DOWN_LEFT_GREEN           ; be
+	const BATTLE_ANIM_OBJ_CUT_DOWN_RIGHT_RED            ; bf
+	const BATTLE_ANIM_OBJ_CUT_DOWN_RIGHT_BLUE           ; c0
+	const BATTLE_ANIM_OBJ_CUT_DOWN_RIGHT_GREEN          ; c1
+	const BATTLE_ANIM_OBJ_CUT_UP_RIGHT_RED              ; c2
+	const BATTLE_ANIM_OBJ_CUT_UP_RIGHT_BLUE             ; c3
+	const BATTLE_ANIM_OBJ_CUT_UP_RIGHT_GREEN            ; c4
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_LEFT_RED        ; c5
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_LEFT_BLUE       ; c6
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_LEFT_GREEN      ; c7
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_LEFT_BROWN      ; c8
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_RIGHT_RED       ; c9
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_RIGHT_BLUE      ; ca
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_RIGHT_GREEN     ; cb
+	const BATTLE_ANIM_OBJ_CUT_LONG_DOWN_RIGHT_BROWN     ; cc
+	const BATTLE_ANIM_OBJ_BITE_RED                      ; cd
+	const BATTLE_ANIM_OBJ_BITE_YELLOW                   ; ce
+	const BATTLE_ANIM_OBJ_BITE_BLUE                     ; cf
+	const BATTLE_ANIM_OBJ_BITE_GREEN                    ; d0
+	const BATTLE_ANIM_OBJ_CROSS_CHOP1_RED               ; d1
+	const BATTLE_ANIM_OBJ_CROSS_CHOP1_BLUE              ; d2
+	const BATTLE_ANIM_OBJ_CROSS_CHOP1_GREEN             ; d3
+	const BATTLE_ANIM_OBJ_CROSS_CHOP2_RED               ; d4
+	const BATTLE_ANIM_OBJ_CROSS_CHOP2_BLUE              ; d5
+	const BATTLE_ANIM_OBJ_CROSS_CHOP2_GREEN             ; d6
+	const BATTLE_ANIM_OBJ_HIT_YFIX_RED                  ; d7
+	const BATTLE_ANIM_OBJ_HIT_YFIX_YELLOW               ; d8
+	const BATTLE_ANIM_OBJ_HIT_YFIX_BLUE                 ; d9
+	const BATTLE_ANIM_OBJ_HIT_YFIX_GREEN                ; da
+	const BATTLE_ANIM_OBJ_HIT_BIG_YFIX_RED              ; db
+	const BATTLE_ANIM_OBJ_HIT_BIG_YFIX_YELLOW           ; dc
+	const BATTLE_ANIM_OBJ_HIT_BIG_YFIX_BLUE             ; dd
+	const BATTLE_ANIM_OBJ_HIT_BIG_YFIX_GREEN            ; de
+	const BATTLE_ANIM_OBJ_PUNCH_RED                     ; df
+	const BATTLE_ANIM_OBJ_PUNCH_BLUE                    ; e0
+	const BATTLE_ANIM_OBJ_PUNCH_YELLOW                  ; e1
+	const BATTLE_ANIM_OBJ_SHADOW_BALL_GREEN             ; e2
+	const BATTLE_ANIM_OBJ_SHADOW_BALL_RED               ; e3
+	const BATTLE_ANIM_OBJ_SHADOW_BALL_YELLOW            ; e4
 DEF NUM_BATTLE_ANIM_OBJS EQU const_value
 
 ; DoBattleAnimFrame arguments (see engine/battle_anims/functions.asm)

@@ -14,6 +14,7 @@ from .trail import trail
 from . import hollows
 from . import turn, spur
 from .party import make_party
+from . import utility_lines
 from .text import Text
 
 
@@ -201,7 +202,7 @@ def gift_hermit(w, m, x, y, sprite, pal, face, label, item, speech, after):
         f".NoRoom:\n\twritetext {label}NoRoomText\n\twaitbutton\n\tclosetext\n\tend\n")
     m.scripts.append(Text(speech).emit(f"{label}Text"))
     m.scripts.append(Text(after).emit(f"{label}AfterText"))
-    m.scripts.append(Text("Your bag is full. The gift will wait. So will I. I have nothing else on.").emit(f"{label}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     m.obj(x, y, sprite, FACE[face], label, pal=pal)
 
 
@@ -269,7 +270,7 @@ def giver(w, m, x, y, sprite, pal, face, label, gift, item, after):
         f".NoRoom:\n\twritetext {label}NoRoomText\n\twaitbutton\n\tclosetext\n\tend\n")
     m.scripts.append(Text(f"I'm {name}. {etym} {offer}").emit(f"{label}Text"))
     m.scripts.append(Text(after).emit(f"{label}AfterText"))
-    m.scripts.append(Text("Your bag is full. The gift will wait. So will I.").emit(f"{label}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     m.obj(x, y, sprite, FACE[face], label, pal=pal)
 
 

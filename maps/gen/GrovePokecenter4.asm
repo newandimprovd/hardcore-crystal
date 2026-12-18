@@ -12,7 +12,28 @@ GrovePokecenter4NurseScript:
 	jumpstd PokecenterNurseScript
 
 GrovePokecenter4Npc0Script:
-	jumptextfaceplayer GrovePokecenter4Npc0Text
+	faceplayer
+	opentext
+	writetext GrovePokecenter4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePokecenter4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePokecenter4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GrovePokecenter4Npc0Text:
 	text "The nurse hums."
@@ -36,4 +57,15 @@ GrovePokecenter4_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4Npc0Script, -1
+
+
+GrovePokecenter4Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_fisher_03
+	text_end
+
+GrovePokecenter4Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_fisher_03
+	text_end
 

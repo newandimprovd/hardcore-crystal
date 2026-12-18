@@ -10,7 +10,28 @@ TitheStreet7Pickup:
 	itemball ETHER
 
 TitheStreet7Hermit:
-	jumptextfaceplayer TitheStreet7HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet7HermitText:
 	text "I swept the"
@@ -115,16 +136,23 @@ TitheStreet7Trainer1:
 	trainer T_PUNK, 128, EVENT_GEN_TITHE_STREET7_1, TitheStreet7Trainer1SeenText, TitheStreet7Trainer1BeatenText, 0, TitheStreet7Trainer1AfterScript
 
 TitheStreet7Trainer2SeenText:
-	text "Is it a sin to"
-	line "enjoy this? Asking"
-	para "for the whole"
-	line "block."
+	text "There is no crime"
+	line "in Tithe. There"
+	para "are only paperwork"
+	line "errors. I make"
+	para "arrests to fix"
+	line "them. It's a very"
+	para "efficient system."
 	done
 
 TitheStreet7Trainer2BeatenText:
-	text "Hail Mary. Full of"
-	line "grace. Not full of"
-	para "luck."
+	text "I believed in"
+	line "order once. It"
+	para "lasted until the"
+	line "first shift"
+	para "change, which was"
+	line "Thursday, which"
+	para "came twice."
 	done
 
 TitheStreet7Trainer2:
@@ -180,12 +208,14 @@ TitheStreet7Trainer4SeenText:
 	done
 
 TitheStreet7Trainer4BeatenText:
-	text "The interesting"
-	line "thing about dying"
-	para "is there's no"
-	line "overdraft. It's"
-	para "refreshingly"
-	line "final."
+	text "Write it off."
+	line "Everything gets"
+	para "written off"
+	line "eventually, in"
+	para "every zone. It's"
+	line "the one thing the"
+	para "bank and the grave"
+	line "agree on."
 	done
 
 TitheStreet7Trainer4AfterText:
@@ -222,11 +252,11 @@ TitheStreet7Trainer5SeenText:
 	done
 
 TitheStreet7Trainer5BeatenText:
-	text "Sister's the wrong"
-	line "word. They should"
-	para "have called me"
-	line "Clerk of the Last"
-	para "Hour."
+	text "Don't pity me."
+	line "I've rationed it"
+	para "for forty years"
+	line "and there isn't"
+	para "any left."
 	done
 
 TitheStreet7Trainer5:
@@ -251,4 +281,15 @@ TitheStreet7_MapEvents:
 	object_event 17, 12, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer3, -1
 	object_event 17, 17, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer4, -1
 	object_event 23, 19, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer5, -1
+
+
+TitheStreet7HermitMid:
+	text_far HC_WE_Tithe_Mid_12
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet7HermitLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

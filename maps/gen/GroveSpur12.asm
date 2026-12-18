@@ -7,7 +7,27 @@ GroveSpur12_MapScripts:
 	def_callbacks
 
 GroveSpur12Sign:
-	jumptext GroveSpur12SignText
+	opentext
+	writetext GroveSpur12SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur12SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur12SignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur12SignText:
 	text "Everyone who went"
@@ -23,7 +43,28 @@ GroveSpur12Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_SPUR12_HIDDEN
 
 GroveSpur12Hermit:
-	jumptextfaceplayer GroveSpur12HermitText
+	faceplayer
+	opentext
+	writetext GroveSpur12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur12HermitText:
 	text "My cousin is also"
@@ -47,4 +88,24 @@ GroveSpur12_MapEvents:
 	def_object_events
 	object_event 17,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveSpur12Spur, EVENT_GEN_GROVE_SPUR12_Spur
 	object_event 16, 19, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveSpur12Hermit, -1
+
+
+GroveSpur12HermitMid:
+	text_far HC_WE_Grove_Mid_13
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveSpur12HermitLate:
+	text_far HC_WE_Grove_Late_00
+	text_far HC_WR_Grove_Late_hermit_01
+	text_end
+
+
+GroveSpur12SignMid:
+	text_far HC_WS_Grove_Mid_00
+	text_end
+
+GroveSpur12SignLate:
+	text_far HC_WS_Grove_Late_05
+	text_end
 

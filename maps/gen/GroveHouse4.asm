@@ -10,7 +10,28 @@ GroveHouse4_MapScripts:
 	def_callbacks
 
 GroveHouse4Npc0Script:
-	jumptextfaceplayer GroveHouse4Npc0Text
+	faceplayer
+	opentext
+	writetext GroveHouse4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse4Npc0Text:
 	text "I've been sitting"
@@ -22,7 +43,28 @@ GroveHouse4Npc0Text:
 	done
 
 GroveHouse4Npc1Script:
-	jumptextfaceplayer GroveHouse4Npc1Text
+	faceplayer
+	opentext
+	writetext GroveHouse4Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse4Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse4Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse4Npc1Text:
 	text "I'm the commune's"
@@ -33,7 +75,28 @@ GroveHouse4Npc1Text:
 	done
 
 GroveHouse4Npc2Script:
-	jumptextfaceplayer GroveHouse4Npc2Text
+	faceplayer
+	opentext
+	writetext GroveHouse4Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse4Npc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse4Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse4Npc2Text:
 	text "My husband and my"
@@ -152,4 +215,37 @@ GroveHouse4_MapEvents:
 	object_event  2,  2, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHouse4Npc1Script, -1
 	object_event 10,  8, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveHouse4Npc2Script, -1
 	object_event  5,  2, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHouse4SatoshiScript, -1
+
+
+GroveHouse4Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_12
+	text_far HC_WR_Grove_Mid_elder_03
+	text_end
+
+GroveHouse4Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_01
+	text_far HC_WR_Grove_Late_elder_03
+	text_end
+
+
+GroveHouse4Npc1ScriptMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_kid_00
+	text_end
+
+GroveHouse4Npc1ScriptLate:
+	text_far HC_WE_Grove_Late_02
+	text_far HC_WR_Grove_Late_kid_02
+	text_end
+
+
+GroveHouse4Npc2ScriptMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_elder_00
+	text_end
+
+GroveHouse4Npc2ScriptLate:
+	text_far HC_WE_Grove_Late_03
+	text_far HC_WR_Grove_Late_elder_00
+	text_end
 

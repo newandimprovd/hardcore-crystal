@@ -25,8 +25,17 @@ DisStreet13GiftHermit:
 .Done:
 	writetext DisStreet13GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisStreet13GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisStreet13GiftHermitNoRoomText
@@ -53,11 +62,12 @@ DisStreet13GiftHermitAfterText:
 	done
 
 DisStreet13GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. Take your"
+	para "time. Nobody here"
+	line "is hurried."
 	done
 
 DisStreet13AfterText:
@@ -73,73 +83,76 @@ DisStreet13AfterScript:
 	end
 
 DisStreet13Trainer0SeenText:
-	text "Gluttony! I will"
-	line "eat your team."
-	para "Slowly. With"
-	line "ketchup."
+	text "I was a poet in"
+	line "1812. The Registry"
+	para "has my verse on"
+	line "file. It rates it"
+	para "Grade D. I am very"
+	line "bitter."
 	done
 
 DisStreet13Trainer0BeatenText:
-	text "The ice is cold."
-	line "The fire is hot."
-	para "You are somehow"
-	line "both. Please stop."
+	text "Ah. There. A"
+	line "little warmth. You"
+	para "have a very"
+	line "generous fist."
 	done
 
 DisStreet13Trainer0:
 	trainer D_SHADE, 135, EVENT_GEN_DIS_STREET13_0, DisStreet13Trainer0SeenText, DisStreet13Trainer0BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer1SeenText:
-	text "I've been called a"
-	line "witch in four"
-	para "centuries. The"
-	line "word keeps"
-	para "changing. The pay"
-	line "doesn't."
+	text "I lived in a"
+	line "forest for six"
+	para "hundred years."
+	line "Nobody visited."
+	para "When I died, they"
+	line "sent me here. It"
+	para "was the first"
+	line "invitation I'd"
+	para "had."
 	done
 
 DisStreet13Trainer1BeatenText:
-	text "That's the third"
-	line "time I've died"
-	para "this month. I'm"
-	line "getting good at"
-	para "it."
+	text "Boil me. I'm"
+	line "tender. I'm from"
+	para "before."
 	done
 
 DisStreet13Trainer1:
 	trainer D_HAG, 131, EVENT_GEN_DIS_STREET13_1, DisStreet13Trainer1SeenText, DisStreet13Trainer1BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer2SeenText:
-	text "Sin is a state of"
-	line "mind. Hell is a"
-	para "state of"
-	line "paperwork."
+	text "Hit me. Go on."
+	line "I'll hit back."
+	para "It's the only"
+	line "conversation I'm"
+	para "built for."
 	done
 
 DisStreet13Trainer2BeatenText:
-	text "Tell the Warden I"
-	line "held the line. I"
-	para "held it for four"
-	line "seconds. That's my"
-	para "record."
+	text "I fell. I'm a big"
+	line "wall. I fall in"
+	para "one piece."
 	done
 
 DisStreet13Trainer2:
 	trainer D_BRUTE, 137, EVENT_GEN_DIS_STREET13_2, DisStreet13Trainer2SeenText, DisStreet13Trainer2BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer3SeenText:
-	text "The Pit has a gift"
-	line "shop. I own it."
-	para "The souvenirs are"
-	line "screaming."
+	text "Don't be nervous."
+	line "Nobody has ever"
+	para "stayed nervous in"
+	line "Dis. The cold"
+	para "takes the nerves"
+	line "first."
 	done
 
 DisStreet13Trainer3BeatenText:
-	text "Fire and ice. I"
-	line "begged for a"
-	para "middle ground."
-	line "They gave me the"
-	para "floor."
+	text "Please don't. I"
+	line "have three kids."
+	para "They're very small"
+	line "and very tricky."
 	done
 
 DisStreet13Trainer3:
@@ -157,47 +170,49 @@ DisStreet13Trainer4SeenText:
 	done
 
 DisStreet13Trainer4BeatenText:
-	text "Fine. Fine! I'll"
-	line "write an angry"
-	para "letter. It will"
-	line "arrive in a"
-	para "century."
+	text "Careful. There's a"
+	line "spark in my shirt."
+	para "It's the last one."
+	line "It's a good one."
 	done
 
 DisStreet13Trainer4:
 	trainer D_FIREEATER, 130, EVENT_GEN_DIS_STREET13_4, DisStreet13Trainer4SeenText, DisStreet13Trainer4BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer5SeenText:
-	text "Please sign here."
-	line "It's an affidavit"
-	para "that you tried"
-	line "your best. You"
-	para "didn't. Sign"
-	line "anyway."
+	text "I'm told I'm the"
+	line "pretty imp. I'm"
+	para "told by sinners."
+	line "They have very low"
+	para "standards and"
+	line "they're very cold."
 	done
 
 DisStreet13Trainer5BeatenText:
-	text "I thought this was"
-	line "a dream. It's more"
-	para "of a reminder."
+	text "Please hold. I'm"
+	line "being rebooted. It"
+	para "might take a"
+	line "century."
 	done
 
 DisStreet13Trainer5:
 	trainer D_IMPF, 132, EVENT_GEN_DIS_STREET13_5, DisStreet13Trainer5SeenText, DisStreet13Trainer5BeatenText, 0, DisStreet13AfterScript
 
 DisStreet13Trainer6SeenText:
-	text "I'm here for"
-	line "sloth. Let me"
-	para "finish my nap,"
-	line "then I'll kill"
-	para "you."
+	text "I don't curse. I"
+	line "just remind people"
+	para "what they already"
+	line "are. It's the"
+	para "nastiest kind of"
+	line "spell."
 	done
 
 DisStreet13Trainer6BeatenText:
-	text "That was"
-	line "cathartic. I'm"
-	para "going to cry now."
-	line "Then complain."
+	text "Pour out the"
+	line "cauldron. It was"
+	para "my best batch. The"
+	line "Queue will miss"
+	para "the smell."
 	done
 
 DisStreet13Trainer6:
@@ -224,4 +239,10 @@ DisStreet13_MapEvents:
 	object_event 25, 26, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer4, -1
 	object_event 23, 20, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer5, -1
 	object_event 16, 14, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer6, -1
+
+
+DisStreet13GiftHermitAfterLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

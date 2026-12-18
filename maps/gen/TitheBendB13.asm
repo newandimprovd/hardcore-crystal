@@ -10,7 +10,28 @@ TitheBendB13Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B13_HIDDEN
 
 TitheBendB13Hermit:
-	jumptextfaceplayer TitheBendB13HermitText
+	faceplayer
+	opentext
+	writetext TitheBendB13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendB13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendB13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendB13HermitText:
 	text "I left the city to"
@@ -33,4 +54,15 @@ TitheBendB13_MapEvents:
 
 	def_object_events
 	object_event  5,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
+
+
+TitheBendB13HermitMid:
+	text_far HC_WE_Tithe_Mid_12
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheBendB13HermitLate:
+	text_far HC_WE_Tithe_Late_06
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

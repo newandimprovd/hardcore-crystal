@@ -13,7 +13,28 @@ GroveStreet13Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET13_HIDDEN
 
 GroveStreet13Hermit:
-	jumptextfaceplayer GroveStreet13HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet13HermitText:
 	text "The commune holds"
@@ -37,130 +58,141 @@ GroveStreet13AfterScript:
 	end
 
 GroveStreet13Trainer0SeenText:
-	text "Our rooster crows"
-	line "at midnight. It's"
-	para "a very confused"
-	line "rooster. Like us"
-	para "all."
+	text "A woman from after"
+	line "showed me her"
+	para "talking stone. I"
+	line "showed her my"
+	para "knitting. We each"
+	line "thought the other"
+	para "was a witch."
 	done
 
 GroveStreet13Trainer0BeatenText:
-	text "My shoes are"
-	line "clean. Even in"
-	para "death I'm a"
-	line "hippie."
+	text "Don't be sorry,"
+	line "dear. Be quick. My"
+	para "tea is going cold."
 	done
 
 GroveStreet13Trainer0:
 	trainer G_GRANNY, 133, EVENT_GEN_GROVE_STREET13_0, GroveStreet13Trainer0SeenText, GroveStreet13Trainer0BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer1SeenText:
-	text "Welcome, friend!"
-	line "Please leave a"
-	para "donation of blood"
-	line "by the fire."
+	text "The Wheel is eight"
+	line "hours if you hurry"
+	para "and eleven if the"
+	line "Winter Valley"
+	para "keeps you. I've"
+	line "never hurried and"
+	para "I've never been"
+	line "late. Time here is"
+	para "on my side."
 	done
 
 GroveStreet13Trainer1BeatenText:
-	text "Don't cry for me."
-	line "Cry into the"
-	para "compost. It needs"
-	line "the moisture."
+	text "I told myself I'd"
+	line "slow down this"
+	para "year. Here it is."
+	line "Slow."
 	done
 
 GroveStreet13Trainer1:
 	trainer G_HIKER, 139, EVENT_GEN_GROVE_STREET13_1, GroveStreet13Trainer1SeenText, GroveStreet13Trainer1BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer2SeenText:
-	text "Nobody in the"
-	line "Commune owns a"
-	para "pair of trousers."
-	line "A man from before"
-	para "tried to sell some"
-	line "for a flint. We"
-	para "gave him a berry."
+	text "I haven't worn a"
+	line "stitch since the"
+	para "Turn. The sun"
+	line "tells me I look"
+	para "wonderful. The sun"
+	line "is a liar."
 	done
 
 GroveStreet13Trainer2BeatenText:
-	text "I had a feeling in"
-	line "my heart. It was"
-	para "indigestion."
+	text "Don't look so"
+	line "smug. I'm freezing"
+	para "and I'm still"
+	line "dignified."
 	done
 
 GroveStreet13Trainer2:
 	trainer G_NATURISTM, 131, EVENT_GEN_GROVE_STREET13_2, GroveStreet13Trainer2SeenText, GroveStreet13Trainer2BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer3SeenText:
-	text "A man tried to"
-	line "build a fence here"
-	para "once. We ate him."
-	line "Gently."
-	para "Spiritually."
+	text "Everything is"
+	line "connected, man."
+	para "The valleys, the"
+	line "seasons, the Turn."
+	para "You and me."
+	line "Especially you and"
+	para "me, because you're"
+	line "about to hit me."
 	done
 
 GroveStreet13Trainer3BeatenText:
-	text "I lost? I lost!"
-	line "Wow. That doesn't"
-	para "feel like sharing"
-	line "at all."
+	text "That's okay. I'm"
+	line "not mad. The"
+	para "universe is mad."
+	line "I'm just tired."
 	done
 
 GroveStreet13Trainer3:
 	trainer G_FLOWERKID, 133, EVENT_GEN_GROVE_STREET13_3, GroveStreet13Trainer3SeenText, GroveStreet13Trainer3BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer4SeenText:
-	text "My guru says"
-	line "restrictive"
-	para "boundaries are"
-	line "Ahrimanic. I'm"
-	para "still working out"
-	line "what that means."
-	para "Fight me about it."
+	text "They say if you"
+	line "fight fair the"
+	para "berries taste"
+	line "sweeter. I'd like"
+	para "them to taste very"
+	line "sweet."
 	done
 
 GroveStreet13Trainer4BeatenText:
-	text "This one's for the"
-	line "harvest. This"
-	para "one's for the"
-	line "sickle."
+	text "Tell Mother I was"
+	line "brave. Tell Father"
+	para "I was early. He'll"
+	line "understand."
 	done
 
 GroveStreet13Trainer4:
 	trainer G_SPROUT, 138, EVENT_GEN_GROVE_STREET13_4, GroveStreet13Trainer4SeenText, GroveStreet13Trainer4BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer5SeenText:
-	text "My Pokemon and I"
-	line "share a bed. Don't"
-	para "ask which of us"
-	line "snores."
+	text "The weather is the"
+	line "only thing I fear."
+	para "A fierce wind is a"
+	line "very honest"
+	para "critic."
 	done
 
 GroveStreet13Trainer5BeatenText:
-	text "I heard nobody"
-	line "dies here. You'd"
-	para "better be a very"
-	line "good liar."
+	text "Ah. A fight in the"
+	line "open. How"
+	para "refreshing."
+	line "Nothing to hide"
+	para "and nothing to"
+	line "win."
 	done
 
 GroveStreet13Trainer5:
 	trainer G_NATURISTM, 132, EVENT_GEN_GROVE_STREET13_5, GroveStreet13Trainer5SeenText, GroveStreet13Trainer5BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer6SeenText:
-	text "I keep the Long"
-	line "Dusk. Without me"
-	para "it would fall into"
-	line "night, or into"
-	para "noon. I've"
-	line "forgotten which"
-	para "one I was warned"
-	line "about."
+	text "The old gods and"
+	line "the new gods share"
+	para "one drum. I keep"
+	line "both beats. It's"
+	para "the worst rhythm"
+	line "in any valley."
 	done
 
 GroveStreet13Trainer6BeatenText:
-	text "My ancestors are"
-	line "watching. They're"
-	para "also hiding. I can"
-	line "feel them hiding."
+	text "I see them all"
+	line "now. Everyone I"
+	para "ever healed,"
+	line "standing in a"
+	para "ring. They're very"
+	line "tall."
 	done
 
 GroveStreet13Trainer6:
@@ -187,4 +219,15 @@ GroveStreet13_MapEvents:
 	object_event 26,  6, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet13Trainer4, -1
 	object_event 20,  8, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet13Trainer5, -1
 	object_event 14, 17, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet13Trainer6, -1
+
+
+GroveStreet13HermitMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveStreet13HermitLate:
+	text_far HC_WE_Grove_Late_03
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

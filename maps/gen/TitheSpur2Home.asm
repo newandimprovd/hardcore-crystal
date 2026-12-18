@@ -8,7 +8,28 @@ TitheSpur2Home_MapScripts:
 	def_callbacks
 
 TitheSpur2HomeNpc0Script:
-	jumptextfaceplayer TitheSpur2HomeNpc0Text
+	faceplayer
+	opentext
+	writetext TitheSpur2HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur2HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur2HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur2HomeNpc0Text:
 	text "I was told charity"
@@ -31,4 +52,15 @@ TitheSpur2Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheSpur2HomeNpc0Script, -1
+
+
+TitheSpur2HomeNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_beggar_01
+	text_end
+
+TitheSpur2HomeNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_11
+	text_far HC_WR_Tithe_Late_beggar_00
+	text_end
 

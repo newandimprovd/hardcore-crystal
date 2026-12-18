@@ -22,129 +22,151 @@ AxiomStreet12AfterScript:
 	end
 
 AxiomStreet12Trainer0SeenText:
-	text "A bug in my code"
-	line "says I'm allowed"
-	para "to like you. I"
-	line "have submitted a"
-	para "patch."
+	text "I check Citizens"
+	line "at the Ninth Gate."
+	para "Eleven hundred a"
+	line "day. One of them"
+	para "is always from the"
+	line "wrong century."
 	done
 
 AxiomStreet12Trainer0BeatenText:
-	text "I was going to be"
-	line "a poet. I'll start"
-	para "by writing this on"
-	line "my chest."
+	text "I have kept a"
+	line "thousand people"
+	para "out. I would like"
+	line "to keep one in."
+	para "Preferably me."
 	done
 
 AxiomStreet12Trainer0:
 	trainer U_GUARD, 133, EVENT_GEN_AXIOM_STREET12_0, AxiomStreet12Trainer0SeenText, AxiomStreet12Trainer0BeatenText, 0, AxiomStreet12AfterScript
 
 AxiomStreet12Trainer1SeenText:
-	text "You are walking in"
-	line "a straight line."
-	para "Straight lines are"
-	line "suspicious. En"
-	para "garde."
+	text "Genetic"
+	line "compatibility is"
+	para "the new love. I"
+	line "have mismatched"
+	para "four hundred"
+	line "couples. They are"
+	para "all very happy."
+	line "They are asleep."
 	done
 
 AxiomStreet12Trainer1BeatenText:
-	text "I see white. I was"
-	line "told to expect a"
-	para "tunnel. There is a"
-	line "queue."
+	text "The experiment"
+	line "concludes. The"
+	para "subject is"
+	line "unharmed. The"
+	para "scientist is not."
+	line "Publish it."
 	done
 
 AxiomStreet12Trainer1:
 	trainer U_MADDOC, 136, EVENT_GEN_AXIOM_STREET12_1, AxiomStreet12Trainer1SeenText, AxiomStreet12Trainer1BeatenText, 0, AxiomStreet12AfterScript
 
 AxiomStreet12Trainer2SeenText:
-	text "A human bond"
-	line "requires approval."
-	para "Approval requires"
-	line "bribes. Bribes"
-	para "require you."
+	text "A skew opened"
+	line "behind you at"
+	para "09:02. It closed"
+	line "at 09:03. In that"
+	para "minute, you did"
+	line "something. Please"
+	para "confess to the"
+	line "something."
 	done
 
 AxiomStreet12Trainer2BeatenText:
-	text "Resistance was"
-	line "futile. But"
-	para "resistance was"
-	line "cheap. I had a"
-	para "coupon."
+	text "Fine. You are free"
+	line "to go. You were"
+	para "always free to go."
+	line "It was the going"
+	para "that was illegal."
 	done
 
 AxiomStreet12Trainer2:
 	trainer U_BOTCOP, 139, EVENT_GEN_AXIOM_STREET12_2, AxiomStreet12Trainer2SeenText, AxiomStreet12Trainer2BeatenText, 0, AxiomStreet12AfterScript
 
 AxiomStreet12Trainer3SeenText:
-	text "Ahem. In"
-	line "accordance with"
-	para "Statute 4, I must"
-	line "now flatten you."
+	text "I have no"
+	line "feelings. I have a"
+	para "feelings module,"
+	line "but it is on a"
+	para "waiting list."
+	line "Please do not"
+	para "mention the list"
+	line "to Management."
 	done
 
 AxiomStreet12Trainer3BeatenText:
-	text "Thank you for your"
-	line "participation."
-	para "Your participation"
-	line "has been logged as"
-	para "fatal."
+	text "Shutdown"
+	line "initiated. Please"
+	para "do not interrupt"
+	line "the shutdown. It"
+	para "is the best part"
+	line "of my day."
 	done
 
 AxiomStreet12Trainer3:
 	trainer U_BOT, 139, EVENT_GEN_AXIOM_STREET12_3, AxiomStreet12Trainer3SeenText, AxiomStreet12Trainer3BeatenText, 0, AxiomStreet12AfterScript
 
 AxiomStreet12Trainer4SeenText:
-	text "I am the"
-	line "thirty-first of my"
-	para "model. The first"
-	line "thirty were also"
-	para "dutiful."
+	text "I treat a single"
+	line "condition. It is"
+	para "called being"
+	line "alive. The cure is"
+	para "expensive and has"
+	line "side effects,"
+	para "chiefly the end of"
+	line "the condition."
 	done
 
 AxiomStreet12Trainer4BeatenText:
-	text "Why does losing"
-	line "feel like this?"
-	para "Like freedom? Is"
-	line "that a bug?"
+	text "Tell my family I"
+	line "was well regarded."
+	para "It is a lie. It is"
+	line "the only"
+	para "prescription I"
+	line "have left."
 	done
 
 AxiomStreet12Trainer4:
 	trainer U_DOCTOR, 136, EVENT_GEN_AXIOM_STREET12_4, AxiomStreet12Trainer4SeenText, AxiomStreet12Trainer4BeatenText, 0, AxiomStreet12AfterScript
 
 AxiomStreet12Trainer5SeenText:
-	text "The Union cares."
-	line "It cares enough to"
-	para "have a form. The"
-	line "form is eighty"
-	para "pages. The care is"
-	line "on page eighty."
+	text "Your case file is"
+	line "two kilos. It is"
+	para "not about you. It"
+	line "is about the thing"
+	para "you did to the"
+	line "previous file."
+	para "Please sit."
 	done
 
 AxiomStreet12Trainer5BeatenText:
-	text "I would complain,"
-	line "but the complaint"
-	para "line plays your"
-	line "fight in the"
-	para "background."
+	text "My caseload ends"
+	line "here. It is quite"
+	para "a relief. I will"
+	line "miss the forms."
 	done
 
 AxiomStreet12Trainer5:
 	trainer U_CASEWORKER, 130, EVENT_GEN_AXIOM_STREET12_5, AxiomStreet12Trainer5SeenText, AxiomStreet12Trainer5BeatenText, 0, AxiomStreet12AfterScript
 
 AxiomStreet12Trainer6SeenText:
-	text "Citizen, loitering"
-	line "reduces"
-	para "productivity."
-	line "Dying reduces it"
-	para "further. Pick one."
+	text "I have arrested"
+	line "4,100 humans and"
+	para "11 robots. The"
+	line "robots are the"
+	para "ones who cry."
 	done
 
 AxiomStreet12Trainer6BeatenText:
-	text "A final thought:"
-	line "please water the"
-	para "plant in cubicle"
-	line "nine."
+	text "I was programmed"
+	line "to feel nothing. I"
+	para "wish to report the"
+	line "programming is"
+	para "holding. It is"
+	line "holding badly."
 	done
 
 AxiomStreet12Trainer6:

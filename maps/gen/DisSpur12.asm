@@ -7,7 +7,20 @@ DisSpur12_MapScripts:
 	def_callbacks
 
 DisSpur12Sign:
-	jumptext DisSpur12SignText
+	opentext
+	writetext DisSpur12SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur12SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur12SignText:
 	text "Frozen here: one"
@@ -24,7 +37,21 @@ DisSpur12Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_SPUR12_HIDDEN
 
 DisSpur12Hermit:
-	jumptextfaceplayer DisSpur12HermitText
+	faceplayer
+	opentext
+	writetext DisSpur12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur12HermitText:
 	text "I betrayed a"
@@ -51,4 +78,15 @@ DisSpur12_MapEvents:
 	def_object_events
 	object_event 26, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur12Spur, EVENT_GEN_DIS_SPUR12_Spur
 	object_event 14, 10, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisSpur12Hermit, -1
+
+
+DisSpur12HermitLate:
+	text_far HC_WE_Dis_Late_17
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
+
+
+DisSpur12SignLate:
+	text_far HC_WS_Dis_Late_04
+	text_end
 

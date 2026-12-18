@@ -7,7 +7,20 @@ DisPlaza4_MapScripts:
 	def_callbacks
 
 DisPlaza4Fountain0:
-	jumptext DisPlaza4Fountain0Text
+	opentext
+	writetext DisPlaza4Fountain0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Fountain0Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Fountain0Text:
 	text "LETHEATRE"
@@ -20,7 +33,21 @@ DisPlaza4Fountain0Text:
 	done
 
 DisPlaza4DebateA:
-	jumptextfaceplayer DisPlaza4DebateAText
+	faceplayer
+	opentext
+	writetext DisPlaza4DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4DebateALate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4DebateAText:
 	text "The damned can't"
@@ -31,7 +58,21 @@ DisPlaza4DebateAText:
 	done
 
 DisPlaza4DebateB:
-	jumptextfaceplayer DisPlaza4DebateBText
+	faceplayer
+	opentext
+	writetext DisPlaza4DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4DebateBText:
 	text "The damned are"
@@ -57,8 +98,17 @@ DisPlaza4Giver:
 .Done:
 	writetext DisPlaza4GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza4GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisPlaza4GiverNoRoomText
@@ -85,13 +135,31 @@ DisPlaza4GiverAfterText:
 	done
 
 DisPlaza4GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "Take your time."
+	line "Nobody here is"
+	para "hurried."
 	done
 
 DisPlaza4Persona1:
-	jumptextfaceplayer DisPlaza4Persona1Text
+	faceplayer
+	opentext
+	writetext DisPlaza4Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Persona1Text:
 	text "IMP SNIX: I am a"
@@ -102,7 +170,21 @@ DisPlaza4Persona1Text:
 	done
 
 DisPlaza4Persona2:
-	jumptextfaceplayer DisPlaza4Persona2Text
+	faceplayer
+	opentext
+	writetext DisPlaza4Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Persona2Text:
 	text "FIRE EATER CINDER:"
@@ -113,7 +195,21 @@ DisPlaza4Persona2Text:
 	done
 
 DisPlaza4Persona3:
-	jumptextfaceplayer DisPlaza4Persona3Text
+	faceplayer
+	opentext
+	writetext DisPlaza4Persona3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Persona3Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Persona3Text:
 	text "JUDGE ROTH: I"
@@ -124,7 +220,21 @@ DisPlaza4Persona3Text:
 	done
 
 DisPlaza4Persona5:
-	jumptextfaceplayer DisPlaza4Persona5Text
+	faceplayer
+	opentext
+	writetext DisPlaza4Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Persona5Text:
 	text "WARDEN KROLL:"
@@ -136,7 +246,21 @@ DisPlaza4Persona5Text:
 	done
 
 DisPlaza4Townie5:
-	jumptextfaceplayer DisPlaza4Townie5Text
+	faceplayer
+	opentext
+	writetext DisPlaza4Townie5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Townie5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Townie5Text:
 	text "We have a union."
@@ -145,7 +269,21 @@ DisPlaza4Townie5Text:
 	done
 
 DisPlaza4Townie6:
-	jumptextfaceplayer DisPlaza4Townie6Text
+	faceplayer
+	opentext
+	writetext DisPlaza4Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza4Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza4Townie6Text:
 	text "A held item is a"
@@ -180,8 +318,17 @@ DisPlaza4Duel:
 .After:
 	writetext DisPlaza4DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza4DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext DisPlaza4DuelNoText
@@ -208,9 +355,11 @@ DisPlaza4DuelBeatenText:
 	done
 
 DisPlaza4DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "A winner's token."
+	line "Dis insists on"
+	para "that much. Keep"
+	line "it. I'd only lose"
+	para "it to the Ice."
 	done
 
 DisPlaza4DuelAfterText:
@@ -220,15 +369,20 @@ DisPlaza4DuelAfterText:
 	done
 
 DisPlaza4DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Another day. If"
+	line "any day comes."
+	para "I'll be here. I'm"
+	line "always here."
 	done
 
 DisPlaza4DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "That's all you can"
+	line "carry. In Dis it's"
+	para "all you can"
+	line "afford. It will"
+	para "wait. Everything"
+	line "waits here. It's"
+	para "three o'clock."
 	done
 
 DisPlaza4_MapEvents:
@@ -256,4 +410,65 @@ DisPlaza4_MapEvents:
 	object_event  9, 15, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Townie5, -1
 	object_event 33, 12, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza4Townie6, -1
 	object_event 16, 27, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza4Duel, -1
+
+
+DisPlaza4DebateALate:
+	text_far HC_WE_Dis_Late_17
+	text_far HC_WR_Dis_Late_shade_03
+	text_end
+
+
+DisPlaza4DebateBLate:
+	text_far HC_WE_Dis_Late_02
+	text_far HC_WR_Dis_Late_warden_02
+	text_end
+
+
+DisPlaza4Persona1Late:
+	text_far HC_WE_Dis_Late_18
+	text_end
+
+
+DisPlaza4Persona2Late:
+	text_far HC_WE_Dis_Late_05
+	text_end
+
+
+DisPlaza4Persona3Late:
+	text_far HC_WE_Dis_Late_08
+	text_end
+
+
+DisPlaza4Persona5Late:
+	text_far HC_WE_Dis_Late_10
+	text_end
+
+
+DisPlaza4Townie5Late:
+	text_far HC_WE_Dis_Late_00
+	text_far HC_WR_Dis_Late_imp_00
+	text_end
+
+
+DisPlaza4Townie6Late:
+	text_far HC_WE_Dis_Late_03
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisPlaza4GiverAfterLate:
+	text_far HC_WE_Dis_Late_16
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
+
+
+DisPlaza4DuelAfterLate:
+	text_far HC_WE_Dis_Late_13
+	text_far HC_WR_Dis_Late_jester_02
+	text_end
+
+
+DisPlaza4Fountain0Late:
+	text_far HC_WS_Dis_Late_01
+	text_end
 

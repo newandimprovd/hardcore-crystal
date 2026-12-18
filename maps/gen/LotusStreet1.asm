@@ -13,7 +13,28 @@ LotusStreet1Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET1_HIDDEN
 
 LotusStreet1Hermit:
-	jumptextfaceplayer LotusStreet1HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet1HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet1HermitText:
 	text "The cocktails are"
@@ -43,9 +64,11 @@ LotusStreet1Trainer0SeenText:
 	done
 
 LotusStreet1Trainer0BeatenText:
-	text "I prescribe rest."
-	line "I'm very good at"
-	para "prescribing."
+	text "I recommend a long"
+	line "rest. I recommend"
+	para "it for myself,"
+	line "immediately and"
+	para "indefinitely."
 	done
 
 LotusStreet1Trainer0AfterText:
@@ -70,20 +93,21 @@ LotusStreet1Trainer0:
 	trainer L_CLINICIAN, 129, EVENT_GEN_LOTUS_STREET1_0, LotusStreet1Trainer0SeenText, LotusStreet1Trainer0BeatenText, 0, LotusStreet1Trainer0AfterScript
 
 LotusStreet1Trainer1SeenText:
-	text "I'm a very fast"
-	line "swimmer. I've been"
-	para "chased by sharks,"
-	line "tourists and my"
-	para "second wife. All"
-	line "three were slower."
+	text "I once beat a man"
+	line "in a race. He was"
+	para "from 1920. He was"
+	line "very sporting. He"
+	para "drowned"
+	line "afterwards, but"
+	para "not from the race."
 	done
 
 LotusStreet1Trainer1BeatenText:
-	text "Scatter my ashes"
-	line "on the left side"
-	para "of the pool. The"
-	line "right side is a"
-	para "different century."
+	text "Gold, silver,"
+	line "bronze. None of"
+	para "them are for me."
+	line "I'm taking the"
+	para "lead weight."
 	done
 
 LotusStreet1Trainer1AfterText:
@@ -117,11 +141,12 @@ LotusStreet1Trainer2SeenText:
 	done
 
 LotusStreet1Trainer2BeatenText:
-	text "I want to speak to"
-	line "the management."
-	para "And the manager's"
-	line "manager. And"
-	para "whatever is above."
+	text "I never wanted a"
+	line "souvenir. Now I"
+	para "have a bruise. It"
+	line "is going to look"
+	para "lovely in the"
+	line "photos."
 	done
 
 LotusStreet1Trainer2AfterText:
@@ -145,19 +170,19 @@ LotusStreet1Trainer2:
 	trainer L_TOURISTF, 128, EVENT_GEN_LOTUS_STREET1_2, LotusStreet1Trainer2SeenText, LotusStreet1Trainer2BeatenText, 0, LotusStreet1Trainer2AfterScript
 
 LotusStreet1Trainer3SeenText:
-	text "Nobody wears much"
-	line "on the Coast. The"
-	para "sun is a very fair"
-	line "landlord. It"
-	para "charges everyone"
-	line "the same."
+	text "I race the tide."
+	line "The tide always"
+	para "wins. I race it"
+	line "anyway. It is a"
+	para "loving"
+	line "relationship."
 	done
 
 LotusStreet1Trainer3BeatenText:
-	text "I'll check out."
-	line "Don't make a fuss."
-	para "The towels are on"
-	line "the left."
+	text "Please lay me by"
+	line "the wall. It's"
+	para "where I always"
+	line "touch first."
 	done
 
 LotusStreet1Trainer3AfterText:
@@ -214,20 +239,20 @@ LotusStreet1Trainer4:
 	trainer L_WAITER, 128, EVENT_GEN_LOTUS_STREET1_4, LotusStreet1Trainer4SeenText, LotusStreet1Trainer4BeatenText, 0, LotusStreet1Trainer4AfterScript
 
 LotusStreet1Trainer5SeenText:
-	text "I'm a tourist. I"
-	line "don't believe in"
-	para "danger. It's a"
-	line "very successful"
-	para "business model."
+	text "I took three"
+	line "hundred photos of"
+	para "the Season. None"
+	line "of them came out."
+	para "The camera is from"
+	line "after. It cannot"
+	para "stand the sun."
 	done
 
 LotusStreet1Trainer5BeatenText:
-	text "Please say it was"
-	line "a"
-	para "misunderstanding."
-	line "I'm so bad at"
-	para "conflict. And at"
-	line "breathing."
+	text "What a trip. I"
+	line "might write a"
+	para "letter. To myself."
+	line "In the past."
 	done
 
 LotusStreet1Trainer5AfterText:
@@ -250,20 +275,19 @@ LotusStreet1Trainer5:
 	trainer L_TOURISTF, 129, EVENT_GEN_LOTUS_STREET1_5, LotusStreet1Trainer5SeenText, LotusStreet1Trainer5BeatenText, 0, LotusStreet1Trainer5AfterScript
 
 LotusStreet1Trainer6SeenText:
-	text "The red flag means"
-	line "danger. The green"
-	para "flag means danger."
-	line "The white flag"
-	para "means the man in"
-	line "the chair from"
-	para "2060 has decided"
-	line "to talk."
+	text "I've rescued four"
+	line "hundred and eleven"
+	para "swimmers. Three"
+	line "hundred were in no"
+	para "trouble. They like"
+	line "the attention."
 	done
 
 LotusStreet1Trainer6BeatenText:
-	text "I'm out of breath."
-	line "How ironic. Nobody"
-	para "got to me in time."
+	text "I will float. It"
+	line "is the one trick I"
+	para "know. It will be a"
+	line "very long float."
 	done
 
 LotusStreet1Trainer6AfterText:
@@ -305,4 +329,15 @@ LotusStreet1_MapEvents:
 	object_event  6, 26, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer4, -1
 	object_event 11, 20, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer5, -1
 	object_event 12, 14, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer6, -1
+
+
+LotusStreet1HermitMid:
+	text_far HC_WE_Lotus_Mid_12
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusStreet1HermitLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

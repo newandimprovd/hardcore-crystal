@@ -9,7 +9,28 @@ LotusStreet13Home1_MapScripts:
 	def_callbacks
 
 LotusStreet13Home1Npc0Script:
-	jumptextfaceplayer LotusStreet13Home1Npc0Text
+	faceplayer
+	opentext
+	writetext LotusStreet13Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet13Home1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet13Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet13Home1Npc0Text:
 	text "A trainer asked me"
@@ -19,7 +40,28 @@ LotusStreet13Home1Npc0Text:
 	done
 
 LotusStreet13Home1Npc1Script:
-	jumptextfaceplayer LotusStreet13Home1Npc1Text
+	faceplayer
+	opentext
+	writetext LotusStreet13Home1Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet13Home1Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet13Home1Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet13Home1Npc1Text:
 	text "The maid brought"
@@ -43,4 +85,26 @@ LotusStreet13Home1_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet13Home1Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet13Home1Npc1Script, -1
+
+
+LotusStreet13Home1Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_07
+	text_far HC_WR_Lotus_Mid_sailor_03
+	text_end
+
+LotusStreet13Home1Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_06
+	text_far HC_WR_Lotus_Late_sailor_03
+	text_end
+
+
+LotusStreet13Home1Npc1ScriptMid:
+	text_far HC_WE_Lotus_Mid_06
+	text_far HC_WR_Lotus_Mid_swimmer_02
+	text_end
+
+LotusStreet13Home1Npc1ScriptLate:
+	text_far HC_WE_Lotus_Late_00
+	text_far HC_WR_Lotus_Late_swimmer_03
+	text_end
 

@@ -218,8 +218,24 @@ PurgDown2Hermit0:
 .Done:
 	writetext PurgDown2Hermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext PurgDown2Hermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgDown2Hermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext PurgDown2Hermit0NoRoomText
@@ -263,9 +279,12 @@ PurgDown2Hermit0AfterText:
 
 PurgDown2Hermit0NoRoomText:
 	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	line "Even the dead"
+	para "don't carry that"
+	line "much. It's yours."
+	para "It'll still be"
+	line "mine when you"
+	para "return."
 	done
 
 PurgDown2Hermit1:
@@ -293,8 +312,24 @@ PurgDown2Hermit1:
 .Done:
 	writetext PurgDown2Hermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext PurgDown2Hermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgDown2Hermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext PurgDown2Hermit1NoRoomText
@@ -335,10 +370,11 @@ PurgDown2Hermit1AfterText:
 	done
 
 PurgDown2Hermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "I'd give it but"
+	line "you've nowhere for"
+	para "it to go. Drop"
+	line "something. The"
+	para "cave will use it."
 	done
 
 PurgDown2BALL0:
@@ -373,4 +409,26 @@ PurgDown2_MapEvents:
 	object_event 14, 44, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgDown2Hermit1, -1
 	object_event 24, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgDown2BALL0, EVENT_GEN_PURG_DOWN2_BALL0
 	object_event 22, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, PurgDown2BALL1, EVENT_GEN_PURG_DOWN2_BALL1
+
+
+PurgDown2Hermit0AfterMid:
+	text_far HC_WE_Purg_Mid_00
+	text_far HC_WR_Purg_Mid_plain_02
+	text_end
+
+PurgDown2Hermit0AfterLate:
+	text_far HC_WE_Purg_Late_05
+	text_far HC_WR_Purg_Late_plain_00
+	text_end
+
+
+PurgDown2Hermit1AfterMid:
+	text_far HC_WE_Purg_Mid_04
+	text_far HC_WR_Purg_Mid_plain_00
+	text_end
+
+PurgDown2Hermit1AfterLate:
+	text_far HC_WE_Purg_Late_02
+	text_far HC_WR_Purg_Late_plain_02
+	text_end
 

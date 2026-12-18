@@ -3,16 +3,16 @@ BattleAnimations::
 	table_width 2
 	dw BattleAnim_Dummy
 	dw BattleAnim_Pound
-	dw BattleAnim_TakeDown
+	dw BattleAnim_HC_WildCharge
 	dw BattleAnim_Doubleslap
-	dw BattleAnim_MegaPunch
+	dw BattleAnim_HC_DrainPunch
 	dw BattleAnim_MegaPunch
 	dw BattleAnim_PayDay
 	dw BattleAnim_FirePunch
 	dw BattleAnim_IcePunch
 	dw BattleAnim_Thunderpunch
 	dw BattleAnim_Scratch
-	dw BattleAnim_Gust
+	dw BattleAnim_HC_FairyWind
 	dw BattleAnim_Guillotine
 	dw BattleAnim_RazorWind
 	dw BattleAnim_SwordsDance
@@ -22,17 +22,17 @@ BattleAnimations::
 	dw BattleAnim_Whirlwind
 	dw BattleAnim_Fly
 	dw BattleAnim_Bind
-	dw BattleAnim_Bite
-	dw BattleAnim_Waterfall
-	dw BattleAnim_Headbutt
+	dw BattleAnim_HC_FireFang
+	dw BattleAnim_HC_AquaTail
+	dw BattleAnim_HC_IronHead
 	dw BattleAnim_DoubleKick
 	dw BattleAnim_MegaKick
 	dw BattleAnim_JumpKick
-	dw BattleAnim_Scratch
+	dw BattleAnim_HC_ShadowClaw
 	dw BattleAnim_SandAttack
 	dw BattleAnim_Headbutt
-	dw BattleAnim_Strength
-	dw BattleAnim_DoubleEdge
+	dw BattleAnim_HC_WoodHammer
+	dw BattleAnim_HC_PlayRough
 	dw BattleAnim_HornDrill
 	dw BattleAnim_Tackle
 	dw BattleAnim_BodySlam
@@ -43,16 +43,16 @@ BattleAnimations::
 	dw BattleAnim_TailWhip
 	dw BattleAnim_PoisonSting
 	dw BattleAnim_Twineedle
-	dw BattleAnim_Psybeam
+	dw BattleAnim_HC_Moonblast
 	dw BattleAnim_Leer
 	dw BattleAnim_Bite
 	dw BattleAnim_Growl
 	dw BattleAnim_Roar
 	dw BattleAnim_Sing
 	dw BattleAnim_Supersonic
-	dw BattleAnim_Dragonbreath
+	dw BattleAnim_HC_DragonPulse
 	dw BattleAnim_Disable
-	dw BattleAnim_Fissure
+	dw BattleAnim_HC_EarthPower
 	dw BattleAnim_Ember
 	dw BattleAnim_Flamethrower
 	dw BattleAnim_Mist
@@ -65,10 +65,10 @@ BattleAnimations::
 	dw BattleAnim_Bubblebeam
 	dw BattleAnim_AuroraBeam
 	dw BattleAnim_HyperBeam
-	dw BattleAnim_SkyAttack
+	dw BattleAnim_HC_BraveBird
 	dw BattleAnim_DrillPeck
 	dw BattleAnim_Submission
-	dw BattleAnim_CrossChop
+	dw BattleAnim_HC_BrickBreak
 	dw BattleAnim_Counter
 	dw BattleAnim_SeismicToss
 	dw BattleAnim_Strength
@@ -83,7 +83,7 @@ BattleAnimations::
 	dw BattleAnim_SleepPowder
 	dw BattleAnim_PetalDance
 	dw BattleAnim_StringShot
-	dw BattleAnim_Slash
+	dw BattleAnim_HC_DragonClaw
 	dw BattleAnim_FireSpin
 	dw BattleAnim_Thundershock
 	dw BattleAnim_Thunderbolt
@@ -109,7 +109,7 @@ BattleAnimations::
 	dw BattleAnim_Recover
 	dw BattleAnim_Harden
 	dw BattleAnim_Minimize
-	dw BattleAnim_ZapCannon
+	dw BattleAnim_HC_FlashCannon
 	dw BattleAnim_ConfuseRay
 	dw BattleAnim_Withdraw
 	dw BattleAnim_DefenseCurl
@@ -122,67 +122,67 @@ BattleAnimations::
 	dw BattleAnim_Metronome
 	dw BattleAnim_MirrorMove
 	dw BattleAnim_Selfdestruct
-	dw BattleAnim_GigaDrain
-	dw BattleAnim_Bite
-	dw BattleAnim_Waterfall
+	dw BattleAnim_HC_EnergyBall
+	dw BattleAnim_HC_ThunderFang
+	dw BattleAnim_HC_AquaJet
 	dw BattleAnim_Sludge
-	dw BattleAnim_Bite
+	dw BattleAnim_HC_IceFang
 	dw BattleAnim_FireBlast
 	dw BattleAnim_Waterfall
 	dw BattleAnim_Clamp
 	dw BattleAnim_Swift
 	dw BattleAnim_SkullBash
-	dw BattleAnim_SludgeBomb
-	dw BattleAnim_MachPunch
+	dw BattleAnim_HC_GunkShot
+	dw BattleAnim_HC_BulletPunch
 	dw BattleAnim_Amnesia
 	dw BattleAnim_Kinesis
 	dw BattleAnim_Softboiled
 	dw BattleAnim_HiJumpKick
 	dw BattleAnim_Glare
 	dw BattleAnim_DreamEater
-	dw BattleAnim_Slash
-	dw BattleAnim_PoisonSting
+	dw BattleAnim_HC_PsychoCut
+	dw BattleAnim_HC_PoisonJab
 	dw BattleAnim_LeechLife
 	dw BattleAnim_LovelyKiss
 	dw BattleAnim_SkyAttack
 	dw BattleAnim_Transform
-	dw BattleAnim_RockSlide
-	dw BattleAnim_FlameWheel
+	dw BattleAnim_HC_StoneEdge
+	dw BattleAnim_HC_FlareBlitz
 	dw BattleAnim_Spore
 	dw BattleAnim_Flash
-	dw BattleAnim_Swift
+	dw BattleAnim_HC_AuraSphere
 	dw BattleAnim_Splash
 	dw BattleAnim_AcidArmor
 	dw BattleAnim_Crabhammer
 	dw BattleAnim_Explosion
-	dw BattleAnim_Flash
+	dw BattleAnim_HC_DazzleGleam
 	dw BattleAnim_Bonemerang
 	dw BattleAnim_Rest
 	dw BattleAnim_RockSlide
 	dw BattleAnim_HyperFang
-	dw BattleAnim_FuryCutter
-	dw BattleAnim_Slash
+	dw BattleAnim_HC_XScissor
+	dw BattleAnim_HC_NightSlash
 	dw BattleAnim_TriAttack
-	dw BattleAnim_Absorb
+	dw BattleAnim_HC_DrainKiss
 	dw BattleAnim_Slash
 	dw BattleAnim_Substitute
 	dw BattleAnim_Struggle
 	dw BattleAnim_Sketch
-	dw BattleAnim_Dynamicpunch
+	dw BattleAnim_HC_FocusBlast
 	dw BattleAnim_Thief
-	dw BattleAnim_Supersonic
-	dw BattleAnim_Lick
+	dw BattleAnim_HC_BugBuzz
+	dw BattleAnim_HC_ShadowSneak
 	dw BattleAnim_Nightmare
 	dw BattleAnim_FlameWheel
 	dw BattleAnim_Snore
 	dw BattleAnim_Curse
 	dw BattleAnim_Flail
-	dw BattleAnim_Psybeam
+	dw BattleAnim_HC_DarkPulse
 	dw BattleAnim_Aeroblast
-	dw BattleAnim_Headbutt
+	dw BattleAnim_HC_ZenHeadbutt
 	dw BattleAnim_Reversal
-	dw BattleAnim_Twister
-	dw BattleAnim_Ancientpower
+	dw BattleAnim_HC_Hurricane
+	dw BattleAnim_HC_PowerGem
 	dw BattleAnim_Protect
 	dw BattleAnim_MachPunch
 	dw BattleAnim_ScaryFace
@@ -218,7 +218,7 @@ BattleAnimations::
 	dw BattleAnim_SleepTalk
 	dw BattleAnim_HealBell
 	dw BattleAnim_Return
-	dw BattleAnim_PowderSnow
+	dw BattleAnim_HC_IceShard
 	dw BattleAnim_Frustration
 	dw BattleAnim_Safeguard
 	dw BattleAnim_PainSplit

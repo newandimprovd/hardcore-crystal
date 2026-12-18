@@ -20,8 +20,24 @@ LotusSpur5HutDweller:
 .Done:
 	writetext LotusSpur5HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusSpur5HutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur5HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusSpur5HutDwellerNoRoomText
@@ -45,11 +61,14 @@ LotusSpur5HutDwellerAfterText:
 	done
 
 LotusSpur5HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. Make"
+	line "room, then return."
+	para "I'll be on the"
+	line "same lounger."
 	done
 
 LotusSpur5Hut_MapEvents:
@@ -65,4 +84,15 @@ LotusSpur5Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusSpur5HutDweller, -1
+
+
+LotusSpur5HutDwellerAfterMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusSpur5HutDwellerAfterLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

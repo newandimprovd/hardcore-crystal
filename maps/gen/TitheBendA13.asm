@@ -10,7 +10,28 @@ TitheBendA13Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_BEND_A13_HIDDEN
 
 TitheBendA13Hermit:
-	jumptextfaceplayer TitheBendA13HermitText
+	faceplayer
+	opentext
+	writetext TitheBendA13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendA13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendA13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendA13HermitText:
 	text "I traded my watch"
@@ -32,4 +53,15 @@ TitheBendA13_MapEvents:
 
 	def_object_events
 	object_event  6, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA13Hermit, -1
+
+
+TitheBendA13HermitMid:
+	text_far HC_WE_Tithe_Mid_11
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheBendA13HermitLate:
+	text_far HC_WE_Tithe_Late_09
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

@@ -7,7 +7,27 @@ LotusSpur7_MapScripts:
 	def_callbacks
 
 LotusSpur7Sign:
-	jumptext LotusSpur7SignText
+	opentext
+	writetext LotusSpur7SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur7SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur7SignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur7SignText:
 	text "Take only"
@@ -23,7 +43,28 @@ LotusSpur7Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_SPUR7_HIDDEN
 
 LotusSpur7Hermit:
-	jumptextfaceplayer LotusSpur7HermitText
+	faceplayer
+	opentext
+	writetext LotusSpur7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur7HermitText:
 	text "I came to the"
@@ -47,4 +88,24 @@ LotusSpur7_MapEvents:
 	def_object_events
 	object_event  2, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusSpur7Spur, EVENT_GEN_LOTUS_SPUR7_Spur
 	object_event 13,  8, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusSpur7Hermit, -1
+
+
+LotusSpur7HermitMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusSpur7HermitLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
+
+
+LotusSpur7SignMid:
+	text_far HC_WS_Lotus_Mid_05
+	text_end
+
+LotusSpur7SignLate:
+	text_far HC_WS_Lotus_Late_03
+	text_end
 

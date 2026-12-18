@@ -10,7 +10,28 @@ AxiomStreet10Pickup:
 	itemball TM_TOXIC
 
 AxiomStreet10Hermit:
-	jumptextfaceplayer AxiomStreet10HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet10HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet10HermitText:
 	text "I came here to be"
@@ -37,111 +58,127 @@ AxiomStreet10AfterScript:
 	end
 
 AxiomStreet10Trainer0SeenText:
-	text "Be advised: your"
-	line "death has been"
-	para "pre-approved. I am"
-	line "only the courier."
+	text "Compatibility is a"
+	line "matter of genes,"
+	para "Grades and shoe"
+	line "size. Love is the"
+	para "by product. We bin"
+	line "it. It is messy."
 	done
 
 AxiomStreet10Trainer0BeatenText:
-	text "The data point is"
-	line "submitted. Thank"
-	para "you for your"
-	line "service. I'd like"
-	para "a receipt."
+	text "I am sorry. I"
+	line "hoped for a"
+	para "different outcome."
+	line "A better pairing."
+	para "A softer rug."
 	done
 
 AxiomStreet10Trainer0:
 	trainer U_MATCHMAKER, 132, EVENT_GEN_AXIOM_STREET10_0, AxiomStreet10Trainer0SeenText, AxiomStreet10Trainer0BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer1SeenText:
-	text "I splice. Rats to"
-	line "bots, bots to men,"
-	para "men to the sorting"
-	line "table. The Union"
-	para "calls it"
-	line "improvement. I"
-	para "call it Tuesday."
+	text "I am attempting to"
+	line "cross a bot with a"
+	para "Grade A. I have"
+	line "the bot. I have"
+	para "the Grade A. I"
+	line "have a very small"
+	para "room and an"
+	line "enormous amount of"
+	para "hope."
 	done
 
 AxiomStreet10Trainer1BeatenText:
-	text "Please file my"
-	line "complaint under:"
-	para "Everything."
+	text "I should have used"
+	line "a different"
+	para "species. I mean on"
+	line "myself. I mean it"
+	para "was hypothetical."
 	done
 
 AxiomStreet10Trainer1:
 	trainer U_MADDOC, 134, EVENT_GEN_AXIOM_STREET10_1, AxiomStreet10Trainer1SeenText, AxiomStreet10Trainer1BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer2SeenText:
-	text "I'm an expert in"
-	line "your kind. Bleed"
-	para "on this and I will"
-	line "cite you."
+	text "A robot spat on"
+	line "me. I asked why."
+	para "It said it was"
+	line "practicing. I"
+	para "thanked it. It is"
+	line "very hard to be"
+	para "both."
 	done
 
 AxiomStreet10Trainer2BeatenText:
-	text "Nobody told me the"
-	line "fights were real."
-	para "I thought they"
-	line "were training"
-	para "scenarios."
+	text "I put the load"
+	line "down. It is the"
+	para "best fight I have"
+	line "ever had."
 	done
 
 AxiomStreet10Trainer2:
 	trainer U_SERF, 133, EVENT_GEN_AXIOM_STREET10_2, AxiomStreet10Trainer2SeenText, AxiomStreet10Trainer2BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer3SeenText:
-	text "I have stood at"
-	line "this gate nine"
-	para "years. I am told I"
-	line "will be relieved."
-	para "The relief shift"
-	line "is a robot from"
-	para "2090. It is late."
+	text "No weapons beyond"
+	line "this point. No"
+	para "opinions beyond"
+	line "that point. No"
+	para "survivors beyond"
+	line "the next point."
+	para "Please read the"
+	line "signs."
 	done
 
 AxiomStreet10Trainer3BeatenText:
-	text "The Mayor will"
-	line "hear of this. He"
-	para "will not care."
+	text "Gate open. Gate"
+	line "closed. Gate in an"
+	para "uncertain state,"
+	line "pending your"
+	para "decision."
 	done
 
 AxiomStreet10Trainer3:
 	trainer U_GUARD, 131, EVENT_GEN_AXIOM_STREET10_3, AxiomStreet10Trainer3SeenText, AxiomStreet10Trainer3BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer4SeenText:
-	text "Your family tree"
-	line "has been flagged."
-	para "Your family tree"
-	line "is a hedge."
+	text "Citizen, this unit"
+	line "was assigned to"
+	para "watch you. You are"
+	line "a very boring"
+	para "assignment. I"
+	line "would like to be"
+	para "reassigned. To"
+	line "anyone."
 	done
 
 AxiomStreet10Trainer4BeatenText:
-	text "I thought I was a"
-	line "human. Apparently"
-	para "I'm a unit. Units"
-	line "lose."
+	text "Crash landing."
+	line "Please log the"
+	para "crash. I would"
+	line "like it to be"
+	para "tidy."
 	done
 
 AxiomStreet10Trainer4:
 	trainer U_DRONE, 133, EVENT_GEN_AXIOM_STREET10_4, AxiomStreet10Trainer4SeenText, AxiomStreet10Trainer4BeatenText, 0, AxiomStreet10AfterScript
 
 AxiomStreet10Trainer5SeenText:
-	text "I have prescribed"
-	line "obedience to"
-	para "ninety thousand"
-	line "people. It is not"
-	para "sold over the"
-	line "counter. It is"
-	para "sold over"
-	line "everything else."
+	text "A patient from the"
+	line "Farm asked me for"
+	para "a second opinion"
+	line "on his own organs."
+	para "I took it. I took"
+	line "several."
 	done
 
 AxiomStreet10Trainer5BeatenText:
-	text "Statute 12: robots"
-	line "do not lose. I"
-	para "will amend it."
+	text "Surgeon, heal"
+	line "thyself. I tried."
+	para "I cut a corner. It"
+	line "was a poor choice"
+	para "of corner."
 	done
 
 AxiomStreet10Trainer5:
@@ -167,4 +204,15 @@ AxiomStreet10_MapEvents:
 	object_event 17, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer3, -1
 	object_event 18, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer4, -1
 	object_event 17, 14, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer5, -1
+
+
+AxiomStreet10HermitMid:
+	text_far HC_WE_Axiom_Mid_02
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet10HermitLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

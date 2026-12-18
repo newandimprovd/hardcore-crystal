@@ -7,7 +7,27 @@ LotusSpur9_MapScripts:
 	def_callbacks
 
 LotusSpur9Sign:
-	jumptext LotusSpur9SignText
+	opentext
+	writetext LotusSpur9SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur9SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur9SignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur9SignText:
 	text "No swimming. No"
@@ -24,7 +44,28 @@ LotusSpur9Hidden:
 	hiddenitem ELIXER, EVENT_GEN_LOTUS_SPUR9_HIDDEN
 
 LotusSpur9Hermit:
-	jumptextfaceplayer LotusSpur9HermitText
+	faceplayer
+	opentext
+	writetext LotusSpur9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur9HermitText:
 	text "I tried to work."
@@ -49,4 +90,24 @@ LotusSpur9_MapEvents:
 	def_object_events
 	object_event 18, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusSpur9Spur, EVENT_GEN_LOTUS_SPUR9_Spur
 	object_event 12, 24, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusSpur9Hermit, -1
+
+
+LotusSpur9HermitMid:
+	text_far HC_WE_Lotus_Mid_04
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusSpur9HermitLate:
+	text_far HC_WE_Lotus_Late_13
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
+
+
+LotusSpur9SignMid:
+	text_far HC_WS_Lotus_Mid_02
+	text_end
+
+LotusSpur9SignLate:
+	text_far HC_WS_Lotus_Late_04
+	text_end
 

@@ -10,7 +10,28 @@ AxiomBendB13Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_BEND_B13_HIDDEN
 
 AxiomBendB13Hermit:
-	jumptextfaceplayer AxiomBendB13HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendB13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendB13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendB13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendB13HermitText:
 	text "My neighbour"
@@ -33,4 +54,15 @@ AxiomBendB13_MapEvents:
 
 	def_object_events
 	object_event  8, 11, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
+
+
+AxiomBendB13HermitMid:
+	text_far HC_WE_Axiom_Mid_09
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomBendB13HermitLate:
+	text_far HC_WE_Axiom_Late_02
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

@@ -7,7 +7,21 @@ DisPlaza6_MapScripts:
 	def_callbacks
 
 DisPlaza6DebateA:
-	jumptextfaceplayer DisPlaza6DebateAText
+	faceplayer
+	opentext
+	writetext DisPlaza6DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6DebateALate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6DebateAText:
 	text "Nobody in Dis is"
@@ -17,7 +31,21 @@ DisPlaza6DebateAText:
 	done
 
 DisPlaza6DebateB:
-	jumptextfaceplayer DisPlaza6DebateBText
+	faceplayer
+	opentext
+	writetext DisPlaza6DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6DebateBText:
 	text "That's physics,"
@@ -43,8 +71,17 @@ DisPlaza6Giver:
 .Done:
 	writetext DisPlaza6GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza6GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisPlaza6GiverNoRoomText
@@ -72,13 +109,32 @@ DisPlaza6GiverAfterText:
 	done
 
 DisPlaza6GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "I've nothing"
+	line "better to do. In"
+	para "Dis that's a"
+	line "boast."
 	done
 
 DisPlaza6Persona1:
-	jumptextfaceplayer DisPlaza6Persona1Text
+	faceplayer
+	opentext
+	writetext DisPlaza6Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6Persona1Text:
 	text "IMP SNIX: I have"
@@ -91,7 +147,21 @@ DisPlaza6Persona1Text:
 	done
 
 DisPlaza6Persona2:
-	jumptextfaceplayer DisPlaza6Persona2Text
+	faceplayer
+	opentext
+	writetext DisPlaza6Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6Persona2Text:
 	text "FIRE EATER CINDER:"
@@ -103,7 +173,21 @@ DisPlaza6Persona2Text:
 	done
 
 DisPlaza6Persona3:
-	jumptextfaceplayer DisPlaza6Persona3Text
+	faceplayer
+	opentext
+	writetext DisPlaza6Persona3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6Persona3Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6Persona3Text:
 	text "JUDGE ROTH: I have"
@@ -115,7 +199,21 @@ DisPlaza6Persona3Text:
 	done
 
 DisPlaza6Persona6:
-	jumptextfaceplayer DisPlaza6Persona6Text
+	faceplayer
+	opentext
+	writetext DisPlaza6Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6Persona6Text:
 	text "JESTER JAPE: My"
@@ -127,7 +225,21 @@ DisPlaza6Persona6Text:
 	done
 
 DisPlaza6Persona7:
-	jumptextfaceplayer DisPlaza6Persona7Text
+	faceplayer
+	opentext
+	writetext DisPlaza6Persona7Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6Persona7Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6Persona7Text:
 	text "SHADE VERA: I have"
@@ -139,7 +251,21 @@ DisPlaza6Persona7Text:
 	done
 
 DisPlaza6Townie6:
-	jumptextfaceplayer DisPlaza6Townie6Text
+	faceplayer
+	opentext
+	writetext DisPlaza6Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza6Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza6Townie6Text:
 	text "The Pokemon Center"
@@ -176,8 +302,17 @@ DisPlaza6SadraDuelScript:
 .After:
 	writetext DisPlaza6SadraDuelScriptAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza6SadraDuelScriptAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext DisPlaza6SadraDuelScriptNoText
@@ -331,18 +466,22 @@ DisPlaza6SadraDuelScriptMoreText3:
 	done
 
 DisPlaza6SadraDuelScriptNoText:
-	text "Another day. I"
-	line "will be here. The"
-	para "road will wait"
-	line "too. The road has"
-	para "nothing else to"
-	line "do."
+	text "Not now? Fair."
+	line "It's three in the"
+	para "afternoon. Ask"
+	line "again. I'll say"
+	para "yes. I always say"
+	line "yes."
 	done
 
 DisPlaza6SadraDuelScriptNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. It will"
+	para "wait. Everything"
+	line "waits here. It's"
+	para "three o'clock."
 	done
 
 DisPlaza6Duel:
@@ -371,8 +510,17 @@ DisPlaza6Duel:
 .After:
 	writetext DisPlaza6DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza6DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext DisPlaza6DuelNoText
@@ -398,9 +546,12 @@ DisPlaza6DuelBeatenText:
 	done
 
 DisPlaza6DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "Take it. It was"
+	line "never mine. It was"
+	para "on loan from a"
+	line "sinner. It's"
+	para "yours. I've no"
+	line "pockets anyway."
 	done
 
 DisPlaza6DuelAfterText:
@@ -410,15 +561,21 @@ DisPlaza6DuelAfterText:
 	done
 
 DisPlaza6DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Take your time. It"
+	line "doesn't pass. I've"
+	para "nothing else on."
+	line "Nobody has."
 	done
 
 DisPlaza6DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag. It"
+	para "will wait."
+	line "Everything waits"
+	para "here. It's three"
+	line "o'clock."
 	done
 
 DisPlaza6_MapEvents:
@@ -447,4 +604,65 @@ DisPlaza6_MapEvents:
 	object_event 16, 27, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza6Townie6, -1
 	object_event  9, 28, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza6SadraDuelScript, -1
 	object_event  9, 18, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza6Duel, -1
+
+
+DisPlaza6DebateALate:
+	text_far HC_WE_Dis_Late_03
+	text_far HC_WR_Dis_Late_shade_00
+	text_end
+
+
+DisPlaza6DebateBLate:
+	text_far HC_WE_Dis_Late_13
+	text_far HC_WR_Dis_Late_jester_01
+	text_end
+
+
+DisPlaza6Persona1Late:
+	text_far HC_WE_Dis_Late_09
+	text_end
+
+
+DisPlaza6Persona2Late:
+	text_far HC_WE_Dis_Late_02
+	text_end
+
+
+DisPlaza6Persona3Late:
+	text_far HC_WE_Dis_Late_17
+	text_end
+
+
+DisPlaza6Persona6Late:
+	text_far HC_WE_Dis_Late_00
+	text_end
+
+
+DisPlaza6Persona7Late:
+	text_far HC_WE_Dis_Late_04
+	text_end
+
+
+DisPlaza6Townie6Late:
+	text_far HC_WE_Dis_Late_05
+	text_far HC_WR_Dis_Late_shade_01
+	text_end
+
+
+DisPlaza6GiverAfterLate:
+	text_far HC_WE_Dis_Late_16
+	text_far HC_WR_Dis_Late_witch_01
+	text_end
+
+
+DisPlaza6SadraDuelScriptAfterLate:
+	text_far HC_WE_Dis_Late_06
+	text_far HC_WR_Dis_Late_plain_03
+	text_end
+
+
+DisPlaza6DuelAfterLate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_shade_02
+	text_end
 

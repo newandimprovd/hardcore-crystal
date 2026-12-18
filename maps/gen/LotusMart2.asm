@@ -15,7 +15,28 @@ LotusMart2ClerkScript:
 	end
 
 LotusMart2Npc0Script:
-	jumptextfaceplayer LotusMart2Npc0Text
+	faceplayer
+	opentext
+	writetext LotusMart2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusMart2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusMart2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusMart2Npc0Text:
 	text "The shelves"
@@ -39,4 +60,15 @@ LotusMart2_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusMart2ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusMart2Npc0Script, -1
+
+
+LotusMart2Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_tourist_00
+	text_end
+
+LotusMart2Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_06
+	text_far HC_WR_Lotus_Late_tourist_00
+	text_end
 

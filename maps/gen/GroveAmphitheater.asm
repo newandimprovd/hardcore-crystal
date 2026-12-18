@@ -51,8 +51,24 @@ GroveAmphitheaterAmphBearerScript:
 .After:
 	writetext GroveAmphitheaterAmphBearerScriptAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveAmphitheaterAmphBearerScriptAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterAmphBearerScriptAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext GroveAmphitheaterAmphBearerScriptNoText
@@ -196,18 +212,21 @@ GroveAmphitheaterAmphBearerScriptMoreText2:
 	done
 
 GroveAmphitheaterAmphBearerScriptNoText:
-	text "Another day. I"
-	line "will be here. The"
-	para "road will wait"
-	line "too. The road has"
-	para "nothing else to"
-	line "do."
+	text "Fine. Think it"
+	line "over by the fire."
+	para "Ask again in"
+	line "Spring."
 	done
 
 GroveAmphitheaterAmphBearerScriptNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "You carry a lot"
+	line "for someone"
+	para "walking. Put"
+	line "something down at"
+	para "the fire. Go"
+	line "lighten up. The"
+	para "valley will tell"
+	line "you what to drop."
 	done
 
 GroveAmphitheaterAmphBearerScriptWaitText:
@@ -218,7 +237,28 @@ GroveAmphitheaterAmphBearerScriptWaitText:
 	done
 
 GroveAmphitheaterWoman0Script:
-	jumptextfaceplayer GroveAmphitheaterWoman0ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterWoman0ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterWoman0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterWoman0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterWoman0ScriptText:
 	text "The jars are for"
@@ -229,7 +269,28 @@ GroveAmphitheaterWoman0ScriptText:
 	done
 
 GroveAmphitheaterWoman1Script:
-	jumptextfaceplayer GroveAmphitheaterWoman1ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterWoman1ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterWoman1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterWoman1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterWoman1ScriptText:
 	text "He is very"
@@ -240,7 +301,28 @@ GroveAmphitheaterWoman1ScriptText:
 	done
 
 GroveAmphitheaterWoman2Script:
-	jumptextfaceplayer GroveAmphitheaterWoman2ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterWoman2ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterWoman2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterWoman2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterWoman2ScriptText:
 	text "We vote on"
@@ -251,7 +333,28 @@ GroveAmphitheaterWoman2ScriptText:
 	done
 
 GroveAmphitheaterWoman3Script:
-	jumptextfaceplayer GroveAmphitheaterWoman3ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterWoman3ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterWoman3ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterWoman3ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterWoman3ScriptText:
 	text "My husband is in"
@@ -263,7 +366,28 @@ GroveAmphitheaterWoman3ScriptText:
 	done
 
 GroveAmphitheaterWoman4Script:
-	jumptextfaceplayer GroveAmphitheaterWoman4ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterWoman4ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterWoman4ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterWoman4ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterWoman4ScriptText:
 	text "I came for the"
@@ -274,7 +398,28 @@ GroveAmphitheaterWoman4ScriptText:
 	done
 
 GroveAmphitheaterWoman5Script:
-	jumptextfaceplayer GroveAmphitheaterWoman5ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterWoman5ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterWoman5ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterWoman5ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterWoman5ScriptText:
 	text "Do not worry about"
@@ -285,7 +430,28 @@ GroveAmphitheaterWoman5ScriptText:
 	done
 
 GroveAmphitheaterSeat0Script:
-	jumptextfaceplayer GroveAmphitheaterSeat0ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat0ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat0ScriptText:
 	text "First time?"
@@ -295,7 +461,28 @@ GroveAmphitheaterSeat0ScriptText:
 	done
 
 GroveAmphitheaterSeat1Script:
-	jumptextfaceplayer GroveAmphitheaterSeat1ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat1ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat1ScriptText:
 	text "I came for the"
@@ -306,7 +493,28 @@ GroveAmphitheaterSeat1ScriptText:
 	done
 
 GroveAmphitheaterSeat2Script:
-	jumptextfaceplayer GroveAmphitheaterSeat2ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat2ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat2ScriptText:
 	text "My blanket is"
@@ -316,7 +524,28 @@ GroveAmphitheaterSeat2ScriptText:
 	done
 
 GroveAmphitheaterSeat3Script:
-	jumptextfaceplayer GroveAmphitheaterSeat3ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat3ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat3ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat3ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat3ScriptText:
 	text "He quotes a dead"
@@ -328,7 +557,28 @@ GroveAmphitheaterSeat3ScriptText:
 	done
 
 GroveAmphitheaterSeat4Script:
-	jumptextfaceplayer GroveAmphitheaterSeat4ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat4ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat4ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat4ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat4ScriptText:
 	text "The jars have lids"
@@ -338,7 +588,28 @@ GroveAmphitheaterSeat4ScriptText:
 	done
 
 GroveAmphitheaterSeat5Script:
-	jumptextfaceplayer GroveAmphitheaterSeat5ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat5ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat5ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat5ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat5ScriptText:
 	text "Everyone wants the"
@@ -349,7 +620,28 @@ GroveAmphitheaterSeat5ScriptText:
 	done
 
 GroveAmphitheaterSeat6Script:
-	jumptextfaceplayer GroveAmphitheaterSeat6ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat6ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat6ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat6ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat6ScriptText:
 	text "Is it wrong that I"
@@ -357,7 +649,28 @@ GroveAmphitheaterSeat6ScriptText:
 	done
 
 GroveAmphitheaterSeat7Script:
-	jumptextfaceplayer GroveAmphitheaterSeat7ScriptText
+	faceplayer
+	opentext
+	writetext GroveAmphitheaterSeat7ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveAmphitheaterSeat7ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveAmphitheaterSeat7ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveAmphitheaterSeat7ScriptText:
 	text "I have been to"
@@ -602,4 +915,169 @@ GroveAmphitheater_MapEvents:
 	object_event 13,  8, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveAmphitheaterSeat5Script, EVENT_AMPH_CROWD
 	object_event  5, 11, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveAmphitheaterSeat6Script, EVENT_AMPH_CROWD
 	object_event 12, 11, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveAmphitheaterSeat7Script, EVENT_AMPH_CROWD
+
+
+GroveAmphitheaterWoman0ScriptMid:
+	text_far HC_WE_Grove_Mid_08
+	text_far HC_WR_Grove_Mid_hippie_00
+	text_end
+
+GroveAmphitheaterWoman0ScriptLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hippie_03
+	text_end
+
+
+GroveAmphitheaterWoman1ScriptMid:
+	text_far HC_WE_Grove_Mid_11
+	text_far HC_WR_Grove_Mid_bather_02
+	text_end
+
+GroveAmphitheaterWoman1ScriptLate:
+	text_far HC_WE_Grove_Late_00
+	text_far HC_WR_Grove_Late_bather_02
+	text_end
+
+
+GroveAmphitheaterWoman2ScriptMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_elder_03
+	text_end
+
+GroveAmphitheaterWoman2ScriptLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_elder_02
+	text_end
+
+
+GroveAmphitheaterWoman3ScriptMid:
+	text_far HC_WE_Grove_Mid_06
+	text_far HC_WR_Grove_Mid_bather_03
+	text_end
+
+GroveAmphitheaterWoman3ScriptLate:
+	text_far HC_WE_Grove_Late_15
+	text_far HC_WR_Grove_Late_bather_01
+	text_end
+
+
+GroveAmphitheaterWoman4ScriptMid:
+	text_far HC_WE_Grove_Mid_03
+	text_far HC_WR_Grove_Mid_hippie_01
+	text_end
+
+GroveAmphitheaterWoman4ScriptLate:
+	text_far HC_WE_Grove_Late_08
+	text_far HC_WR_Grove_Late_hippie_02
+	text_end
+
+
+GroveAmphitheaterWoman5ScriptMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_elder_02
+	text_end
+
+GroveAmphitheaterWoman5ScriptLate:
+	text_far HC_WE_Grove_Late_11
+	text_far HC_WR_Grove_Late_elder_03
+	text_end
+
+
+GroveAmphitheaterSeat0ScriptMid:
+	text_far HC_WE_Grove_Mid_13
+	text_far HC_WR_Grove_Mid_hippie_02
+	text_end
+
+GroveAmphitheaterSeat0ScriptLate:
+	text_far HC_WE_Grove_Late_01
+	text_far HC_WR_Grove_Late_hippie_01
+	text_end
+
+
+GroveAmphitheaterSeat1ScriptMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_bather_01
+	text_end
+
+GroveAmphitheaterSeat1ScriptLate:
+	text_far HC_WE_Grove_Late_14
+	text_far HC_WR_Grove_Late_bather_00
+	text_end
+
+
+GroveAmphitheaterSeat2ScriptMid:
+	text_far HC_WE_Grove_Mid_09
+	text_far HC_WR_Grove_Mid_forager_00
+	text_end
+
+GroveAmphitheaterSeat2ScriptLate:
+	text_far HC_WE_Grove_Late_07
+	text_far HC_WR_Grove_Late_forager_03
+	text_end
+
+
+GroveAmphitheaterSeat3ScriptMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hippie_03
+	text_end
+
+GroveAmphitheaterSeat3ScriptLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hippie_00
+	text_end
+
+
+GroveAmphitheaterSeat4ScriptMid:
+	text_far HC_WE_Grove_Mid_12
+	text_far HC_WR_Grove_Mid_bather_00
+	text_end
+
+GroveAmphitheaterSeat4ScriptLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_bather_03
+	text_end
+
+
+GroveAmphitheaterSeat5ScriptMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_elder_00
+	text_end
+
+GroveAmphitheaterSeat5ScriptLate:
+	text_far HC_WE_Grove_Late_03
+	text_far HC_WR_Grove_Late_elder_01
+	text_end
+
+
+GroveAmphitheaterSeat6ScriptMid:
+	text_far HC_WE_Grove_Mid_07
+	text_far HC_WR_Grove_Mid_forager_02
+	text_end
+
+GroveAmphitheaterSeat6ScriptLate:
+	text_far HC_WE_Grove_Late_13
+	text_far HC_WR_Grove_Late_forager_02
+	text_end
+
+
+GroveAmphitheaterSeat7ScriptMid:
+	text_far HC_WE_Grove_Mid_15
+	text_far HC_WR_Grove_Mid_hippie_00
+	text_end
+
+GroveAmphitheaterSeat7ScriptLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_hippie_03
+	text_end
+
+
+GroveAmphitheaterAmphBearerScriptAfterMid:
+	text_far HC_WE_Grove_Mid_10
+	text_far HC_WR_Grove_Mid_plain_01
+	text_end
+
+GroveAmphitheaterAmphBearerScriptAfterLate:
+	text_far HC_WE_Grove_Late_02
+	text_far HC_WR_Grove_Late_plain_01
+	text_end
 

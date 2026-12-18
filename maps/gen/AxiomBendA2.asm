@@ -10,7 +10,28 @@ AxiomBendA2Hidden:
 	hiddenitem ELIXER, EVENT_GEN_AXIOM_BEND_A2_HIDDEN
 
 AxiomBendA2Hermit:
-	jumptextfaceplayer AxiomBendA2HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendA2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendA2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendA2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendA2HermitText:
 	text "I live on dust,"
@@ -32,4 +53,15 @@ AxiomBendA2_MapEvents:
 
 	def_object_events
 	object_event 15, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
+
+
+AxiomBendA2HermitMid:
+	text_far HC_WE_Axiom_Mid_10
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomBendA2HermitLate:
+	text_far HC_WE_Axiom_Late_02
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

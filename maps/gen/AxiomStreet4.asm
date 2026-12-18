@@ -25,8 +25,24 @@ AxiomStreet4GiftHermit:
 .Done:
 	writetext AxiomStreet4GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomStreet4GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet4GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomStreet4GiftHermitNoRoomText
@@ -55,11 +71,14 @@ AxiomStreet4GiftHermitAfterText:
 	done
 
 AxiomStreet4GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "Citizen, your"
+	line "inventory is at"
+	para "capacity. Please"
+	line "dispose of"
+	para "something. Please"
+	line "make room and come"
+	para "back. Time is on"
+	line "the Union's side."
 	done
 
 AxiomStreet4AfterText:
@@ -75,12 +94,12 @@ AxiomStreet4AfterScript:
 	end
 
 AxiomStreet4Trainer0SeenText:
-	text "My mother was from"
-	line "before and my"
-	para "father from after."
-	line "They never met. I"
-	para "was a clerical"
-	line "error."
+	text "I am Grade C. My"
+	line "sister is Grade A."
+	para "We are not allowed"
+	line "to share a bench."
+	para "We share the"
+	line "shadow of one."
 	done
 
 AxiomStreet4Trainer0BeatenText:
@@ -104,10 +123,11 @@ AxiomStreet4Trainer1SeenText:
 	done
 
 AxiomStreet4Trainer1BeatenText:
-	text "I am sorry. I am"
-	line "sorry. This is the"
-	para "sorriest output of"
-	line "my life."
+	text "I can carry"
+	line "myself. Just leave"
+	para "me for a minute. I"
+	line "will be fine by"
+	para "the next skew."
 	done
 
 AxiomStreet4Trainer1:
@@ -150,22 +170,24 @@ AxiomStreet4Trainer2:
 	trainer U_GUARD, 128, EVENT_GEN_AXIOM_STREET4_2, AxiomStreet4Trainer2SeenText, AxiomStreet4Trainer2BeatenText, 0, AxiomStreet4Trainer2AfterScript
 
 AxiomStreet4Trainer3SeenText:
-	text "A skew ticket has"
-	line "been opened for"
-	para "your face. It"
-	line "resembles a face"
-	para "from 1953. Please"
-	line "come with me and"
-	para "be corrected."
+	text "I am a Class Two"
+	line "enforcement unit."
+	para "I run on gratitude"
+	line "and low grade"
+	para "coolant. You are"
+	line "about to"
+	para "experience both."
 	done
 
 AxiomStreet4Trainer3BeatenText:
-	text "Citizen, I am"
-	line "logging this"
-	para "defeat under a"
-	line "regrettable skew."
-	para "Nobody will read"
-	line "it. Excellent."
+	text "Citizen, I forgive"
+	line "you. It is in my"
+	para "programming. It is"
+	line "also in the"
+	para "Mayor's"
+	line "programming. It is"
+	para "a recurring"
+	line "feature."
 	done
 
 AxiomStreet4Trainer3AfterText:
@@ -189,21 +211,22 @@ AxiomStreet4Trainer3:
 	trainer U_BOTCOP, 130, EVENT_GEN_AXIOM_STREET4_3, AxiomStreet4Trainer3SeenText, AxiomStreet4Trainer3BeatenText, 0, AxiomStreet4Trainer3AfterScript
 
 AxiomStreet4Trainer4SeenText:
-	text "Citizen, I am a"
-	line "Drone. I hover, I"
-	para "observe, I log. I"
-	line "have logged you"
-	para "six times today."
-	line "Congratulations,"
-	para "you are my"
-	line "favourite."
+	text "Sky patrol, Union"
+	line "Time 12:00. I am"
+	para "scanning for skew,"
+	line "contraband and"
+	para "unauthorized"
+	line "laughter. You have"
+	para "one of the three."
 	done
 
 AxiomStreet4Trainer4BeatenText:
-	text "Altitude lost."
-	line "Please file the"
-	para "wreckage under"
-	line "sky."
+	text "Feed lost."
+	line "Recording."
+	para "Citizen, you are"
+	line "on camera. I"
+	para "regret the"
+	line "intimacy."
 	done
 
 AxiomStreet4Trainer4AfterText:
@@ -225,18 +248,21 @@ AxiomStreet4Trainer4:
 	trainer U_DRONE, 129, EVENT_GEN_AXIOM_STREET4_4, AxiomStreet4Trainer4SeenText, AxiomStreet4Trainer4BeatenText, 0, AxiomStreet4Trainer4AfterScript
 
 AxiomStreet4Trainer5SeenText:
-	text "I work the Union"
-	line "loom, nine to nine"
-	para "in both timelines."
-	line "The skew gives us"
-	para "an extra hour. It"
-	line "is the only gift I"
-	para "have received."
+	text "My brother was"
+	line "Disposed last"
+	para "year. I am told it"
+	line "was a clerical"
+	para "error. I am told"
+	line "it was also the"
+	para "right decision."
+	line "Both are on file."
 	done
 
 AxiomStreet4Trainer5BeatenText:
-	text "Reboot. Reboot."
-	line "Reboot. Please."
+	text "I'm not crying."
+	line "The floor is wet."
+	para "It is a regular"
+	line "thing."
 	done
 
 AxiomStreet4Trainer5:
@@ -262,4 +288,15 @@ AxiomStreet4_MapEvents:
 	object_event 25, 20, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer3, -1
 	object_event 18, 14, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer4, -1
 	object_event 23, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer5, -1
+
+
+AxiomStreet4GiftHermitAfterMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet4GiftHermitAfterLate:
+	text_far HC_WE_Axiom_Late_12
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

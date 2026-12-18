@@ -10,7 +10,28 @@ AxiomBendA12Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_BEND_A12_HIDDEN
 
 AxiomBendA12Hermit:
-	jumptextfaceplayer AxiomBendA12HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendA12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendA12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendA12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendA12HermitText:
 	text "We were not"
@@ -33,4 +54,15 @@ AxiomBendA12_MapEvents:
 
 	def_object_events
 	object_event 22, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBendA12Hermit, -1
+
+
+AxiomBendA12HermitMid:
+	text_far HC_WE_Axiom_Mid_04
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomBendA12HermitLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

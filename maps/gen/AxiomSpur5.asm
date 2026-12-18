@@ -7,7 +7,27 @@ AxiomSpur5_MapScripts:
 	def_callbacks
 
 AxiomSpur5Sign:
-	jumptext AxiomSpur5SignText
+	opentext
+	writetext AxiomSpur5SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur5SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur5SignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur5SignText:
 	text "WARNING:"
@@ -22,7 +42,28 @@ AxiomSpur5Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_SPUR5_HIDDEN
 
 AxiomSpur5Hermit:
-	jumptextfaceplayer AxiomSpur5HermitText
+	faceplayer
+	opentext
+	writetext AxiomSpur5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur5HermitText:
 	text "I used to be a"
@@ -47,4 +88,24 @@ AxiomSpur5_MapEvents:
 	def_object_events
 	object_event 27,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomSpur5Spur, EVENT_GEN_AXIOM_SPUR5_Spur
 	object_event 10, 15, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomSpur5Hermit, -1
+
+
+AxiomSpur5HermitMid:
+	text_far HC_WE_Axiom_Mid_09
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomSpur5HermitLate:
+	text_far HC_WE_Axiom_Late_01
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
+
+
+AxiomSpur5SignMid:
+	text_far HC_WS_Axiom_Mid_03
+	text_end
+
+AxiomSpur5SignLate:
+	text_far HC_WS_Axiom_Late_01
+	text_end
 

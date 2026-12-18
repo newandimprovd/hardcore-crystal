@@ -7,7 +7,27 @@ AxiomPlaza7_MapScripts:
 	def_callbacks
 
 AxiomPlaza7Fountain0:
-	jumptext AxiomPlaza7Fountain0Text
+	opentext
+	writetext AxiomPlaza7Fountain0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Fountain0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Fountain0Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Fountain0Text:
 	text "COOLANTAIN."
@@ -19,7 +39,28 @@ AxiomPlaza7Fountain0Text:
 	done
 
 AxiomPlaza7DebateA:
-	jumptextfaceplayer AxiomPlaza7DebateAText
+	faceplayer
+	opentext
+	writetext AxiomPlaza7DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7DebateAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7DebateALate
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7DebateAText:
 	text "The form is the"
@@ -31,7 +72,28 @@ AxiomPlaza7DebateAText:
 	done
 
 AxiomPlaza7DebateB:
-	jumptextfaceplayer AxiomPlaza7DebateBText
+	faceplayer
+	opentext
+	writetext AxiomPlaza7DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7DebateBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7DebateBText:
 	text "In triplicate?"
@@ -58,8 +120,24 @@ AxiomPlaza7Giver:
 .Done:
 	writetext AxiomPlaza7GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomPlaza7GiverAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomPlaza7GiverNoRoomText
@@ -87,13 +165,39 @@ AxiomPlaza7GiverAfterText:
 	done
 
 AxiomPlaza7GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "Citizen, your"
+	line "inventory is at"
+	para "capacity. Please"
+	line "dispose of"
+	para "something. Return"
+	line "when your pack is"
+	para "lighter. I will be"
+	line "in the same pose."
 	done
 
 AxiomPlaza7Persona0:
-	jumptextfaceplayer AxiomPlaza7Persona0Text
+	faceplayer
+	opentext
+	writetext AxiomPlaza7Persona0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Persona0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Persona0Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Persona0Text:
 	text "CLERK UNIT 7: Your"
@@ -106,7 +210,28 @@ AxiomPlaza7Persona0Text:
 	done
 
 AxiomPlaza7Persona1:
-	jumptextfaceplayer AxiomPlaza7Persona1Text
+	faceplayer
+	opentext
+	writetext AxiomPlaza7Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Persona1Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Persona1Text:
 	text "AIDE BIX: The"
@@ -117,7 +242,28 @@ AxiomPlaza7Persona1Text:
 	done
 
 AxiomPlaza7Persona4:
-	jumptextfaceplayer AxiomPlaza7Persona4Text
+	faceplayer
+	opentext
+	writetext AxiomPlaza7Persona4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Persona4Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Persona4Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Persona4Text:
 	text "SERF MILO: I am"
@@ -130,7 +276,28 @@ AxiomPlaza7Persona4Text:
 	done
 
 AxiomPlaza7Persona5:
-	jumptextfaceplayer AxiomPlaza7Persona5Text
+	faceplayer
+	opentext
+	writetext AxiomPlaza7Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Persona5Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Persona5Text:
 	text "COURIER DASH: I am"
@@ -142,7 +309,28 @@ AxiomPlaza7Persona5Text:
 	done
 
 AxiomPlaza7Persona6:
-	jumptextfaceplayer AxiomPlaza7Persona6Text
+	faceplayer
+	opentext
+	writetext AxiomPlaza7Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Persona6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Persona6Text:
 	text "GUARD UNIT 12: I"
@@ -154,7 +342,28 @@ AxiomPlaza7Persona6Text:
 	done
 
 AxiomPlaza7Townie6:
-	jumptextfaceplayer AxiomPlaza7Townie6Text
+	faceplayer
+	opentext
+	writetext AxiomPlaza7Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza7Townie6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza7Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 AxiomPlaza7Townie6Text:
 	text "A held item is a"
@@ -188,4 +397,102 @@ AxiomPlaza7_MapEvents:
 	object_event 16, 16, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona5, -1
 	object_event 35,  9, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona6, -1
 	object_event 15, 25, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Townie6, -1
+
+
+AxiomPlaza7DebateAMid:
+	text_far HC_WE_Axiom_Mid_08
+	text_far HC_WR_Axiom_Mid_serf_03
+	text_end
+
+AxiomPlaza7DebateALate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_serf_02
+	text_end
+
+
+AxiomPlaza7DebateBMid:
+	text_far HC_WE_Axiom_Mid_06
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomPlaza7DebateBLate:
+	text_far HC_WE_Axiom_Late_15
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
+
+
+AxiomPlaza7Persona0Mid:
+	text_far HC_WE_Axiom_Mid_12
+	text_end
+
+AxiomPlaza7Persona0Late:
+	text_far HC_WE_Axiom_Late_06
+	text_end
+
+
+AxiomPlaza7Persona1Mid:
+	text_far HC_WE_Axiom_Mid_00
+	text_end
+
+AxiomPlaza7Persona1Late:
+	text_far HC_WE_Axiom_Late_05
+	text_end
+
+
+AxiomPlaza7Persona4Mid:
+	text_far HC_WE_Axiom_Mid_02
+	text_end
+
+AxiomPlaza7Persona4Late:
+	text_far HC_WE_Axiom_Late_13
+	text_end
+
+
+AxiomPlaza7Persona5Mid:
+	text_far HC_WE_Axiom_Mid_09
+	text_end
+
+AxiomPlaza7Persona5Late:
+	text_far HC_WE_Axiom_Late_10
+	text_end
+
+
+AxiomPlaza7Persona6Mid:
+	text_far HC_WE_Axiom_Mid_07
+	text_end
+
+AxiomPlaza7Persona6Late:
+	text_far HC_WE_Axiom_Late_00
+	text_end
+
+
+AxiomPlaza7Townie6Mid:
+	text_far HC_WE_Axiom_Mid_10
+	text_far HC_WR_Axiom_Mid_enforcer_02
+	text_end
+
+AxiomPlaza7Townie6Late:
+	text_far HC_WE_Axiom_Late_14
+	text_far HC_WR_Axiom_Late_enforcer_01
+	text_end
+
+
+AxiomPlaza7GiverAfterMid:
+	text_far HC_WE_Axiom_Mid_13
+	text_far HC_WR_Axiom_Mid_serf_02
+	text_end
+
+AxiomPlaza7GiverAfterLate:
+	text_far HC_WE_Axiom_Late_01
+	text_far HC_WR_Axiom_Late_serf_00
+	text_end
+
+
+AxiomPlaza7Fountain0Mid:
+	text_far HC_WS_Axiom_Mid_01
+	text_end
+
+AxiomPlaza7Fountain0Late:
+	text_far HC_WS_Axiom_Late_03
+	text_end
 

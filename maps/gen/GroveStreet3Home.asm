@@ -9,7 +9,28 @@ GroveStreet3Home_MapScripts:
 	def_callbacks
 
 GroveStreet3HomeNpc0Script:
-	jumptextfaceplayer GroveStreet3HomeNpc0Text
+	faceplayer
+	opentext
+	writetext GroveStreet3HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet3HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet3HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet3HomeNpc0Text:
 	text "The elder says the"
@@ -22,7 +43,28 @@ GroveStreet3HomeNpc0Text:
 	done
 
 GroveStreet3HomeNpc1Script:
-	jumptextfaceplayer GroveStreet3HomeNpc1Text
+	faceplayer
+	opentext
+	writetext GroveStreet3HomeNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet3HomeNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet3HomeNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet3HomeNpc1Text:
 	text "Grandpa talks to"
@@ -46,4 +88,26 @@ GroveStreet3Home_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet3HomeNpc0Script, -1
 	object_event  5,  5, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet3HomeNpc1Script, -1
+
+
+GroveStreet3HomeNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_11
+	text_far HC_WR_Grove_Mid_elder_02
+	text_end
+
+GroveStreet3HomeNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_elder_02
+	text_end
+
+
+GroveStreet3HomeNpc1ScriptMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_birder_02
+	text_end
+
+GroveStreet3HomeNpc1ScriptLate:
+	text_far HC_WE_Grove_Late_02
+	text_far HC_WR_Grove_Late_birder_03
+	text_end
 

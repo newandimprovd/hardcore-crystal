@@ -10,7 +10,28 @@ TitheBendB15Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B15_HIDDEN
 
 TitheBendB15Hermit:
-	jumptextfaceplayer TitheBendB15HermitText
+	faceplayer
+	opentext
+	writetext TitheBendB15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendB15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendB15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendB15HermitText:
 	text "If a trainer asks,"
@@ -33,4 +54,15 @@ TitheBendB15_MapEvents:
 
 	def_object_events
 	object_event 15, 29, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
+
+
+TitheBendB15HermitMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheBendB15HermitLate:
+	text_far HC_WE_Tithe_Late_05
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
 

@@ -8,7 +8,21 @@ DisStreet9Home1_MapScripts:
 	def_callbacks
 
 DisStreet9Home1Npc0Script:
-	jumptextfaceplayer DisStreet9Home1Npc0Text
+	faceplayer
+	opentext
+	writetext DisStreet9Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet9Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet9Home1Npc0Text:
 	text "The ground shakes"
@@ -31,4 +45,10 @@ DisStreet9Home1_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet9Home1Npc0Script, -1
+
+
+DisStreet9Home1Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_07
+	text_far HC_WR_Dis_Late_damned_03
+	text_end
 

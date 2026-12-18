@@ -7,7 +7,20 @@ DisSpur6_MapScripts:
 	def_callbacks
 
 DisSpur6Sign:
-	jumptext DisSpur6SignText
+	opentext
+	writetext DisSpur6SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur6SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur6SignText:
 	text "Rated seven"
@@ -23,7 +36,21 @@ DisSpur6Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_DIS_SPUR6_HIDDEN
 
 DisSpur6Hermit:
-	jumptextfaceplayer DisSpur6HermitText
+	faceplayer
+	opentext
+	writetext DisSpur6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur6HermitText:
 	text "My tears freeze on"
@@ -47,4 +74,15 @@ DisSpur6_MapEvents:
 	def_object_events
 	object_event 27, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur6Spur, EVENT_GEN_DIS_SPUR6_Spur
 	object_event 26, 18, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisSpur6Hermit, -1
+
+
+DisSpur6HermitLate:
+	text_far HC_WE_Dis_Late_02
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
+
+
+DisSpur6SignLate:
+	text_far HC_WS_Dis_Late_04
+	text_end
 

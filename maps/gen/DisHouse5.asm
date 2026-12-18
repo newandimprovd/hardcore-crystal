@@ -9,7 +9,21 @@ DisHouse5_MapScripts:
 	def_callbacks
 
 DisHouse5Npc0Script:
-	jumptextfaceplayer DisHouse5Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse5Npc0Text:
 	text "I was a banker."
@@ -20,7 +34,21 @@ DisHouse5Npc0Text:
 	done
 
 DisHouse5Npc1Script:
-	jumptextfaceplayer DisHouse5Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse5Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse5Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse5Npc1Text:
 	text "I'm a retired"
@@ -44,4 +72,16 @@ DisHouse5_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse5Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse5Npc1Script, -1
+
+
+DisHouse5Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_06
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisHouse5Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_17
+	text_far HC_WR_Dis_Late_imp_02
+	text_end
 

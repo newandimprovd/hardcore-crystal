@@ -10,7 +10,28 @@ TitheBendA7Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_BEND_A7_HIDDEN
 
 TitheBendA7Hermit:
-	jumptextfaceplayer TitheBendA7HermitText
+	faceplayer
+	opentext
+	writetext TitheBendA7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendA7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendA7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendA7HermitText:
 	text "I count my sins"
@@ -31,4 +52,15 @@ TitheBendA7_MapEvents:
 
 	def_object_events
 	object_event  9, 14, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
+
+
+TitheBendA7HermitMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheBendA7HermitLate:
+	text_far HC_WE_Tithe_Late_05
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

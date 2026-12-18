@@ -10,7 +10,28 @@ LotusBendB3Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_B3_HIDDEN
 
 LotusBendB3Hermit:
-	jumptextfaceplayer LotusBendB3HermitText
+	faceplayer
+	opentext
+	writetext LotusBendB3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendB3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendB3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendB3HermitText:
 	text "The lotus does not"
@@ -33,4 +54,15 @@ LotusBendB3_MapEvents:
 
 	def_object_events
 	object_event 14, 29, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB3Hermit, -1
+
+
+LotusBendB3HermitMid:
+	text_far HC_WE_Lotus_Mid_00
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusBendB3HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

@@ -12,7 +12,28 @@ GrovePokecenter7NurseScript:
 	jumpstd PokecenterNurseScript
 
 GrovePokecenter7Npc0Script:
-	jumptextfaceplayer GrovePokecenter7Npc0Text
+	faceplayer
+	opentext
+	writetext GrovePokecenter7Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePokecenter7Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePokecenter7Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GrovePokecenter7Npc0Text:
 	text "The healer uses"
@@ -36,4 +57,15 @@ GrovePokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7Npc0Script, -1
+
+
+GrovePokecenter7Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_fisher_01
+	text_end
+
+GrovePokecenter7Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_11
+	text_far HC_WR_Grove_Late_fisher_00
+	text_end
 

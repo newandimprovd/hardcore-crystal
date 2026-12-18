@@ -22,70 +22,75 @@ DisStreet8AfterScript:
 	end
 
 DisStreet8Trainer0SeenText:
-	text "I sold out my"
-	line "brother for a"
-	para "coat. The coat is"
-	line "long gone. He's in"
-	para "the next row. We"
-	line "share the ice."
+	text "I took money to"
+	line "look the other"
+	para "way. It was a very"
+	line "large amount. The"
+	para "other way was the"
+	line "Lake."
 	done
 
 DisStreet8Trainer0BeatenText:
-	text "Judgment is a kind"
-	line "of weather. Today"
-	para "it's you."
-	line "Tomorrow, hail."
+	text "Fine. I've got it"
+	line "coming. I've had"
+	para "it coming for"
+	line "centuries."
 	done
 
 DisStreet8Trainer0:
 	trainer D_SINNER, 131, EVENT_GEN_DIS_STREET8_0, DisStreet8Trainer0SeenText, DisStreet8Trainer0BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer1SeenText:
-	text "The punch line is"
-	line "always the same."
-	para "It's the setup"
-	line "that changes by"
-	para "century. I keep"
-	line "the best ones from"
-	para "before."
+	text "I do impressions"
+	line "of men from after."
+	para "They don't know"
+	line "they're men from"
+	para "after. I'm very"
+	line "good, and very"
+	para "late."
 	done
 
 DisStreet8Trainer1BeatenText:
-	text "I regret nothing."
-	line "The pit forbids"
-	para "it."
+	text "I'll be here all"
+	line "century. Try the"
+	para "Lake. Tip your"
+	line "Magistrate."
 	done
 
 DisStreet8Trainer1:
 	trainer D_JESTER, 131, EVENT_GEN_DIS_STREET8_1, DisStreet8Trainer1SeenText, DisStreet8Trainer1BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer2SeenText:
-	text "Please take a"
-	line "number. Your"
-	para "number is: pain."
+	text "Time doesn't pass"
+	line "in Dis. That makes"
+	para "appeals a lengthy"
+	line "matter."
 	done
 
 DisStreet8Trainer2BeatenText:
-	text "Form 13-D: Request"
-	line "for a second"
-	para "death. Approved."
+	text "Order. Order in"
+	line "the court. There"
+	para "is none. The court"
+	line "is a pit."
 	done
 
 DisStreet8Trainer2:
 	trainer D_JUDGE, 133, EVENT_GEN_DIS_STREET8_2, DisStreet8Trainer2SeenText, DisStreet8Trainer2BeatenText, 0, DisStreet8AfterScript
 
 DisStreet8Trainer3SeenText:
-	text "I was a priest."
-	line "I'm still a"
-	para "priest. Dis has a"
-	line "very strict policy"
-	para "on that."
+	text "I made the Sleeper"
+	line "laugh once. It"
+	para "turned over in its"
+	line "sleep. It was the"
+	para "best performance"
+	line "of my career and"
+	para "the worst."
 	done
 
 DisStreet8Trainer3BeatenText:
-	text "Boo. Hoo. Here's a"
-	line "tear. It's frozen."
-	para "Take it."
+	text "Don't clap. It"
+	line "reminds me of the"
+	para "sound of a skull."
 	done
 
 DisStreet8Trainer3:
@@ -101,9 +106,10 @@ DisStreet8Trainer4SeenText:
 	done
 
 DisStreet8Trainer4BeatenText:
-	text "Tell boss I'm"
-	line "sorry. Tell him I"
-	para "tried to think."
+	text "I broke the"
+	line "cauldron. I think."
+	para "It's a mess. It's"
+	line "a warm mess."
 	done
 
 DisStreet8Trainer4:
@@ -118,10 +124,9 @@ DisStreet8Trainer5SeenText:
 	done
 
 DisStreet8Trainer5BeatenText:
-	text "The sky is a"
-	line "ceiling. The floor"
-	para "is a lie. The"
-	line "fight was real."
+	text "Tell boss I'm"
+	line "sorry. Tell him I"
+	para "tried to think."
 	done
 
 DisStreet8Trainer5:

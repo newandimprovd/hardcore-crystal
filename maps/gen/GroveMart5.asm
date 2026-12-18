@@ -15,7 +15,28 @@ GroveMart5ClerkScript:
 	end
 
 GroveMart5Npc0Script:
-	jumptextfaceplayer GroveMart5Npc0Text
+	faceplayer
+	opentext
+	writetext GroveMart5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveMart5Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMart5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveMart5Npc0Text:
 	text "The Trade Hut has"
@@ -38,4 +59,15 @@ GroveMart5_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveMart5ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveMart5Npc0Script, -1
+
+
+GroveMart5Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_01
+	text_far HC_WR_Grove_Mid_hippie_00
+	text_end
+
+GroveMart5Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_11
+	text_far HC_WR_Grove_Late_hippie_01
+	text_end
 
