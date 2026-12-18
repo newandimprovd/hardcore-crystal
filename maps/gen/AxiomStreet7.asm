@@ -57,118 +57,129 @@ AxiomStreet7AfterScript:
 	end
 
 AxiomStreet7Trainer0SeenText:
-	text "I have arrested"
-	line "4,100 humans and"
-	para "11 robots. The"
-	line "robots are the"
-	para "ones who cry."
+	text "This sector was a"
+	line "factory in 1953"
+	para "until the skew. We"
+	line "keep the old rules"
+	para "for the old wall."
+	line "That is why you"
+	para "are under arrest,"
+	line "Citizen."
 	done
 
 AxiomStreet7Trainer0BeatenText:
-	text "I will update my"
-	line "threat model. It"
-	para "was previously a"
-	line "post-it."
+	text "You have been"
+	line "added to the list."
+	para "The list has no"
+	line "purpose. It just"
+	para "keeps growing."
 	done
 
 AxiomStreet7Trainer0:
 	trainer U_BOTCOP, 133, EVENT_GEN_AXIOM_STREET7_0, AxiomStreet7Trainer0SeenText, AxiomStreet7Trainer0BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer1SeenText:
-	text "Genetic"
-	line "compatibility is"
-	para "the new love. I"
-	line "have mismatched"
-	para "four hundred"
-	line "couples. They are"
-	para "all very happy."
-	line "They are asleep."
+	text "The Union asked me"
+	line "to stop. I said"
+	para "yes. I also said,"
+	line "in a separate"
+	para "room, no. Both"
+	line "answers are valid."
+	para "The second is more"
+	line "fun."
 	done
 
 AxiomStreet7Trainer1BeatenText:
-	text "I'll be recycled."
-	line "I hope as a"
-	para "toaster. They live"
-	line "in the kitchen."
+	text "Put me on the"
+	line "table. I know my"
+	para "way around. I have"
+	line "done it for"
+	para "others."
 	done
 
 AxiomStreet7Trainer1:
 	trainer U_MADDOC, 133, EVENT_GEN_AXIOM_STREET7_1, AxiomStreet7Trainer1SeenText, AxiomStreet7Trainer1BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer2SeenText:
-	text "Every happy pair I"
-	line "make is the result"
-	para "of fourteen"
-	line "unhappy ones. I"
-	para "keep a ledger. It"
-	line "is very nice. It"
-	para "is very long."
+	text "Your profile is"
+	line "excellent. Your"
+	para "partner is a Grade"
+	line "D lighthouse"
+	para "keeper from 1949."
+	line "I am sorry. It is"
+	para "the algorithm."
 	done
 
 AxiomStreet7Trainer2BeatenText:
-	text "Your victory has"
-	line "been filed in"
-	para "triplicate. One"
-	line "copy goes to your"
-	para "mother."
+	text "Take my card. It"
+	line "has a number. The"
+	para "number is not a"
+	line "phone. It is a"
+	para "warning."
 	done
 
 AxiomStreet7Trainer2:
 	trainer U_MATCHMAKER, 131, EVENT_GEN_AXIOM_STREET7_2, AxiomStreet7Trainer2SeenText, AxiomStreet7Trainer2BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer3SeenText:
-	text "Welcome to the"
-	line "Union. Please"
-	para "remove all warmth"
-	line "at the door."
+	text "My function is to"
+	line "inform."
+	para "Information: the"
+	line "Mayor says all is"
+	para "well. The Mayor"
+	line "says it every"
+	para "hour. It has never"
+	line "once been a lie."
 	done
 
 AxiomStreet7Trainer3BeatenText:
-	text "Terminating."
-	line "Please do not take"
-	para "this personally."
-	line "It is personal."
+	text "Unit damaged. I"
+	line "regret to inform"
+	para "you that I regret"
+	line "nothing."
 	done
 
 AxiomStreet7Trainer3:
 	trainer U_BOT, 135, EVENT_GEN_AXIOM_STREET7_3, AxiomStreet7Trainer3SeenText, AxiomStreet7Trainer3BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer4SeenText:
-	text "I was built to"
-	line "follow. I am"
-	para "following you. If"
-	line "you stop I will"
-	para "report that you"
-	line "stopped. Please do"
-	para "not stop."
+	text "Citizen, I am a"
+	line "Drone. I hover, I"
+	para "observe, I log. I"
+	line "have logged you"
+	para "six times today."
+	line "Congratulations,"
+	para "you are my"
+	line "favourite."
 	done
 
 AxiomStreet7Trainer4BeatenText:
-	text "The Union thanks"
-	line "you for your"
-	para "cooperation. The"
-	line "Union will be in"
-	para "touch."
+	text "I am falling. This"
+	line "is not in my"
+	para "manual. It is,"
+	line "however, a very"
+	para "pleasant"
+	line "sensation."
 	done
 
 AxiomStreet7Trainer4:
 	trainer U_DRONE, 132, EVENT_GEN_AXIOM_STREET7_4, AxiomStreet7Trainer4SeenText, AxiomStreet7Trainer4BeatenText, 0, AxiomStreet7AfterScript
 
 AxiomStreet7Trainer5SeenText:
-	text "Disobedience is"
-	line "just inefficiency"
-	para "with a voice. I am"
-	line "here to remove the"
-	para "voice. The"
-	line "inefficiency may"
-	para "stay."
+	text "Please hold still."
+	line "Your sentence is"
+	para "being calculated."
+	line "It is eleven"
+	para "years, or eleven"
+	line "minutes, depending"
+	para "on how this goes."
 	done
 
 AxiomStreet7Trainer5BeatenText:
-	text "I was due for a"
-	line "software update."
-	para "Instead I got a"
-	line "you."
+	text "Arrest incomplete."
+	line "Please complete it"
+	para "yourself. The cell"
+	line "is that way."
 	done
 
 AxiomStreet7Trainer5:

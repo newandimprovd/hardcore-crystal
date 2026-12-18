@@ -58,83 +58,78 @@ LotusStreet5AfterScript:
 	end
 
 LotusStreet5Trainer0SeenText:
-	text "Rule one, never"
-	line "turn your back on"
-	para "the sea. Rule two,"
-	line "the sea is behind"
-	para "you. Please don't"
-	line "turn around."
+	text "The red flag means"
+	line "danger. The green"
+	para "flag means danger."
+	line "The white flag"
+	para "means the man in"
+	line "the chair from"
+	para "2060 has decided"
+	line "to talk."
 	done
 
 LotusStreet5Trainer0BeatenText:
-	text "Put me on the"
-	line "sand. Facing the"
-	para "sun. I want a tan"
-	line "for the funeral."
+	text "I'm out of breath."
+	line "How ironic. Nobody"
+	para "got to me in time."
 	done
 
 LotusStreet5Trainer0:
 	trainer L_LIFEGUARD, 132, EVENT_GEN_LOTUS_STREET5_0, LotusStreet5Trainer0SeenText, LotusStreet5Trainer0BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer1SeenText:
-	text "I'm told there's a"
-	line "fight on the"
-	para "beach. I'm told"
-	line "that for the third"
-	para "time. The third"
-	line "time I'm going to"
-	para "stand up."
+	text "I've been in this"
+	line "chair since the"
+	para "Long Weekend"
+	line "began. It has been"
+	para "reupholstered"
+	line "twice, in two"
+	para "centuries. I"
+	line "hadn't noticed."
 	done
 
 LotusStreet5Trainer1BeatenText:
-	text "I'll sleep. Wake"
-	line "me in the next"
-	para "century. I mean"
-	line "it. Don't wake me"
-	para "in this one."
+	text "Cancel my"
+	line "reservation. I"
+	para "have decided to"
+	line "stay where I am."
 	done
 
 LotusStreet5Trainer1:
 	trainer L_LOUNGER, 130, EVENT_GEN_LOTUS_STREET5_1, LotusStreet5Trainer1SeenText, LotusStreet5Trainer1BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer2SeenText:
-	text "I've achieved"
-	line "perfect rest."
-	para "Don't ruin it."
-	line "Move a little"
-	para "left, you're"
-	line "blocking my cabana"
-	para "boy from 1924."
+	text "Ambition is a"
+	line "disease of the"
+	para "cold. Here it's"
+	line "warm. I'm cured."
 	done
 
 LotusStreet5Trainer2BeatenText:
-	text "I paid good money"
-	line "to forget how to"
-	para "lose. The refund"
-	line "desk is closed."
+	text "That was not"
+	line "restful. Please"
+	para "reclassify it as"
+	line "an exercise."
 	done
 
 LotusStreet5Trainer2:
 	trainer L_LOUNGER, 131, EVENT_GEN_LOTUS_STREET5_2, LotusStreet5Trainer2SeenText, LotusStreet5Trainer2BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer3SeenText:
-	text "A man from before"
-	line "told me swimming"
-	para "isn't proper for a"
-	line "woman. A woman"
-	para "from after told me"
-	line "nothing is proper."
-	para "I'm drying off"
-	line "both of them."
+	text "My goggles fog in"
+	line "every century. It"
+	para "is the only"
+	line "constant. I have"
+	para "learned to swim"
+	line "blind and to fight"
+	para "blind."
 	done
 
 LotusStreet5Trainer3BeatenText:
-	text "We have a no-pain"
-	line "policy on this"
-	para "coast."
-	line "Technically, you"
-	para "are now"
-	line "trespassing."
+	text "I'll float. I"
+	line "always float. It"
+	para "is a gift. It is"
+	line "also a curse."
 	done
 
 LotusStreet5Trainer3:
@@ -152,10 +147,10 @@ LotusStreet5Trainer4SeenText:
 	done
 
 LotusStreet5Trainer4BeatenText:
-	text "I'll never carry"
-	line "another bag. That"
-	para "one is going to be"
-	line "a relief."
+	text "I will unpack in"
+	line "the next room."
+	para "There is always a"
+	line "next room."
 	done
 
 LotusStreet5Trainer4AfterText:
@@ -188,31 +183,33 @@ LotusStreet5Trainer5SeenText:
 	done
 
 LotusStreet5Trainer5BeatenText:
-	text "I forgot to duck."
-	line "And I forgot to"
-	para "forgive you."
+	text "Tell the pool I"
+	line "was a regular. It"
+	para "will know. It"
+	line "remembers"
+	para "everything with"
+	line "chlorine."
 	done
 
 LotusStreet5Trainer5:
 	trainer L_SWIMMERF, 133, EVENT_GEN_LOTUS_STREET5_5, LotusStreet5Trainer5SeenText, LotusStreet5Trainer5BeatenText, 0, LotusStreet5AfterScript
 
 LotusStreet5Trainer6SeenText:
-	text "I do laps at dawn."
-	line "Dawn is forty"
-	para "minutes in the"
-	line "Marina wing and"
-	para "eleven hours in"
-	line "the Baths. I pace"
-	para "myself."
+	text "I train in the"
+	line "deep end. The deep"
+	para "end has a current."
+	line "The current has a"
+	para "grudge. It's the"
+	line "opponent I"
+	para "respect."
 	done
 
 LotusStreet5Trainer6BeatenText:
-	text "I'll blame it on"
-	line "the cocktails."
-	para "I'll blame"
-	line "everything on the"
-	para "cocktails. It's"
-	line "the Lotus way."
+	text "Please bring me a"
+	line "drink. It should"
+	para "have an umbrella."
+	line "It should be very"
+	para "strong."
 	done
 
 LotusStreet5Trainer6:

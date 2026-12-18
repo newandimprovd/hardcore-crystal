@@ -65,10 +65,11 @@ TitheStreet2Trainer0SeenText:
 	done
 
 TitheStreet2Trainer0BeatenText:
-	text "I won't ask for"
-	line "mercy. It's been"
-	para "rationed since my"
-	line "vows."
+	text "Thank you. I've"
+	line "doubted since the"
+	para "first week and it"
+	line "feels good to be"
+	para "sure of something."
 	done
 
 TitheStreet2Trainer0AfterText:
@@ -93,24 +94,24 @@ TitheStreet2Trainer0:
 	trainer T_NUN, 129, EVENT_GEN_TITHE_STREET2_0, TitheStreet2Trainer0SeenText, TitheStreet2Trainer0BeatenText, 0, TitheStreet2Trainer0AfterScript
 
 TitheStreet2Trainer1SeenText:
-	text "I took my vows in"
-	line "1951 and they"
-	para "still count in"
-	line "this century,"
-	para "which is the"
-	line "century's mistake."
-	para "I kept two. Guess"
-	line "which one the"
-	para "diocese audits."
+	text "I pray at the"
+	line "hours that do not"
+	para "exist. The Parish"
+	line "has thirteen."
+	para "Nobody has seen"
+	line "the thirteenth."
+	para "I'm told it's very"
+	line "quiet."
 	done
 
 TitheStreet2Trainer1BeatenText:
-	text "My last prayer is"
-	line "for a short"
-	para "purgatory with a"
-	line "good view of you,"
-	para "in a century of my"
-	line "choosing."
+	text "Please place my"
+	line "habit on the"
+	para "altar. It is the"
+	line "only thing I own."
+	para "It is also the"
+	line "only thing I wish"
+	para "to be buried in."
 	done
 
 TitheStreet2Trainer1AfterText:
@@ -176,22 +177,24 @@ TitheStreet2Trainer2:
 	trainer T_BEGGAR, 129, EVENT_GEN_TITHE_STREET2_2, TitheStreet2Trainer2SeenText, TitheStreet2Trainer2BeatenText, 0, TitheStreet2Trainer2AfterScript
 
 TitheStreet2Trainer3SeenText:
-	text "I patrol three"
-	line "zones in a shift."
-	para "By Parish time I'm"
-	line "on day two and my"
-	para "feet were not"
-	line "consulted."
+	text "Don't mind the"
+	line "horse. The eleven"
+	para "o'clock horse has"
+	line "right of way. It's"
+	para "older than the"
+	line "traffic law and"
+	para "has better"
+	line "lawyers."
 	done
 
 TitheStreet2Trainer3BeatenText:
-	text "That's assault on"
-	line "an officer."
-	para "Congratulations."
-	line "It's the one"
-	para "charge that"
-	line "carries over"
-	para "between centuries."
+	text "The strange thing"
+	line "is I feel nothing."
+	para "I assumed the"
+	line "pension would be"
+	para "in there"
+	line "somewhere, in 1974"
+	para "or 2031."
 	done
 
 TitheStreet2Trainer3AfterText:
@@ -256,21 +259,22 @@ TitheStreet2Trainer4:
 	trainer T_SISTER, 130, EVENT_GEN_TITHE_STREET2_4, TitheStreet2Trainer4SeenText, TitheStreet2Trainer4BeatenText, 0, TitheStreet2Trainer4AfterScript
 
 TitheStreet2Trainer5SeenText:
-	text "Justice is blind,"
-	line "so the body camera"
-	para "stays off. We have"
-	line "three timelines of"
-	para "footage and they"
-	line "never agree. Call"
-	para "it solidarity."
+	text "I once arrested a"
+	line "man for loitering"
+	para "in his own cell."
+	line "The cell was from"
+	para "1952 and the"
+	line "paperwork from"
+	para "2040. We framed"
+	line "it."
 	done
 
 TitheStreet2Trainer5BeatenText:
-	text "My partner from"
-	line "after said I'd"
-	para "lose today. He was"
-	line "kind enough not to"
-	para "say how."
+	text "Write it up."
+	line "Nobody will read"
+	para "it, but it has to"
+	line "exist in at least"
+	para "one timeline."
 	done
 
 TitheStreet2Trainer5AfterText:

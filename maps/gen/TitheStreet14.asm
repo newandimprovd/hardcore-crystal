@@ -82,16 +82,23 @@ TitheStreet14Trainer0:
 	trainer T_THUG, 132, EVENT_GEN_TITHE_STREET14_0, TitheStreet14Trainer0SeenText, TitheStreet14Trainer0BeatenText, 0, TitheStreet14AfterScript
 
 TitheStreet14Trainer1SeenText:
-	text "I've read the last"
-	line "page. It says you"
-	para "come for us. Make"
-	line "it quick. Make it"
-	para "theological."
+	text "I patrol Church"
+	line "Street. It has a"
+	para "different name in"
+	line "every zone. I give"
+	para "out tickets in all"
+	line "three. Nobody has"
+	para "ever paid."
 	done
 
 TitheStreet14Trainer1BeatenText:
-	text "I should've taken"
-	line "the bribe."
+	text "You hit like"
+	line "you're on"
+	para "commission. Don't"
+	line "worry. I've been"
+	para "dead inside longer"
+	line "than I've been on"
+	para "the force."
 	done
 
 TitheStreet14Trainer1:
@@ -109,9 +116,11 @@ TitheStreet14Trainer2SeenText:
 	done
 
 TitheStreet14Trainer2BeatenText:
-	text "My knees were the"
-	line "last thing I owned"
-	para "outright."
+	text "I am overdrawn. In"
+	line "every zone. At"
+	para "every hour. Kindly"
+	line "mark it as a fair"
+	para "settlement."
 	done
 
 TitheStreet14Trainer2:

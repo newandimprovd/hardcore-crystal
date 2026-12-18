@@ -64,12 +64,9 @@ GroveStreet7Trainer0SeenText:
 	done
 
 GroveStreet7Trainer0BeatenText:
-	text "Ah. A fight in the"
-	line "open. How"
-	para "refreshing."
-	line "Nothing to hide"
-	para "and nothing to"
-	line "win."
+	text "Cover my face. The"
+	line "rest of me doesn't"
+	para "mind."
 	done
 
 GroveStreet7Trainer0AfterText:
@@ -103,30 +100,33 @@ GroveStreet7Trainer1SeenText:
 	done
 
 GroveStreet7Trainer1BeatenText:
-	text "I'll come back as"
-	line "a tomato. A very"
-	para "sorry tomato."
+	text "I counted your"
+	line "moves. There were"
+	para "too many. I lost"
+	line "count and then I"
+	para "lost."
 	done
 
 GroveStreet7Trainer1:
 	trainer G_BIRDER, 131, EVENT_GEN_GROVE_STREET7_1, GroveStreet7Trainer1SeenText, GroveStreet7Trainer1BeatenText, 0, GroveStreet7AfterScript
 
 GroveStreet7Trainer2SeenText:
-	text "The circle of"
-	line "stones stands in"
-	para "four seasons at"
-	line "once. When the sun"
-	para "hits it right it's"
-	line "a calendar. When"
-	para "it doesn't it's a"
-	line "party."
+	text "I read the future"
+	line "in leaf fall."
+	para "Today the leaves"
+	line "said nothing,"
+	para "which means"
+	line "something large is"
+	para "standing near me."
+	line "Hello."
 	done
 
 GroveStreet7Trainer2BeatenText:
-	text "The oak was right."
-	line "It said I'd lose"
-	para "to a visitor. It's"
-	line "an annoying tree."
+	text "Bury me under the"
+	line "old oak. I'd like"
+	para "to be a root. They"
+	line "have a better"
+	para "view."
 	done
 
 GroveStreet7Trainer2:
@@ -179,12 +179,10 @@ GroveStreet7Trainer4SeenText:
 	done
 
 GroveStreet7Trainer4BeatenText:
-	text "I see them all"
-	line "now. Everyone I"
-	para "ever healed,"
-	line "standing in a"
-	para "ring. They're very"
-	line "tall."
+	text "Put me by the"
+	line "fire. Feed it"
+	para "gently. The ash"
+	line "remembers."
 	done
 
 GroveStreet7Trainer4AfterText:
@@ -221,25 +219,32 @@ GroveStreet7Trainer5SeenText:
 	done
 
 GroveStreet7Trainer5BeatenText:
-	text "You win. The goats"
-	line "will be so"
-	para "ashamed."
+	text "Put me at a"
+	line "trailhead."
+	para "Somebody should"
+	line "find me before the"
+	para "snow."
 	done
 
 GroveStreet7Trainer5:
 	trainer G_HIKER, 134, EVENT_GEN_GROVE_STREET7_5, GroveStreet7Trainer5SeenText, GroveStreet7Trainer5BeatenText, 0, GroveStreet7AfterScript
 
 GroveStreet7Trainer6SeenText:
-	text "Where's your"
-	line "tribe? No tribe?"
-	para "Then I adopt you."
-	line "After this."
+	text "Mum says don't"
+	line "talk to strangers."
+	para "Dad says don't"
+	line "fight them."
+	para "Grandma says do"
+	line "both and see what"
+	para "happens. Grandma's"
+	line "my favourite."
 	done
 
 GroveStreet7Trainer6BeatenText:
-	text "Consensus is that"
-	line "you cheated."
-	para "Consensus is me."
+	text "Mum's going to be"
+	line "so cross. I'm"
+	para "telling her you"
+	line "started it."
 	done
 
 GroveStreet7Trainer6:

@@ -52,109 +52,120 @@ LotusStreet15AfterScript:
 	end
 
 LotusStreet15Trainer0SeenText:
-	text "We of the wake are"
-	line "very relaxed about"
-	para "dying. We are also"
-	line "very relaxed about"
-	para "everything. Please"
-	line "begin."
+	text "The ferry docks"
+	line "before it leaves."
+	para "I've tried to be"
+	line "on it for eleven"
+	para "years. I can't"
+	line "work out which one"
+	para "it is."
 	done
 
 LotusStreet15Trainer0BeatenText:
-	text "Bye, then. The"
-	line "tide will see to"
-	para "the rest."
+	text "Cast me off. I'd"
+	line "like to see the"
+	para "next harbour."
 	done
 
 LotusStreet15Trainer0:
 	trainer L_SAILOR, 132, EVENT_GEN_LOTUS_STREET15_0, LotusStreet15Trainer0SeenText, LotusStreet15Trainer0BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer1SeenText:
-	text "The ocean is"
-	line "lovely, the sand"
-	para "is lovely, and my"
-	line "fist will be"
-	para "lovely on your"
-	line "cheek."
+	text "I wear a cap for"
+	line "the hair and"
+	para "goggles for the"
+	line "eyes. I wear"
+	para "nothing for the"
+	line "soul. I am a very"
+	para "light swimmer."
 	done
 
 LotusStreet15Trainer1BeatenText:
-	text "I'm not hurt. I'm"
-	line "just very, very"
-	para "horizontal."
+	text "I'll be out there"
+	line "at dawn tomorrow."
+	para "I'm not sure I'll"
+	line "be in the same"
+	para "shape. Or the same"
+	line "man."
 	done
 
 LotusStreet15Trainer1:
 	trainer L_SWIMMERM, 139, EVENT_GEN_LOTUS_STREET15_1, LotusStreet15Trainer1SeenText, LotusStreet15Trainer1BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer2SeenText:
-	text "My yoga instructor"
-	line "says to breathe."
-	para "I'm breathing. Now"
-	line "you."
+	text "The shade moves in"
+	line "the afternoon. It"
+	para "moves faster if"
+	line "you complain."
 	done
 
 LotusStreet15Trainer2BeatenText:
-	text "My wife left me"
-	line "for the tide."
-	para "That's why I"
-	line "fight. Also, I was"
-	para "bored."
+	text "Oh good. A shadow."
+	line "I've been waiting"
+	para "for one."
 	done
 
 LotusStreet15Trainer2:
 	trainer L_SUNBATHER, 138, EVENT_GEN_LOTUS_STREET15_2, LotusStreet15Trainer2SeenText, LotusStreet15Trainer2BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer3SeenText:
-	text "A crab told me to"
-	line "strike first. A"
-	para "crab has never"
-	line "been wrong."
+	text "Wellness is the"
+	line "absence of a"
+	para "complaint. We"
+	line "remove the"
+	para "complaint, with a"
+	line "pill, a talk or a"
+	para "quiet exit. The"
+	line "patient is always"
+	para "very well"
+	line "afterwards."
 	done
 
 LotusStreet15Trainer3BeatenText:
-	text "Please be gentle."
-	line "This is my first"
-	para "time remembering"
-	line "anything."
+	text "Wellness has left"
+	line "the building. It"
+	para "has left me with a"
+	line "lovely feeling and"
+	para "no pulse."
 	done
 
 LotusStreet15Trainer3:
 	trainer L_CLINICIAN, 133, EVENT_GEN_LOTUS_STREET15_3, LotusStreet15Trainer3SeenText, LotusStreet15Trainer3BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer4SeenText:
-	text "Welcome to"
-	line "paradise! Have you"
-	para "tried forgetting?"
-	line "I forgot why I'm"
-	para "fighting you."
+	text "I carry bags. In"
+	line "the Marina wing"
+	para "they're from 2060"
+	line "and weigh nothing."
+	para "In the Baths"
+	line "they're from 40 AD"
+	para "and weigh what"
+	line "you'd think."
 	done
 
 LotusStreet15Trainer4BeatenText:
-	text "Excuse me, I need"
-	line "to lie down in the"
-	para "sand and be"
-	line "forgotten."
+	text "I'll never carry"
+	line "another bag. That"
+	para "one is going to be"
+	line "a relief."
 	done
 
 LotusStreet15Trainer4:
 	trainer L_BELLHOP, 132, EVENT_GEN_LOTUS_STREET15_4, LotusStreet15Trainer4SeenText, LotusStreet15Trainer4BeatenText, 0, LotusStreet15AfterScript
 
 LotusStreet15Trainer5SeenText:
-	text "I paid four"
-	line "hundred a month to"
-	para "forget my wife."
-	line "I'm very proud."
-	para "I'm also very"
-	line "confused."
+	text "My coach is a"
+	line "gull. He screams"
+	para "at me every"
+	line "morning. He has"
+	para "never once been"
+	line "wrong."
 	done
 
 LotusStreet15Trainer5BeatenText:
-	text "You win. Take the"
-	line "towel. Take the"
-	para "robe. Take my"
-	line "soul, it's on the"
-	para "nightstand."
+	text "Oh. That's cold."
+	line "The water was"
+	para "never that cold."
 	done
 
 LotusStreet15Trainer5:

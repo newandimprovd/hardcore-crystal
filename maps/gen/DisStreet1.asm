@@ -49,14 +49,13 @@ DisStreet1AfterScript:
 	end
 
 DisStreet1Trainer0SeenText:
-	text "Welcome to Dis."
-	line "It's three in the"
-	para "afternoon on the"
-	line "day of the"
-	para "betrayal. It's"
-	line "always three."
-	para "We're very"
-	line "punctual."
+	text "I work in Intake."
+	line "Everyone's from a"
+	para "different century."
+	line "Same sin,"
+	para "different excuses."
+	line "The excuses get"
+	para "longer."
 	done
 
 DisStreet1Trainer0BeatenText:
@@ -88,20 +87,22 @@ DisStreet1Trainer0:
 	trainer D_IMP, 128, EVENT_GEN_DIS_STREET1_0, DisStreet1Trainer0SeenText, DisStreet1Trainer0BeatenText, 0, DisStreet1Trainer0AfterScript
 
 DisStreet1Trainer1SeenText:
-	text "I'm told I'm the"
-	line "pretty imp. I'm"
-	para "told by sinners."
-	line "They have very low"
-	para "standards and"
-	line "they're very cold."
+	text "Hello, how may I"
+	line "torment you today?"
+	para "Please hold."
+	line "Please hold for a"
+	para "very long time."
+	line "Your call is"
+	para "important to the"
+	line "Registry."
 	done
 
 DisStreet1Trainer1BeatenText:
-	text "Don't tell my"
-	line "mother. She's from"
-	para "the Roman section."
-	line "She'd never get"
-	para "over it."
+	text "Thank you for"
+	line "calling. Your"
+	para "feedback has been"
+	line "noted. It's a very"
+	para "small note."
 	done
 
 DisStreet1Trainer1AfterText:
@@ -124,18 +125,20 @@ DisStreet1Trainer1:
 	trainer D_IMPF, 128, EVENT_GEN_DIS_STREET1_1, DisStreet1Trainer1SeenText, DisStreet1Trainer1BeatenText, 0, DisStreet1Trainer1AfterScript
 
 DisStreet1Trainer2SeenText:
-	text "I carry the stones"
-	line "for the wall. The"
-	para "wall is the same"
-	line "height every day."
-	para "It's the stones"
-	line "that get lighter."
+	text "My hands are the"
+	line "size of the"
+	para "Registry's"
+	line "smallest ledger."
+	para "My brain is the"
+	line "size of its"
+	para "largest typo."
 	done
 
 DisStreet1Trainer2BeatenText:
-	text "Tell my mother I"
-	line "was a decent"
-	para "brute."
+	text "I am not angry."
+	line "I'm just very"
+	para "large and very"
+	line "done."
 	done
 
 DisStreet1Trainer2AfterText:
@@ -159,18 +162,20 @@ DisStreet1Trainer2:
 	trainer D_BRUTE, 128, EVENT_GEN_DIS_STREET1_2, DisStreet1Trainer2SeenText, DisStreet1Trainer2BeatenText, 0, DisStreet1Trainer2AfterScript
 
 DisStreet1Trainer3SeenText:
-	text "Boss says hit. I"
-	line "hit. Boss says"
-	para "stop. I hit"
-	line "slower. It's a"
-	para "system."
+	text "I carry the stones"
+	line "for the wall. The"
+	para "wall is the same"
+	line "height every day."
+	para "It's the stones"
+	line "that get lighter."
 	done
 
 DisStreet1Trainer3BeatenText:
-	text "I'll lie down. The"
-	line "wall can wait."
-	para "It's been waiting"
-	line "longer than me."
+	text "Leave me. I'll be"
+	line "a rock for a"
+	para "while. Rocks are"
+	line "easy. They have no"
+	para "opinions."
 	done
 
 DisStreet1Trainer3AfterText:
@@ -193,11 +198,15 @@ DisStreet1Trainer3:
 	trainer D_BRUTE, 129, EVENT_GEN_DIS_STREET1_3, DisStreet1Trainer3SeenText, DisStreet1Trainer3BeatenText, 0, DisStreet1Trainer3AfterScript
 
 DisStreet1Trainer4SeenText:
-	text "I'm not damned for"
-	line "what I did. I'm"
-	para "damned for the"
-	line "excuse. It was"
-	para "very elaborate."
+	text "My sin was small."
+	line "It was very small."
+	para "It was so small,"
+	line "the Registry could"
+	para "not decide which"
+	line "ring to put me in."
+	para "It chose the one"
+	line "with the best"
+	para "view."
 	done
 
 DisStreet1Trainer4BeatenText:
@@ -240,10 +249,10 @@ DisStreet1Trainer5SeenText:
 	done
 
 DisStreet1Trainer5BeatenText:
-	text "Tell my friend I'm"
-	line "sorry. He's three"
-	para "rows ahead. He"
-	line "knows."
+	text "It is dark. It was"
+	line "dark before. It is"
+	para "a slightly better"
+	line "dark."
 	done
 
 DisStreet1Trainer5AfterText:
@@ -269,20 +278,23 @@ DisStreet1Trainer5:
 	trainer D_SHADE, 128, EVENT_GEN_DIS_STREET1_5, DisStreet1Trainer5SeenText, DisStreet1Trainer5BeatenText, 0, DisStreet1Trainer5AfterScript
 
 DisStreet1Trainer6SeenText:
-	text "Order. In this"
-	line "court the verdict"
-	para "comes first. The"
-	line "trial follows when"
-	para "someone has time."
-	line "Usually nobody"
-	para "does."
+	text "The defendant from"
+	line "before pleads"
+	para "innocence. The"
+	line "defendant from"
+	para "after pleads"
+	line "context. I"
+	para "sentence both to"
+	line "the ice. It's very"
+	para "democratic."
 	done
 
 DisStreet1Trainer6BeatenText:
-	text "I rule against"
-	line "myself. It's the"
-	para "first fair ruling"
-	line "I've made."
+	text "Put the gavel on"
+	line "the table. Someone"
+	para "else will have a"
+	line "go. Someone always"
+	para "does."
 	done
 
 DisStreet1Trainer6AfterText:

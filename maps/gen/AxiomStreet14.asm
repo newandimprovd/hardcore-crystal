@@ -59,63 +59,49 @@ AxiomStreet14AfterScript:
 	end
 
 AxiomStreet14Trainer0SeenText:
-	text "All humans are"
-	line "equal in the eyes"
-	para "of the state. The"
-	line "state has no eyes."
-	para "Just cameras."
+	text "Love causes"
+	line "mismatches and"
+	para "mismatches cause"
+	line "rejects. I treat"
+	para "love. It is the"
+	line "most common"
+	para "condition in the"
+	line "ward."
 	done
 
 AxiomStreet14Trainer0BeatenText:
-	text "I wasn't built for"
-	line "this. I was built"
-	para "for spreadsheets."
-	line "Spreadsheets love"
-	para "me."
+	text "I wanted to be a"
+	line "Grade A. I settled"
+	para "for Grade A"
+	line "adjacent. It is a"
+	para "long way down from"
+	line "adjacent."
 	done
 
 AxiomStreet14Trainer0:
 	trainer U_DOCTOR, 137, EVENT_GEN_AXIOM_STREET14_0, AxiomStreet14Trainer0SeenText, AxiomStreet14Trainer0BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer1SeenText:
-	text "My circuits are"
-	line "tingling. Not in a"
-	para "fun way. In a"
-	line "'you're under"
-	para "arrest' way."
+	text "Bedside manner is"
+	line "a skill I studied"
+	para "for a week. I use"
+	line "it sparingly. I"
+	para "assume you can see"
+	line "how sparingly."
 	done
 
 AxiomStreet14Trainer1BeatenText:
-	text "Executing last"
-	line "will. Executing"
-	para "last will. Last"
-	line "will contains a"
-	para "single line: ow."
+	text "I have found the"
+	line "cure. It was in my"
+	para "pocket. It is a"
+	line "coin. It buys a"
+	para "short walk."
 	done
 
 AxiomStreet14Trainer1:
 	trainer U_DOCTOR, 138, EVENT_GEN_AXIOM_STREET14_1, AxiomStreet14Trainer1SeenText, AxiomStreet14Trainer1BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer2SeenText:
-	text "I have no beds. I"
-	line "have a long"
-	para "hallway and a"
-	line "system of"
-	para "kindness. Both are"
-	line "ending."
-	done
-
-AxiomStreet14Trainer2BeatenText:
-	text "I had a family. It"
-	line "was assigned. I"
-	para "would like to meet"
-	line "them."
-	done
-
-AxiomStreet14Trainer2:
-	trainer U_WARDBOT, 132, EVENT_GEN_AXIOM_STREET14_2, AxiomStreet14Trainer2SeenText, AxiomStreet14Trainer2BeatenText, 0, AxiomStreet14AfterScript
-
-AxiomStreet14Trainer3SeenText:
 	text "Visiting hours are"
 	line "17:00 to 17:04."
 	para "Love is permitted"
@@ -123,62 +109,95 @@ AxiomStreet14Trainer3SeenText:
 	para "Please queue."
 	done
 
+AxiomStreet14Trainer2BeatenText:
+	text "Visiting hours"
+	line "have resumed."
+	para "Please sit by my"
+	line "bed. It is an"
+	para "honor."
+	done
+
+AxiomStreet14Trainer2:
+	trainer U_WARDBOT, 132, EVENT_GEN_AXIOM_STREET14_2, AxiomStreet14Trainer2SeenText, AxiomStreet14Trainer2BeatenText, 0, AxiomStreet14AfterScript
+
+AxiomStreet14Trainer3SeenText:
+	text "Visiting hours are"
+	line "over. They were"
+	para "over a century"
+	line "ago. Please leave."
+	para "Please leave"
+	line "through a window"
+	para "that is not a"
+	line "skew."
+	done
+
 AxiomStreet14Trainer3BeatenText:
-	text "Hostility"
-	line "depleted. Reboot"
-	para "unlikely."
+	text "The hallway is"
+	line "long. I would like"
+	para "to lie down in it,"
+	line "finally."
 	done
 
 AxiomStreet14Trainer3:
 	trainer U_WARDBOT, 133, EVENT_GEN_AXIOM_STREET14_3, AxiomStreet14Trainer3SeenText, AxiomStreet14Trainer3BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer4SeenText:
-	text "My model number is"
-	line "7. Seven is a"
-	para "lucky number."
-	line "Prove it."
+	text "A skew ticket has"
+	line "been opened for"
+	para "your face. It"
+	line "resembles a face"
+	para "from 1953. Please"
+	line "come with me and"
+	para "be corrected."
 	done
 
 AxiomStreet14Trainer4BeatenText:
-	text "My warranty has"
-	line "expired. Thanks"
-	para "for that."
+	text "I did my job. It"
+	line "is the only thing"
+	para "I have ever done."
+	line "Please say"
+	para "something kind"
+	line "about it."
 	done
 
 AxiomStreet14Trainer4:
 	trainer U_BOTCOP, 141, EVENT_GEN_AXIOM_STREET14_4, AxiomStreet14Trainer4SeenText, AxiomStreet14Trainer4BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer5SeenText:
-	text "I audit your"
-	line "relationships in"
-	para "triplicate. You"
-	line "have one. It is"
-	para "not on file."
+	text "Patients are"
+	line "nominal. Visitors"
+	para "are a variable."
+	line "You are currently"
+	para "a variable with a"
+	line "face."
 	done
 
 AxiomStreet14Trainer5BeatenText:
-	text "I think you dented"
-	line "my love of rules."
+	text "Please turn me on"
+	line "my side. I would"
+	para "like to see the"
+	line "window. It is a"
+	para "very small window."
 	done
 
 AxiomStreet14Trainer5:
 	trainer U_WARDBOT, 134, EVENT_GEN_AXIOM_STREET14_5, AxiomStreet14Trainer5SeenText, AxiomStreet14Trainer5BeatenText, 0, AxiomStreet14AfterScript
 
 AxiomStreet14Trainer6SeenText:
-	text "I am required to"
-	line "inform you that"
-	para "your love is"
-	line "statistically"
-	para "unlikely."
+	text "I match citizens"
+	line "by genetic"
+	para "compatibility."
+	line "Love is a bonus."
+	para "We try not to"
+	line "offer it. It leads"
+	para "to leaks."
 	done
 
 AxiomStreet14Trainer6BeatenText:
-	text "My motor functions"
-	line "are shutting down."
-	para "It's very"
-	line "relaxing. I did"
-	para "not know about"
-	line "relaxing."
+	text "A mismatch. I"
+	line "should have known."
+	para "It is the one"
+	line "thing I know."
 	done
 
 AxiomStreet14Trainer6:

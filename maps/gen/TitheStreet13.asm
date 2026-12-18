@@ -115,18 +115,22 @@ TitheStreet13Trainer1:
 	trainer T_ENFORCER, 128, EVENT_GEN_TITHE_STREET13_1, TitheStreet13Trainer1SeenText, TitheStreet13Trainer1BeatenText, 0, TitheStreet13Trainer1AfterScript
 
 TitheStreet13Trainer2SeenText:
-	text "I'm not corrupt."
-	line "I'm just very good"
-	para "at accepting"
-	line "gifts. Hand it"
-	para "over."
+	text "A man from after"
+	line "reported himself"
+	para "as a crime scene."
+	line "I took notes. He"
+	para "was the best"
+	line "witness I ever"
+	para "had. He is also"
+	line "the culprit."
 	done
 
 TitheStreet13Trainer2BeatenText:
-	text "Take my wallet."
-	line "It's empty. Take"
-	para "the receipt. It's"
-	line "worse."
+	text "My partner from"
+	line "after said I'd"
+	para "lose today. He was"
+	line "kind enough not to"
+	para "say how."
 	done
 
 TitheStreet13Trainer2:
@@ -184,29 +188,32 @@ TitheStreet13Trainer4SeenText:
 	done
 
 TitheStreet13Trainer4BeatenText:
-	text "Eh. At least this"
-	line "ends the sermon."
+	text "My assets are"
+	line "frozen. My"
+	para "liabilities are in"
+	line "an uproar. It is a"
+	para "very quiet room."
 	done
 
 TitheStreet13Trainer4:
 	trainer T_BANKER, 134, EVENT_GEN_TITHE_STREET13_4, TitheStreet13Trainer4SeenText, TitheStreet13Trainer4BeatenText, 0, TitheStreet13AfterScript
 
 TitheStreet13Trainer5SeenText:
-	text "I was a clerk in a"
-	line "tram office from"
-	para "1911. I counted"
-	line "other people's"
-	para "money for thirty"
-	line "years. My own was"
-	para "always one digit"
-	line "short."
+	text "My pitch is by the"
+	line "cathedral. Three"
+	para "bell times a day,"
+	line "so three rounds of"
+	para "the pious."
+	line "Business triples."
+	para "Charity doesn't."
 	done
 
 TitheStreet13Trainer5BeatenText:
-	text "I don't have the"
-	line "faith for a"
-	para "comeback. Or the"
-	line "cash."
+	text "You're the first"
+	line "person who looked"
+	para "at me in months. A"
+	line "bit rough, the"
+	para "introduction."
 	done
 
 TitheStreet13Trainer5:

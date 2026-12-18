@@ -97,22 +97,21 @@ TitheStreet5Trainer0:
 	trainer T_NUN, 131, EVENT_GEN_TITHE_STREET5_0, TitheStreet5Trainer0SeenText, TitheStreet5Trainer0BeatenText, 0, TitheStreet5Trainer0AfterScript
 
 TitheStreet5Trainer1SeenText:
-	text "A home is a place"
-	line "you can't afford"
-	para "yet. The ones from"
-	line "before could, for"
-	para "a nickel. I keep"
-	line "them out of the"
-	para "market. For their"
-	line "protection."
+	text "Philanthropy is"
+	line "rent paid to your"
+	para "conscience. Mine's"
+	line "current through"
+	para "March. Which"
+	line "March, nobody has"
+	para "checked."
 	done
 
 TitheStreet5Trainer1BeatenText:
-	text "Tell the board I"
-	line "fought. Tell them"
-	para "I made it"
-	line "quarterly."
-	para "Whichever quarter."
+	text "Take the keys."
+	line "They open a door"
+	para "you can't afford"
+	line "in a city you"
+	para "shouldn't live in."
 	done
 
 TitheStreet5Trainer1AfterText:
@@ -137,14 +136,14 @@ TitheStreet5Trainer1:
 	trainer T_SUIT, 133, EVENT_GEN_TITHE_STREET5_1, TitheStreet5Trainer1SeenText, TitheStreet5Trainer1BeatenText, 0, TitheStreet5Trainer1AfterScript
 
 TitheStreet5Trainer2SeenText:
-	text "The meek shall"
-	line "inherit the earth."
-	para "I've been in that"
-	line "line eleven years."
-	para "A man from after"
-	line "says the line is"
-	para "still there in his"
-	line "time."
+	text "I keep a cup and"
+	line "the cup keeps me."
+	para "It's from 1930 and"
+	line "it takes coins"
+	para "from every"
+	line "century. Most"
+	para "reliable thing in"
+	line "Tithe."
 	done
 
 TitheStreet5Trainer2BeatenText:
@@ -178,30 +177,6 @@ TitheStreet5Trainer2:
 	trainer T_BEGGAR, 132, EVENT_GEN_TITHE_STREET5_2, TitheStreet5Trainer2SeenText, TitheStreet5Trainer2BeatenText, 0, TitheStreet5Trainer2AfterScript
 
 TitheStreet5Trainer3SeenText:
-	text "I once arrested a"
-	line "man for loitering"
-	para "in his own cell."
-	line "The cell was from"
-	para "1952 and the"
-	line "paperwork from"
-	para "2040. We framed"
-	line "it."
-	done
-
-TitheStreet5Trainer3BeatenText:
-	text "You hit like"
-	line "you're on"
-	para "commission. Don't"
-	line "worry. I've been"
-	para "dead inside longer"
-	line "than I've been on"
-	para "the force."
-	done
-
-TitheStreet5Trainer3:
-	trainer T_COP, 137, EVENT_GEN_TITHE_STREET5_3, TitheStreet5Trainer3SeenText, TitheStreet5Trainer3BeatenText, 0, TitheStreet5AfterScript
-
-TitheStreet5Trainer4SeenText:
 	text "Precinct Nine runs"
 	line "on 1974 rules"
 	para "until noon and"
@@ -212,32 +187,59 @@ TitheStreet5Trainer4SeenText:
 	line "gorgeous."
 	done
 
+TitheStreet5Trainer3BeatenText:
+	text "That's assault on"
+	line "an officer."
+	para "Congratulations."
+	line "It's the one"
+	para "charge that"
+	line "carries over"
+	para "between centuries."
+	done
+
+TitheStreet5Trainer3:
+	trainer T_COP, 137, EVENT_GEN_TITHE_STREET5_3, TitheStreet5Trainer3SeenText, TitheStreet5Trainer3BeatenText, 0, TitheStreet5AfterScript
+
+TitheStreet5Trainer4SeenText:
+	text "I'm on the beat in"
+	line "all three zones."
+	para "I'm paid in one,"
+	line "bribed in another"
+	para "and insulted in"
+	line "the third. It"
+	para "balances out."
+	done
+
 TitheStreet5Trainer4BeatenText:
-	text "That was"
-	line "unprofessional. Of"
-	para "me. I'll write it"
-	line "up."
+	text "Tell my wife the"
+	line "car's in the"
+	para "impound. It was"
+	line "always going to"
+	para "be, in one zone or"
+	line "another."
 	done
 
 TitheStreet5Trainer4:
 	trainer T_COP, 138, EVENT_GEN_TITHE_STREET5_4, TitheStreet5Trainer4SeenText, TitheStreet5Trainer4BeatenText, 0, TitheStreet5AfterScript
 
 TitheStreet5Trainer5SeenText:
-	text "I'd say I'm"
-	line "corrupt, but that"
-	para "implies I was"
-	line "honest once."
-	para "That's a rumor"
-	line "from before the"
-	para "Turn."
+	text "Quota is eleven"
+	line "arrests a week."
+	para "Thursdays the"
+	line "Overlap brings a"
+	para "few extras from"
+	line "the old century,"
+	para "so don't feel"
+	line "special."
 	done
 
 TitheStreet5Trainer5BeatenText:
-	text "I forgive you."
-	line "It's a reflex. I"
-	para "forgive everyone I"
-	line "can't afford to"
-	para "fight."
+	text "Line of duty."
+	line "Which one? The one"
+	para "with overtime."
+	line "Which clock was I"
+	para "on? Put me down"
+	line "for all three."
 	done
 
 TitheStreet5Trainer5:

@@ -71,117 +71,131 @@ LotusStreet10Trainer0SeenText:
 	done
 
 LotusStreet10Trainer0BeatenText:
-	text "Cast me off. I'd"
-	line "like to see the"
-	para "next harbour."
+	text "I will go down"
+	line "with my ship. It"
+	para "is a decent ship."
+	line "It has a very"
+	para "comfortable floor."
 	done
 
 LotusStreet10Trainer0:
 	trainer L_SAILOR, 129, EVENT_GEN_LOTUS_STREET10_0, LotusStreet10Trainer0SeenText, LotusStreet10Trainer0BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer1SeenText:
-	text "The sun is a bully"
-	line "and I'm its"
-	para "apprentice."
+	text "This chair is"
+	line "mine. It has"
+	para "always been mine."
+	line "It was somebody"
+	para "else's before. He"
+	line "is now in the sea."
+	para "We do not speak of"
+	line "him."
 	done
 
 LotusStreet10Trainer1BeatenText:
-	text "I came for the"
-	line "sun. I'm leaving"
-	para "with a concussion."
-	line "Five stars."
+	text "A fine afternoon."
+	line "Put a flag on me."
+	para "The next fellow"
+	line "will know whose"
+	para "chair this is."
 	done
 
 LotusStreet10Trainer1:
 	trainer L_LOUNGER, 135, EVENT_GEN_LOTUS_STREET10_1, LotusStreet10Trainer1SeenText, LotusStreet10Trainer1BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer2SeenText:
-	text "I'm a professional"
-	line "smiler. I smile at"
-	para "funerals. It pays"
-	line "well. Now fight."
+	text "I came with a"
+	line "camera. It has"
+	para "photographs of me"
+	line "in three"
+	para "centuries. I look"
+	line "best in the first."
 	done
 
 LotusStreet10Trainer2BeatenText:
-	text "That's all right."
-	line "It's a vacation."
-	para "I'm bruising on"
-	line "schedule."
+	text "I'd like to go"
+	line "home now. Where is"
+	para "home? A very good"
+	line "question."
 	done
 
 LotusStreet10Trainer2:
 	trainer L_TOURISTM, 131, EVENT_GEN_LOTUS_STREET10_2, LotusStreet10Trainer2SeenText, LotusStreet10Trainer2BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer3SeenText:
-	text "A captain from"
-	line "before and a"
-	para "captain from after"
-	line "share my boat."
-	para "They've argued"
-	line "since the Turn"
-	para "about who is lost."
+	text "I have been to"
+	line "every port on the"
+	para "Coast. They are"
+	line "all the same port,"
+	para "in different"
+	line "decades. The bars"
+	para "are better in the"
+	line "later ones."
 	done
 
 LotusStreet10Trainer3BeatenText:
-	text "No hard feelings."
-	line "No soft feelings."
-	para "No feelings. Ow."
+	text "Man overboard. The"
+	line "man is me. Do not"
+	para "throw a rope. It"
+	line "does not help."
 	done
 
 LotusStreet10Trainer3:
 	trainer L_SAILOR, 130, EVENT_GEN_LOTUS_STREET10_3, LotusStreet10Trainer3SeenText, LotusStreet10Trainer3BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer4SeenText:
-	text "The sun here"
-	line "doesn't set. It"
-	para "politely"
-	line "disappears behind"
-	para "the Marina and"
-	line "comes back in the"
-	para "Baths. I follow it"
-	line "with a lounge"
-	para "chair."
+	text "The sun here is"
+	line "always three"
+	para "o'clock. It gets"
+	line "bored. So do I."
+	para "That is why I pick"
+	line "fights."
 	done
 
 LotusStreet10Trainer4BeatenText:
-	text "Please cover me in"
-	line "sand. It's what I"
-	para "would have wanted."
+	text "I am burned. I am"
+	line "burned in every"
+	para "sense. Pass the"
+	line "aloe."
 	done
 
 LotusStreet10Trainer4:
 	trainer L_SUNBATHER, 132, EVENT_GEN_LOTUS_STREET10_4, LotusStreet10Trainer4SeenText, LotusStreet10Trainer4BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer5SeenText:
-	text "My doctor says I'm"
-	line "a glowing example"
-	para "of recovery. I"
-	line "glow because I'm"
-	para "on fire."
+	text "My ship is a"
+	line "hundred years old"
+	para "on one side and a"
+	line "day old on the"
+	para "other. She sails"
+	line "fine as long as"
+	para "you don't look at"
+	line "both."
 	done
 
 LotusStreet10Trainer5BeatenText:
-	text "I always wanted to"
-	line "lose beautifully."
-	para "This is not"
-	line "beautiful. But"
-	para "it's very fast."
+	text "Tell the tide I"
+	line "won't be needing"
+	para "the ropes."
 	done
 
 LotusStreet10Trainer5:
 	trainer L_SAILOR, 131, EVENT_GEN_LOTUS_STREET10_5, LotusStreet10Trainer5SeenText, LotusStreet10Trainer5BeatenText, 0, LotusStreet10AfterScript
 
 LotusStreet10Trainer6SeenText:
-	text "I'm a happy"
-	line "person. Do you"
-	para "want to see how"
-	line "happy I get?"
+	text "I swim to feel"
+	line "nothing. The water"
+	para "is the one place"
+	line "the Season cannot"
+	para "find me. It tries."
+	line "It brings a towel."
 	done
 
 LotusStreet10Trainer6BeatenText:
-	text "You've ruined my"
-	line "chill. It was a"
-	para "delicate chill."
+	text "Whistle for me. I"
+	line "like the sound. It"
+	para "reminds me of a"
+	line "lifeguard."
 	done
 
 LotusStreet10Trainer6:

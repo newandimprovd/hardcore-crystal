@@ -161,23 +161,22 @@ TitheRoadAfterScript:
 	end
 
 TitheRoadTrainer0SeenText:
-	text "I don't hit"
-	line "people. I escort"
-	para "them into pain."
-	line "This way. Mind the"
-	para "tram, it's from"
-	line "1911 and won't"
-	para "stop for you."
+	text "Foucault says the"
+	line "prison makes the"
+	para "criminals it"
+	line "claims to cure. We"
+	para "keep his book on"
+	line "the desk as a"
+	para "mission statement,"
+	line "next to the horse."
 	done
 
 TitheRoadTrainer0BeatenText:
-	text "The strange thing"
-	line "is I feel nothing."
-	para "I assumed the"
-	line "pension would be"
-	para "in there"
-	line "somewhere, in 1974"
-	para "or 2031."
+	text "I forgive you. It"
+	line "is in the manual."
+	para "Page forty. It is"
+	line "the only page I"
+	para "read."
 	done
 
 TitheRoadTrainer0AfterText:
@@ -244,22 +243,24 @@ TitheRoadTrainer1:
 	trainer T_SISTER, 128, EVENT_GEN_TITHE_ROAD_1, TitheRoadTrainer1SeenText, TitheRoadTrainer1BeatenText, 0, TitheRoadTrainer1AfterScript
 
 TitheRoadTrainer2SeenText:
-	text "I seize your"
-	line "property in"
-	para "Lowtown time and"
-	line "write the receipt"
-	para "in Midtown time."
-	line "The receipt is"
-	para "dated before I met"
-	line "you. Very clean."
+	text "Corruption is"
+	line "tradition. My"
+	para "grandfather took"
+	line "envelopes from the"
+	para "gas company. My"
+	line "son takes them"
+	para "from the glass. We"
+	line "call it"
+	para "continuity."
 	done
 
 TitheRoadTrainer2BeatenText:
-	text "I always wondered"
-	line "who would arrest"
-	para "me. It's a relief"
-	line "to find out it's"
-	para "weather."
+	text "There's a body in"
+	line "the alley. It's"
+	para "mine. File it"
+	line "under unsolved."
+	para "It's very"
+	line "solvable."
 	done
 
 TitheRoadTrainer2AfterText:

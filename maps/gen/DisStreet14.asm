@@ -22,107 +22,124 @@ DisStreet14AfterScript:
 	end
 
 DisStreet14Trainer0SeenText:
-	text "I signed a"
-	line "contract in blood."
-	para "The blood wasn't"
-	line "mine. Don't ask"
-	para "whose."
+	text "I handle"
+	line "complaints. The"
+	para "most common"
+	line "complaint is: I'm"
+	para "in Hell. We have a"
+	line "form. It is a very"
+	para "short form. It"
+	line "says: yes."
 	done
 
 DisStreet14Trainer0BeatenText:
-	text "Damn. Technically"
-	line "that's redundant."
-	para "I'm already"
-	line "damned. Now I'm"
-	para "damned twice."
+	text "Fine. I have a"
+	line "seat reserved in"
+	para "the Lake. Please"
+	line "push."
 	done
 
 DisStreet14Trainer0:
 	trainer D_IMPF, 133, EVENT_GEN_DIS_STREET14_0, DisStreet14Trainer0SeenText, DisStreet14Trainer0BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer1SeenText:
-	text "I'm being punished"
-	line "for my sins by"
-	para "fighting you."
-	line "Seems like a poor"
-	para "use of resources."
+	text "I'm an imp, third"
+	line "class. I poke"
+	para "things. Mostly the"
+	line "damned. Sometimes"
+	para "the ice. It's the"
+	line "most meaningful"
+	para "poking I've done."
 	done
 
 DisStreet14Trainer1BeatenText:
-	text "The flame goes"
-	line "out. A candle in a"
-	para "cave. Wait."
-	line "There's the"
-	para "bottom."
+	text "That's a quota."
+	line "I'm one short."
+	para "Please come back"
+	line "for a little more."
 	done
 
 DisStreet14Trainer1:
 	trainer D_IMP, 137, EVENT_GEN_DIS_STREET14_1, DisStreet14Trainer1SeenText, DisStreet14Trainer1BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer2SeenText:
-	text "What did you do?"
-	line "Oh, you're a"
-	para "killer. Love that"
-	line "for us."
+	text "I carry the"
+	line "cauldron. The"
+	para "cauldron is on"
+	line "fire. The fire is"
+	para "on me. I like it."
+	line "It's the closest I"
+	para "come to a hug."
 	done
 
 DisStreet14Trainer2BeatenText:
-	text "Hell, hell, hell."
-	line "That's the entire"
-	para "sermon. Class"
-	line "dismissed."
+	text "Boom. Down. Me."
+	line "Again."
 	done
 
 DisStreet14Trainer2:
 	trainer D_IMPB, 132, EVENT_GEN_DIS_STREET14_2, DisStreet14Trainer2SeenText, DisStreet14Trainer2BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer3SeenText:
-	text "I get one soul a"
-	line "month. You'll do"
-	para "nicely as the"
-	line "month's."
+	text "I guard the middle"
+	line "ring. It's a"
+	para "boring job. The"
+	line "prisoners never do"
+	para "anything. It's"
+	line "just a lot of"
+	para "damned souls"
+	line "looking at each"
+	para "other."
 	done
 
 DisStreet14Trainer3BeatenText:
-	text "Take my coat. It"
-	line "has a hole in it."
-	para "And a body."
+	text "Take the keys."
+	line "They open every"
+	para "door. None of them"
+	line "go anywhere."
 	done
 
 DisStreet14Trainer3:
 	trainer D_WARDEN, 133, EVENT_GEN_DIS_STREET14_3, DisStreet14Trainer3SeenText, DisStreet14Trainer3BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer4SeenText:
-	text "I got here with a"
-	line "clean conscience."
-	para "They took it. It"
-	line "was a ten-minute"
-	para "scan."
+	text "I punched a man in"
+	line "the Roman section"
+	para "in 44 BC. He is in"
+	line "this Queue. He is"
+	para "still holding a"
+	line "grudge. I am still"
+	para "holding a fist."
 	done
 
 DisStreet14Trainer4BeatenText:
-	text "I thought the end"
-	line "would hurt more."
-	para "It's a gentle"
-	line "burn."
+	text "Count me out."
+	line "Count me out of"
+	para "the next ten"
+	line "thousand years."
 	done
 
 DisStreet14Trainer4:
 	trainer D_BRAWLER, 133, EVENT_GEN_DIS_STREET14_4, DisStreet14Trainer4SeenText, DisStreet14Trainer4BeatenText, 0, DisStreet14AfterScript
 
 DisStreet14Trainer5SeenText:
-	text "I'm so bored. So"
-	line "bored. Do you know"
-	para "how long a century"
-	line "is when you're"
-	para "bored?"
+	text "I read the"
+	line "Registry's verdict"
+	para "yesterday. I wrote"
+	line "it a century ago."
+	para "It is still"
+	line "correct. It is"
+	para "still unkind."
 	done
 
 DisStreet14Trainer5BeatenText:
-	text "I'll see you at"
-	line "the next circle."
-	para "I'll be the one in"
-	line "the dumpster."
+	text "The Registry will"
+	line "remove me from the"
+	para "bench. The bench"
+	line "will remove me"
+	para "from the Registry."
+	line "It is a very tidy"
+	para "exchange."
 	done
 
 DisStreet14Trainer5:

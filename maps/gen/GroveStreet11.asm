@@ -94,18 +94,20 @@ GroveStreet11AfterScript:
 	end
 
 GroveStreet11Trainer0SeenText:
-	text "You walk like a"
-	line "man who owns"
-	para "shoes. Shoes are a"
-	line "bourgeois tool of"
-	para "oppression."
+	text "The Four Valleys"
+	line "never share a"
+	para "season. I pack for"
+	line "all four and wear"
+	para "none of it, like"
+	line "everyone here."
 	done
 
 GroveStreet11Trainer0BeatenText:
-	text "Collect my staff."
-	line "Tell it I'm sorry."
-	para "It was a good"
-	line "staff."
+	text "Look at that view."
+	line "Look at it. I'm"
+	para "going to spend a"
+	line "while looking at"
+	para "it."
 	done
 
 GroveStreet11Trainer0:
@@ -124,10 +126,11 @@ GroveStreet11Trainer1SeenText:
 	done
 
 GroveStreet11Trainer1BeatenText:
-	text "Put me by the"
-	line "fire. Feed it"
-	para "gently. The ash"
-	line "remembers."
+	text "The spirits will"
+	line "take me. They"
+	para "always take the"
+	line "ones who are"
+	para "polite to them."
 	done
 
 GroveStreet11Trainer1AfterText:
@@ -150,77 +153,85 @@ GroveStreet11Trainer1:
 	trainer G_SHAMAN, 129, EVENT_GEN_GROVE_STREET11_1, GroveStreet11Trainer1SeenText, GroveStreet11Trainer1BeatenText, 0, GroveStreet11Trainer1AfterScript
 
 GroveStreet11Trainer2SeenText:
-	text "I'm sorry in"
-	line "advance. I'm a"
-	para "very sorry person."
-	line "I apologize for"
-	para "everything"
-	line "including this."
+	text "Fishing is"
+	line "patience. In this"
+	para "world patience"
+	line "takes about two"
+	para "seasons. I've"
+	line "learned to do it"
+	para "in one."
 	done
 
 GroveStreet11Trainer2BeatenText:
-	text "Ahh. The grass is"
-	line "soft. Who knew the"
-	para "grass was soft."
+	text "Tell the Spring"
+	line "Valley river I was"
+	para "good company. It"
+	line "owes me a worm."
 	done
 
 GroveStreet11Trainer2:
 	trainer G_ANGLER, 132, EVENT_GEN_GROVE_STREET11_2, GroveStreet11Trainer2SeenText, GroveStreet11Trainer2BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer3SeenText:
-	text "In the first fire"
-	line "we had one law."
-	para "Don't be the"
-	line "reason someone"
-	para "goes hungry. The"
-	line "late fire added"
-	para "forty rules and"
-	line "everyone is"
-	para "hungrier."
+	text "Respect your"
+	line "elders. Not"
+	para "because they know"
+	line "better. Because"
+	para "they've learned"
+	line "which fights to"
+	para "skip. I'm skipping"
+	line "none of them"
+	para "today."
 	done
 
 GroveStreet11Trainer3BeatenText:
-	text "No hard feelings."
-	line "Hard bruises,"
-	para "though. Lots of"
-	line "those."
+	text "A fair fight. I'm"
+	line "told it's fairer"
+	para "than a Council."
+	line "Put me down beside"
+	para "the fire."
 	done
 
 GroveStreet11Trainer3:
 	trainer G_ELDER, 132, EVENT_GEN_GROVE_STREET11_3, GroveStreet11Trainer3SeenText, GroveStreet11Trainer3BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer4SeenText:
-	text "We don't have"
-	line "money. We have"
-	para "vibes. And a"
-	line "hundred mushrooms"
-	para "I can't identify."
+	text "I'm not afraid of"
+	line "the dark. I'm"
+	para "afraid of the"
+	line "valleys that are"
+	para "bright. Those are"
+	line "the ones that"
+	para "stay."
 	done
 
 GroveStreet11Trainer4BeatenText:
-	text "Wait. I forgot the"
-	line "goat. Somebody get"
-	para "the goat. It was"
-	line "in my will."
+	text "Can I keep my"
+	line "stick? It's the"
+	para "only one I've got."
+	line "It's called"
+	para "Eleven."
 	done
 
 GroveStreet11Trainer4:
 	trainer G_SPROUT, 137, EVENT_GEN_GROVE_STREET11_4, GroveStreet11Trainer4SeenText, GroveStreet11Trainer4BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer5SeenText:
-	text "We have"
-	line "thirty-seven words"
-	para "for rain and one"
-	line "for fighting. Hit"
-	para "me."
+	text "My body is a place"
+	line "I live in, like"
+	para "the Commune. Some"
+	line "rooms are bigger."
+	para "Some are drafty."
+	line "All are open to"
+	para "visitors."
 	done
 
 GroveStreet11Trainer5BeatenText:
-	text "I should have"
-	line "stayed in the"
-	para "city. At least"
-	line "there I'd be rich"
-	para "and dead."
+	text "Hand me a leaf."
+	line "Hand me anything."
+	para "I'm cold and a"
+	line "little embarrassed"
+	para "for you."
 	done
 
 GroveStreet11Trainer5:

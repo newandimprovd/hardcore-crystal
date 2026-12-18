@@ -130,16 +130,14 @@ TitheStreet8Trainer0:
 	trainer T_HOODIE, 128, EVENT_GEN_TITHE_STREET8_0, TitheStreet8Trainer0SeenText, TitheStreet8Trainer0BeatenText, 0, TitheStreet8Trainer0AfterScript
 
 TitheStreet8Trainer1SeenText:
-	text "Rent is the only"
-	line "honest religion."
-	para "You can see your"
-	line "god, he has an"
-	para "address, and he"
-	line "comes on the"
-	para "first. Lowtown"
-	line "first, Midtown"
-	para "first, Parish"
-	line "first."
+	text "I don't evict"
+	line "anyone. The market"
+	para "does. I hold its"
+	line "coat and send the"
+	para "invoice. The"
+	line "invoice is dated"
+	para "tomorrow, so it's"
+	line "already late."
 	done
 
 TitheStreet8Trainer1BeatenText:
@@ -172,44 +170,40 @@ TitheStreet8Trainer1:
 	trainer T_SUIT, 134, EVENT_GEN_TITHE_STREET8_1, TitheStreet8Trainer1SeenText, TitheStreet8Trainer1BeatenText, 0, TitheStreet8Trainer1AfterScript
 
 TitheStreet8Trainer2SeenText:
-	text "Every window in"
-	line "this tower is a"
-	para "slot for a person"
-	line "or a plant. The"
-	para "plants are from"
-	line "after. They never"
-	para "complain."
+	text "I own the building"
+	line "you were born in."
+	para "I owned it in 1890"
+	line "too. The deed"
+	para "doesn't care which"
+	line "year I'm standing"
+	para "in."
 	done
 
 TitheStreet8Trainer2BeatenText:
-	text "Nothing personal."
-	line "That's what I say"
-	para "before I ruin"
-	line "people. It sounds"
-	para "different from"
-	line "this side."
+	text "You're fired. No"
+	line "wait, that's me."
+	para "I've been doing it"
+	line "backwards."
 	done
 
 TitheStreet8Trainer2:
 	trainer T_SUIT, 135, EVENT_GEN_TITHE_STREET8_2, TitheStreet8Trainer2SeenText, TitheStreet8Trainer2BeatenText, 0, TitheStreet8AfterScript
 
 TitheStreet8Trainer3SeenText:
-	text "Gentrification is"
-	line "compound interest"
-	para "in an apron. We're"
-	line "doing the 1880s"
-	para "block next."
-	line "They've been"
-	para "warned, by"
-	line "telegram."
+	text "My portfolio is"
+	line "mostly land. The"
+	para "land is in three"
+	line "zones. I own it in"
+	para "one. I owe on it"
+	line "in the others."
 	done
 
 TitheStreet8Trainer3BeatenText:
-	text "Take the keys."
-	line "They open a door"
-	para "you can't afford"
-	line "in a city you"
-	para "shouldn't live in."
+	text "Tell the board I"
+	line "fought. Tell them"
+	para "I made it"
+	line "quarterly."
+	para "Whichever quarter."
 	done
 
 TitheStreet8Trainer3:
@@ -263,12 +257,13 @@ TitheStreet8Trainer5SeenText:
 	done
 
 TitheStreet8Trainer5BeatenText:
-	text "Don't be afraid,"
-	line "child. The thing"
-	para "in the dark isn't"
-	line "God. God would at"
-	para "least have called"
-	line "ahead."
+	text "So the sermon ends"
+	line "the way every"
+	para "sermon does in"
+	line "every century."
+	para "Someone looking at"
+	line "the ceiling,"
+	para "waiting."
 	done
 
 TitheStreet8Trainer5AfterText:

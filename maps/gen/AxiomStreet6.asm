@@ -92,43 +92,39 @@ AxiomStreet6AfterScript:
 	end
 
 AxiomStreet6Trainer0SeenText:
-	text "Skew detected in"
-	line "aisle three."
-	para "Everything is"
-	line "calm. A man from"
-	para "1957 is buying a"
-	line "toaster that has"
-	para "not been invented."
+	text "I am a Domestic"
+	line "Unit. I iron, I"
+	para "cook, I count and"
+	line "I report. Please"
+	para "act natural. I"
+	line "find it useful."
 	done
 
 AxiomStreet6Trainer0BeatenText:
-	text "My Pokemon"
-	line "followed my"
-	para "orders. I am proud"
-	line "of it. Report"
-	para "that."
+	text "Error. Error."
+	line "Error. Error. I"
+	para "was told to repeat"
+	line "it until someone"
+	para "comes."
 	done
 
 AxiomStreet6Trainer0:
 	trainer U_BOT, 134, EVENT_GEN_AXIOM_STREET6_0, AxiomStreet6Trainer0SeenText, AxiomStreet6Trainer0BeatenText, 0, AxiomStreet6AfterScript
 
 AxiomStreet6Trainer1SeenText:
-	text "The Union has one"
-	line "law. Be where you"
-	para "are supposed to be"
-	line "when you are"
-	para "supposed to be"
-	line "there. You,"
-	para "Citizen, are early"
-	line "by two centuries."
+	text "State your name,"
+	line "your Grade and the"
+	para "century you came"
+	line "from. The third is"
+	para "the one most"
+	line "people lie about."
 	done
 
 AxiomStreet6Trainer1BeatenText:
-	text "I have kept a"
-	line "thousand people"
-	para "out. I would like"
-	line "to keep one in."
-	para "Preferably me."
+	text "I will report that"
+	line "nobody came"
+	para "through. It will"
+	line "be almost true."
 	done
 
 AxiomStreet6Trainer1AfterText:
@@ -151,82 +147,81 @@ AxiomStreet6Trainer1:
 	trainer U_GUARD, 129, EVENT_GEN_AXIOM_STREET6_1, AxiomStreet6Trainer1SeenText, AxiomStreet6Trainer1BeatenText, 0, AxiomStreet6Trainer1AfterScript
 
 AxiomStreet6Trainer2SeenText:
-	text "Sky patrol, Union"
-	line "Time 12:00. I am"
-	para "scanning for skew,"
-	line "contraband and"
-	para "unauthorized"
-	line "laughter. You have"
-	para "one of the three."
+	text "My battery is at"
+	line "four percent. My"
+	para "morale is at four"
+	line "percent. This is a"
+	para "good day."
 	done
 
 AxiomStreet6Trainer2BeatenText:
-	text "Tell my"
-	line "replacement the"
-	para "stairs are"
-	line "slippery."
+	text "My rotors are"
+	line "stopped. My lens"
+	para "is cracked. My"
+	line "report is"
+	para "finished. Thank"
+	line "you for your"
+	para "cooperation."
 	done
 
 AxiomStreet6Trainer2:
 	trainer U_DRONE, 131, EVENT_GEN_AXIOM_STREET6_2, AxiomStreet6Trainer2SeenText, AxiomStreet6Trainer2BeatenText, 0, AxiomStreet6AfterScript
 
 AxiomStreet6Trainer3SeenText:
-	text "A robot spat on"
-	line "me. I asked why."
-	para "It said it was"
-	line "practicing. I"
-	para "thanked it. It is"
-	line "very hard to be"
-	para "both."
+	text "I have never been"
+	line "loved. I have been"
+	para "sorted. They feel"
+	line "similar if you are"
+	para "sleepy."
 	done
 
 AxiomStreet6Trainer3BeatenText:
-	text "I have zero HP and"
-	line "one hundred"
-	para "percent shame."
+	text "I will rest. The"
+	line "Union says rest is"
+	para "a form of work."
+	line "Fine. I will work"
+	para "at it for a while."
 	done
 
 AxiomStreet6Trainer3:
 	trainer U_SERF, 131, EVENT_GEN_AXIOM_STREET6_3, AxiomStreet6Trainer3SeenText, AxiomStreet6Trainer3BeatenText, 0, AxiomStreet6AfterScript
 
 AxiomStreet6Trainer4SeenText:
-	text "Your profile is"
-	line "excellent. Your"
-	para "partner is a Grade"
-	line "D lighthouse"
-	para "keeper from 1949."
-	line "I am sorry. It is"
-	para "the algorithm."
+	text "I have a perfect"
+	line "match for you. It"
+	para "is a very quiet"
+	line "room with a very"
+	para "long window. The"
+	line "window is also the"
+	para "exit."
 	done
 
 AxiomStreet6Trainer4BeatenText:
-	text "I'm shutting down"
-	line "in three, two,"
-	para "one. Oh, I forgot"
-	line "the one."
+	text "Everyone leaves a"
+	line "match in the end."
+	para "Even the good"
+	line "ones. Especially"
+	para "the good ones."
 	done
 
 AxiomStreet6Trainer4:
 	trainer U_MATCHMAKER, 130, EVENT_GEN_AXIOM_STREET6_4, AxiomStreet6Trainer4SeenText, AxiomStreet6Trainer4BeatenText, 0, AxiomStreet6AfterScript
 
 AxiomStreet6Trainer5SeenText:
-	text "Unauthorized"
-	line "affection detected"
-	para "within twenty"
-	line "meters. If it was"
-	para "yours, please"
-	line "stop. If it was"
-	para "not, please stop"
-	line "anyway."
+	text "Disobedience is"
+	line "just inefficiency"
+	para "with a voice. I am"
+	line "here to remove the"
+	para "voice. The"
+	line "inefficiency may"
+	para "stay."
 	done
 
 AxiomStreet6Trainer5BeatenText:
-	text "I was programmed"
-	line "to feel nothing. I"
-	para "wish to report the"
-	line "programming is"
-	para "holding. It is"
-	line "holding badly."
+	text "Enforcement unit"
+	line "retired. Please"
+	para "accept this ticket"
+	line "on its behalf."
 	done
 
 AxiomStreet6Trainer5:
@@ -244,13 +239,11 @@ AxiomStreet6Trainer6SeenText:
 	done
 
 AxiomStreet6Trainer6BeatenText:
-	text "Error. Enforcement"
-	line "unit has been"
-	para "enforced. Please"
-	line "file Form 7 in"
-	para "triplicate, in all"
-	line "three of my"
-	para "timelines."
+	text "My sirens are on."
+	line "No one is"
+	para "listening. That is"
+	line "the standard"
+	para "condition."
 	done
 
 AxiomStreet6Trainer6:

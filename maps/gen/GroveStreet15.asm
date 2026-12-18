@@ -54,120 +54,146 @@ GroveStreet15AfterScript:
 	end
 
 GroveStreet15Trainer0SeenText:
-	text "No one owns"
-	line "anything here."
-	para "That bone you're"
-	line "holding is mine,"
-	para "by the way."
+	text "The sitters keep"
+	line "telling me to stay"
+	para "in one place. I"
+	line "keep telling them"
+	para "place is the thing"
+	line "that moves."
 	done
 
 GroveStreet15Trainer0BeatenText:
-	text "I traded my shoes"
-	line "for this training."
-	para "It was a poor"
-	line "trade."
+	text "The blisters were"
+	line "right. They told"
+	para "me it was a bad"
+	line "idea. I kept"
+	para "walking."
 	done
 
 GroveStreet15Trainer0:
 	trainer G_HIKER, 140, EVENT_GEN_GROVE_STREET15_0, GroveStreet15Trainer0SeenText, GroveStreet15Trainer0BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer1SeenText:
-	text "The moon told me"
-	line "you'd come. The"
-	para "moon also said to"
-	line "buy rope."
+	text "Catch and release"
+	line "is how the Commune"
+	para "does everything."
+	line "Fish, trout,"
+	para "strangers. You're"
+	line "next on the line."
 	done
 
 GroveStreet15Trainer1BeatenText:
-	text "The mushrooms were"
-	line "right. They always"
-	para "are. I hate them."
+	text "I've been waiting"
+	line "to be reeled in."
+	para "Well, here it is."
 	done
 
 GroveStreet15Trainer1:
 	trainer G_ANGLER, 133, EVENT_GEN_GROVE_STREET15_1, GroveStreet15Trainer1SeenText, GroveStreet15Trainer1BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer2SeenText:
-	text "The elders say the"
-	line "forest listens. I"
-	para "suspect it's"
-	line "judging."
+	text "A sparrow landed"
+	line "here on Monday and"
+	para "left on Thursday"
+	line "last week. I take"
+	para "notes. The notes"
+	line "are a mess and"
+	para "very happy."
 	done
 
 GroveStreet15Trainer2BeatenText:
-	text "I'm going to"
-	line "meditate on this."
-	para "By meditate I mean"
-	line "sulk."
+	text "Note the time."
+	line "Note the weather."
+	para "Note that I did"
+	line "not see that"
+	para "coming. That's the"
+	line "second entry of"
+	para "the year."
 	done
 
 GroveStreet15Trainer2:
 	trainer G_BIRDER, 134, EVENT_GEN_GROVE_STREET15_2, GroveStreet15Trainer2SeenText, GroveStreet15Trainer2BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer3SeenText:
-	text "Do you have any"
-	line "salt? No? Then"
-	para "you're useless."
-	line "Fight."
+	text "I compose songs"
+	line "about the Wheel."
+	para "They're long. The"
+	line "valleys are long."
+	para "Everyone here has"
+	line "time."
 	done
 
 GroveStreet15Trainer3BeatenText:
-	text "I thought I'd feel"
-	line "enlightened. I"
-	para "feel lightened."
+	text "Put that in the"
+	line "song. The part"
+	para "where the singer"
+	line "loses. It's the"
+	para "best verse."
 	done
 
 GroveStreet15Trainer3:
 	trainer G_BARD, 130, EVENT_GEN_GROVE_STREET15_3, GroveStreet15Trainer3SeenText, GroveStreet15Trainer3BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer4SeenText:
-	text "I speak for the"
-	line "trees. They aren't"
-	para "saying much."
-	line "Mostly it's please"
-	para "stop shouting."
+	text "The oak in the"
+	line "Autumn Valley is"
+	para "eleven centuries"
+	line "old and also a"
+	para "sapling. It's"
+	line "both. I ask it"
+	para "questions and it"
+	line "answers in leaves."
 	done
 
 GroveStreet15Trainer4BeatenText:
-	text "Bury me in the"
-	line "north field. The"
-	para "cows can have the"
-	line "rest."
+	text "Plant me by the"
+	line "oak. Something"
+	para "should come of"
+	line "this."
 	done
 
 GroveStreet15Trainer4:
 	trainer G_DRUIDESS, 130, EVENT_GEN_GROVE_STREET15_4, GroveStreet15Trainer4SeenText, GroveStreet15Trainer4BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer5SeenText:
-	text "I haven't seen a"
-	line "mirror in eight"
-	para "years. I'm told"
-	line "I'm handsome. I"
-	para "hope they lied."
+	text "The sun's good for"
+	line "the skin. The"
+	para "valleys are good"
+	line "for the soul."
+	para "You're good for"
+	line "neither, but I'll"
+	para "fight you."
 	done
 
 GroveStreet15Trainer5BeatenText:
-	text "The drum has"
-	line "stopped. It's a"
-	para "shame. It was a"
-	line "good beat."
+	text "My sunburn is"
+	line "going to be worse"
+	para "than my defeat."
+	line "Pass the aloe."
 	done
 
 GroveStreet15Trainer5:
 	trainer G_NATURISTM, 133, EVENT_GEN_GROVE_STREET15_5, GroveStreet15Trainer5SeenText, GroveStreet15Trainer5BeatenText, 0, GroveStreet15AfterScript
 
 GroveStreet15Trainer6SeenText:
-	text "We banned money,"
-	line "then invented hens"
-	para "as currency. Hens"
-	line "are worse."
+	text "A tithe folk man"
+	line "asked me the way"
+	para "to the city. I"
+	line "pointed at three"
+	para "different"
+	line "centuries. He"
+	para "thanked me and"
+	line "walked into the"
+	para "wrong one."
 	done
 
 GroveStreet15Trainer6BeatenText:
-	text "Oh. Ow. That's a"
-	line "new feeling. I'll"
-	para "write a poem about"
-	line "it."
+	text "Well. That's the"
+	line "end of the trail."
+	para "It doesn't bend."
+	line "I'd have liked to"
+	para "see the Winter"
+	line "Valley once more."
 	done
 
 GroveStreet15Trainer6:

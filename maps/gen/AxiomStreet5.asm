@@ -58,64 +58,67 @@ AxiomStreet5AfterScript:
 	end
 
 AxiomStreet5Trainer0SeenText:
-	text "I flew over 1953"
-	line "this morning. The"
-	para "air is thicker and"
-	line "the people are"
-	para "smaller. I would"
-	line "like to go back,"
-	para "but it is"
-	line "technically a"
-	para "violation."
+	text "A drone my size"
+	line "can see through a"
+	para "coat. It can see"
+	line "through a wall. It"
+	para "cannot see through"
+	line "a good mood. I am"
+	para "working on that."
 	done
 
 AxiomStreet5Trainer0BeatenText:
-	text "Feed lost."
-	line "Recording."
-	para "Citizen, you are"
-	line "on camera. I"
-	para "regret the"
-	line "intimacy."
+	text "Goodbye, Citizen."
+	line "I would wave, but"
+	para "I have no arms. I"
+	line "have a very small"
+	para "light."
 	done
 
 AxiomStreet5Trainer0:
 	trainer U_DRONE, 130, EVENT_GEN_AXIOM_STREET5_0, AxiomStreet5Trainer0SeenText, AxiomStreet5Trainer0BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer1SeenText:
-	text "I am a Domestic"
-	line "Unit. I iron, I"
-	para "cook, I count and"
-	line "I report. Please"
-	para "act natural. I"
-	line "find it useful."
+	text "I have no"
+	line "feelings, Citizen."
+	para "This is a relief."
+	line "My manufacturer"
+	para "says humans need"
+	line "feelings the most"
+	para "and use them the"
+	line "least."
 	done
 
 AxiomStreet5Trainer1BeatenText:
-	text "I have lost, which"
-	line "is a form of data."
-	para "I'm very proud of"
-	line "the data."
+	text "Citizen, you have"
+	line "exceeded my"
+	para "specifications. I"
+	line "did not know there"
+	para "were any."
 	done
 
 AxiomStreet5Trainer1:
 	trainer U_BOT, 132, EVENT_GEN_AXIOM_STREET5_1, AxiomStreet5Trainer1SeenText, AxiomStreet5Trainer1BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer2SeenText:
-	text "I run the"
-	line "Compatibility"
-	para "Clinic. Your genes"
-	line "are Grade B. Your"
-	para "instincts are"
-	line "Grade D. We will"
-	para "fix one of them."
-	line "Today."
+	text "I deliver babies,"
+	line "Citizen. Sixty"
+	para "percent go to the"
+	line "nursery. The rest"
+	para "are Dispositioned"
+	line "before the"
+	para "paperwork. It is"
+	line "very tidy."
 	done
 
 AxiomStreet5Trainer2BeatenText:
-	text "Doctor, heal"
-	line "thyself. I am a"
-	para "doctor. It is not"
-	line "working."
+	text "I recommend rest,"
+	line "fluids and a"
+	para "change of"
+	line "attitude. Not for"
+	para "me. For you. You"
+	line "are going to need"
+	para "it."
 	done
 
 AxiomStreet5Trainer2AfterText:
@@ -139,13 +142,13 @@ AxiomStreet5Trainer2:
 	trainer U_DOCTOR, 130, EVENT_GEN_AXIOM_STREET5_2, AxiomStreet5Trainer2SeenText, AxiomStreet5Trainer2BeatenText, 0, AxiomStreet5Trainer2AfterScript
 
 AxiomStreet5Trainer3SeenText:
-	text "I match citizens"
-	line "by genetic"
-	para "compatibility."
-	line "Love is a bonus."
-	para "We try not to"
-	line "offer it. It leads"
-	para "to leaks."
+	text "The Union has a"
+	line "waiting list for"
+	para "partners. You are"
+	line "number 4,111. I am"
+	para "number 4,112. We"
+	line "should have been"
+	para "friends."
 	done
 
 AxiomStreet5Trainer3BeatenText:
@@ -160,22 +163,21 @@ AxiomStreet5Trainer3:
 	trainer U_MATCHMAKER, 129, EVENT_GEN_AXIOM_STREET5_3, AxiomStreet5Trainer3SeenText, AxiomStreet5Trainer3BeatenText, 0, AxiomStreet5AfterScript
 
 AxiomStreet5Trainer4SeenText:
-	text "A man from after"
-	line "left me plans for"
-	para "a heart that runs"
-	line "on spite. The"
-	para "prototype is in my"
-	line "coat. It is warm"
-	para "and rather chatty."
+	text "I have tried"
+	line "everything,"
+	para "Citizen. I have"
+	line "tried love, I have"
+	para "tried ethics and I"
+	line "have tried"
+	para "staples. Only"
+	line "staples worked."
 	done
 
 AxiomStreet5Trainer4BeatenText:
-	text "Remember me as a"
-	line "man who tried."
-	para "Remember me as a"
-	line "man who tried"
-	para "several things at"
-	line "once."
+	text "I should have used"
+	line "more staples. In"
+	para "hindsight, they"
+	line "are the answer."
 	done
 
 AxiomStreet5Trainer4:
@@ -192,11 +194,12 @@ AxiomStreet5Trainer5SeenText:
 	done
 
 AxiomStreet5Trainer5BeatenText:
-	text "I am a citizen in"
-	line "good standing."
-	para "Standing is no"
-	line "longer a"
-	para "requirement."
+	text "Unit failed. Unit"
+	line "apologises to the"
+	para "Mayor. The Mayor"
+	line "is also a unit."
+	para "There is an"
+	line "awkward sympathy."
 	done
 
 AxiomStreet5Trainer5:

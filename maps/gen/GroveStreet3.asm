@@ -95,22 +95,20 @@ GroveStreet3AfterScript:
 	end
 
 GroveStreet3Trainer0SeenText:
-	text "A tithe folk man"
-	line "asked me the way"
-	para "to the city. I"
-	line "pointed at three"
-	para "different"
-	line "centuries. He"
-	para "thanked me and"
-	line "walked into the"
-	para "wrong one."
+	text "Dusk is long in"
+	line "the west valley."
+	para "Last Tuesday I ate"
+	line "three suppers. The"
+	para "fourth I was too"
+	line "full to fight you."
+	para "Now I'm hungry,"
+	line "so."
 	done
 
 GroveStreet3Trainer0BeatenText:
-	text "Down here the"
-	line "ground is warm."
-	para "Odd. I thought I'd"
-	line "be cold."
+	text "The trail ends"
+	line "here. It had to,"
+	para "sooner or later."
 	done
 
 GroveStreet3Trainer0AfterText:
@@ -134,19 +132,16 @@ GroveStreet3Trainer0:
 	trainer G_HIKER, 130, EVENT_GEN_GROVE_STREET3_0, GroveStreet3Trainer0SeenText, GroveStreet3Trainer0BeatenText, 0, GroveStreet3Trainer0AfterScript
 
 GroveStreet3Trainer1SeenText:
-	text "I find what the"
-	line "valley drops."
-	para "Today it dropped"
-	line "an apple, a clay"
-	para "tablet and a very"
-	line "confused man from"
-	para "1963."
+	text "The Four Valleys"
+	line "fruit in different"
+	para "months. I eat all"
+	line "year and get fat"
+	para "in two languages."
 	done
 
 GroveStreet3Trainer1BeatenText:
-	text "Plant a tree where"
-	line "I fall. I'd like"
-	para "to feed something."
+	text "I picked the wrong"
+	line "fruit. It was you."
 	done
 
 GroveStreet3Trainer1AfterText:
@@ -170,30 +165,30 @@ GroveStreet3Trainer1:
 	trainer G_FORAGER, 128, EVENT_GEN_GROVE_STREET3_1, GroveStreet3Trainer1SeenText, GroveStreet3Trainer1BeatenText, 0, GroveStreet3Trainer1AfterScript
 
 GroveStreet3Trainer2SeenText:
-	text "The birds from"
-	line "after have bigger"
-	para "beaks and no fear"
-	line "of us. I find that"
-	para "honest."
+	text "I keep a life"
+	line "list. Four hundred"
+	para "species and one"
+	line "stranger. I'd like"
+	para "to tick you off"
+	line "before dusk."
 	done
 
 GroveStreet3Trainer2BeatenText:
-	text "My binoculars"
-	line "cracked. I can see"
-	para "everything now."
-	line "It's rather"
-	para "unkind."
+	text "Please record this"
+	line "in my notebook."
+	para "Unusual sightings."
+	line "The defeat of a"
+	para "birder."
 	done
 
 GroveStreet3Trainer2:
 	trainer G_BIRDER, 129, EVENT_GEN_GROVE_STREET3_2, GroveStreet3Trainer2SeenText, GroveStreet3Trainer2BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer3SeenText:
-	text "The Four Valleys"
-	line "fruit in different"
-	para "months. I eat all"
-	line "year and get fat"
-	para "in two languages."
+	text "People ask what's"
+	line "edible. Everything"
+	para "is edible once."
+	line "That's the trick."
 	done
 
 GroveStreet3Trainer3BeatenText:
@@ -208,37 +203,41 @@ GroveStreet3Trainer3:
 	trainer G_FORAGER, 129, EVENT_GEN_GROVE_STREET3_3, GroveStreet3Trainer3SeenText, GroveStreet3Trainer3BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer4SeenText:
-	text "People ask what's"
-	line "edible. Everything"
-	para "is edible once."
-	line "That's the trick."
+	text "I found a bag full"
+	line "of coins from the"
+	para "first fire."
+	line "Useless. I use"
+	para "them to buy things"
+	line "from the late"
+	para "fire. They accept"
+	line "them out of"
+	para "nostalgia."
 	done
 
 GroveStreet3Trainer4BeatenText:
-	text "Please plant"
-	line "something over me."
-	para "A pear. I always"
-	line "liked pears."
+	text "Plant a tree where"
+	line "I fall. I'd like"
+	para "to feed something."
 	done
 
 GroveStreet3Trainer4:
 	trainer G_FORAGER, 130, EVENT_GEN_GROVE_STREET3_4, GroveStreet3Trainer4SeenText, GroveStreet3Trainer4BeatenText, 0, GroveStreet3AfterScript
 
 GroveStreet3Trainer5SeenText:
-	text "I steal berries"
-	line "from the Elders."
-	para "They know. It's a"
-	line "game. I won't tell"
-	para "them I know they"
-	line "know."
+	text "I live in the"
+	line "hollow under the"
+	para "third root. It's"
+	line "got a view of two"
+	para "valleys. One of"
+	line "them is on fire."
+	para "We like it."
 	done
 
 GroveStreet3Trainer5BeatenText:
-	text "Don't tell them."
-	line "If they find out"
-	para "they'll feed me"
-	line "and I'll have to"
-	para "stop fighting."
+	text "You win. Can I"
+	line "keep the shoe?"
+	para "It's the only one"
+	line "I've got."
 	done
 
 GroveStreet3Trainer5:
@@ -255,8 +254,10 @@ GroveStreet3Trainer6SeenText:
 	done
 
 GroveStreet3Trainer6BeatenText:
-	text "Throw me back. I'm"
-	line "too thin to keep."
+	text "The fish always"
+	line "said this was how"
+	para "it felt. I called"
+	line "them dramatic."
 	done
 
 GroveStreet3Trainer6:

@@ -94,37 +94,42 @@ LotusStreet4AfterScript:
 	end
 
 LotusStreet4Trainer0SeenText:
-	text "Nobody asks what I"
-	line "do. I swim. It's a"
-	para "job in the Season."
-	line "It pays in"
-	para "sunsets."
+	text "I'm a very fast"
+	line "swimmer. I've been"
+	para "chased by sharks,"
+	line "tourists and my"
+	para "second wife. All"
+	line "three were slower."
 	done
 
 LotusStreet4Trainer0BeatenText:
-	text "Ah. So this is the"
-	line "long nap."
+	text "Fine. Leave me on"
+	line "the sand. I'll be"
+	para "the tide's"
+	line "problem."
 	done
 
 LotusStreet4Trainer0:
 	trainer L_SWIMMERM, 132, EVENT_GEN_LOTUS_STREET4_0, LotusStreet4Trainer0SeenText, LotusStreet4Trainer0BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer1SeenText:
-	text "I'm the Manager. I"
-	line "manage what the"
-	para "Season gives and"
-	line "nothing it"
-	para "doesn't. Your"
-	line "complaint has been"
-	para "filed under sea."
+	text "The Villa pays my"
+	line "wages. The Villa"
+	para "is a very"
+	line "particular"
+	para "household. I don't"
+	line "say what's in the"
+	para "cellar. It's in"
+	line "the contract."
 	done
 
 LotusStreet4Trainer1BeatenText:
-	text "Tell the staff I"
-	line "loved them. Tell"
-	para "the guests I"
-	line "regret the"
-	para "inconvenience."
+	text "I accept the"
+	line "complaint. I"
+	para "accept the defeat."
+	line "I will file the"
+	para "defeat under"
+	line "staffing."
 	done
 
 LotusStreet4Trainer1AfterText:
@@ -149,103 +154,100 @@ LotusStreet4Trainer1:
 	trainer L_MANAGER, 130, EVENT_GEN_LOTUS_STREET4_1, LotusStreet4Trainer1SeenText, LotusStreet4Trainer1BeatenText, 0, LotusStreet4Trainer1AfterScript
 
 LotusStreet4Trainer2SeenText:
-	text "Last month I saved"
-	line "a man from 1888."
-	para "He thanked me and"
-	line "asked what year it"
-	para "was. I said the"
-	line "Season. He seemed"
-	para "satisfied."
+	text "The rule is red"
+	line "flag for danger,"
+	para "yellow for"
+	line "caution, green for"
+	para "safe and black for"
+	line "you. You have"
+	para "walked into black."
 	done
 
 LotusStreet4Trainer2BeatenText:
-	text "My package covered"
-	line "one defeat. This"
-	para "was the second. Do"
-	line "I owe anyone an"
-	para "apology?"
+	text "The flag is black,"
+	line "I suppose. It was"
+	para "nice to be seen."
 	done
 
 LotusStreet4Trainer2:
 	trainer L_LIFEGUARD, 131, EVENT_GEN_LOTUS_STREET4_2, LotusStreet4Trainer2SeenText, LotusStreet4Trainer2BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer3SeenText:
-	text "I came here in"
-	line "1929 for a"
-	para "weekend. My family"
-	line "is gone. The hotel"
-	para "never noticed. It"
-	line "still sends me the"
-	para "bill."
+	text "I know every room"
+	line "in the Grand"
+	para "Hotel. I know"
+	line "nobody who stays"
+	para "in any of them. It"
+	line "is the same sense"
+	para "of belonging, but"
+	line "reversed."
 	done
 
 LotusStreet4Trainer3BeatenText:
-	text "Tell the palm. It"
-	line "will know."
+	text "I will fade again"
+	line "soon. Do not feel"
+	para "bad. It is just"
+	line "what I do."
 	done
 
 LotusStreet4Trainer3:
 	trainer L_FORGOTTEN, 129, EVENT_GEN_LOTUS_STREET4_3, LotusStreet4Trainer3SeenText, LotusStreet4Trainer3BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer4SeenText:
-	text "We have a"
-	line "treatment from"
-	para "before and a"
-	line "treatment from"
-	para "after. They cancel"
-	line "out. It's the most"
-	para "relaxing therapy"
-	line "on the Coast."
+	text "Longevity is just"
+	line "a refusal to leave"
+	para "the Season. I help"
+	line "guests refuse."
+	para "It's very"
+	line "lucrative."
 	done
 
 LotusStreet4Trainer4BeatenText:
-	text "Please note my"
-	line "condition. It's"
-	para "terminal. I"
-	line "diagnose it with"
-	para "great confidence."
+	text "I prescribe rest."
+	line "I'm very good at"
+	para "prescribing."
 	done
 
 LotusStreet4Trainer4:
 	trainer L_CLINICIAN, 130, EVENT_GEN_LOTUS_STREET4_4, LotusStreet4Trainer4SeenText, LotusStreet4Trainer4BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer5SeenText:
-	text "Everyone has been"
-	line "so accommodating."
-	para "A man from before"
-	line "gave me his seat."
-	para "A man from after"
-	line "gave me his"
-	para "number. Neither"
-	line "has aged well."
+	text "My husband is"
+	line "asleep on the"
+	para "beach. I am awake"
+	line "in the arena. I"
+	para "would like to say"
+	line "we are happy. I"
+	para "would like to say"
+	line "a lot of things."
 	done
 
 LotusStreet4Trainer5BeatenText:
-	text "I'd love to"
-	line "retaliate, but I'm"
-	para "contractually"
-	line "serene."
+	text "Where is the exit?"
+	line "I know there is an"
+	para "exit. It is the"
+	line "one thing I never"
+	para "read about."
 	done
 
 LotusStreet4Trainer5:
 	trainer L_TOURISTF, 130, EVENT_GEN_LOTUS_STREET4_5, LotusStreet4Trainer5SeenText, LotusStreet4Trainer5BeatenText, 0, LotusStreet4AfterScript
 
 LotusStreet4Trainer6SeenText:
-	text "The sea gives me a"
-	line "wave a day. Some"
-	para "days a bottle."
-	line "This week a"
-	para "letter. It's"
-	line "addressed to me."
-	para "It's from after."
+	text "I came here to"
+	line "relax and then"
+	para "forgot to leave."
+	line "It was the best"
+	para "decision I never"
+	line "made. The sand has"
+	para "agreed to keep me."
 	done
 
 LotusStreet4Trainer6BeatenText:
-	text "Don't leave me in"
-	line "the sun. Put me in"
-	para "the shade of the"
-	line "first thing you"
-	para "can find."
+	text "Fine. I've done"
+	line "nothing for twenty"
+	para "years. I may as"
+	line "well do this."
 	done
 
 LotusStreet4Trainer6AfterText:

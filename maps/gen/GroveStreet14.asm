@@ -87,104 +87,124 @@ GroveStreet14AfterScript:
 	end
 
 GroveStreet14Trainer0SeenText:
-	text "I compose songs"
-	line "about the Wheel."
-	para "They're long. The"
-	line "valleys are long."
-	para "Everyone here has"
-	line "time."
+	text "I'm composing the"
+	line "Ballad of the"
+	para "Stranger. So far"
+	line "it has one verse"
+	para "and you are in it."
+	line "I'd like a second"
+	para "verse to be about"
+	line "winning."
 	done
 
 GroveStreet14Trainer0BeatenText:
-	text "Okay, I'll go back"
-	line "to weaving."
-	para "Weaving never"
-	line "punches back."
+	text "Make it a ballad."
+	line "Rhyme where you"
+	para "can. Don't rhyme"
+	line "dead."
 	done
 
 GroveStreet14Trainer0:
 	trainer G_BARD, 129, EVENT_GEN_GROVE_STREET14_0, GroveStreet14Trainer0SeenText, GroveStreet14Trainer0BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer1SeenText:
-	text "The old gods and"
-	line "the new gods share"
-	para "one drum. I keep"
-	line "both beats. It's"
-	para "the worst rhythm"
-	line "in any valley."
+	text "The mushrooms"
+	line "don't show me the"
+	para "future. They show"
+	line "me every year at"
+	para "once, like a"
+	line "crowded room, and"
+	para "ask me to pick"
+	line "one."
 	done
 
 GroveStreet14Trainer1BeatenText:
-	text "No hard feelings."
-	line "I'm also a little"
-	para "proud."
+	text "The spirits warned"
+	line "me. They said a"
+	para "stranger comes and"
+	line "ends the drum. I"
+	para "told them I'd"
+	line "handle it."
 	done
 
 GroveStreet14Trainer1:
 	trainer G_SHAMAN, 132, EVENT_GEN_GROVE_STREET14_1, GroveStreet14Trainer1SeenText, GroveStreet14Trainer1BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer2SeenText:
-	text "Everyone here is a"
-	line "poet. Mine's about"
-	para "hurting you. It"
-	line "rhymes."
+	text "I remember the"
+	line "Commune before the"
+	para "valleys split. One"
+	line "season, one sun,"
+	para "one kind of bore."
+	line "I miss the bore."
 	done
 
 GroveStreet14Trainer2BeatenText:
-	text "Ow. This is why I"
-	line "don't normally"
-	para "fight. Or normally"
-	line "bathe."
+	text "I've outlived"
+	line "worse than you. I"
+	para "just didn't plan"
+	line "to outlive it"
+	para "today."
 	done
 
 GroveStreet14Trainer2:
 	trainer G_ELDER, 133, EVENT_GEN_GROVE_STREET14_2, GroveStreet14Trainer2SeenText, GroveStreet14Trainer2BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer3SeenText:
-	text "My mother raised"
-	line "me on berries and"
-	para "spite. One of them"
-	line "ran out."
+	text "At my age you stop"
+	line "being modest and"
+	para "start being"
+	line "accurate. Your"
+	para "hips are bad. Mine"
+	line "are worse. Shall"
+	para "we begin?"
 	done
 
 GroveStreet14Trainer3BeatenText:
-	text "Fine, fine, take"
-	line "my berries. Take"
-	para "my goat. Don't"
-	line "take my goat."
+	text "Fine. I've"
+	line "outlived worse."
+	para "I'll just outlive"
+	line "this a little"
+	para "less."
 	done
 
 GroveStreet14Trainer3:
 	trainer G_GRANNY, 134, EVENT_GEN_GROVE_STREET14_3, GroveStreet14Trainer3SeenText, GroveStreet14Trainer3BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer4SeenText:
-	text "Anyone can join"
-	line "us. Provided they"
-	para "bring a goat and a"
-	line "grudge."
+	text "My stick is called"
+	line "Eleven. It was Ten"
+	para "but I got a bigger"
+	line "one. You're the"
+	para "first to see it."
 	done
 
 GroveStreet14Trainer4BeatenText:
-	text "Whoa. Heavy. Real"
-	line "heavy, man. Like,"
-	para "structurally"
-	line "heavy."
+	text "Is the ground"
+	line "supposed to be"
+	para "this close?"
 	done
 
 GroveStreet14Trainer4:
 	trainer G_SPROUT, 139, EVENT_GEN_GROVE_STREET14_4, GroveStreet14Trainer4SeenText, GroveStreet14Trainer4BeatenText, 0, GroveStreet14AfterScript
 
 GroveStreet14Trainer5SeenText:
-	text "I used to be a"
-	line "lawyer. Now I"
-	para "weave. I'm better"
-	line "at both than I"
-	para "was."
+	text "The sitters say a"
+	line "man who plants has"
+	para "a home. I say a"
+	line "man who walks has"
+	para "a world. We've"
+	line "argued since"
+	para "before the Turn."
+	line "It's pleasant."
 	done
 
 GroveStreet14Trainer5BeatenText:
-	text "Take it. It's"
-	line "communal anyway."
+	text "The Council will"
+	line "want a word. They"
+	para "always do. They'll"
+	line "have it without"
+	para "me."
 	done
 
 GroveStreet14Trainer5:

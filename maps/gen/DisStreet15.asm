@@ -48,123 +48,139 @@ DisStreet15AfterScript:
 	end
 
 DisStreet15Trainer0SeenText:
-	text "My supervisor is a"
-	line "demon. He eats my"
-	para "lunch. Fight me,"
-	line "it's a coping"
-	para "mechanism."
+	text "I have the power"
+	line "to commute a"
+	para "sentence. I have"
+	line "never used it. It"
+	para "is a very dusty"
+	line "power."
 	done
 
 DisStreet15Trainer0BeatenText:
-	text "Cocytus is cold."
-	line "Cold is a fact."
-	para "You're a fact. A"
-	line "cold, brutal fact."
+	text "Guilty. All of us."
+	line "Even the judge. It"
+	para "was always the"
+	line "plan."
 	done
 
 DisStreet15Trainer0:
 	trainer D_JUDGE, 137, EVENT_GEN_DIS_STREET15_0, DisStreet15Trainer0SeenText, DisStreet15Trainer0BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer1SeenText:
-	text "Please keep your"
-	line "hands inside the"
-	para "circle. The circle"
-	line "is on fire."
+	text "The ice is"
+	line "patient. I've been"
+	para "in it since the"
+	line "Turn and I'm still"
+	para "fresh. It's the"
+	line "one place where"
+	para "nobody rots."
 	done
 
 DisStreet15Trainer1BeatenText:
-	text "You've got a good"
-	line "arm. Have you"
-	para "considered a"
-	line "career in torture?"
+	text "I have been so"
+	line "cold. I think this"
+	para "is the first time"
+	line "I've felt anything"
+	para "at all."
 	done
 
 DisStreet15Trainer1:
 	trainer D_SHADE, 136, EVENT_GEN_DIS_STREET15_1, DisStreet15Trainer1SeenText, DisStreet15Trainer1BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer2SeenText:
-	text "Don't worry, it"
-	line "doesn't hurt."
-	para "Wait. It does. I"
-	line "lied. I'm in HR."
+	text "Visitors aren't"
+	line "allowed. Neither"
+	para "are residents."
+	line "You'd be surprised"
+	para "how few complaints"
+	line "we receive."
 	done
 
 DisStreet15Trainer2BeatenText:
-	text "I was an"
-	line "executioner in"
-	para "life. This is"
-	line "poetic. I hate"
-	para "poetry."
+	text "The prisoners are"
+	line "free. They don't"
+	para "know. I'll tell"
+	line "them later."
+	para "Possibly never."
 	done
 
 DisStreet15Trainer2:
 	trainer D_WARDEN, 134, EVENT_GEN_DIS_STREET15_2, DisStreet15Trainer2SeenText, DisStreet15Trainer2BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer3SeenText:
-	text "I used to be a"
-	line "very tall man."
-	para "They've made me a"
-	line "short one. Fight"
-	para "me from below."
+	text "We queue by date"
+	line "of treachery. I'm"
+	para "in the Florentine"
+	line "section. The Roman"
+	para "section is three"
+	line "rows ahead and"
+	para "corrects our"
+	line "grammar."
 	done
 
 DisStreet15Trainer3BeatenText:
-	text "I can't die. Are"
-	line "you aware of that?"
-	para "You can only make"
-	line "it hurt"
-	para "differently."
+	text "Tell my friend I'm"
+	line "sorry. He's three"
+	para "rows ahead. He"
+	line "knows."
 	done
 
 DisStreet15Trainer3:
 	trainer D_SHADE, 137, EVENT_GEN_DIS_STREET15_3, DisStreet15Trainer3SeenText, DisStreet15Trainer3BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer4SeenText:
-	text "Down here the"
-	line "clocks run"
-	para "backwards. So does"
-	line "my fuse."
+	text "I swallowed the"
+	line "sun once. It's"
+	para "still in me. It's"
+	line "the only warm spot"
+	para "in Dis. People"
+	line "stand near me in"
+	para "lines."
 	done
 
 DisStreet15Trainer4BeatenText:
-	text "So long. It's been"
-	line "a hell of a time."
-	para "Literally."
+	text "That's it. I'm"
+	line "out. The flame's"
+	para "gone out. It's"
+	line "fair."
 	done
 
 DisStreet15Trainer4:
 	trainer D_FIREEATER, 131, EVENT_GEN_DIS_STREET15_4, DisStreet15Trainer4SeenText, DisStreet15Trainer4BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer5SeenText:
-	text "My soul is on"
-	line "loan. The interest"
-	para "is murder."
+	text "People say I'm a"
+	line "traitor. I prefer"
+	para "pragmatist. The"
+	line "Lake doesn't take"
+	para "notes."
 	done
 
 DisStreet15Trainer5BeatenText:
-	text "I'm very much"
-	line "already dead. This"
-	para "is just an"
-	line "upgrade."
+	text "Do not tell my"
+	line "brother. He is in"
+	para "the next row. He"
+	line "knows."
 	done
 
 DisStreet15Trainer5:
 	trainer D_SINNER, 134, EVENT_GEN_DIS_STREET15_5, DisStreet15Trainer5SeenText, DisStreet15Trainer5BeatenText, 0, DisStreet15AfterScript
 
 DisStreet15Trainer6SeenText:
-	text "I was a notary in"
-	line "my last life. Now"
-	para "I notarise"
-	line "suffering. Free of"
-	para "charge."
+	text "I've been called a"
+	line "witch in four"
+	para "centuries. The"
+	line "word keeps"
+	para "changing. The pay"
+	line "doesn't."
 	done
 
 DisStreet15Trainer6BeatenText:
-	text "Nobody told me you"
-	line "could die in Dis."
-	para "Isn't it all"
-	line "supposed to be"
-	para "eternal?"
+	text "I should have"
+	line "turned you into a"
+	para "toad. I was saving"
+	line "the spell for a"
+	para "better toad."
 	done
 
 DisStreet15Trainer6:

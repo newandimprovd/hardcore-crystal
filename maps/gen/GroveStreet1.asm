@@ -66,12 +66,11 @@ GroveStreet1Trainer0SeenText:
 	done
 
 GroveStreet1Trainer0BeatenText:
-	text "Peace, man. Make"
-	line "it quick, though."
-	para "My mother's from"
-	line "1968 and she's"
-	para "calling me for"
-	line "supper."
+	text "Peace. Seriously."
+	line "I mean it. Also my"
+	para "pockets are not"
+	line "empty, check my"
+	para "left one."
 	done
 
 GroveStreet1Trainer0AfterText:
@@ -98,22 +97,19 @@ GroveStreet1Trainer0:
 	trainer G_FLOWERKID, 128, EVENT_GEN_GROVE_STREET1_0, GroveStreet1Trainer0SeenText, GroveStreet1Trainer0BeatenText, 0, GroveStreet1Trainer0AfterScript
 
 GroveStreet1Trainer1SeenText:
-	text "The oak in the"
-	line "Autumn Valley is"
-	para "eleven centuries"
-	line "old and also a"
-	para "sapling. It's"
-	line "both. I ask it"
-	para "questions and it"
-	line "answers in leaves."
+	text "I speak for the"
+	line "trees. They aren't"
+	para "saying much."
+	line "Mostly it's please"
+	para "stop shouting."
 	done
 
 GroveStreet1Trainer1BeatenText:
-	text "Bury me under the"
-	line "old oak. I'd like"
-	para "to be a root. They"
-	line "have a better"
-	para "view."
+	text "The trees warned"
+	line "me. They always"
+	para "do. I stopped"
+	line "listening in the"
+	para "late Autumn."
 	done
 
 GroveStreet1Trainer1AfterText:
@@ -148,10 +144,10 @@ GroveStreet1Trainer2SeenText:
 	done
 
 GroveStreet1Trainer2BeatenText:
-	text "I was meant to"
-	line "report a stranger."
-	para "I'll report that I"
-	line "lost."
+	text "Tell the Wheel the"
+	line "trail ends here. I"
+	para "don't like it"
+	line "either."
 	done
 
 GroveStreet1Trainer2AfterText:
@@ -185,9 +181,8 @@ GroveStreet1Trainer3SeenText:
 	done
 
 GroveStreet1Trainer3BeatenText:
-	text "I've been waiting"
-	line "to be reeled in."
-	para "Well, here it is."
+	text "Throw me back. I'm"
+	line "too thin to keep."
 	done
 
 GroveStreet1Trainer3AfterText:
@@ -211,18 +206,20 @@ GroveStreet1Trainer3:
 	trainer G_ANGLER, 128, EVENT_GEN_GROVE_STREET1_3, GroveStreet1Trainer3SeenText, GroveStreet1Trainer3BeatenText, 0, GroveStreet1Trainer3AfterScript
 
 GroveStreet1Trainer4SeenText:
-	text "Free love isn't a"
-	line "slogan here. It's"
-	para "a roster. Somebody"
-	line "keeps it on a"
-	para "stone."
+	text "We hold hands with"
+	line "the first fire"
+	para "people at dusk."
+	line "They think it's a"
+	para "hunting ritual. We"
+	line "let them."
 	done
 
 GroveStreet1Trainer4BeatenText:
-	text "That's okay. I'm"
-	line "not mad. The"
-	para "universe is mad."
-	line "I'm just tired."
+	text "Far out. That's"
+	line "what it feels like"
+	para "to lose. I'd like"
+	line "to try that again,"
+	para "but later."
 	done
 
 GroveStreet1Trainer4:
@@ -237,9 +234,11 @@ GroveStreet1Trainer5SeenText:
 	done
 
 GroveStreet1Trainer5BeatenText:
-	text "Hit it. Hit the"
-	line "drum. Please. One"
-	para "more."
+	text "Keep the beat."
+	line "Somebody has to."
+	para "The fourth valley"
+	line "will drag without"
+	para "me."
 	done
 
 GroveStreet1Trainer5AfterText:
@@ -261,20 +260,20 @@ GroveStreet1Trainer5:
 	trainer G_DRUMMER, 128, EVENT_GEN_GROVE_STREET1_5, GroveStreet1Trainer5SeenText, GroveStreet1Trainer5BeatenText, 0, GroveStreet1Trainer5AfterScript
 
 GroveStreet1Trainer6SeenText:
-	text "I remember the"
-	line "Commune before the"
-	para "valleys split. One"
-	line "season, one sun,"
-	para "one kind of bore."
-	line "I miss the bore."
+	text "The Council of the"
+	line "Fire has debated"
+	para "you for a full"
+	line "evening. We agreed"
+	para "on nothing. I"
+	line "volunteered to"
+	para "settle it myself."
 	done
 
 GroveStreet1Trainer6BeatenText:
-	text "Tell the Council I"
-	line "resigned. It will"
-	para "want to argue"
-	line "about that for a"
-	para "year."
+	text "I'll tell the fire"
+	line "you were fair. The"
+	para "fire will repeat"
+	line "it as a rumor."
 	done
 
 GroveStreet1Trainer6AfterText:

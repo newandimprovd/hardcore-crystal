@@ -44,4 +44,6 @@ Townsfolk, hermits and signs. About 920 talk scripts and signs now say a second 
 
 The "your bag is full", "a prize for the winner" and "another day" lines of hermits, givers and duellists were one sentence each repeated up to 42 times. They are now built from two halves in the voice of each area (`areas/utility_lines.py`), 64 different bag full lines and 36 prize and refusal lines per area. Repeated texts among talkers and signs fell from 326 to 113, mostly the Purgatorio hermit pools and the item use messages of the route gates.
 
-Still open: kill text unique per trainer, class voices for the rest of the fighters of Areas 2 to 5, a look at every kill tier in play, and the full verification run.
+Fighters. Every class voice was shorter than the number of fighters of that class (14 hikers, 7 lines), so the later fighters of a class fell back to the shared pools, which do not mention the world. 533 new before fight and defeat lines in the class voices (`areas/voices_<area>_more.py`, merged by `populate.py`) close the gap in all five areas: 634 ordinary fighters now draw their own class's lines, 630 different before fight texts and 617 different defeat texts. The after fight lines were not extended, because a beaten fighter dies once the killings are known and the line is only heard in the first fights.
+
+Still open: a kill narration unique to each trainer (the death scene is still the quiet or random cause line, bosses have their own), a look at every kill tier in play, and the full verification run.

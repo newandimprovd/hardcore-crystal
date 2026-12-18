@@ -90,130 +90,141 @@ LotusStreet13AfterScript:
 	end
 
 LotusStreet13Trainer0SeenText:
-	text "I fell asleep on"
-	line "the beach in my"
-	para "last life. This"
-	line "one's the sequel."
+	text "A man from before"
+	line "told me swimming"
+	para "isn't proper for a"
+	line "woman. A woman"
+	para "from after told me"
+	line "nothing is proper."
+	para "I'm drying off"
+	line "both of them."
 	done
 
 LotusStreet13Trainer0BeatenText:
-	text "I'll never forgive"
-	line "you. I'll forget"
-	para "you in a minute."
-	line "Equal effect."
+	text "Underwater,"
+	line "nothing matters."
+	para "I'd like to go"
+	line "there now."
 	done
 
 LotusStreet13Trainer0:
 	trainer L_SWIMMERF, 140, EVENT_GEN_LOTUS_STREET13_0, LotusStreet13Trainer0SeenText, LotusStreet13Trainer0BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer1SeenText:
-	text "They say a death"
-	line "at your hands is"
-	para "the finest"
-	line "cocktail. I'd like"
-	para "mine shaken, not"
-	line "stirred, and"
-	para "bloody."
+	text "I do not fight. I"
+	line "recline. If you"
+	para "want a fight, you"
+	line "must find a chair,"
+	para "sit beside me and"
+	line "complain loudly."
+	para "Then we will see."
 	done
 
 LotusStreet13Trainer1BeatenText:
-	text "Pour out a drink."
-	line "No, not like that."
-	para "Aim for my mouth."
+	text "The Season"
+	line "continues. I will"
+	para "just be a little"
+	line "less tanned in it."
 	done
 
 LotusStreet13Trainer1:
 	trainer L_LOUNGER, 137, EVENT_GEN_LOTUS_STREET13_1, LotusStreet13Trainer1SeenText, LotusStreet13Trainer1BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer2SeenText:
-	text "Guest Services"
-	line "reminds you that"
-	para "checking out is a"
-	line "privilege, not a"
-	para "right. The"
-	line "management"
-	para "reserves the right"
-	line "to extend it."
+	text "A man from before"
+	line "asked me what a"
+	para "lift is. I showed"
+	line "him. He's still in"
+	para "it. He's very"
+	line "happy and fairly"
+	para "dizzy."
 	done
 
 LotusStreet13Trainer2BeatenText:
-	text "That was"
-	line "refreshing. Then"
-	para "it wasn't."
+	text "Put my cap on the"
+	line "desk. It was a"
+	para "good cap. It was"
+	line "my father's."
 	done
 
 LotusStreet13Trainer2:
 	trainer L_BELLHOP, 130, EVENT_GEN_LOTUS_STREET13_2, LotusStreet13Trainer2SeenText, LotusStreet13Trainer2BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer3SeenText:
-	text "I haven't felt a"
-	line "thing in eleven"
-	para "months. Come on."
-	line "Make me."
+	text "I once swam to the"
+	line "Villa and back"
+	para "before the Season"
+	line "changed. The"
+	para "Season did not"
+	line "change. I was"
+	para "disappointed."
 	done
 
 LotusStreet13Trainer3BeatenText:
-	text "I forgot I was"
-	line "fighting. Then I"
-	para "forgot I'd lost."
-	line "Then you hit me."
-	para "It's all coming"
-	line "back."
+	text "Tell the coach I"
+	line "tried. He's a"
+	para "gull. He will not"
+	line "understand."
 	done
 
 LotusStreet13Trainer3:
 	trainer L_SWIMMERF, 141, EVENT_GEN_LOTUS_STREET13_3, LotusStreet13Trainer3SeenText, LotusStreet13Trainer3BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer4SeenText:
-	text "Longevity is just"
-	line "a refusal to leave"
-	para "the Season. I help"
-	line "guests refuse."
-	para "It's very"
-	line "lucrative."
+	text "We have a"
+	line "treatment from"
+	para "before and a"
+	line "treatment from"
+	para "after. They cancel"
+	line "out. It's the most"
+	para "relaxing therapy"
+	line "on the Coast."
 	done
 
 LotusStreet13Trainer4BeatenText:
-	text "I can see the"
-	line "whole coast from"
-	para "here. It's really"
-	line "something."
+	text "Please note my"
+	line "condition. It's"
+	para "terminal. I"
+	line "diagnose it with"
+	para "great confidence."
 	done
 
 LotusStreet13Trainer4:
 	trainer L_CLINICIAN, 132, EVENT_GEN_LOTUS_STREET13_4, LotusStreet13Trainer4SeenText, LotusStreet13Trainer4BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer5SeenText:
-	text "I can't remember"
-	line "my name. I"
-	para "remember yours:"
-	line "it's the guy I'm"
-	para "about to beat."
+	text "A man from after"
+	line "told me the sea"
+	para "level. I told him"
+	line "I live at it. He"
+	para "tipped me anyway."
 	done
 
 LotusStreet13Trainer5BeatenText:
-	text "This is the worst"
-	line "relapse of my"
-	para "life. I feel"
-	line "awake."
+	text "Scatter my ashes"
+	line "on the left side"
+	para "of the pool. The"
+	line "right side is a"
+	para "different century."
 	done
 
 LotusStreet13Trainer5:
 	trainer L_SWIMMERM, 136, EVENT_GEN_LOTUS_STREET13_5, LotusStreet13Trainer5SeenText, LotusStreet13Trainer5BeatenText, 0, LotusStreet13AfterScript
 
 LotusStreet13Trainer6SeenText:
-	text "I don't mind that"
-	line "my husband forgot"
-	para "me. I mind that he"
-	line "forgot me in the"
-	para "middle of dinner."
+	text "A lifeguard once"
+	line "told me not to run"
+	para "by the pool. I am"
+	line "swimming. It is"
+	para "not running. It is"
+	line "lawyering."
 	done
 
 LotusStreet13Trainer6BeatenText:
-	text "I told myself I'd"
-	line "be a fighter. I"
-	para "told myself a lot"
-	line "of things."
+	text "I always thought"
+	line "drowning would be"
+	para "more poetic. This"
+	line "is just wet."
 	done
 
 LotusStreet13Trainer6:

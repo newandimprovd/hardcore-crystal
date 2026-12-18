@@ -116,9 +116,11 @@ TitheStreet12Trainer2SeenText:
 	done
 
 TitheStreet12Trainer2BeatenText:
-	text "Another one for"
-	line "the pile. At least"
-	para "I'm on top."
+	text "Sister's the wrong"
+	line "word. They should"
+	para "have called me"
+	line "Clerk of the Last"
+	para "Hour."
 	done
 
 TitheStreet12Trainer2:
@@ -135,33 +137,34 @@ TitheStreet12Trainer3SeenText:
 	done
 
 TitheStreet12Trainer3BeatenText:
-	text "I've always"
-	line "believed in"
-	para "diversification."
-	line "Please check my"
-	para "other bodies."
+	text "I accept the loss"
+	line "at the prevailing"
+	para "rate. Which zone's"
+	line "rate, I couldn't"
+	para "tell you."
 	done
 
 TitheStreet12Trainer3:
 	trainer T_BANKER, 133, EVENT_GEN_TITHE_STREET12_3, TitheStreet12Trainer3SeenText, TitheStreet12Trainer3BeatenText, 0, TitheStreet12AfterScript
 
 TitheStreet12Trainer4SeenText:
-	text "I rent one flat to"
-	line "a man from before"
-	para "and a woman from"
-	line "after. Different"
-	para "decades, same"
-	line "rent. They've"
-	para "never met. It's"
-	line "the perfect"
-	para "tenancy."
+	text "A recession is"
+	line "when the poor get"
+	para "noticed. In the"
+	line "Parish it runs"
+	para "thirty hours a"
+	line "day, so it feels"
+	para "longer."
 	done
 
 TitheStreet12Trainer4BeatenText:
-	text "You're the first"
-	line "honest person I've"
-	para "met here. It was"
-	line "terrifying."
+	text "What a waste. I"
+	line "had a corner"
+	para "office. I could"
+	line "see all three"
+	para "zones and none of"
+	line "them were mine, it"
+	para "turns out."
 	done
 
 TitheStreet12Trainer4:

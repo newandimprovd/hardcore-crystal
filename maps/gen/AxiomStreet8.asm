@@ -57,125 +57,146 @@ AxiomStreet8AfterScript:
 	end
 
 AxiomStreet8Trainer0SeenText:
-	text "This sector was a"
-	line "factory in 1953"
-	para "until the skew. We"
-	line "keep the old rules"
-	para "for the old wall."
-	line "That is why you"
-	para "are under arrest,"
-	line "Citizen."
+	text "Unauthorized"
+	line "affection detected"
+	para "within twenty"
+	line "meters. If it was"
+	para "yours, please"
+	line "stop. If it was"
+	para "not, please stop"
+	line "anyway."
 	done
 
 AxiomStreet8Trainer0BeatenText:
-	text "I will forward"
-	line "your grievances to"
-	para "the department"
-	line "that does not"
-	para "exist."
+	text "My last log reads,"
+	line "It was an honour."
+	para "Please delete the"
+	line "word honour. It is"
+	para "not in my"
+	line "vocabulary."
 	done
 
 AxiomStreet8Trainer0:
 	trainer U_BOTCOP, 135, EVENT_GEN_AXIOM_STREET8_0, AxiomStreet8Trainer0SeenText, AxiomStreet8Trainer0BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer1SeenText:
-	text "I have calculated"
-	line "your odds at three"
-	para "percent. I rounded"
-	line "up out of"
-	para "kindness."
+	text "My duties are"
+	line "listed in the"
+	para "Handbook. Item 4"
+	line "reads: Contain"
+	para "Citizen. You are a"
+	line "Citizen. I am"
+	para "sorry. Item 4 is"
+	line "not optional."
 	done
 
 AxiomStreet8Trainer1BeatenText:
-	text "Please do not"
-	line "report this to my"
-	para "supervisor. I am"
-	line "my supervisor."
+	text "Oh. Is this what"
+	line "the old district"
+	para "means by endings?"
+	line "It is rather"
+	para "abrupt."
 	done
 
 AxiomStreet8Trainer1:
 	trainer U_BOT, 136, EVENT_GEN_AXIOM_STREET8_1, AxiomStreet8Trainer1SeenText, AxiomStreet8Trainer1BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer2SeenText:
-	text "I have never lost"
-	line "a duel. I have"
-	para "never had one."
-	line "Today I'll find"
-	para "out."
+	text "I was a unit of"
+	line "the Old Police. I"
+	para "was retrofitted. I"
+	line "am now the New"
+	para "Police. We are the"
+	line "same but with"
+	para "better lighting."
 	done
 
 AxiomStreet8Trainer2BeatenText:
-	text "Defeat processed."
-	line "I would like a"
-	para "hug. A hug is not"
-	line "in scope."
+	text "Error. Enforcement"
+	line "unit has been"
+	para "enforced. Please"
+	line "file Form 7 in"
+	para "triplicate, in all"
+	line "three of my"
+	para "timelines."
 	done
 
 AxiomStreet8Trainer2:
 	trainer U_BOTCOP, 136, EVENT_GEN_AXIOM_STREET8_2, AxiomStreet8Trainer2SeenText, AxiomStreet8Trainer2BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer3SeenText:
-	text "I once held a"
-	line "man's hand. It was"
-	para "legal for four"
-	line "seconds. We"
-	para "counted together."
+	text "I sort the lunch"
+	line "trays by Grade. A"
+	para "is silver. B is"
+	line "silver but with a"
+	para "dent. C is what I"
+	line "eat. D is what is"
+	para "left of the dent."
 	done
 
 AxiomStreet8Trainer3BeatenText:
-	text "Error 404. Dignity"
-	line "not found."
+	text "Tell my sister I"
+	line "fought. Tell her I"
+	para "fought in the"
+	line "wrong shift."
 	done
 
 AxiomStreet8Trainer3:
 	trainer U_SERFF, 132, EVENT_GEN_AXIOM_STREET8_3, AxiomStreet8Trainer3SeenText, AxiomStreet8Trainer3BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer4SeenText:
-	text "Prospective"
-	line "citizens bring us"
-	para "scans from the"
-	line "future. The scans"
-	para "never match the"
-	line "baby. The baby is"
-	para "blamed."
+	text "I have prescribed"
+	line "obedience to"
+	para "ninety thousand"
+	line "people. It is not"
+	para "sold over the"
+	line "counter. It is"
+	para "sold over"
+	line "everything else."
 	done
 
 AxiomStreet8Trainer4BeatenText:
-	text "Oh. So the scalpel"
-	line "goes the other"
-	para "way. I should have"
-	line "asked a nurse."
+	text "I diagnose my own"
+	line "condition as"
+	para "terminal. It is"
+	line "also the correct"
+	para "diagnosis for the"
+	line "Union. I will bill"
+	para "you."
 	done
 
 AxiomStreet8Trainer4:
 	trainer U_DOCTOR, 131, EVENT_GEN_AXIOM_STREET8_4, AxiomStreet8Trainer4SeenText, AxiomStreet8Trainer4BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer5SeenText:
-	text "Legacy citizens"
-	line "from before refuse"
-	para "injections. We"
-	line "call it a belief."
-	para "The Union calls it"
-	line "an unpaid tax."
+	text "I am required to"
+	line "say first, do no"
+	para "harm. The second"
+	line "is optional. I am"
+	para "working on the"
+	line "second."
 	done
 
 AxiomStreet8Trainer5BeatenText:
-	text "My battery is low."
-	line "So is my"
-	para "self-esteem."
+	text "My patients will"
+	line "not miss me. They"
+	para "did not know I was"
+	line "there. It was a"
+	para "very quiet"
+	line "practice."
 	done
 
 AxiomStreet8Trainer5:
 	trainer U_DOCTOR, 132, EVENT_GEN_AXIOM_STREET8_5, AxiomStreet8Trainer5SeenText, AxiomStreet8Trainer5BeatenText, 0, AxiomStreet8AfterScript
 
 AxiomStreet8Trainer6SeenText:
-	text "I am your"
-	line "Caseworker. You"
-	para "have been assigned"
-	line "a case. The case"
-	para "is you. We are"
-	line "very worried about"
-	para "the case."
+	text "Citizen, your file"
+	line "has two birthdays,"
+	para "three addresses"
+	line "and an alibi from"
+	para "1953. I have never"
+	line "seen such a"
+	para "complete person."
 	done
 
 AxiomStreet8Trainer6BeatenText:

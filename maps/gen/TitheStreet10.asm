@@ -67,11 +67,12 @@ TitheStreet10Trainer0SeenText:
 	done
 
 TitheStreet10Trainer0BeatenText:
-	text "Bury me by the old"
-	line "wall. It's the"
-	para "only place in the"
-	line "city that stays"
-	para "the same age."
+	text "It was God's will."
+	line "I like saying"
+	para "that. It means the"
+	line "blame has left the"
+	para "building, ideally"
+	line "by the old door."
 	done
 
 TitheStreet10Trainer0:
@@ -89,14 +90,12 @@ TitheStreet10Trainer1SeenText:
 	done
 
 TitheStreet10Trainer1BeatenText:
-	text "Write it off."
-	line "Everything gets"
-	para "written off"
-	line "eventually, in"
-	para "every zone. It's"
-	line "the one thing the"
-	para "bank and the grave"
-	line "agree on."
+	text "The interesting"
+	line "thing about dying"
+	para "is there's no"
+	line "overdraft. It's"
+	para "refreshingly"
+	line "final."
 	done
 
 TitheStreet10Trainer1AfterText:

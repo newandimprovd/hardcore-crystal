@@ -32,63 +32,70 @@ LotusStreet7Trainer0SeenText:
 	done
 
 LotusStreet7Trainer0BeatenText:
-	text "That was not on"
-	line "the itinerary."
-	para "Please refund me."
+	text "I'll just sit down"
+	line "for a moment. Wake"
+	para "me at the buffet."
 	done
 
 LotusStreet7Trainer0:
 	trainer L_TOURISTM, 129, EVENT_GEN_LOTUS_STREET7_0, LotusStreet7Trainer0SeenText, LotusStreet7Trainer0BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer1SeenText:
-	text "Don't talk to me"
-	line "about the Union."
-	para "I've been to the"
-	line "Union. They gave"
-	para "me a form. I'm"
-	line "still on the form."
+	text "I'm on holiday. I"
+	line "have been on"
+	para "holiday for a long"
+	line "time. I am very"
+	para "good at it. It is"
+	line "the one thing I am"
+	para "good at."
 	done
 
 LotusStreet7Trainer1BeatenText:
-	text "Excellent. I'm"
-	line "about to be turned"
-	para "into a cautionary"
-	line "brochure."
+	text "I came for peace."
+	line "I'm leaving in"
+	para "pieces. A fine"
+	line "holiday, overall."
 	done
 
 LotusStreet7Trainer1:
 	trainer L_TOURISTM, 130, EVENT_GEN_LOTUS_STREET7_1, LotusStreet7Trainer1SeenText, LotusStreet7Trainer1BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer2SeenText:
-	text "You look like"
-	line "someone who still"
-	para "feels things."
-	line "Gross. Let me fix"
-	para "that."
+	text "A man brings me a"
+	line "drink every hour."
+	para "Last week he was a"
+	line "robot. The week"
+	para "before he was a"
+	line "monk. It's the"
+	para "same drink."
 	done
 
 LotusStreet7Trainer2BeatenText:
-	text "I'd cry, but it's"
-	line "an extra fee."
+	text "That wasn't"
+	line "restful. Please"
+	para "file a complaint"
+	line "with the"
+	para "management."
 	done
 
 LotusStreet7Trainer2:
 	trainer L_LOUNGER, 133, EVENT_GEN_LOTUS_STREET7_2, LotusStreet7Trainer2SeenText, LotusStreet7Trainer2BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer3SeenText:
-	text "The ferry docks"
-	line "before it leaves."
-	para "I've tried to be"
-	line "on it for eleven"
-	para "years. I can't"
-	line "work out which one"
-	para "it is."
+	text "A captain from"
+	line "before and a"
+	para "captain from after"
+	line "share my boat."
+	para "They've argued"
+	line "since the Turn"
+	para "about who is lost."
 	done
 
 LotusStreet7Trainer3BeatenText:
-	text "Tell the tide I"
-	line "won't be needing"
-	para "the ropes."
+	text "The sea will keep"
+	line "me. It has kept"
+	para "better. It is not"
+	line "fussy."
 	done
 
 LotusStreet7Trainer3AfterText:
@@ -111,41 +118,44 @@ LotusStreet7Trainer3:
 	trainer L_SAILOR, 128, EVENT_GEN_LOTUS_STREET7_3, LotusStreet7Trainer3SeenText, LotusStreet7Trainer3BeatenText, 0, LotusStreet7Trainer3AfterScript
 
 LotusStreet7Trainer4SeenText:
-	text "Go ahead. Take the"
-	line "first swing. I"
-	para "have all the time"
-	line "in the world. It's"
-	para "the only thing I"
-	line "own."
+	text "Everyone has been"
+	line "so accommodating."
+	para "A man from before"
+	line "gave me his seat."
+	para "A man from after"
+	line "gave me his"
+	para "number. Neither"
+	line "has aged well."
 	done
 
 LotusStreet7Trainer4BeatenText:
-	text "Is this what pain"
-	line "is? I paid a lot"
-	para "to be rid of it."
-	line "Where's my"
-	para "receipt?"
+	text "I want to speak to"
+	line "the management."
+	para "And the manager's"
+	line "manager. And"
+	para "whatever is above."
 	done
 
 LotusStreet7Trainer4:
 	trainer L_TOURISTF, 132, EVENT_GEN_LOTUS_STREET7_4, LotusStreet7Trainer4SeenText, LotusStreet7Trainer4BeatenText, 0, LotusStreet7AfterScript
 
 LotusStreet7Trainer5SeenText:
-	text "Welcome to the"
-	line "Tour of the Coast!"
-	para "On your left, the"
-	line "Baths. On your"
-	para "right, a different"
-	line "century. Please"
-	para "don't touch"
-	line "either."
+	text "Gather round! On"
+	line "your left, the"
+	para "Baths, founded in"
+	line "40 AD. On your"
+	para "right, the Marina,"
+	line "founded next"
+	para "Tuesday. In the"
+	line "middle, a fight."
 	done
 
 LotusStreet7Trainer5BeatenText:
-	text "Group! Group,"
-	line "please disperse."
-	para "I'm not leading"
-	line "this any more."
+	text "Watch your step."
+	line "There is a body."
+	para "It is the guide."
+	line "The tour"
+	para "continues."
 	done
 
 LotusStreet7Trainer5AfterText:
@@ -169,21 +179,20 @@ LotusStreet7Trainer5:
 	trainer L_TOURISTG, 128, EVENT_GEN_LOTUS_STREET7_5, LotusStreet7Trainer5SeenText, LotusStreet7Trainer5BeatenText, 0, LotusStreet7Trainer5AfterScript
 
 LotusStreet7Trainer6SeenText:
-	text "A woman from"
-	line "before brought a"
-	para "parasol. A woman"
-	line "from after brought"
-	para "SPF a hundred and"
-	line "ninety. We'll all"
-	para "be fine,"
-	line "eventually."
+	text "I turn every hour."
+	line "Front, back,"
+	para "front, back. It is"
+	line "how I measure the"
+	para "Season. I am the"
+	line "slowest rotisserie"
+	para "on the Coast."
 	done
 
 LotusStreet7Trainer6BeatenText:
-	text "Rub some oil on my"
-	line "back. It's the"
-	para "last thing I'll"
-	line "ever ask."
+	text "I will go in the"
+	line "shade now. It is a"
+	para "very small shade."
+	line "It is mine."
 	done
 
 LotusStreet7Trainer6AfterText:

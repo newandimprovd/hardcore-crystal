@@ -129,55 +129,68 @@ AxiomStreet11AfterScript:
 	end
 
 AxiomStreet11Trainer0SeenText:
-	text "The wake has a"
-	line "loyalty program."
-	para "Ten deaths, one"
-	line "free resurrection."
-	para "I'm so close."
-	line "Please help."
+	text "Please surrender"
+	line "your device, your"
+	para "coat and your"
+	line "opinion. In that"
+	para "order. We will"
+	line "inspect all three"
+	para "in the"
+	line "interrogation"
+	para "room, which is"
+	line "this hallway."
 	done
 
 AxiomStreet11Trainer0BeatenText:
-	text "Congratulations."
-	line "You have been"
-	para "promoted to"
-	line "Problem."
+	text "Citizen, I am"
+	line "logging this"
+	para "defeat under a"
+	line "regrettable skew."
+	para "Nobody will read"
+	line "it. Excellent."
 	done
 
 AxiomStreet11Trainer0:
 	trainer U_BOTCOP, 138, EVENT_GEN_AXIOM_STREET11_0, AxiomStreet11Trainer0SeenText, AxiomStreet11Trainer0BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer1SeenText:
-	text "State-approved"
-	line "attraction only."
-	para "You are not"
-	line "approved. Hold my"
-	para "feelings."
+	text "I run the"
+	line "Compatibility"
+	para "Clinic. Your genes"
+	line "are Grade B. Your"
+	para "instincts are"
+	line "Grade D. We will"
+	para "fix one of them."
+	line "Today."
 	done
 
 AxiomStreet11Trainer1BeatenText:
-	text "System diagnostic"
-	line "complete. Cause of"
-	para "failure. You."
+	text "Please mark the"
+	line "cause of death as"
+	para "medicine. It is"
+	line "the correct"
+	para "answer."
 	done
 
 AxiomStreet11Trainer1:
 	trainer U_DOCTOR, 135, EVENT_GEN_AXIOM_STREET11_1, AxiomStreet11Trainer1SeenText, AxiomStreet11Trainer1BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer2SeenText:
-	text "Patients are"
-	line "nominal. Visitors"
-	para "are a variable."
-	line "You are currently"
-	para "a variable with a"
-	line "face."
+	text "I am the Ward Bot."
+	line "I turn patients, I"
+	para "feed patients and"
+	line "I file patients."
+	para "The third is the"
+	line "one that matters."
 	done
 
 AxiomStreet11Trainer2BeatenText:
-	text "Visitors may"
-	line "leave. I may not."
-	para "I have a charging"
-	line "cable."
+	text "I did not mean to"
+	line "bring your illness"
+	para "up. I meant to"
+	line "bring up your tea."
+	para "The mix up is"
+	line "regrettable."
 	done
 
 AxiomStreet11Trainer2:
@@ -204,53 +217,61 @@ AxiomStreet11Trainer3:
 	trainer U_EXEC, 129, EVENT_GEN_AXIOM_STREET11_3, AxiomStreet11Trainer3SeenText, AxiomStreet11Trainer3BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer4SeenText:
-	text "I am happy. I am"
-	line "required to be"
-	para "happy. Please do"
-	line "not test my"
-	para "happiness."
+	text "Every happy pair I"
+	line "make is the result"
+	para "of fourteen"
+	line "unhappy ones. I"
+	para "keep a ledger. It"
+	line "is very nice. It"
+	para "is very long."
 	done
 
 AxiomStreet11Trainer4BeatenText:
-	text "Reboot required."
-	line "Please stand by."
-	para "Do not stand by."
+	text "Do not rematch me."
+	line "I have had enough"
+	para "of being paired."
 	done
 
 AxiomStreet11Trainer4:
 	trainer U_MATCHMAKER, 133, EVENT_GEN_AXIOM_STREET11_4, AxiomStreet11Trainer4SeenText, AxiomStreet11Trainer4BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer5SeenText:
-	text "My orders are"
-	line "simple. No one in,"
-	para "no one out,"
-	line "everyone busy. It"
-	para "is the third part"
-	line "I find hard."
+	text "I have guarded"
+	line "this post for"
+	para "eleven years. It"
+	line "has never been"
+	para "attacked. I would"
+	line "like it to be,"
+	para "once. Just to see"
+	line "the paperwork."
 	done
 
 AxiomStreet11Trainer5BeatenText:
-	text "I have a second"
-	line "form. It's"
-	para "labelled Mercy."
-	line "It's blank."
+	text "Do not tell my"
+	line "sergeant. Do not"
+	para "tell the Mayor."
+	line "Tell the wall. It"
+	para "has seen worse."
 	done
 
 AxiomStreet11Trainer5:
 	trainer U_GUARD, 132, EVENT_GEN_AXIOM_STREET11_5, AxiomStreet11Trainer5SeenText, AxiomStreet11Trainer5BeatenText, 0, AxiomStreet11AfterScript
 
 AxiomStreet11Trainer6SeenText:
-	text "I am a citizen. I"
-	line "have a citizen's"
-	para "feelings. They are"
-	line "as approved as"
-	para "yours."
+	text "I splice. Rats to"
+	line "bots, bots to men,"
+	para "men to the sorting"
+	line "table. The Union"
+	para "calls it"
+	line "improvement. I"
+	para "call it Tuesday."
 	done
 
 AxiomStreet11Trainer6BeatenText:
-	text "ERROR."
-	line "HUMILIATION."
-	para "REBOOTING."
+	text "A fascinating"
+	line "result. I am very"
+	para "sorry. I am also"
+	line "taking notes."
 	done
 
 AxiomStreet11Trainer6:

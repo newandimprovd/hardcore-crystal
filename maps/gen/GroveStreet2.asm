@@ -56,21 +56,21 @@ GroveStreet2AfterScript:
 	end
 
 GroveStreet2Trainer0SeenText:
-	text "The sitters keep"
-	line "telling me to stay"
-	para "in one place. I"
-	line "keep telling them"
-	para "place is the thing"
-	line "that moves."
+	text "I've walked this"
+	line "Wheel eleven"
+	para "thousand times. It"
+	line "never gets"
+	para "shorter. It just"
+	line "gets familiar."
+	para "Like a fight."
 	done
 
 GroveStreet2Trainer0BeatenText:
-	text "Well. That's the"
-	line "end of the trail."
-	para "It doesn't bend."
-	line "I'd have liked to"
-	para "see the Winter"
-	line "Valley once more."
+	text "I'll be fine. Just"
+	line "leave my boots by"
+	para "the fire. I'll"
+	line "find them on the"
+	para "next lap."
 	done
 
 GroveStreet2Trainer0AfterText:
@@ -94,21 +94,22 @@ GroveStreet2Trainer0:
 	trainer G_HIKER, 128, EVENT_GEN_GROVE_STREET2_0, GroveStreet2Trainer0SeenText, GroveStreet2Trainer0BeatenText, 0, GroveStreet2Trainer0AfterScript
 
 GroveStreet2Trainer1SeenText:
-	text "At my age you stop"
-	line "being modest and"
-	para "start being"
-	line "accurate. Your"
-	para "hips are bad. Mine"
-	line "are worse. Shall"
-	para "we begin?"
+	text "My knees know the"
+	line "weather before the"
+	para "stones do. They"
+	line "predict a"
+	para "stranger, a fight"
+	line "and a cold"
+	para "evening. They've"
+	line "never been wrong."
 	done
 
 GroveStreet2Trainer1BeatenText:
-	text "Tell the"
-	line "grandchildren I"
-	para "went out like a"
-	line "mammoth. Loud, and"
-	para "hard to carry."
+	text "I raised nine and"
+	line "buried two. A"
+	para "fight at my age is"
+	line "a hobby. I hope it"
+	para "was a good one."
 	done
 
 GroveStreet2Trainer1AfterText:
@@ -133,14 +134,15 @@ GroveStreet2Trainer1:
 	trainer G_GRANNY, 128, EVENT_GEN_GROVE_STREET2_1, GroveStreet2Trainer1SeenText, GroveStreet2Trainer1BeatenText, 0, GroveStreet2Trainer1AfterScript
 
 GroveStreet2Trainer2SeenText:
-	text "Dusk is long in"
-	line "the west valley."
-	para "Last Tuesday I ate"
-	line "three suppers. The"
-	para "fourth I was too"
-	line "full to fight you."
-	para "Now I'm hungry,"
-	line "so."
+	text "Every hiker on the"
+	line "Wheel has two"
+	para "blisters. One they"
+	line "got on the trail"
+	para "and one they got"
+	line "from the person"
+	para "they're walking"
+	line "with. I walk"
+	para "alone."
 	done
 
 GroveStreet2Trainer2BeatenText:
@@ -171,11 +173,12 @@ GroveStreet2Trainer2:
 	trainer G_HIKER, 129, EVENT_GEN_GROVE_STREET2_2, GroveStreet2Trainer2SeenText, GroveStreet2Trainer2BeatenText, 0, GroveStreet2Trainer2AfterScript
 
 GroveStreet2Trainer3SeenText:
-	text "My name is"
-	line "whatever the last"
-	para "person who fed me"
-	line "called me. This"
-	para "week it's Crumb."
+	text "I steal from the"
+	line "sitters. Not much."
+	para "Just enough to"
+	line "remind them they"
+	para "have something"
+	line "worth stealing."
 	done
 
 GroveStreet2Trainer3BeatenText:
@@ -204,22 +207,23 @@ GroveStreet2Trainer3:
 	trainer G_URCHIN, 128, EVENT_GEN_GROVE_STREET2_3, GroveStreet2Trainer3SeenText, GroveStreet2Trainer3BeatenText, 0, GroveStreet2Trainer3AfterScript
 
 GroveStreet2Trainer4SeenText:
-	text "A sparrow landed"
-	line "here on Monday and"
-	para "left on Thursday"
-	line "last week. I take"
-	para "notes. The notes"
-	line "are a mess and"
-	para "very happy."
+	text "Eleven kinds of"
+	line "bird nest in the"
+	para "Long Dusk. I'd"
+	line "like to count them"
+	para "before it ends. It"
+	line "never ends. I've"
+	para "counted them"
+	line "nineteen times."
 	done
 
 GroveStreet2Trainer4BeatenText:
-	text "The last thing"
-	line "I'll see is a"
-	para "bird. I'd like it"
-	line "to be a heron."
-	para "Herons are very"
-	line "patient."
+	text "My binoculars"
+	line "fell. They'll land"
+	para "in the Spring"
+	line "Valley. I hope"
+	para "somebody has a use"
+	line "for them."
 	done
 
 GroveStreet2Trainer4AfterText:
@@ -243,18 +247,21 @@ GroveStreet2Trainer4:
 	trainer G_BIRDER, 128, EVENT_GEN_GROVE_STREET2_4, GroveStreet2Trainer4SeenText, GroveStreet2Trainer4BeatenText, 0, GroveStreet2Trainer4AfterScript
 
 GroveStreet2Trainer5SeenText:
-	text "Rules of the"
-	line "trail. Don't wake"
-	para "the Shaman. Don't"
-	line "eat the red ones."
-	para "Don't stay in the"
-	line "same season twice."
+	text "I knew where"
+	line "summer was last"
+	para "night. Now it's on"
+	line "the other side of"
+	para "the ridge. The"
+	line "ridge doesn't say"
+	para "why."
 	done
 
 GroveStreet2Trainer5BeatenText:
-	text "Nice work. Nobody"
-	line "scouted you. We"
-	para "should have."
+	text "Take my compass."
+	line "It points to the"
+	para "nearest dead end."
+	line "It's a very honest"
+	para "compass."
 	done
 
 GroveStreet2Trainer5AfterText:

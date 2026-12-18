@@ -22,19 +22,21 @@ LotusStreet3AfterScript:
 	end
 
 LotusStreet3Trainer0SeenText:
-	text "The tide here"
-	line "comes from two"
-	para "oceans. One is"
-	line "warm and one is"
-	para "older. Never swim"
-	line "where they argue."
+	text "The pool has a"
+	line "deep end and a"
+	para "deeper end. I swim"
+	line "in the deeper end."
+	para "I have never found"
+	line "the bottom. I"
+	para "think there is a"
+	line "skew in it."
 	done
 
 LotusStreet3Trainer0BeatenText:
-	text "Dry me off. It's"
-	line "the first thing"
-	para "anyone has offered"
-	line "me in years."
+	text "Cold. Very cold."
+	line "The water is warm."
+	para "I am the one who"
+	line "has changed."
 	done
 
 LotusStreet3Trainer0AfterText:
@@ -58,19 +60,18 @@ LotusStreet3Trainer0:
 	trainer L_SWIMMERF, 130, EVENT_GEN_LOTUS_STREET3_0, LotusStreet3Trainer0SeenText, LotusStreet3Trainer0BeatenText, 0, LotusStreet3Trainer0AfterScript
 
 LotusStreet3Trainer1SeenText:
-	text "The water is from"
-	line "the Roman baths"
-	para "and the Romans are"
-	line "still in it. They"
-	para "leave you alone if"
-	line "you keep to the"
-	para "left."
+	text "I came for the sun"
+	line "and stayed for the"
+	para "lack of"
+	line "consequences. The"
+	para "Season doesn't"
+	line "keep score."
 	done
 
 LotusStreet3Trainer1BeatenText:
-	text "Fine. Leave me on"
-	line "the sand. I'll be"
-	para "the tide's"
+	text "I'm the tide's"
+	line "problem now. It is"
+	para "a considerable"
 	line "problem."
 	done
 
@@ -78,22 +79,21 @@ LotusStreet3Trainer1:
 	trainer L_SWIMMERM, 131, EVENT_GEN_LOTUS_STREET3_1, LotusStreet3Trainer1SeenText, LotusStreet3Trainer1BeatenText, 0, LotusStreet3AfterScript
 
 LotusStreet3Trainer2SeenText:
-	text "I've been in this"
-	line "chair since the"
-	para "Long Weekend"
-	line "began. It has been"
-	para "reupholstered"
-	line "twice, in two"
-	para "centuries. I"
-	line "hadn't noticed."
+	text "I've achieved"
+	line "perfect rest."
+	para "Don't ruin it."
+	line "Move a little"
+	para "left, you're"
+	line "blocking my cabana"
+	para "boy from 1924."
 	done
 
 LotusStreet3Trainer2BeatenText:
-	text "That wasn't"
-	line "restful. Please"
-	para "file a complaint"
-	line "with the"
-	para "management."
+	text "I'll sleep. Wake"
+	line "me in the next"
+	para "century. I mean"
+	line "it. Don't wake me"
+	para "in this one."
 	done
 
 LotusStreet3Trainer2AfterText:
@@ -116,10 +116,13 @@ LotusStreet3Trainer2:
 	trainer L_LOUNGER, 128, EVENT_GEN_LOTUS_STREET3_2, LotusStreet3Trainer2SeenText, LotusStreet3Trainer2BeatenText, 0, LotusStreet3Trainer2AfterScript
 
 LotusStreet3Trainer3SeenText:
-	text "Ambition is a"
-	line "disease of the"
-	para "cold. Here it's"
-	line "warm. I'm cured."
+	text "I'm told there's a"
+	line "fight on the"
+	para "beach. I'm told"
+	line "that for the third"
+	para "time. The third"
+	line "time I'm going to"
+	para "stand up."
 	done
 
 LotusStreet3Trainer3BeatenText:
@@ -150,18 +153,20 @@ LotusStreet3Trainer3:
 	trainer L_LOUNGER, 129, EVENT_GEN_LOTUS_STREET3_3, LotusStreet3Trainer3SeenText, LotusStreet3Trainer3BeatenText, 0, LotusStreet3Trainer3AfterScript
 
 LotusStreet3Trainer4SeenText:
-	text "I have a ticket"
-	line "home. It's dated"
-	para "1931. I'm saving"
-	line "it for the day I"
-	para "stop liking it"
-	line "here. I'm early."
+	text "I hold my breath"
+	line "for ninety"
+	para "seconds. It is a"
+	line "record on the"
+	para "Coast. It is not"
+	line "much of a record."
+	para "It is mine."
 	done
 
 LotusStreet3Trainer4BeatenText:
-	text "Oh. That's cold."
-	line "The water was"
-	para "never that cold."
+	text "That was a long"
+	line "race. I took"
+	para "second. The first"
+	line "is the tide."
 	done
 
 LotusStreet3Trainer4:
@@ -178,11 +183,10 @@ LotusStreet3Trainer5SeenText:
 	done
 
 LotusStreet3Trainer5BeatenText:
-	text "Tell the sea I did"
-	line "my best. It will"
-	para "say I did, and"
-	line "then take me"
-	para "anyway."
+	text "Take the whistle."
+	line "It is the only"
+	para "thing I own that"
+	line "works."
 	done
 
 LotusStreet3Trainer5:

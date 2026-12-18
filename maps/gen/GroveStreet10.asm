@@ -61,127 +61,142 @@ GroveStreet10AfterScript:
 	end
 
 GroveStreet10Trainer0SeenText:
-	text "Don't mind the"
-	line "smell. It's the"
-	para "compost. Also me."
+	text "I've never lost a"
+	line "fight. I've never"
+	para "been in one. I'm"
+	line "very confident"
+	para "anyway. It's what"
+	line "makes me special."
 	done
 
 GroveStreet10Trainer0BeatenText:
-	text "I lost. The whole"
-	line "commune lost."
-	para "That's how we do"
-	line "it."
+	text "I got a bruise."
+	line "It's a very good"
+	para "bruise. I'm going"
+	line "to keep it"
+	para "forever."
 	done
 
 GroveStreet10Trainer0:
 	trainer G_SPROUT, 136, EVENT_GEN_GROVE_STREET10_0, GroveStreet10Trainer0SeenText, GroveStreet10Trainer0BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer1SeenText:
-	text "A woman from after"
-	line "showed me her"
-	para "talking stone. I"
-	line "showed her my"
-	para "knitting. We each"
-	line "thought the other"
-	para "was a witch."
+	text "I've been old in"
+	line "the Spring Valley"
+	para "and young in the"
+	line "Winter. Spring was"
+	para "more fun. Winter"
+	line "was more honest."
 	done
 
 GroveStreet10Trainer1BeatenText:
-	text "The apples were"
-	line "right. They're"
-	para "always right. It's"
-	line "the pits."
+	text "Tell the family I"
+	line "went peacefully."
+	para "Tell them I swore"
+	line "a lot."
 	done
 
 GroveStreet10Trainer1:
 	trainer G_GRANNY, 131, EVENT_GEN_GROVE_STREET10_1, GroveStreet10Trainer1SeenText, GroveStreet10Trainer1BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer2SeenText:
-	text "I left the city to"
-	line "find myself. Found"
-	para "a goat. Fight the"
-	line "goat. Fight me."
-	para "Whichever."
+	text "I came in on a bus"
+	line "from the Summer of"
+	para "Love and the"
+	line "Commune let me off"
+	para "in a different"
+	line "summer. Same"
+	para "peace. Different"
+	line "mosquitoes."
 	done
 
 GroveStreet10Trainer2BeatenText:
-	text "Fine. You win. We"
-	line "share everything"
-	para "here, and now that"
-	line "includes the loss."
+	text "Cool. That's cool."
+	line "Don't worry about"
+	para "me, I'm already"
+	line "somewhere else."
 	done
 
 GroveStreet10Trainer2:
 	trainer G_FLOWERKID, 132, EVENT_GEN_GROVE_STREET10_2, GroveStreet10Trainer2SeenText, GroveStreet10Trainer2BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer3SeenText:
-	text "My body is a place"
-	line "I live in, like"
-	para "the Commune. Some"
-	line "rooms are bigger."
-	para "Some are drafty."
-	line "All are open to"
-	para "visitors."
+	text "People from before"
+	line "stare. People from"
+	para "after don't look"
+	line "up from their"
+	para "talking stones. I"
+	line "prefer the"
+	para "staring. It's an"
+	line "honest hobby."
 	done
 
 GroveStreet10Trainer3BeatenText:
-	text "Take what you"
-	line "need. I mean it. I"
-	para "can't stop you"
-	line "either way."
+	text "Fine. I lost. I'll"
+	line "keep my dignity."
+	para "It's the only"
+	line "thing I'm wearing."
 	done
 
 GroveStreet10Trainer3:
 	trainer G_NATURISTF, 131, EVENT_GEN_GROVE_STREET10_3, GroveStreet10Trainer3SeenText, GroveStreet10Trainer3BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer4SeenText:
-	text "A seed is a"
-	line "promise. A fight"
-	para "is also a promise."
-	line "Let's both keep"
-	para "ours."
+	text "I came here to"
+	line "find myself. I"
+	para "found a fire, a"
+	line "bowl of soup and a"
+	para "stranger who wants"
+	line "to fight. It's a"
+	para "good start."
 	done
 
 GroveStreet10Trainer4BeatenText:
-	text "I'll compost my"
-	line "ego. It's pretty"
-	para "rotten already."
+	text "Tell the Wheel I"
+	line "stopped. It will"
+	para "keep going. It"
+	line "always does."
 	done
 
 GroveStreet10Trainer4:
 	trainer G_HIKER, 135, EVENT_GEN_GROVE_STREET10_4, GroveStreet10Trainer4SeenText, GroveStreet10Trainer4BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer5SeenText:
-	text "I like how you"
-	line "look at me. No,"
-	para "wait. That's fear."
+	text "Rules of the"
+	line "trail. Don't wake"
+	para "the Shaman. Don't"
+	line "eat the red ones."
+	para "Don't stay in the"
+	line "same season twice."
 	done
 
 GroveStreet10Trainer5BeatenText:
-	text "I have no hard"
-	line "feelings. I have a"
-	para "lot of soft ones."
+	text "I was meant to"
+	line "report a stranger."
+	para "I'll report that I"
+	line "lost."
 	done
 
 GroveStreet10Trainer5:
 	trainer G_SCOUT, 134, EVENT_GEN_GROVE_STREET10_5, GroveStreet10Trainer5SeenText, GroveStreet10Trainer5BeatenText, 0, GroveStreet10AfterScript
 
 GroveStreet10Trainer6SeenText:
-	text "People from after"
-	line "bring lessons."
-	para "People from before"
-	line "bring tools."
-	para "People from here"
-	line "bring supper. We"
-	para "take everything."
+	text "I sit on the"
+	line "Council of the"
+	para "Fire. We decide"
+	line "things. Mostly we"
+	para "decide who sits"
+	line "where. It matters"
+	para "more than it"
+	line "sounds."
 	done
 
 GroveStreet10Trainer6BeatenText:
-	text "Maybe I should"
-	line "have spent more"
-	para "time foraging and"
-	line "less time"
-	para "posturing."
+	text "Leave the stick."
+	line "Somebody younger"
+	para "will need it."
+	line "Somebody always"
+	para "does."
 	done
 
 GroveStreet10Trainer6:

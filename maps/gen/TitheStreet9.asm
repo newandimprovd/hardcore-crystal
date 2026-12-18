@@ -72,12 +72,12 @@ TitheStreet9Trainer1SeenText:
 	done
 
 TitheStreet9Trainer1BeatenText:
-	text "Heaven appears to"
-	line "be a long queue."
-	para "Here at least the"
-	line "queue has a roof"
-	para "and a clock. Three"
-	line "clocks."
+	text "Don't be afraid,"
+	line "child. The thing"
+	para "in the dark isn't"
+	line "God. God would at"
+	para "least have called"
+	line "ahead."
 	done
 
 TitheStreet9Trainer1AfterText:
@@ -110,12 +110,11 @@ TitheStreet9Trainer2SeenText:
 	done
 
 TitheStreet9Trainer2BeatenText:
-	text "It was God's will."
-	line "I like saying"
-	para "that. It means the"
-	line "blame has left the"
-	para "building, ideally"
-	line "by the old door."
+	text "Say a word for me."
+	line "It does not have"
+	para "to be a prayer. A"
+	line "short insult will"
+	para "do."
 	done
 
 TitheStreet9Trainer2AfterText:
@@ -140,14 +139,12 @@ TitheStreet9Trainer2:
 	trainer T_PRIEST, 132, EVENT_GEN_TITHE_STREET9_2, TitheStreet9Trainer2SeenText, TitheStreet9Trainer2BeatenText, 0, TitheStreet9Trainer2AfterScript
 
 TitheStreet9Trainer3SeenText:
-	text "I keep a cup and"
-	line "the cup keeps me."
-	para "It's from 1930 and"
-	line "it takes coins"
-	para "from every"
-	line "century. Most"
-	para "reliable thing in"
-	line "Tithe."
+	text "Spare change?"
+	line "Spare a century."
+	para "I'll take either."
+	line "Right now I've got"
+	para "neither and a very"
+	line "good view of both."
 	done
 
 TitheStreet9Trainer3BeatenText:
@@ -173,13 +170,12 @@ TitheStreet9Trainer4SeenText:
 	done
 
 TitheStreet9Trainer4BeatenText:
-	text "I've heard ten"
-	line "thousand"
-	para "confessions across"
-	line "three zones and"
-	para "they were all the"
-	line "same one. Yours is"
-	para "just louder."
+	text "Heaven appears to"
+	line "be a long queue."
+	para "Here at least the"
+	line "queue has a roof"
+	para "and a clock. Three"
+	line "clocks."
 	done
 
 TitheStreet9Trainer4AfterText:
@@ -204,20 +200,20 @@ TitheStreet9Trainer4:
 	trainer T_PRIEST, 133, EVENT_GEN_TITHE_STREET9_4, TitheStreet9Trainer4SeenText, TitheStreet9Trainer4BeatenText, 0, TitheStreet9Trainer4AfterScript
 
 TitheStreet9Trainer5SeenText:
-	text "My pitch is by the"
-	line "cathedral. Three"
-	para "bell times a day,"
-	line "so three rounds of"
-	para "the pious."
-	line "Business triples."
-	para "Charity doesn't."
+	text "Poverty is the"
+	line "only thing that"
+	para "costs the same in"
+	line "all three zones. I"
+	para "find that a"
+	line "comfort."
 	done
 
 TitheStreet9Trainer5BeatenText:
-	text "Heaven rejected my"
-	line "application twice."
-	para "Maybe you can pull"
-	line "strings."
+	text "I never had much."
+	line "It is good to lose"
+	para "a little more. It"
+	line "makes the room"
+	para "tidier."
 	done
 
 TitheStreet9Trainer5:

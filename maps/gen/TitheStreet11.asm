@@ -63,17 +63,21 @@ TitheStreet11AfterScript:
 	end
 
 TitheStreet11Trainer0SeenText:
-	text "My ex took the"
-	line "apartment, the dog"
-	para "and my will. I"
-	line "kept the team."
+	text "My partner's from"
+	line "after. He knows"
+	para "how every case"
+	line "ends and files the"
+	para "report anyway."
+	line "That's"
+	para "professionalism."
 	done
 
 TitheStreet11Trainer0BeatenText:
-	text "Look at that. A"
-	line "man down and a"
-	para "city that doesn't"
-	line "care. A postcard."
+	text "Backup, backup. Is"
+	line "there anyone?"
+	para "There's the"
+	line "Overlap. It's"
+	para "busy."
 	done
 
 TitheStreet11Trainer0:
@@ -89,32 +93,36 @@ TitheStreet11Trainer1SeenText:
 	done
 
 TitheStreet11Trainer1BeatenText:
-	text "Last rites, last"
-	line "rites. Somebody"
-	para "fetch a priest. A"
-	line "priest from"
-	para "before, if"
-	line "possible. They"
-	para "actually mean it."
+	text "I am off to a"
+	line "better parish."
+	para "It's the Parish"
+	line "with no zones. I'm"
+	para "told it's very"
+	line "green."
 	done
 
 TitheStreet11Trainer1:
 	trainer T_PRIEST, 135, EVENT_GEN_TITHE_STREET11_1, TitheStreet11Trainer1SeenText, TitheStreet11Trainer1BeatenText, 0, TitheStreet11AfterScript
 
 TitheStreet11Trainer2SeenText:
-	text "A recession is"
-	line "when the poor get"
-	para "noticed. In the"
-	line "Parish it runs"
-	para "thirty hours a"
-	line "day, so it feels"
-	para "longer."
+	text "Rent is the only"
+	line "honest religion."
+	para "You can see your"
+	line "god, he has an"
+	para "address, and he"
+	line "comes on the"
+	para "first. Lowtown"
+	line "first, Midtown"
+	para "first, Parish"
+	line "first."
 	done
 
 TitheStreet11Trainer2BeatenText:
-	text "I'll be in the"
-	line "vestibule, weeping"
-	para "professionally."
+	text "That is a hostile"
+	line "takeover. I'd like"
+	para "to speak to your"
+	line "manager. Who is"
+	para "also you."
 	done
 
 TitheStreet11Trainer2:
@@ -132,11 +140,12 @@ TitheStreet11Trainer3SeenText:
 	done
 
 TitheStreet11Trainer3BeatenText:
-	text "I accept the loss"
-	line "at the prevailing"
-	para "rate. Which zone's"
-	line "rate, I couldn't"
-	para "tell you."
+	text "That wasn't a fair"
+	line "fight. That was a"
+	para "hostile"
+	line "liquidation, and I"
+	para "should have read"
+	line "the signs."
 	done
 
 TitheStreet11Trainer3AfterText:
@@ -163,20 +172,21 @@ TitheStreet11Trainer3:
 	trainer T_BANKER, 131, EVENT_GEN_TITHE_STREET11_3, TitheStreet11Trainer3SeenText, TitheStreet11Trainer3BeatenText, 0, TitheStreet11Trainer3AfterScript
 
 TitheStreet11Trainer4SeenText:
-	text "I own the building"
-	line "you were born in."
-	para "I owned it in 1890"
-	line "too. The deed"
-	para "doesn't care which"
-	line "year I'm standing"
-	para "in."
+	text "I do not have time"
+	line "to fight. I have"
+	para "time for a"
+	line "meeting. A fight"
+	para "is a meeting where"
+	line "the agenda is you."
 	done
 
 TitheStreet11Trainer4BeatenText:
-	text "It was a good"
-	line "fight. It was a"
-	para "bad fight. It was"
-	line "one of those."
+	text "Nothing personal."
+	line "That's what I say"
+	para "before I ruin"
+	line "people. It sounds"
+	para "different from"
+	line "this side."
 	done
 
 TitheStreet11Trainer4:
@@ -195,12 +205,11 @@ TitheStreet11Trainer5SeenText:
 	done
 
 TitheStreet11Trainer5BeatenText:
-	text "That wasn't a fair"
-	line "fight. That was a"
-	para "hostile"
-	line "liquidation, and I"
-	para "should have read"
-	line "the signs."
+	text "I've always"
+	line "believed in"
+	para "diversification."
+	line "Please check my"
+	para "other bodies."
 	done
 
 TitheStreet11Trainer5AfterText:
@@ -225,22 +234,25 @@ TitheStreet11Trainer5:
 	trainer T_BANKER, 132, EVENT_GEN_TITHE_STREET11_5, TitheStreet11Trainer5SeenText, TitheStreet11Trainer5BeatenText, 0, TitheStreet11Trainer5AfterScript
 
 TitheStreet11Trainer6SeenText:
-	text "I was a nun in the"
-	line "1950s block for"
-	para "nineteen years."
-	line "Then the Overlap"
-	para "moved me forward."
-	line "The new neighbors"
-	para "think my habit is"
-	line "a costume."
+	text "I took my vows in"
+	line "1951 and they"
+	para "still count in"
+	line "this century,"
+	para "which is the"
+	line "century's mistake."
+	para "I kept two. Guess"
+	line "which one the"
+	para "diocese audits."
 	done
 
 TitheStreet11Trainer6BeatenText:
-	text "Thank you. I've"
-	line "doubted since the"
-	para "first week and it"
-	line "feels good to be"
-	para "sure of something."
+	text "Lord, I forgive"
+	line "them. They know"
+	para "not what they do."
+	line "They know exactly"
+	para "what they do."
+	line "Forgive them"
+	para "anyway."
 	done
 
 TitheStreet11Trainer6:

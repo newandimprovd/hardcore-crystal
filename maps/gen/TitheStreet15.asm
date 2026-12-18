@@ -55,17 +55,22 @@ TitheStreet15AfterScript:
 	end
 
 TitheStreet15Trainer0SeenText:
-	text "I saw you stare at"
-	line "my Pokemon."
-	para "That'll be forty"
-	line "dollars."
+	text "The meek shall"
+	line "inherit the earth."
+	para "I've been in that"
+	line "line eleven years."
+	para "A man from after"
+	line "says the line is"
+	para "still there in his"
+	line "time."
 	done
 
 TitheStreet15Trainer0BeatenText:
-	text "I used to be"
-	line "somebody's"
-	para "favorite altar"
-	line "boy. Now look."
+	text "I'm lying down. It"
+	line "is cheaper than"
+	para "standing. It is"
+	line "also more"
+	para "comfortable."
 	done
 
 TitheStreet15Trainer0:
@@ -115,15 +120,20 @@ TitheStreet15Trainer2:
 	trainer T_HOODIE, 131, EVENT_GEN_TITHE_STREET15_2, TitheStreet15Trainer2SeenText, TitheStreet15Trainer2BeatenText, 0, TitheStreet15AfterScript
 
 TitheStreet15Trainer3SeenText:
-	text "Quiet down. The"
-	line "choir is"
-	para "rehearsing the"
-	line "ransom note."
+	text "Gentrification is"
+	line "compound interest"
+	para "in an apron. We're"
+	line "doing the 1880s"
+	para "block next."
+	line "They've been"
+	para "warned, by"
+	line "telegram."
 	done
 
 TitheStreet15Trainer3BeatenText:
-	text "That wasn't in the"
-	line "lease."
+	text "I'd like to speak"
+	line "to a manager. Oh."
+	para "That was me."
 	done
 
 TitheStreet15Trainer3:
@@ -142,9 +152,11 @@ TitheStreet15Trainer4SeenText:
 	done
 
 TitheStreet15Trainer4BeatenText:
-	text "Tell the parish I"
-	line "tried. They'll"
-	para "still dock my pay."
+	text "Sister Agnes said"
+	line "violence was a"
+	para "sin. Sister Agnes"
+	line "never visited"
+	para "Lowtown."
 	done
 
 TitheStreet15Trainer4:
@@ -162,13 +174,11 @@ TitheStreet15Trainer5SeenText:
 	done
 
 TitheStreet15Trainer5BeatenText:
-	text "So the sermon ends"
-	line "the way every"
-	para "sermon does in"
-	line "every century."
-	para "Someone looking at"
-	line "the ceiling,"
-	para "waiting."
+	text "Bury me by the old"
+	line "wall. It's the"
+	para "only place in the"
+	line "city that stays"
+	para "the same age."
 	done
 
 TitheStreet15Trainer5:

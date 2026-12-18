@@ -58,20 +58,22 @@ AxiomStreet1AfterScript:
 	end
 
 AxiomStreet1Trainer0SeenText:
-	text "I was told to find"
-	line "a human to fight."
-	para "You are human. You"
-	line "are close. We are"
-	para "both very"
-	line "fortunate."
+	text "Good morning,"
+	line "Citizen. It is"
+	para "09:00 Union Time"
+	line "and 04:00 in the"
+	para "old district and"
+	line "nobody has"
+	para "complained. Please"
+	line "remain nominal."
 	done
 
 AxiomStreet1Trainer0BeatenText:
-	text "System shutting"
-	line "down. Tell the"
-	para "Mayor I was loyal."
-	line "Tell the Mayor I"
-	para "was also afraid."
+	text "Thank you for your"
+	line "violence. Your"
+	para "feedback will be"
+	line "used to improve"
+	para "the next unit."
 	done
 
 AxiomStreet1Trainer0AfterText:
@@ -96,17 +98,22 @@ AxiomStreet1Trainer0:
 	trainer U_BOT, 128, EVENT_GEN_AXIOM_STREET1_0, AxiomStreet1Trainer0SeenText, AxiomStreet1Trainer0BeatenText, 0, AxiomStreet1Trainer0AfterScript
 
 AxiomStreet1Trainer1SeenText:
-	text "A skew is just"
-	line "extra data. I keep"
-	para "a jar of 1953. It"
-	line "hums."
+	text "I remove what is"
+	line "not needed. I"
+	para "replace it with"
+	line "what is. It is an"
+	para "equation. The"
+	line "answer is you, a"
+	para "little lighter."
 	done
 
 AxiomStreet1Trainer1BeatenText:
-	text "No. Do not open"
-	line "the jar. It is not"
-	para "1953 in there. It"
-	line "is the next one."
+	text "Please preserve my"
+	line "notes. They are in"
+	para "a jar. The jar is"
+	line "in a larger jar."
+	para "The larger jar is"
+	line "me."
 	done
 
 AxiomStreet1Trainer1AfterText:
@@ -129,22 +136,21 @@ AxiomStreet1Trainer1:
 	trainer U_MADDOC, 129, EVENT_GEN_AXIOM_STREET1_1, AxiomStreet1Trainer1SeenText, AxiomStreet1Trainer1BeatenText, 0, AxiomStreet1Trainer1AfterScript
 
 AxiomStreet1Trainer2SeenText:
-	text "Good morning,"
-	line "Citizen. It is"
-	para "09:00 Union Time"
-	line "and 04:00 in the"
-	para "old district and"
-	line "nobody has"
-	para "complained. Please"
-	line "remain nominal."
+	text "Citizen, a skew"
+	line "opened in this"
+	para "corridor at 09:14."
+	line "It has closed."
+	para "Please do not step"
+	line "on the part that"
+	para "has reopened."
 	done
 
 AxiomStreet1Trainer2BeatenText:
-	text "Oh. Is this what"
-	line "the old district"
-	para "means by endings?"
-	line "It is rather"
-	para "abrupt."
+	text "I regret nothing."
+	line "I have the module"
+	para "for that. It is"
+	line "the only one that"
+	para "still works."
 	done
 
 AxiomStreet1Trainer2AfterText:
@@ -168,24 +174,19 @@ AxiomStreet1Trainer2:
 	trainer U_BOT, 129, EVENT_GEN_AXIOM_STREET1_2, AxiomStreet1Trainer2SeenText, AxiomStreet1Trainer2BeatenText, 0, AxiomStreet1Trainer2AfterScript
 
 AxiomStreet1Trainer3SeenText:
-	text "Love causes"
-	line "mismatches and"
-	para "mismatches cause"
-	line "rejects. I treat"
-	para "love. It is the"
-	line "most common"
-	para "condition in the"
-	line "ward."
+	text "Please do not be"
+	line "alarmed by my"
+	para "scalpel. I use it"
+	line "on everyone. It is"
+	para "a very democratic"
+	line "scalpel."
 	done
 
 AxiomStreet1Trainer3BeatenText:
-	text "I diagnose my own"
-	line "condition as"
-	para "terminal. It is"
-	line "also the correct"
-	para "diagnosis for the"
-	line "Union. I will bill"
-	para "you."
+	text "Please sign here."
+	line "It is not a"
+	para "consent form. It"
+	line "is a tradition."
 	done
 
 AxiomStreet1Trainer3AfterText:
@@ -247,20 +248,21 @@ AxiomStreet1Trainer4:
 	trainer U_MATCHMAKER, 128, EVENT_GEN_AXIOM_STREET1_4, AxiomStreet1Trainer4SeenText, AxiomStreet1Trainer4BeatenText, 0, AxiomStreet1Trainer4AfterScript
 
 AxiomStreet1Trainer5SeenText:
-	text "I am a Grade D"
-	line "laborer. I carry"
-	para "the walls. The"
-	line "walls are from"
-	para "1953. They weigh"
-	line "the same as the"
-	para "walls from 2090."
+	text "I carry the old"
+	line "wall to the new"
+	para "place and the new"
+	line "wall to the old"
+	para "place. Nobody has"
+	line "asked why. The"
+	para "wall is the same."
+	line "The place is not."
 	done
 
 AxiomStreet1Trainer5BeatenText:
-	text "Tell them I stood"
-	line "up. They will file"
-	para "it under incident."
-	line "That is all right."
+	text "My back always"
+	line "knew. It said so"
+	para "in the mornings. I"
+	line "did not listen."
 	done
 
 AxiomStreet1Trainer5AfterText:

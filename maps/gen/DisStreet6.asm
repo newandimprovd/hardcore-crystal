@@ -59,114 +59,131 @@ DisStreet6Trainer0SeenText:
 	done
 
 DisStreet6Trainer0BeatenText:
-	text "Ow. I thought it"
-	line "was impossible to"
-	para "hurt twice."
+	text "I'll haunt your"
+	line "next hundred"
+	para "years. It will be"
+	line "a very polite"
+	para "haunting. A"
+	line "kettle, a creak."
 	done
 
 DisStreet6Trainer0:
 	trainer D_HAG, 130, EVENT_GEN_DIS_STREET6_0, DisStreet6Trainer0SeenText, DisStreet6Trainer0BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer1SeenText:
-	text "Don't talk. Just"
-	line "hit. Talking is"
-	para "what got us here."
-	line "Hitting just gets"
-	para "us the next round."
+	text "I used to fight"
+	line "for a cause. Now I"
+	para "fight for the"
+	line "entertainment of"
+	para "the dead. They"
+	line "have no money."
+	para "They have a lot of"
+	line "applause."
 	done
 
 DisStreet6Trainer1BeatenText:
-	text "Do you hear"
-	line "screaming? That's"
-	para "the intercom. I'm"
-	line "dead. It's a perk."
+	text "I'd shake your"
+	line "hand but I'm lying"
+	para "in it."
 	done
 
 DisStreet6Trainer1:
 	trainer D_BRAWLER, 130, EVENT_GEN_DIS_STREET6_1, DisStreet6Trainer1SeenText, DisStreet6Trainer1BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer2SeenText:
-	text "Time doesn't pass"
-	line "in Dis. That makes"
-	para "appeals a lengthy"
-	line "matter."
+	text "The court is in"
+	line "session. The court"
+	para "is always in"
+	line "session. The court"
+	para "has no windows and"
+	line "no end. The court"
+	para "sentences you to"
+	line "this."
 	done
 
 DisStreet6Trainer2BeatenText:
-	text "Adjourned."
-	line "Possibly forever."
-	para "Please file the"
-	line "paperwork in the"
-	para "Lake."
+	text "Appeal denied. By"
+	line "me. I was the only"
+	para "one who could hear"
+	line "it."
 	done
 
 DisStreet6Trainer2:
 	trainer D_JUDGE, 130, EVENT_GEN_DIS_STREET6_2, DisStreet6Trainer2SeenText, DisStreet6Trainer2BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer3SeenText:
-	text "A good judge is a"
-	line "kind of weather."
-	para "You can't argue"
-	line "with it. You can"
-	para "only dress for it."
+	text "Everyone has a"
+	line "right to a fair"
+	para "trial. Everyone"
+	line "has had one. The"
+	para "outcome is always"
+	line "the same, but it"
+	para "was very fair."
 	done
 
 DisStreet6Trainer3BeatenText:
-	text "I did my time."
-	line "Then I was"
-	para "transferred. Then"
-	line "I was punched."
-	para "Fair."
+	text "I find in your"
+	line "favour. It is the"
+	para "first time I have"
+	line "found in anyone's"
+	para "favour. It tastes"
+	line "like ashes."
 	done
 
 DisStreet6Trainer3:
 	trainer D_JUDGE, 131, EVENT_GEN_DIS_STREET6_3, DisStreet6Trainer3SeenText, DisStreet6Trainer3BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer4SeenText:
-	text "The defendant from"
-	line "before pleads"
-	para "innocence. The"
-	line "defendant from"
-	para "after pleads"
-	line "context. I"
-	para "sentence both to"
-	line "the ice. It's very"
-	para "democratic."
+	text "Order. In this"
+	line "court the verdict"
+	para "comes first. The"
+	line "trial follows when"
+	para "someone has time."
+	line "Usually nobody"
+	para "does."
 	done
 
 DisStreet6Trainer4BeatenText:
-	text "That's one hell of"
-	line "a beating. I mean"
-	para "that"
-	line "professionally."
+	text "I rule against"
+	line "myself. It's the"
+	para "first fair ruling"
+	line "I've made."
 	done
 
 DisStreet6Trainer4:
 	trainer D_JUDGE, 132, EVENT_GEN_DIS_STREET6_4, DisStreet6Trainer4SeenText, DisStreet6Trainer4BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer5SeenText:
-	text "I'm dead, you're"
-	line "dying, the lake's"
-	para "frozen. The"
-	line "conversation's"
-	para "going great."
+	text "I was a bouncer on"
+	line "the surface. I"
+	para "bounced out one"
+	line "too many. Now I"
+	para "bounce here. It"
+	line "has not changed"
+	para "much."
 	done
 
 DisStreet6Trainer5BeatenText:
-	text "I'm in the wrong"
-	line "pit. Please."
-	para "Reroute."
+	text "Put me down. Put"
+	line "me down in the"
+	para "right row. I am"
+	line "heavy. You are"
+	para "going to need two"
+	line "hands."
 	done
 
 DisStreet6Trainer5:
 	trainer D_BRUTE, 133, EVENT_GEN_DIS_STREET6_5, DisStreet6Trainer5SeenText, DisStreet6Trainer5BeatenText, 0, DisStreet6AfterScript
 
 DisStreet6Trainer6SeenText:
-	text "I'm damned. It's a"
-	line "technical term. It"
-	para "means listed. They"
-	line "misspelled my"
-	para "name."
+	text "I wait in the"
+	line "Queue for"
+	para "judgment. The"
+	line "Queue is long. The"
+	para "Judge is longer."
+	line "It's a very"
+	para "symmetrical"
+	line "punishment."
 	done
 
 DisStreet6Trainer6BeatenText:

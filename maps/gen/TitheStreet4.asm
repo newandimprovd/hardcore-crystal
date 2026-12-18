@@ -57,24 +57,22 @@ TitheStreet4AfterScript:
 	end
 
 TitheStreet4Trainer0SeenText:
-	text "Don't mind the"
-	line "horse. The eleven"
-	para "o'clock horse has"
-	line "right of way. It's"
-	para "older than the"
-	line "traffic law and"
-	para "has better"
-	line "lawyers."
+	text "I seize your"
+	line "property in"
+	para "Lowtown time and"
+	line "write the receipt"
+	para "in Midtown time."
+	line "The receipt is"
+	para "dated before I met"
+	line "you. Very clean."
 	done
 
 TitheStreet4Trainer0BeatenText:
-	text "I believed in"
-	line "order once. It"
-	para "lasted until the"
-	line "first shift"
-	para "change, which was"
-	line "Thursday, which"
-	para "came twice."
+	text "I took an oath to"
+	line "protect. It did"
+	para "not say who from."
+	line "It was mostly"
+	para "myself."
 	done
 
 TitheStreet4Trainer0:
@@ -160,19 +158,19 @@ TitheStreet4Trainer2:
 	trainer T_THUG, 129, EVENT_GEN_TITHE_STREET4_2, TitheStreet4Trainer2SeenText, TitheStreet4Trainer2BeatenText, 0, TitheStreet4Trainer2AfterScript
 
 TitheStreet4Trainer3SeenText:
-	text "Poverty is the"
-	line "only thing that"
-	para "costs the same in"
-	line "all three zones. I"
-	para "find that a"
-	line "comfort."
+	text "A man from after"
+	line "gave me a coin"
+	para "once. It said a"
+	line "year I haven't"
+	para "reached. I'm"
+	line "saving it for the"
+	para "day I do."
 	done
 
 TitheStreet4Trainer3BeatenText:
-	text "I forgive you."
-	line "It's a luxury I"
-	para "never had to pay"
-	line "for."
+	text "I'll take the"
+	line "blow. Free things"
+	para "are scarce."
 	done
 
 TitheStreet4Trainer3AfterText:
@@ -198,24 +196,24 @@ TitheStreet4Trainer3:
 	trainer T_BEGGAR, 131, EVENT_GEN_TITHE_STREET4_3, TitheStreet4Trainer3SeenText, TitheStreet4Trainer3BeatenText, 0, TitheStreet4Trainer3AfterScript
 
 TitheStreet4Trainer4SeenText:
-	text "I don't evict"
-	line "anyone. The market"
-	para "does. I hold its"
-	line "coat and send the"
-	para "invoice. The"
-	line "invoice is dated"
-	para "tomorrow, so it's"
-	line "already late."
+	text "I closed a deal in"
+	line "Lowtown at nine,"
+	para "reopened it in"
+	line "Midtown at ten and"
+	para "was sued by it in"
+	line "the Parish at"
+	para "noon. A very"
+	line "productive"
+	para "morning."
 	done
 
 TitheStreet4Trainer4BeatenText:
-	text "What a waste. I"
-	line "had a corner"
-	para "office. I could"
-	line "see all three"
-	para "zones and none of"
-	line "them were mine, it"
-	para "turns out."
+	text "I'm writing this"
+	line "off. It is the"
+	para "first thing I have"
+	line "ever written off."
+	para "It's a very large"
+	line "one."
 	done
 
 TitheStreet4Trainer4AfterText:

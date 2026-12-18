@@ -128,12 +128,14 @@ TitheStreet6Trainer0:
 	trainer T_CHOIR, 128, EVENT_GEN_TITHE_STREET6_0, TitheStreet6Trainer0SeenText, TitheStreet6Trainer0BeatenText, 0, TitheStreet6Trainer0AfterScript
 
 TitheStreet6Trainer1SeenText:
-	text "Spare change?"
-	line "Spare a century."
-	para "I'll take either."
-	line "Right now I've got"
-	para "neither and a very"
-	line "good view of both."
+	text "I was a clerk in a"
+	line "tram office from"
+	para "1911. I counted"
+	line "other people's"
+	para "money for thirty"
+	line "years. My own was"
+	para "always one digit"
+	line "short."
 	done
 
 TitheStreet6Trainer1BeatenText:
@@ -186,16 +188,22 @@ TitheStreet6Trainer2:
 	trainer T_CHOIR, 129, EVENT_GEN_TITHE_STREET6_2, TitheStreet6Trainer2SeenText, TitheStreet6Trainer2BeatenText, 0, TitheStreet6Trainer2AfterScript
 
 TitheStreet6Trainer3SeenText:
-	text "Sunday is the day"
-	line "of rest. Today is"
-	para "Tuesday. Rest in"
-	line "pieces."
+	text "Justice is blind,"
+	line "so the body camera"
+	para "stays off. We have"
+	line "three timelines of"
+	para "footage and they"
+	line "never agree. Call"
+	para "it solidarity."
 	done
 
 TitheStreet6Trainer3BeatenText:
-	text "Funny. I always"
-	line "thought the fall"
-	para "would hurt more."
+	text "My shift ends at"
+	line "six. Parish six."
+	para "Lowtown six was a"
+	line "long time ago."
+	para "Midtown six is"
+	line "tomorrow."
 	done
 
 TitheStreet6Trainer3:
