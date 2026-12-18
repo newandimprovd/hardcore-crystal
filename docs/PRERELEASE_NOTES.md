@@ -1,4 +1,6 @@
-# Hardcore Crystal, Beta 1 (16 December 2026)
+# Pre-release notes: the Beta 1 candidate (NOT released)
+
+Beta 1 is not released. The first candidate ROM (built 16 December) was withdrawn from this branch on 18 December on request, because the battle animations and the unique NPC dialogue were not done. Its files remain on the backup branch claude/work. What follows describes that candidate, then the source changes made since.
 
 ROMs: `HardcoreCrystal_beta1.gbc` (the game), `HardcoreCrystal_beta1_sampler.gbc` (starts on Tithe Plaza 1 with a level 100 Cthuludon, the kills revealed and the key items in the bag) and `HardcoreCrystal_beta1_ending.gbc` (starts in Judecca with the story flags of the end, every Pokemon in the PC, the Pokedex complete and the player named Chris). The two test ROMs are for looking and not for judging balance. All 82 steps of `tools/hardcore/verify_all.sh` pass on this build (0 failures), run twice, once before and once after the build machine was rebuilt from scratch with RGBDS 1.0.4.
 
