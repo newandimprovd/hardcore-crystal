@@ -1492,6 +1492,8 @@ INCLUDE "engine/battle/ai/switch.asm"
 
 INCLUDE "data/types/type_matchups.asm"
 
+INCLUDE "engine/hardcore/move_hint.asm"
+
 BattleCommand_DamageVariation:
 ; Modify the damage spread between 85% and 100%.
 

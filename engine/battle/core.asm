@@ -5418,6 +5418,12 @@ MoveSelectionScreen:
 	ld a, SCREEN_WIDTH
 	ld [wListMovesLineSpacing], a
 	predef ListMoves
+	; HC: effectiveness markers next to the damaging moves (battle move menu only)
+	ld a, [wMoveSelectionMenuType]
+	and a
+	jr nz, .no_hints
+	farcall HC_MoveHints
+.no_hints
 
 	ld b, 5
 	ld a, [wMoveSelectionMenuType]
