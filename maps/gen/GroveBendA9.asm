@@ -10,7 +10,28 @@ GroveBendA9Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_A9_HIDDEN
 
 GroveBendA9Hermit:
-	jumptextfaceplayer GroveBendA9HermitText
+	faceplayer
+	opentext
+	writetext GroveBendA9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendA9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendA9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendA9HermitText:
 	text "They sent me out"
@@ -32,4 +53,15 @@ GroveBendA9_MapEvents:
 
 	def_object_events
 	object_event  6, 20, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA9Hermit, -1
+
+
+GroveBendA9HermitMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveBendA9HermitLate:
+	text_far HC_WE_Grove_Late_13
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

@@ -13,7 +13,28 @@ GroveStreet13Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET13_HIDDEN
 
 GroveStreet13Hermit:
-	jumptextfaceplayer GroveStreet13HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet13HermitText:
 	text "The commune holds"
@@ -187,4 +208,15 @@ GroveStreet13_MapEvents:
 	object_event 26,  6, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet13Trainer4, -1
 	object_event 20,  8, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet13Trainer5, -1
 	object_event 14, 17, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet13Trainer6, -1
+
+
+GroveStreet13HermitMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveStreet13HermitLate:
+	text_far HC_WE_Grove_Late_03
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

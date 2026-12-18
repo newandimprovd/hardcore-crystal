@@ -25,8 +25,24 @@ LotusStreet13GiftHermit:
 .Done:
 	writetext LotusStreet13GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusStreet13GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet13GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusStreet13GiftHermitNoRoomText
@@ -53,11 +69,12 @@ LotusStreet13GiftHermitAfterText:
 	done
 
 LotusStreet13GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "The Season is"
+	line "generous. Your bag"
+	para "less so. I'll hold"
+	line "it at the desk."
+	para "The desk never"
+	line "closes."
 	done
 
 LotusStreet13AfterText:
@@ -224,4 +241,15 @@ LotusStreet13_MapEvents:
 	object_event 23, 18, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet13Trainer4, -1
 	object_event 29, 12, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet13Trainer5, -1
 	object_event 29, 17, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet13Trainer6, -1
+
+
+LotusStreet13GiftHermitAfterMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet13GiftHermitAfterLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

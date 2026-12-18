@@ -13,7 +13,28 @@ TitheStreet5Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_STREET5_HIDDEN
 
 TitheStreet5Hermit:
-	jumptextfaceplayer TitheStreet5HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet5HermitText:
 	text "I lost a bet with"
@@ -242,4 +263,15 @@ TitheStreet5_MapEvents:
 	object_event 20, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer3, -1
 	object_event 20, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer4, -1
 	object_event 14, 10, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet5Trainer5, -1
+
+
+TitheStreet5HermitMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet5HermitLate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

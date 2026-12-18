@@ -13,7 +13,28 @@ AxiomStreet1Hidden:
 	hiddenitem ELIXER, EVENT_GEN_AXIOM_STREET1_HIDDEN
 
 AxiomStreet1Hermit:
-	jumptextfaceplayer AxiomStreet1HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet1HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet1HermitText:
 	text "I have not spoken"
@@ -282,4 +303,15 @@ AxiomStreet1_MapEvents:
 	object_event 14, 20, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer3, -1
 	object_event 19, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer4, -1
 	object_event 21, 14, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet1Trainer5, -1
+
+
+AxiomStreet1HermitMid:
+	text_far HC_WE_Axiom_Mid_10
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet1HermitLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

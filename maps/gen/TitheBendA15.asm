@@ -10,7 +10,28 @@ TitheBendA15Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_A15_HIDDEN
 
 TitheBendA15Hermit:
-	jumptextfaceplayer TitheBendA15HermitText
+	faceplayer
+	opentext
+	writetext TitheBendA15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendA15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendA15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendA15HermitText:
 	text "I came out here to"
@@ -33,4 +54,15 @@ TitheBendA15_MapEvents:
 
 	def_object_events
 	object_event 27, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
+
+
+TitheBendA15HermitMid:
+	text_far HC_WE_Tithe_Mid_04
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheBendA15HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
 

@@ -13,7 +13,28 @@ LotusStreet14Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET14_HIDDEN
 
 LotusStreet14Hermit:
-	jumptextfaceplayer LotusStreet14HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet14HermitText:
 	text "The waves keep"
@@ -180,4 +201,15 @@ LotusStreet14_MapEvents:
 	object_event  6, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer4, -1
 	object_event 11, 20, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer5, -1
 	object_event  4, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer6, -1
+
+
+LotusStreet14HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet14HermitLate:
+	text_far HC_WE_Lotus_Late_07
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

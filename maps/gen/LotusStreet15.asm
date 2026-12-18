@@ -10,7 +10,28 @@ LotusStreet15Pickup:
 	itemball TM_HIDDEN_POWER
 
 LotusStreet15Hermit:
-	jumptextfaceplayer LotusStreet15HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet15HermitText:
 	text "The cocktails are"
@@ -158,4 +179,15 @@ LotusStreet15_MapEvents:
 	object_event 20,  4, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer3, -1
 	object_event 14, 15, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer4, -1
 	object_event 14, 10, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer5, -1
+
+
+LotusStreet15HermitMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet15HermitLate:
+	text_far HC_WE_Lotus_Late_06
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

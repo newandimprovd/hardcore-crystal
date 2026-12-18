@@ -9,7 +9,28 @@ LotusHouse3_MapScripts:
 	def_callbacks
 
 LotusHouse3Npc0Script:
-	jumptextfaceplayer LotusHouse3Npc0Text
+	faceplayer
+	opentext
+	writetext LotusHouse3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse3Npc0Text:
 	text "My grandmother"
@@ -22,7 +43,28 @@ LotusHouse3Npc0Text:
 	done
 
 LotusHouse3Npc1Script:
-	jumptextfaceplayer LotusHouse3Npc1Text
+	faceplayer
+	opentext
+	writetext LotusHouse3Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse3Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse3Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse3Npc1Text:
 	text "My dog digs up"
@@ -45,4 +87,26 @@ LotusHouse3_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusHouse3Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusHouse3Npc1Script, -1
+
+
+LotusHouse3Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_sailor_01
+	text_end
+
+LotusHouse3Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_sailor_01
+	text_end
+
+
+LotusHouse3Npc1ScriptMid:
+	text_far HC_WE_Lotus_Mid_04
+	text_far HC_WR_Lotus_Mid_sunbather_03
+	text_end
+
+LotusHouse3Npc1ScriptLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_sunbather_01
+	text_end
 

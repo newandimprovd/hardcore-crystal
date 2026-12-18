@@ -13,7 +13,28 @@ GroveStreet10Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET10_HIDDEN
 
 GroveStreet10Hermit:
-	jumptextfaceplayer GroveStreet10HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet10HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet10HermitText:
 	text "This glade belongs"
@@ -188,4 +209,15 @@ GroveStreet10_MapEvents:
 	object_event 12, 20, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer4, -1
 	object_event 18, 14, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer5, -1
 	object_event 23, 14, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet10Trainer6, -1
+
+
+GroveStreet10HermitMid:
+	text_far HC_WE_Grove_Mid_09
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveStreet10HermitLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

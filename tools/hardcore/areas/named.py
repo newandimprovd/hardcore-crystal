@@ -15,6 +15,7 @@ from . import named_text as N
 from .flags import flag_once
 from .layout import FACE
 from .party import make_party
+from . import utility_lines
 from .text import Text
 
 AREA_OF = {"Tithe": "AREA1", "Grove": "AREA2", "Axiom": "AREA3", "Lotus": "AREA4", "Dis": "AREA5"}
@@ -126,8 +127,8 @@ def duel_script(w, m, key, label, cls, tid, item, texts, *, wait=None, gate=None
     m.scripts.append(Text(t["give"]).emit(f"{label}GiveText"))
     m.scripts.append(Text(t["after"]).emit(f"{label}AfterText"))
     m.scripts += more_texts
-    m.scripts.append(Text(N.NO).emit(f"{label}NoText"))
-    m.scripts.append(Text(N.NOROOM).emit(f"{label}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "no")).emit(f"{label}NoText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     if gate:
         m.scripts.append(Text(wait).emit(f"{label}WaitText"))
     return paid
@@ -161,7 +162,7 @@ def forced_duel_script(w, m, key, label, cls, tid, item, texts, const, *, who=""
     m.scripts.append(Text(t["give"]).emit(f"{label}GiveText"))
     m.scripts.append(Text(t["after"]).emit(f"{label}AfterText"))
     m.scripts += more_texts
-    m.scripts.append(Text(N.NOROOM).emit(f"{label}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     return paid
 
 
@@ -236,7 +237,7 @@ def flight_duel(w, g, m, d, label, tid, x, y):
     m.scripts.append(Text(t["beaten"]).emit(f"{label}BeatenText"))
     m.scripts.append(Text(t["give"]).emit(f"{label}GiveText"))
     m.scripts.append(Text(t["after"]).emit(f"{label}AfterText"))
-    m.scripts.append(Text(N.NOROOM).emit(f"{label}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     m.scripts.append(Text("\n\n".join(N.CROWLEY_FLIGHT)).emit(f"{label}MobText"))
     e, xo, jr = m.street
     for tx in range(2 * e, 2 * (e + m.cw)):

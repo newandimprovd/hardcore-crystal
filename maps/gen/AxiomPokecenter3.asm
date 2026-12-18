@@ -12,7 +12,28 @@ AxiomPokecenter3NurseScript:
 	jumpstd PokecenterNurseScript
 
 AxiomPokecenter3Npc0Script:
-	jumptextfaceplayer AxiomPokecenter3Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomPokecenter3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPokecenter3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPokecenter3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomPokecenter3Npc0Text:
 	text "The nurse is a"
@@ -37,4 +58,15 @@ AxiomPokecenter3_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3Npc0Script, -1
+
+
+AxiomPokecenter3Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_02
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomPokecenter3Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_09
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
 

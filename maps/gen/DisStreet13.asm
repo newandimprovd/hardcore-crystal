@@ -25,8 +25,17 @@ DisStreet13GiftHermit:
 .Done:
 	writetext DisStreet13GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisStreet13GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisStreet13GiftHermitNoRoomText
@@ -53,11 +62,12 @@ DisStreet13GiftHermitAfterText:
 	done
 
 DisStreet13GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. Take your"
+	para "time. Nobody here"
+	line "is hurried."
 	done
 
 DisStreet13AfterText:
@@ -224,4 +234,10 @@ DisStreet13_MapEvents:
 	object_event 25, 26, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer4, -1
 	object_event 23, 20, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer5, -1
 	object_event 16, 14, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer6, -1
+
+
+DisStreet13GiftHermitAfterLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

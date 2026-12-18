@@ -10,7 +10,28 @@ GroveBendB5Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_B5_HIDDEN
 
 GroveBendB5Hermit:
-	jumptextfaceplayer GroveBendB5HermitText
+	faceplayer
+	opentext
+	writetext GroveBendB5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendB5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendB5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendB5HermitText:
 	text "I stopped wearing"
@@ -32,4 +53,15 @@ GroveBendB5_MapEvents:
 
 	def_object_events
 	object_event 18, 21, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
+
+
+GroveBendB5HermitMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveBendB5HermitLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

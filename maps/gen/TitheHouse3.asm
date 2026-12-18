@@ -9,7 +9,28 @@ TitheHouse3_MapScripts:
 	def_callbacks
 
 TitheHouse3Npc0Script:
-	jumptextfaceplayer TitheHouse3Npc0Text
+	faceplayer
+	opentext
+	writetext TitheHouse3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse3Npc0Text:
 	text "I'm a retired"
@@ -22,7 +43,28 @@ TitheHouse3Npc0Text:
 	done
 
 TitheHouse3Npc1Script:
-	jumptextfaceplayer TitheHouse3Npc1Text
+	faceplayer
+	opentext
+	writetext TitheHouse3Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse3Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse3Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse3Npc1Text:
 	text "The bell tower has"
@@ -46,4 +88,26 @@ TitheHouse3_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheHouse3Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheHouse3Npc1Script, -1
+
+
+TitheHouse3Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_05
+	text_far HC_WR_Tithe_Mid_beggar_03
+	text_end
+
+TitheHouse3Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_beggar_00
+	text_end
+
+
+TitheHouse3Npc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_choir_00
+	text_end
+
+TitheHouse3Npc1ScriptLate:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_choir_00
+	text_end
 

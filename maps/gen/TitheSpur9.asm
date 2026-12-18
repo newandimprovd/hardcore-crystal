@@ -7,7 +7,27 @@ TitheSpur9_MapScripts:
 	def_callbacks
 
 TitheSpur9Sign:
-	jumptext TitheSpur9SignText
+	opentext
+	writetext TitheSpur9SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur9SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur9SignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur9SignText:
 	text "PRIVATE ALMS. Not"
@@ -24,7 +44,28 @@ TitheSpur9Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_SPUR9_HIDDEN
 
 TitheSpur9Hermit:
-	jumptextfaceplayer TitheSpur9HermitText
+	faceplayer
+	opentext
+	writetext TitheSpur9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur9HermitText:
 	text "People on the road"
@@ -49,4 +90,24 @@ TitheSpur9_MapEvents:
 	def_object_events
 	object_event 12,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheSpur9Spur, EVENT_GEN_TITHE_SPUR9_Spur
 	object_event  4, 11, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheSpur9Hermit, -1
+
+
+TitheSpur9HermitMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheSpur9HermitLate:
+	text_far HC_WE_Tithe_Late_07
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
+
+
+TitheSpur9SignMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TitheSpur9SignLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
 

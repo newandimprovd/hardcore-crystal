@@ -9,7 +9,21 @@ DisStreet1Home1_MapScripts:
 	def_callbacks
 
 DisStreet1Home1Npc0Script:
-	jumptextfaceplayer DisStreet1Home1Npc0Text
+	faceplayer
+	opentext
+	writetext DisStreet1Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet1Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet1Home1Npc0Text:
 	text "I keep a candle"
@@ -22,7 +36,21 @@ DisStreet1Home1Npc0Text:
 	done
 
 DisStreet1Home1Npc1Script:
-	jumptextfaceplayer DisStreet1Home1Npc1Text
+	faceplayer
+	opentext
+	writetext DisStreet1Home1Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet1Home1Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet1Home1Npc1Text:
 	text "I sold my brother"
@@ -47,4 +75,16 @@ DisStreet1Home1_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet1Home1Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet1Home1Npc1Script, -1
+
+
+DisStreet1Home1Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_07
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
+
+
+DisStreet1Home1Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_09
+	text_far HC_WR_Dis_Late_shade_03
+	text_end
 

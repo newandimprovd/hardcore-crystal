@@ -10,7 +10,21 @@ DisBendB10Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_BEND_B10_HIDDEN
 
 DisBendB10Hermit:
-	jumptextfaceplayer DisBendB10HermitText
+	faceplayer
+	opentext
+	writetext DisBendB10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendB10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendB10HermitText:
 	text "Finnegan is"
@@ -33,4 +47,10 @@ DisBendB10_MapEvents:
 
 	def_object_events
 	object_event  5, 18, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
+
+
+DisBendB10HermitLate:
+	text_far HC_WE_Dis_Late_18
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
 

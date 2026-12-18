@@ -7,7 +7,21 @@ DisBendA14_MapScripts:
 	def_callbacks
 
 DisBendA14Hermit:
-	jumptextfaceplayer DisBendA14HermitText
+	faceplayer
+	opentext
+	writetext DisBendA14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendA14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendA14HermitText:
 	text "The lake rings"
@@ -30,4 +44,10 @@ DisBendA14_MapEvents:
 
 	def_object_events
 	object_event  7, 18, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisBendA14Hermit, -1
+
+
+DisBendA14HermitLate:
+	text_far HC_WE_Dis_Late_02
+	text_far HC_WR_Dis_Late_hermit_01
+	text_end
 

@@ -10,7 +10,28 @@ TitheStreet7Pickup:
 	itemball ETHER
 
 TitheStreet7Hermit:
-	jumptextfaceplayer TitheStreet7HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet7HermitText:
 	text "I swept the"
@@ -251,4 +272,15 @@ TitheStreet7_MapEvents:
 	object_event 17, 12, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer3, -1
 	object_event 17, 17, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer4, -1
 	object_event 23, 19, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer5, -1
+
+
+TitheStreet7HermitMid:
+	text_far HC_WE_Tithe_Mid_12
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet7HermitLate:
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

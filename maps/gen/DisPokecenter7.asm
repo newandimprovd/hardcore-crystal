@@ -12,7 +12,21 @@ DisPokecenter7NurseScript:
 	jumpstd PokecenterNurseScript
 
 DisPokecenter7Npc0Script:
-	jumptextfaceplayer DisPokecenter7Npc0Text
+	faceplayer
+	opentext
+	writetext DisPokecenter7Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPokecenter7Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisPokecenter7Npc0Text:
 	text "The nurse is a"
@@ -37,4 +51,10 @@ DisPokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter7Npc0Script, -1
+
+
+DisPokecenter7Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_13
+	text_far HC_WR_Dis_Late_damned_02
+	text_end
 

@@ -25,8 +25,24 @@ TitheRoadGiftHermit:
 .Done:
 	writetext TitheRoadGiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheRoadGiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRoadGiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheRoadGiftHermitNoRoomText
@@ -55,15 +71,37 @@ TitheRoadGiftHermitAfterText:
 	done
 
 TitheRoadGiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "That bag is"
+	line "stuffed like a"
+	para "collection plate."
+	line "I'm not going"
+	para "anywhere. The"
+	line "street won't let"
+	para "me."
 	done
 
 TitheRoadTipsSign:
-	jumptext TitheRoadTipsSignText
+	opentext
+	writetext TitheRoadTipsSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheRoadTipsSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRoadTipsSignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheRoadTipsSignText:
 	text "TRAINER TIPS. The"
@@ -390,4 +428,24 @@ TitheRoad_MapEvents:
 	object_event 21, 20, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer3, -1
 	object_event 18, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer4, -1
 	object_event 23, 14, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheRoadTrainer5, -1
+
+
+TitheRoadGiftHermitAfterMid:
+	text_far HC_WE_Tithe_Mid_01
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheRoadGiftHermitAfterLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
+
+
+TitheRoadTipsSignMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TitheRoadTipsSignLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
 

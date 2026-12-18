@@ -10,7 +10,21 @@ DisHouse6_MapScripts:
 	def_callbacks
 
 DisHouse6Npc0Script:
-	jumptextfaceplayer DisHouse6Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse6Npc0Text:
 	text "I've been writing"
@@ -21,7 +35,21 @@ DisHouse6Npc0Text:
 	done
 
 DisHouse6Npc1Script:
-	jumptextfaceplayer DisHouse6Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse6Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse6Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse6Npc1Text:
 	text "My uncle was"
@@ -33,7 +61,21 @@ DisHouse6Npc1Text:
 	done
 
 DisHouse6Npc2Script:
-	jumptextfaceplayer DisHouse6Npc2Text
+	faceplayer
+	opentext
+	writetext DisHouse6Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse6Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse6Npc2Text:
 	text "I came to Dis for"
@@ -58,4 +100,22 @@ DisHouse6_MapEvents:
 	object_event  8,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse6Npc0Script, -1
 	object_event  2,  2, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse6Npc1Script, -1
 	object_event 10,  8, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse6Npc2Script, -1
+
+
+DisHouse6Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisHouse6Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_04
+	text_far HC_WR_Dis_Late_imp_02
+	text_end
+
+
+DisHouse6Npc2ScriptLate:
+	text_far HC_WE_Dis_Late_01
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
 

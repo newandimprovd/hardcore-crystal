@@ -10,7 +10,28 @@ LotusBendB9Hidden:
 	hiddenitem ELIXER, EVENT_GEN_LOTUS_BEND_B9_HIDDEN
 
 LotusBendB9Hermit:
-	jumptextfaceplayer LotusBendB9HermitText
+	faceplayer
+	opentext
+	writetext LotusBendB9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendB9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendB9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendB9HermitText:
 	text "I live in a shell."
@@ -32,4 +53,15 @@ LotusBendB9_MapEvents:
 
 	def_object_events
 	object_event 20,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
+
+
+LotusBendB9HermitMid:
+	text_far HC_WE_Lotus_Mid_00
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusBendB9HermitLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

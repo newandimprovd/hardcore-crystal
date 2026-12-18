@@ -31,7 +31,28 @@ AxiomBoutique2GreetText:
 	done
 
 AxiomBoutique2Npc0Script:
-	jumptextfaceplayer AxiomBoutique2Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomBoutique2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBoutique2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBoutique2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBoutique2Npc0Text:
 	text "A man came by"
@@ -57,4 +78,15 @@ AxiomBoutique2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBoutique2ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBoutique2Npc0Script, -1
+
+
+AxiomBoutique2Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_04
+	text_far HC_WR_Axiom_Mid_matchmaker_02
+	text_end
+
+AxiomBoutique2Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_00
+	text_far HC_WR_Axiom_Late_matchmaker_02
+	text_end
 

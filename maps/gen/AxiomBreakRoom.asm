@@ -123,8 +123,24 @@ AxiomBreakRoomHermit0:
 .Done:
 	writetext AxiomBreakRoomHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomBreakRoomHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBreakRoomHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomBreakRoomHermit0NoRoomText
@@ -164,10 +180,14 @@ AxiomBreakRoomHermit0AfterText:
 	done
 
 AxiomBreakRoomHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Capacity error."
+	line "Please remove an"
+	para "item and resubmit."
+	line "This is logged as"
+	para "a pending"
+	line "transfer. Please"
+	para "do not make it"
+	line "pending forever."
 	done
 
 AxiomBreakRoomHermit1:
@@ -195,8 +215,24 @@ AxiomBreakRoomHermit1:
 .Done:
 	writetext AxiomBreakRoomHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomBreakRoomHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBreakRoomHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomBreakRoomHermit1NoRoomText
@@ -238,10 +274,15 @@ AxiomBreakRoomHermit1AfterText:
 	done
 
 AxiomBreakRoomHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Your carry"
+	line "allowance has been"
+	para "exceeded. It is a"
+	line "small allowance."
+	para "The item will"
+	line "wait. All things"
+	para "wait in the Union."
+	line "It is a core"
+	para "service."
 	done
 
 AxiomBreakRoomBALL0:
@@ -251,7 +292,27 @@ AxiomBreakRoomBALL1:
 	itemball MAX_REVIVE
 
 AxiomBreakRoomSign:
-	jumptext AxiomBreakRoomSignText
+	opentext
+	writetext AxiomBreakRoomSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBreakRoomSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBreakRoomSignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBreakRoomSignText:
 	text "THE BREAK ROOM."
@@ -259,7 +320,27 @@ AxiomBreakRoomSignText:
 	done
 
 AxiomBreakRoomPlaque:
-	jumptext AxiomBreakRoomPlaqueText
+	opentext
+	writetext AxiomBreakRoomPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBreakRoomPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBreakRoomPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBreakRoomPlaqueText:
 	text "A calendar stuck"
@@ -297,4 +378,44 @@ AxiomBreakRoom_MapEvents:
 	object_event 14, 16, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBreakRoomHermit1, -1
 	object_event 34, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBreakRoomBALL0, EVENT_GEN_AXIOM_BREAK_ROOM_BALL0
 	object_event 38, 31, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBreakRoomBALL1, EVENT_GEN_AXIOM_BREAK_ROOM_BALL1
+
+
+AxiomBreakRoomHermit0AfterMid:
+	text_far HC_WE_Axiom_Mid_02
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomBreakRoomHermit0AfterLate:
+	text_far HC_WE_Axiom_Late_14
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
+
+
+AxiomBreakRoomHermit1AfterMid:
+	text_far HC_WE_Axiom_Mid_00
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomBreakRoomHermit1AfterLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
+
+
+AxiomBreakRoomSignMid:
+	text_far HC_WS_Axiom_Mid_01
+	text_end
+
+AxiomBreakRoomSignLate:
+	text_far HC_WS_Axiom_Late_00
+	text_end
+
+
+AxiomBreakRoomPlaqueMid:
+	text_far HC_WS_Axiom_Mid_03
+	text_end
+
+AxiomBreakRoomPlaqueLate:
+	text_far HC_WS_Axiom_Late_04
+	text_end
 

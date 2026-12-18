@@ -25,8 +25,24 @@ TitheStreet8GiftHermit:
 .Done:
 	writetext TitheStreet8GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheStreet8GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet8GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheStreet8GiftHermitNoRoomText
@@ -52,11 +68,12 @@ TitheStreet8GiftHermitAfterText:
 	done
 
 TitheStreet8GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "The bag is full."
+	line "Mine used to be."
+	para "Then the Turn. Go"
+	line "on, drop"
+	para "something. The"
+	line "gutter is hungry."
 	done
 
 TitheStreet8AfterText:
@@ -297,4 +314,15 @@ TitheStreet8_MapEvents:
 	object_event 14, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer3, -1
 	object_event 19, 20, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer4, -1
 	object_event 17, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer5, -1
+
+
+TitheStreet8GiftHermitAfterMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheStreet8GiftHermitAfterLate:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

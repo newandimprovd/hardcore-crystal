@@ -10,7 +10,21 @@ DisBendB5Hidden:
 	hiddenitem ELIXER, EVENT_GEN_DIS_BEND_B5_HIDDEN
 
 DisBendB5Hermit:
-	jumptextfaceplayer DisBendB5HermitText
+	faceplayer
+	opentext
+	writetext DisBendB5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendB5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendB5HermitText:
 	text "The river is not"
@@ -30,4 +44,10 @@ DisBendB5_MapEvents:
 
 	def_object_events
 	object_event  8,  6, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
+
+
+DisBendB5HermitLate:
+	text_far HC_WE_Dis_Late_18
+	text_far HC_WR_Dis_Late_hermit_00
+	text_end
 

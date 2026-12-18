@@ -13,7 +13,28 @@ TitheStreet4Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_STREET4_HIDDEN
 
 TitheStreet4Hermit:
-	jumptextfaceplayer TitheStreet4HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet4HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet4HermitText:
 	text "Do not look for"
@@ -262,4 +283,15 @@ TitheStreet4_MapEvents:
 	object_event 24, 20, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer3, -1
 	object_event 29, 20, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer4, -1
 	object_event 25, 14, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet4Trainer5, -1
+
+
+TitheStreet4HermitMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheStreet4HermitLate:
+	text_far HC_WE_Tithe_Late_14
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

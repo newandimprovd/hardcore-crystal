@@ -13,7 +13,28 @@ GroveStreet2Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET2_HIDDEN
 
 GroveStreet2Hermit:
-	jumptextfaceplayer GroveStreet2HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet2HermitText:
 	text "I came for"
@@ -277,4 +298,15 @@ GroveStreet2_MapEvents:
 	object_event 17,  2, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer3, -1
 	object_event 17,  7, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer4, -1
 	object_event 23, 13, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer5, -1
+
+
+GroveStreet2HermitMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet2HermitLate:
+	text_far HC_WE_Grove_Late_12
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

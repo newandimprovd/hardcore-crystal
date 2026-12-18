@@ -15,7 +15,28 @@ GroveMart1ClerkScript:
 	end
 
 GroveMart1Npc0Script:
-	jumptextfaceplayer GroveMart1Npc0Text
+	faceplayer
+	opentext
+	writetext GroveMart1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveMart1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMart1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveMart1Npc0Text:
 	text "Everything in here"
@@ -41,4 +62,15 @@ GroveMart1_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveMart1ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveMart1Npc0Script, -1
+
+
+GroveMart1Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_08
+	text_far HC_WR_Grove_Mid_hippie_00
+	text_end
+
+GroveMart1Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_00
+	text_far HC_WR_Grove_Late_hippie_01
+	text_end
 

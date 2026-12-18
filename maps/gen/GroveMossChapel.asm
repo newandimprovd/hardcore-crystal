@@ -128,8 +128,24 @@ GroveMossChapelHermit0:
 .Done:
 	writetext GroveMossChapelHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveMossChapelHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMossChapelHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveMossChapelHermit0NoRoomText
@@ -171,10 +187,14 @@ GroveMossChapelHermit0AfterText:
 	done
 
 GroveMossChapelHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Full already."
+	line "Spring would say"
+	para "give. Winter would"
+	line "say keep. I say"
+	para "empty. Go lighten"
+	line "up. The valley"
+	para "will tell you what"
+	line "to drop."
 	done
 
 GroveMossChapelHermit1:
@@ -202,8 +222,24 @@ GroveMossChapelHermit1:
 .Done:
 	writetext GroveMossChapelHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveMossChapelHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMossChapelHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveMossChapelHermit1NoRoomText
@@ -245,10 +281,13 @@ GroveMossChapelHermit1AfterText:
 	done
 
 GroveMossChapelHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "A stone would"
+	line "carry less. Drop"
+	para "something and come"
+	line "back. Go lighten"
+	para "up. The valley"
+	line "will tell you what"
+	para "to drop."
 	done
 
 GroveMossChapelBALL0:
@@ -258,7 +297,27 @@ GroveMossChapelBALL1:
 	itemball FULL_RESTORE
 
 GroveMossChapelSign:
-	jumptext GroveMossChapelSignText
+	opentext
+	writetext GroveMossChapelSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveMossChapelSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMossChapelSignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveMossChapelSignText:
 	text "THE MOSS CHAPEL."
@@ -267,7 +326,27 @@ GroveMossChapelSignText:
 	done
 
 GroveMossChapelPlaque:
-	jumptext GroveMossChapelPlaqueText
+	opentext
+	writetext GroveMossChapelPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveMossChapelPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMossChapelPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 GroveMossChapelPlaqueText:
 	text "The altar is a"
@@ -306,4 +385,44 @@ GroveMossChapel_MapEvents:
 	object_event 12, 44, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveMossChapelHermit1, -1
 	object_event 11, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveMossChapelBALL0, EVENT_GEN_GROVE_MOSS_CHAPEL_BALL0
 	object_event 34, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveMossChapelBALL1, EVENT_GEN_GROVE_MOSS_CHAPEL_BALL1
+
+
+GroveMossChapelHermit0AfterMid:
+	text_far HC_WE_Grove_Mid_08
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveMossChapelHermit0AfterLate:
+	text_far HC_WE_Grove_Late_14
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
+
+
+GroveMossChapelHermit1AfterMid:
+	text_far HC_WE_Grove_Mid_01
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveMossChapelHermit1AfterLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
+
+
+GroveMossChapelSignMid:
+	text_far HC_WS_Grove_Mid_04
+	text_end
+
+GroveMossChapelSignLate:
+	text_far HC_WS_Grove_Late_01
+	text_end
+
+
+GroveMossChapelPlaqueMid:
+	text_far HC_WS_Grove_Mid_01
+	text_end
+
+GroveMossChapelPlaqueLate:
+	text_far HC_WS_Grove_Late_03
+	text_end
 

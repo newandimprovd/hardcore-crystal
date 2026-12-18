@@ -10,7 +10,21 @@ DisBendA9Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_BEND_A9_HIDDEN
 
 DisBendA9Hermit:
-	jumptextfaceplayer DisBendA9HermitText
+	faceplayer
+	opentext
+	writetext DisBendA9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendA9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendA9HermitText:
 	text "I am the last"
@@ -33,4 +47,10 @@ DisBendA9_MapEvents:
 
 	def_object_events
 	object_event 24, 17, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
+
+
+DisBendA9HermitLate:
+	text_far HC_WE_Dis_Late_16
+	text_far HC_WR_Dis_Late_hermit_01
+	text_end
 

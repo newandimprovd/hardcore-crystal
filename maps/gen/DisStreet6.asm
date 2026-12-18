@@ -13,7 +13,21 @@ DisStreet6Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET6_HIDDEN
 
 DisStreet6Hermit:
-	jumptextfaceplayer DisStreet6HermitText
+	faceplayer
+	opentext
+	writetext DisStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet6HermitText:
 	text "Everyone here"
@@ -201,4 +215,10 @@ DisStreet6_MapEvents:
 	object_event 17, 26, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer4, -1
 	object_event 23, 20, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer5, -1
 	object_event 20, 14, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet6Trainer6, -1
+
+
+DisStreet6HermitLate:
+	text_far HC_WE_Dis_Late_13
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

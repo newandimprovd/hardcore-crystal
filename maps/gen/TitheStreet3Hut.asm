@@ -20,8 +20,24 @@ TitheStreet3HutDweller:
 .Done:
 	writetext TitheStreet3HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheStreet3HutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet3HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheStreet3HutDwellerNoRoomText
@@ -46,11 +62,12 @@ TitheStreet3HutDwellerAfterText:
 	done
 
 TitheStreet3HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "I'd hand it over"
+	line "but you've nowhere"
+	para "to put it. The"
+	line "gift will wait."
+	para "It's very patient."
+	line "It's from before."
 	done
 
 TitheStreet3Hut_MapEvents:
@@ -66,4 +83,15 @@ TitheStreet3Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet3HutDweller, -1
+
+
+TitheStreet3HutDwellerAfterMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheStreet3HutDwellerAfterLate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

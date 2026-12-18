@@ -7,7 +7,21 @@ DisPlaza5_MapScripts:
 	def_callbacks
 
 DisPlaza5DebateA:
-	jumptextfaceplayer DisPlaza5DebateAText
+	faceplayer
+	opentext
+	writetext DisPlaza5DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5DebateALate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5DebateAText:
 	text "The afterlife has"
@@ -19,7 +33,21 @@ DisPlaza5DebateAText:
 	done
 
 DisPlaza5DebateB:
-	jumptextfaceplayer DisPlaza5DebateBText
+	faceplayer
+	opentext
+	writetext DisPlaza5DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5DebateBText:
 	text "I've been in the"
@@ -44,8 +72,17 @@ DisPlaza5Giver:
 .Done:
 	writetext DisPlaza5GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza5GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisPlaza5GiverNoRoomText
@@ -72,13 +109,31 @@ DisPlaza5GiverAfterText:
 	done
 
 DisPlaza5GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "I can't give you"
+	line "that. Your bag is"
+	para "already guilty of"
+	line "something. Drop a"
+	para "few things, if you"
+	line "dare. They keep"
+	para "them in the Ice."
 	done
 
 DisPlaza5Persona0:
-	jumptextfaceplayer DisPlaza5Persona0Text
+	faceplayer
+	opentext
+	writetext DisPlaza5Persona0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Persona0Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5Persona0Text:
 	text "CLERK MORTIMER: I"
@@ -91,7 +146,21 @@ DisPlaza5Persona0Text:
 	done
 
 DisPlaza5Persona4:
-	jumptextfaceplayer DisPlaza5Persona4Text
+	faceplayer
+	opentext
+	writetext DisPlaza5Persona4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Persona4Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5Persona4Text:
 	text "HAG BERTA: I am"
@@ -104,7 +173,21 @@ DisPlaza5Persona4Text:
 	done
 
 DisPlaza5Persona5:
-	jumptextfaceplayer DisPlaza5Persona5Text
+	faceplayer
+	opentext
+	writetext DisPlaza5Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5Persona5Text:
 	text "WARDEN KROLL: A"
@@ -116,7 +199,21 @@ DisPlaza5Persona5Text:
 	done
 
 DisPlaza5Persona7:
-	jumptextfaceplayer DisPlaza5Persona7Text
+	faceplayer
+	opentext
+	writetext DisPlaza5Persona7Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Persona7Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5Persona7Text:
 	text "SHADE VERA: My"
@@ -129,7 +226,21 @@ DisPlaza5Persona7Text:
 	done
 
 DisPlaza5Townie5:
-	jumptextfaceplayer DisPlaza5Townie5Text
+	faceplayer
+	opentext
+	writetext DisPlaza5Townie5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Townie5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5Townie5Text:
 	text "Take a BERRY. It's"
@@ -139,7 +250,21 @@ DisPlaza5Townie5Text:
 	done
 
 DisPlaza5Townie6:
-	jumptextfaceplayer DisPlaza5Townie6Text
+	faceplayer
+	opentext
+	writetext DisPlaza5Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza5Townie6Text:
 	text "Welcome to Dis!"
@@ -175,8 +300,17 @@ DisPlaza5Duel:
 .After:
 	writetext DisPlaza5DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza5DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext DisPlaza5DuelNoText
@@ -204,9 +338,11 @@ DisPlaza5DuelBeatenText:
 	done
 
 DisPlaza5DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "A winner's token."
+	line "Dis insists on"
+	para "that much. It's"
+	line "yours. I've no"
+	para "pockets anyway."
 	done
 
 DisPlaza5DuelAfterText:
@@ -216,15 +352,22 @@ DisPlaza5DuelAfterText:
 	done
 
 DisPlaza5DuelNoText:
-	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	text "Take your time. It"
+	line "doesn't pass. I'll"
+	para "count the minutes."
+	line "They're all the"
+	para "same one."
 	done
 
 DisPlaza5DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "Drop a few things,"
+	line "if you dare. They"
+	para "keep them in the"
+	line "Ice."
 	done
 
 DisPlaza5_MapEvents:
@@ -251,4 +394,60 @@ DisPlaza5_MapEvents:
 	object_event 29, 19, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Townie5, -1
 	object_event 14,  8, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza5Townie6, -1
 	object_event 33, 21, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5Duel, -1
+
+
+DisPlaza5DebateALate:
+	text_far HC_WE_Dis_Late_18
+	text_far HC_WR_Dis_Late_brute_01
+	text_end
+
+
+DisPlaza5DebateBLate:
+	text_far HC_WE_Dis_Late_17
+	text_far HC_WR_Dis_Late_jester_02
+	text_end
+
+
+DisPlaza5Persona0Late:
+	text_far HC_WE_Dis_Late_05
+	text_end
+
+
+DisPlaza5Persona4Late:
+	text_far HC_WE_Dis_Late_14
+	text_end
+
+
+DisPlaza5Persona5Late:
+	text_far HC_WE_Dis_Late_01
+	text_end
+
+
+DisPlaza5Persona7Late:
+	text_far HC_WE_Dis_Late_16
+	text_end
+
+
+DisPlaza5Townie5Late:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_witch_02
+	text_end
+
+
+DisPlaza5Townie6Late:
+	text_far HC_WE_Dis_Late_04
+	text_far HC_WR_Dis_Late_firebreather_00
+	text_end
+
+
+DisPlaza5GiverAfterLate:
+	text_far HC_WE_Dis_Late_00
+	text_far HC_WR_Dis_Late_judge_01
+	text_end
+
+
+DisPlaza5DuelAfterLate:
+	text_far HC_WE_Dis_Late_09
+	text_far HC_WR_Dis_Late_warden_02
+	text_end
 

@@ -8,7 +8,28 @@ GroveStreet6Home1_MapScripts:
 	def_callbacks
 
 GroveStreet6Home1Npc0Script:
-	jumptextfaceplayer GroveStreet6Home1Npc0Text
+	faceplayer
+	opentext
+	writetext GroveStreet6Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet6Home1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet6Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet6Home1Npc0Text:
 	text "I came to find"
@@ -31,4 +52,15 @@ GroveStreet6Home1_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6Home1Npc0Script, -1
+
+
+GroveStreet6Home1Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_elder_03
+	text_end
+
+GroveStreet6Home1Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_elder_02
+	text_end
 

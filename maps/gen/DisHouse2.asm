@@ -10,7 +10,21 @@ DisHouse2_MapScripts:
 	def_callbacks
 
 DisHouse2Npc0Script:
-	jumptextfaceplayer DisHouse2Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse2Npc0Text:
 	text "This is a cell."
@@ -22,7 +36,21 @@ DisHouse2Npc0Text:
 	done
 
 DisHouse2Npc1Script:
-	jumptextfaceplayer DisHouse2Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse2Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse2Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse2Npc1Text:
 	text "My daughter is a"
@@ -33,7 +61,21 @@ DisHouse2Npc1Text:
 	done
 
 DisHouse2Npc2Script:
-	jumptextfaceplayer DisHouse2Npc2Text
+	faceplayer
+	opentext
+	writetext DisHouse2Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse2Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse2Npc2Text:
 	text "My wife left me"
@@ -59,4 +101,22 @@ DisHouse2_MapEvents:
 	object_event  8,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse2Npc0Script, -1
 	object_event  2,  2, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse2Npc1Script, -1
 	object_event 10,  8, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse2Npc2Script, -1
+
+
+DisHouse2Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_09
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisHouse2Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_08
+	text_far HC_WR_Dis_Late_imp_00
+	text_end
+
+
+DisHouse2Npc2ScriptLate:
+	text_far HC_WE_Dis_Late_17
+	text_far HC_WR_Dis_Late_damned_02
+	text_end
 

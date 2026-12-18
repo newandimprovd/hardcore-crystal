@@ -10,7 +10,28 @@ LotusBendA15Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A15_HIDDEN
 
 LotusBendA15Hermit:
-	jumptextfaceplayer LotusBendA15HermitText
+	faceplayer
+	opentext
+	writetext LotusBendA15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendA15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendA15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendA15HermitText:
 	text "The tide keeps"
@@ -31,4 +52,15 @@ LotusBendA15_MapEvents:
 
 	def_object_events
 	object_event 29, 21, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
+
+
+LotusBendA15HermitMid:
+	text_far HC_WE_Lotus_Mid_01
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusBendA15HermitLate:
+	text_far HC_WE_Lotus_Late_09
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

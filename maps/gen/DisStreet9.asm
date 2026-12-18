@@ -13,7 +13,21 @@ DisStreet9Hidden:
 	hiddenitem ELIXER, EVENT_GEN_DIS_STREET9_HIDDEN
 
 DisStreet9Hermit:
-	jumptextfaceplayer DisStreet9HermitText
+	faceplayer
+	opentext
+	writetext DisStreet9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet9HermitText:
 	text "There is no fire"
@@ -189,4 +203,10 @@ DisStreet9_MapEvents:
 	object_event 17, 21, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer4, -1
 	object_event 23, 27, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer5, -1
 	object_event 29, 20, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer6, -1
+
+
+DisStreet9HermitLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

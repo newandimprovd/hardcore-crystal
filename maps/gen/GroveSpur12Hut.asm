@@ -20,8 +20,24 @@ GroveSpur12HutDweller:
 .Done:
 	writetext GroveSpur12HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveSpur12HutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur12HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveSpur12HutDwellerNoRoomText
@@ -46,11 +62,12 @@ GroveSpur12HutDwellerAfterText:
 	done
 
 GroveSpur12HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "A stone would"
+	line "carry less. Drop"
+	para "something and come"
+	line "back. It'll keep."
+	para "I keep. We're"
+	line "alike."
 	done
 
 GroveSpur12Hut_MapEvents:
@@ -66,4 +83,15 @@ GroveSpur12Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveSpur12HutDweller, -1
+
+
+GroveSpur12HutDwellerAfterMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_hermit_03
+	text_end
+
+GroveSpur12HutDwellerAfterLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

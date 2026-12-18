@@ -15,7 +15,28 @@ GroveMart6ClerkScript:
 	end
 
 GroveMart6Npc0Script:
-	jumptextfaceplayer GroveMart6Npc0Text
+	faceplayer
+	opentext
+	writetext GroveMart6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveMart6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMart6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveMart6Npc0Text:
 	text "No prices. Just"
@@ -39,4 +60,15 @@ GroveMart6_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveMart6ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveMart6Npc0Script, -1
+
+
+GroveMart6Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_08
+	text_far HC_WR_Grove_Mid_hippie_00
+	text_end
+
+GroveMart6Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_15
+	text_far HC_WR_Grove_Late_hippie_02
+	text_end
 

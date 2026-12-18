@@ -8,7 +8,28 @@ TitheCheckpoint_MapScripts:
 	def_callbacks
 
 TitheCheckpointNpc0Script:
-	jumptextfaceplayer TitheCheckpointNpc0Text
+	faceplayer
+	opentext
+	writetext TitheCheckpointNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheCheckpointNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheCheckpointNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheCheckpointNpc0Text:
 	text "Papers? No? Great."
@@ -31,4 +52,15 @@ TitheCheckpoint_MapEvents:
 
 	def_object_events
 	object_event  0,  4, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheCheckpointNpc0Script, -1
+
+
+TitheCheckpointNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WR_Tithe_Mid_cop_00
+	text_end
+
+TitheCheckpointNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_05
+	text_far HC_WR_Tithe_Late_cop_00
+	text_end
 

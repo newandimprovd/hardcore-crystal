@@ -123,8 +123,17 @@ DisFilingPitHermit0:
 .Done:
 	writetext DisFilingPitHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisFilingPitHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisFilingPitHermit0NoRoomText
@@ -167,10 +176,12 @@ DisFilingPitHermit0AfterText:
 	done
 
 DisFilingPitHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "No room in that"
+	line "pack. The Queue is"
+	para "full of such"
+	line "people. Take your"
+	para "time. Nobody here"
+	line "is hurried."
 	done
 
 DisFilingPitHermit1:
@@ -198,8 +209,17 @@ DisFilingPitHermit1:
 .Done:
 	writetext DisFilingPitHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisFilingPitHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisFilingPitHermit1NoRoomText
@@ -241,10 +261,12 @@ DisFilingPitHermit1AfterText:
 	done
 
 DisFilingPitHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "I can't give you"
+	line "that. Your bag is"
+	para "already guilty of"
+	line "something. Take"
+	para "your time. Nobody"
+	line "here is hurried."
 	done
 
 DisFilingPitBALL0:
@@ -254,7 +276,20 @@ DisFilingPitBALL1:
 	itemball FULL_RESTORE
 
 DisFilingPitSign:
-	jumptext DisFilingPitSignText
+	opentext
+	writetext DisFilingPitSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisFilingPitSignLate
+	waitbutton
+	closetext
+	end
+
 
 DisFilingPitSignText:
 	text "THE FILING PIT."
@@ -263,7 +298,20 @@ DisFilingPitSignText:
 	done
 
 DisFilingPitPlaque:
-	jumptext DisFilingPitPlaqueText
+	opentext
+	writetext DisFilingPitPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisFilingPitPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 DisFilingPitPlaqueText:
 	text "A card index the"
@@ -300,4 +348,26 @@ DisFilingPit_MapEvents:
 	object_event 40, 32, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisFilingPitHermit1, -1
 	object_event 35, 37, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFilingPitBALL0, EVENT_GEN_DIS_FILING_PIT_BALL0
 	object_event 27, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFilingPitBALL1, EVENT_GEN_DIS_FILING_PIT_BALL1
+
+
+DisFilingPitHermit0AfterLate:
+	text_far HC_WE_Dis_Late_19
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
+
+
+DisFilingPitHermit1AfterLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_01
+	text_end
+
+
+DisFilingPitSignLate:
+	text_far HC_WS_Dis_Late_00
+	text_end
+
+
+DisFilingPitPlaqueLate:
+	text_far HC_WS_Dis_Late_02
+	text_end
 

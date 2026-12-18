@@ -10,7 +10,28 @@ GroveStreet5Pickup:
 	itemball TM_ROLLOUT
 
 GroveStreet5Hermit:
-	jumptextfaceplayer GroveStreet5HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet5HermitText:
 	text "I quit the hunt."
@@ -167,4 +188,15 @@ GroveStreet5_MapEvents:
 	object_event 20, 10, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet5Trainer3, -1
 	object_event 14, 17, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet5Trainer4, -1
 	object_event 14, 12, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet5Trainer5, -1
+
+
+GroveStreet5HermitMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet5HermitLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

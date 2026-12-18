@@ -13,7 +13,28 @@ GroveStreet4Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_STREET4_HIDDEN
 
 GroveStreet4Hermit:
-	jumptextfaceplayer GroveStreet4HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet4HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet4HermitText:
 	text "I tried to hunt a"
@@ -247,4 +268,15 @@ GroveStreet4_MapEvents:
 	object_event 17, 26, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer4, -1
 	object_event 17, 20, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer5, -1
 	object_event 16, 14, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer6, -1
+
+
+GroveStreet4HermitMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveStreet4HermitLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

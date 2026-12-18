@@ -13,7 +13,21 @@ DisStreet3Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_DIS_STREET3_HIDDEN
 
 DisStreet3Hermit:
-	jumptextfaceplayer DisStreet3HermitText
+	faceplayer
+	opentext
+	writetext DisStreet3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet3HermitText:
 	text "A trainer told me"
@@ -303,4 +317,10 @@ DisStreet3_MapEvents:
 	object_event 16, 20, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet3Trainer4, -1
 	object_event 21, 20, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet3Trainer5, -1
 	object_event 10, 14, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet3Trainer6, -1
+
+
+DisStreet3HermitLate:
+	text_far HC_WE_Dis_Late_18
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
 

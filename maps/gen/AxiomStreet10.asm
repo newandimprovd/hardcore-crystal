@@ -10,7 +10,28 @@ AxiomStreet10Pickup:
 	itemball TM_TOXIC
 
 AxiomStreet10Hermit:
-	jumptextfaceplayer AxiomStreet10HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet10HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet10HermitText:
 	text "I came here to be"
@@ -167,4 +188,15 @@ AxiomStreet10_MapEvents:
 	object_event 17, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer3, -1
 	object_event 18, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer4, -1
 	object_event 17, 14, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer5, -1
+
+
+AxiomStreet10HermitMid:
+	text_far HC_WE_Axiom_Mid_02
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet10HermitLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

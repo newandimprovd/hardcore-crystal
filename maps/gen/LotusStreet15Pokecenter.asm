@@ -12,7 +12,28 @@ LotusStreet15PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusStreet15PokecenterNpc0Script:
-	jumptextfaceplayer LotusStreet15PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext LotusStreet15PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet15PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet15PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet15PokecenterNpc0Text:
 	text "I came for the"
@@ -37,4 +58,15 @@ LotusStreet15Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet15PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet15PokecenterNpc0Script, -1
+
+
+LotusStreet15PokecenterNpc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_lifeguard_02
+	text_end
+
+LotusStreet15PokecenterNpc0ScriptLate:
+	text_far HC_WE_Lotus_Late_12
+	text_far HC_WR_Lotus_Late_lifeguard_02
+	text_end
 

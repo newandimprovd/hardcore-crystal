@@ -7,7 +7,27 @@ AxiomSpur2_MapScripts:
 	def_callbacks
 
 AxiomSpur2Sign:
-	jumptext AxiomSpur2SignText
+	opentext
+	writetext AxiomSpur2SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur2SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur2SignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur2SignText:
 	text "This path has been"
@@ -24,7 +44,28 @@ AxiomSpur2Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_SPUR2_HIDDEN
 
 AxiomSpur2Hermit:
-	jumptextfaceplayer AxiomSpur2HermitText
+	faceplayer
+	opentext
+	writetext AxiomSpur2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur2HermitText:
 	text "I read a banned"
@@ -48,4 +89,24 @@ AxiomSpur2_MapEvents:
 	def_object_events
 	object_event 13,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomSpur2Spur, EVENT_GEN_AXIOM_SPUR2_Spur
 	object_event 16, 14, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomSpur2Hermit, -1
+
+
+AxiomSpur2HermitMid:
+	text_far HC_WE_Axiom_Mid_01
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomSpur2HermitLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
+
+
+AxiomSpur2SignMid:
+	text_far HC_WS_Axiom_Mid_02
+	text_end
+
+AxiomSpur2SignLate:
+	text_far HC_WS_Axiom_Late_04
+	text_end
 

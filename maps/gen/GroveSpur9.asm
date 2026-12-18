@@ -7,7 +7,27 @@ GroveSpur9_MapScripts:
 	def_callbacks
 
 GroveSpur9Sign:
-	jumptext GroveSpur9SignText
+	opentext
+	writetext GroveSpur9SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur9SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur9SignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur9SignText:
 	text "FOUND: one boot."
@@ -24,7 +44,28 @@ GroveSpur9Hidden:
 	hiddenitem ELIXER, EVENT_GEN_GROVE_SPUR9_HIDDEN
 
 GroveSpur9Hermit:
-	jumptextfaceplayer GroveSpur9HermitText
+	faceplayer
+	opentext
+	writetext GroveSpur9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur9HermitText:
 	text "There is a"
@@ -49,4 +90,24 @@ GroveSpur9_MapEvents:
 	def_object_events
 	object_event 19, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveSpur9Spur, EVENT_GEN_GROVE_SPUR9_Spur
 	object_event 13, 13, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveSpur9Hermit, -1
+
+
+GroveSpur9HermitMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveSpur9HermitLate:
+	text_far HC_WE_Grove_Late_15
+	text_far HC_WR_Grove_Late_hermit_01
+	text_end
+
+
+GroveSpur9SignMid:
+	text_far HC_WS_Grove_Mid_05
+	text_end
+
+GroveSpur9SignLate:
+	text_far HC_WS_Grove_Late_03
+	text_end
 

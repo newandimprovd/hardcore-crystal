@@ -17,7 +17,28 @@ TithePlaza1_MapScripts:
 	def_callbacks
 
 TithePlaza1DebateA:
-	jumptextfaceplayer TithePlaza1DebateAText
+	faceplayer
+	opentext
+	writetext TithePlaza1DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1DebateAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1DebateALate
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1DebateAText:
 	text "Tithing is theft"
@@ -29,7 +50,28 @@ TithePlaza1DebateAText:
 	done
 
 TithePlaza1DebateB:
-	jumptextfaceplayer TithePlaza1DebateBText
+	faceplayer
+	opentext
+	writetext TithePlaza1DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1DebateBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1DebateBText:
 	text "Theft comes"
@@ -52,8 +94,24 @@ TithePlaza1Giver:
 .Done:
 	writetext TithePlaza1GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TithePlaza1GiverAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TithePlaza1GiverNoRoomText
@@ -81,13 +139,36 @@ TithePlaza1GiverAfterText:
 	done
 
 TithePlaza1GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "The bag is full."
+	line "Mine used to be."
+	para "Then the Turn. No"
+	line "hurry. Time here"
+	para "is a rumor."
 	done
 
 TithePlaza1Persona0:
-	jumptextfaceplayer TithePlaza1Persona0Text
+	faceplayer
+	opentext
+	writetext TithePlaza1Persona0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Persona0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Persona0Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1Persona0Text:
 	text "SISTER AGNES: Good"
@@ -101,7 +182,28 @@ TithePlaza1Persona0Text:
 	done
 
 TithePlaza1Persona2:
-	jumptextfaceplayer TithePlaza1Persona2Text
+	faceplayer
+	opentext
+	writetext TithePlaza1Persona2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Persona2Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Persona2Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1Persona2Text:
 	text "OFFICER DOYLE:"
@@ -114,7 +216,28 @@ TithePlaza1Persona2Text:
 	done
 
 TithePlaza1Persona3:
-	jumptextfaceplayer TithePlaza1Persona3Text
+	faceplayer
+	opentext
+	writetext TithePlaza1Persona3Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Persona3Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Persona3Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1Persona3Text:
 	text "LENNY THE LENDER:"
@@ -126,7 +249,28 @@ TithePlaza1Persona3Text:
 	done
 
 TithePlaza1Persona5:
-	jumptextfaceplayer TithePlaza1Persona5Text
+	faceplayer
+	opentext
+	writetext TithePlaza1Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Persona5Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1Persona5Text:
 	text "LITTLE TOBY:"
@@ -138,7 +282,28 @@ TithePlaza1Persona5Text:
 	done
 
 TithePlaza1Persona7:
-	jumptextfaceplayer TithePlaza1Persona7Text
+	faceplayer
+	opentext
+	writetext TithePlaza1Persona7Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Persona7Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Persona7Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1Persona7Text:
 	text "MADAME PIA: I see"
@@ -148,7 +313,28 @@ TithePlaza1Persona7Text:
 	done
 
 TithePlaza1Townie6:
-	jumptextfaceplayer TithePlaza1Townie6Text
+	faceplayer
+	opentext
+	writetext TithePlaza1Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Townie6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza1Townie6Text:
 	text "I took out a loan"
@@ -199,8 +385,24 @@ TithePlaza1SteinerBearerScriptFlow:
 .After:
 	writetext TithePlaza1SteinerBearerScriptAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TithePlaza1SteinerBearerScriptAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1SteinerBearerScriptAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TithePlaza1SteinerBearerScriptNoRoomText
@@ -283,9 +485,12 @@ TithePlaza1SteinerBearerScriptMoreText0:
 	done
 
 TithePlaza1SteinerBearerScriptNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "Full again. You"
+	line "collect like a"
+	para "Cathar landlord."
+	line "I'll hold it till"
+	para "the bells change."
+	line "Either hour."
 	done
 
 TithePlaza1SteinerBlockScript:
@@ -337,8 +542,24 @@ TithePlaza1Duel:
 .After:
 	writetext TithePlaza1DuelAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TithePlaza1DuelAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1DuelAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext TithePlaza1DuelNoText
@@ -368,9 +589,12 @@ TithePlaza1DuelBeatenText:
 	done
 
 TithePlaza1DuelPayText:
-	text "A prize for the"
-	line "winner. Keep it."
-	para "I'd only lose it."
+	text "Here. It was in my"
+	line "pocket. It may"
+	para "have been yours"
+	line "already. Don't"
+	para "thank me. Thanking"
+	line "is taxed."
 	done
 
 TithePlaza1DuelAfterText:
@@ -381,14 +605,19 @@ TithePlaza1DuelAfterText:
 
 TithePlaza1DuelNoText:
 	text "Fine. Another day."
-	line "I'll be here. I'm"
-	para "always here."
+	line "Come back when"
+	para "you've found your"
+	line "nerve."
 	done
 
 TithePlaza1DuelNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "That bag is"
+	line "stuffed like a"
+	para "collection plate."
+	line "The gift will"
+	para "wait. It's very"
+	line "patient. It's from"
+	para "before."
 	done
 
 TithePlaza1_MapEvents:
@@ -429,4 +658,115 @@ TithePlaza1_MapEvents:
 	object_event 15, 19, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Townie6, -1
 	object_event 22,  3, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza1SteinerBearerScript, -1
 	object_event 24, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza1Duel, -1
+
+
+TithePlaza1DebateAMid:
+	text_far HC_WE_Tithe_Mid_08
+	text_far HC_WR_Tithe_Mid_suit_02
+	text_end
+
+TithePlaza1DebateALate:
+	text_far HC_WE_Tithe_Late_04
+	text_far HC_WR_Tithe_Late_suit_02
+	text_end
+
+
+TithePlaza1DebateBMid:
+	text_far HC_WE_Tithe_Mid_03
+	text_far HC_WR_Tithe_Mid_clergy_03
+	text_end
+
+TithePlaza1DebateBLate:
+	text_far HC_WE_Tithe_Late_01
+	text_far HC_WR_Tithe_Late_clergy_03
+	text_end
+
+
+TithePlaza1Persona0Mid:
+	text_far HC_WE_Tithe_Mid_01
+	text_end
+
+TithePlaza1Persona0Late:
+	text_far HC_WE_Tithe_Late_06
+	text_end
+
+
+TithePlaza1Persona2Mid:
+	text_far HC_WE_Tithe_Mid_07
+	text_end
+
+TithePlaza1Persona2Late:
+	text_far HC_WE_Tithe_Late_13
+	text_end
+
+
+TithePlaza1Persona3Mid:
+	text_far HC_WE_Tithe_Mid_09
+	text_end
+
+TithePlaza1Persona3Late:
+	text_far HC_WE_Tithe_Late_15
+	text_end
+
+
+TithePlaza1Persona5Mid:
+	text_far HC_WE_Tithe_Mid_11
+	text_end
+
+TithePlaza1Persona5Late:
+	text_far HC_WE_Tithe_Late_05
+	text_end
+
+
+TithePlaza1Persona7Mid:
+	text_far HC_WE_Tithe_Mid_06
+	text_end
+
+TithePlaza1Persona7Late:
+	text_far HC_WE_Tithe_Late_03
+	text_end
+
+
+TithePlaza1Townie6Mid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_cop_02
+	text_end
+
+TithePlaza1Townie6Late:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_cop_01
+	text_end
+
+
+TithePlaza1GiverAfterMid:
+	text_far HC_WE_Tithe_Mid_05
+	text_far HC_WR_Tithe_Mid_street_01
+	text_end
+
+TithePlaza1GiverAfterLate:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_street_02
+	text_end
+
+
+TithePlaza1SteinerBearerScriptAfterMid:
+	text_far HC_WE_Tithe_Mid_13
+	text_far HC_WR_Tithe_Mid_plain_03
+	text_end
+
+TithePlaza1SteinerBearerScriptAfterLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_plain_01
+	text_end
+
+
+TithePlaza1DuelAfterMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_clergy_00
+	text_end
+
+TithePlaza1DuelAfterLate:
+	text_far HC_WE_Tithe_Late_09
+	text_far HC_WR_Tithe_Late_clergy_01
+	text_end
 

@@ -12,7 +12,28 @@ AxiomPokecenter4NurseScript:
 	jumpstd PokecenterNurseScript
 
 AxiomPokecenter4Npc0Script:
-	jumptextfaceplayer AxiomPokecenter4Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomPokecenter4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPokecenter4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPokecenter4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomPokecenter4Npc0Text:
 	text "The healing"
@@ -36,4 +57,15 @@ AxiomPokecenter4_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4Npc0Script, -1
+
+
+AxiomPokecenter4Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_06
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomPokecenter4Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_14
+	text_far HC_WR_Axiom_Late_serf_02
+	text_end
 

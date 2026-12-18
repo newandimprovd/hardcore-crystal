@@ -25,8 +25,24 @@ LotusStreet4GiftHermit:
 .Done:
 	writetext LotusStreet4GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusStreet4GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet4GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusStreet4GiftHermitNoRoomText
@@ -55,11 +71,14 @@ LotusStreet4GiftHermitAfterText:
 	done
 
 LotusStreet4GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "The bag is at"
+	line "capacity. Check"
+	para "something out and"
+	line "check back. Come"
+	para "back after your"
+	line "swim. I'm always"
+	para "here. It's the"
+	line "Season."
 	done
 
 LotusStreet4AfterText:
@@ -269,4 +288,15 @@ LotusStreet4_MapEvents:
 	object_event 12, 20, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer4, -1
 	object_event 16, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer5, -1
 	object_event 21, 14, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer6, -1
+
+
+LotusStreet4GiftHermitAfterMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusStreet4GiftHermitAfterLate:
+	text_far HC_WE_Lotus_Late_06
+	text_far HC_WR_Lotus_Late_hermit_00
+	text_end
 

@@ -9,7 +9,28 @@ AxiomSpur9Home_MapScripts:
 	def_callbacks
 
 AxiomSpur9HomeNpc0Script:
-	jumptextfaceplayer AxiomSpur9HomeNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomSpur9HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur9HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur9HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur9HomeNpc0Text:
 	text "A man in a grey"
@@ -21,7 +42,28 @@ AxiomSpur9HomeNpc0Text:
 	done
 
 AxiomSpur9HomeNpc1Script:
-	jumptextfaceplayer AxiomSpur9HomeNpc1Text
+	faceplayer
+	opentext
+	writetext AxiomSpur9HomeNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur9HomeNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur9HomeNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur9HomeNpc1Text:
 	text "I scored ninety"
@@ -46,4 +88,26 @@ AxiomSpur9Home_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomSpur9HomeNpc0Script, -1
 	object_event  5,  5, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomSpur9HomeNpc1Script, -1
+
+
+AxiomSpur9HomeNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_06
+	text_far HC_WR_Axiom_Mid_serf_02
+	text_end
+
+AxiomSpur9HomeNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
+
+
+AxiomSpur9HomeNpc1ScriptMid:
+	text_far HC_WE_Axiom_Mid_09
+	text_far HC_WR_Axiom_Mid_exec_01
+	text_end
+
+AxiomSpur9HomeNpc1ScriptLate:
+	text_far HC_WE_Axiom_Late_10
+	text_far HC_WR_Axiom_Late_exec_01
+	text_end
 

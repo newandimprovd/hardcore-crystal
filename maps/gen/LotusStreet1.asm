@@ -13,7 +13,28 @@ LotusStreet1Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET1_HIDDEN
 
 LotusStreet1Hermit:
-	jumptextfaceplayer LotusStreet1HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet1HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet1HermitText:
 	text "The cocktails are"
@@ -305,4 +326,15 @@ LotusStreet1_MapEvents:
 	object_event  6, 26, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer4, -1
 	object_event 11, 20, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer5, -1
 	object_event 12, 14, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer6, -1
+
+
+LotusStreet1HermitMid:
+	text_far HC_WE_Lotus_Mid_12
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusStreet1HermitLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

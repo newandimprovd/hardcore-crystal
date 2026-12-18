@@ -13,7 +13,28 @@ LotusStreet9Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET9_HIDDEN
 
 LotusStreet9Hermit:
-	jumptextfaceplayer LotusStreet9HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet9HermitText:
 	text "I lie so still the"
@@ -169,4 +190,15 @@ LotusStreet9_MapEvents:
 	object_event 26,  8, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer3, -1
 	object_event 20, 17, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer4, -1
 	object_event 14, 12, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer5, -1
+
+
+LotusStreet9HermitMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet9HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

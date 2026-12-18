@@ -8,7 +8,28 @@ TitheStreet7Home_MapScripts:
 	def_callbacks
 
 TitheStreet7HomeNpc0Script:
-	jumptextfaceplayer TitheStreet7HomeNpc0Text
+	faceplayer
+	opentext
+	writetext TitheStreet7HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet7HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet7HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet7HomeNpc0Text:
 	text "Take a biscuit. It"
@@ -32,4 +53,15 @@ TitheStreet7Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet7HomeNpc0Script, -1
+
+
+TitheStreet7HomeNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_08
+	text_far HC_WR_Tithe_Mid_beggar_01
+	text_end
+
+TitheStreet7HomeNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_06
+	text_far HC_WR_Tithe_Late_beggar_03
+	text_end
 

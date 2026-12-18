@@ -25,8 +25,24 @@ GroveStreet14GiftHermit:
 .Done:
 	writetext GroveStreet14GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext GroveStreet14GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet14GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext GroveStreet14GiftHermitNoRoomText
@@ -51,11 +67,11 @@ GroveStreet14GiftHermitAfterText:
 	done
 
 GroveStreet14GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "I'd give it but"
+	line "the pack won't"
+	para "take it. Take your"
+	line "time. Nobody here"
+	para "is on time."
 	done
 
 GroveStreet14AfterText:
@@ -194,4 +210,15 @@ GroveStreet14_MapEvents:
 	object_event 15, 20, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer3, -1
 	object_event 10, 14, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer4, -1
 	object_event 15, 14, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer5, -1
+
+
+GroveStreet14GiftHermitAfterMid:
+	text_far HC_WE_Grove_Mid_00
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet14GiftHermitAfterLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

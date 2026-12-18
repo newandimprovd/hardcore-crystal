@@ -13,7 +13,21 @@ DisStreet7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_STREET7_HIDDEN
 
 DisStreet7Hermit:
-	jumptextfaceplayer DisStreet7HermitText
+	faceplayer
+	opentext
+	writetext DisStreet7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet7HermitText:
 	text "I came to Judecca"
@@ -221,4 +235,10 @@ DisStreet7_MapEvents:
 	object_event 26, 13, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer4, -1
 	object_event 20,  8, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer5, -1
 	object_event 14, 13, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer6, -1
+
+
+DisStreet7HermitLate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
 

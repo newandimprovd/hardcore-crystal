@@ -20,6 +20,7 @@ from .party import NAMES, make_party, party_size
 from .people import ball, lore_npc, plain_npc, sign
 from .populate import populate
 from .specbase import SpecBase
+from . import utility_lines
 from .text import Text
 
 CAVE_COLL = load_collision("cave")
@@ -246,7 +247,7 @@ def hermit(w, m, roster, rng, x, y, i, level, item, texts_idx):
     m.scripts.append(Text(L3P.PURG_HERMIT_BEATEN[k % len(L3P.PURG_HERMIT_BEATEN)]).emit(f"{n}BeatenText"))
     m.scripts.append(Text(L3P.PURG_HERMIT_GIFT[k % len(L3P.PURG_HERMIT_GIFT)]).emit(f"{n}GiftText"))
     m.scripts.append(Text(L3P.PURG_HERMIT_AFTER[k % len(L3P.PURG_HERMIT_AFTER)]).emit(f"{n}AfterText"))
-    m.scripts.append(Text("Your bag is full. The gift will wait. So will I. That is what I do.").emit(f"{n}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{n}NoRoomText"))
     m.obj(x, y, spr, FACE["DOWN"], n, pal=pal)
 
 

@@ -30,7 +30,28 @@ GroveBoutique4GreetText:
 	done
 
 GroveBoutique4Npc0Script:
-	jumptextfaceplayer GroveBoutique4Npc0Text
+	faceplayer
+	opentext
+	writetext GroveBoutique4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBoutique4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBoutique4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBoutique4Npc0Text:
 	text "My neighbor is a"
@@ -54,4 +75,15 @@ GroveBoutique4_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveBoutique4ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBoutique4Npc0Script, -1
+
+
+GroveBoutique4Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_15
+	text_far HC_WR_Grove_Mid_kid_00
+	text_end
+
+GroveBoutique4Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_kid_00
+	text_end
 

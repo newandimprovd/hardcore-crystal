@@ -13,7 +13,28 @@ AxiomStreet3Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET3_HIDDEN
 
 AxiomStreet3Hermit:
-	jumptextfaceplayer AxiomStreet3HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet3HermitText:
 	text "I keep a plant. It"
@@ -303,4 +324,15 @@ AxiomStreet3_MapEvents:
 	object_event 20, 13, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer4, -1
 	object_event 14, 15, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer5, -1
 	object_event 14, 10, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer6, -1
+
+
+AxiomStreet3HermitMid:
+	text_far HC_WE_Axiom_Mid_04
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet3HermitLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

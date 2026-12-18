@@ -12,7 +12,21 @@ DisStreet15PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 DisStreet15PokecenterNpc0Script:
-	jumptextfaceplayer DisStreet15PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext DisStreet15PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet15PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet15PokecenterNpc0Text:
 	text "My crime was"
@@ -36,4 +50,10 @@ DisStreet15Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet15PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet15PokecenterNpc0Script, -1
+
+
+DisStreet15PokecenterNpc0ScriptLate:
+	text_far HC_WE_Dis_Late_05
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
 

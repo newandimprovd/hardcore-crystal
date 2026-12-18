@@ -13,7 +13,21 @@ DisStreet15Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_STREET15_HIDDEN
 
 DisStreet15Hermit:
-	jumptextfaceplayer DisStreet15HermitText
+	faceplayer
+	opentext
+	writetext DisStreet15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet15HermitText:
 	text "Down here 'no"
@@ -177,4 +191,10 @@ DisStreet15_MapEvents:
 	object_event 14, 20, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer4, -1
 	object_event  8, 14, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer5, -1
 	object_event 13, 14, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer6, -1
+
+
+DisStreet15HermitLate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_hermit_01
+	text_end
 

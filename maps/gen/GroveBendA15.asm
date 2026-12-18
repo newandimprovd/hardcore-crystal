@@ -10,7 +10,28 @@ GroveBendA15Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A15_HIDDEN
 
 GroveBendA15Hermit:
-	jumptextfaceplayer GroveBendA15HermitText
+	faceplayer
+	opentext
+	writetext GroveBendA15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendA15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendA15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendA15HermitText:
 	text "I fell in love"
@@ -32,4 +53,15 @@ GroveBendA15_MapEvents:
 
 	def_object_events
 	object_event 20, 16, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
+
+
+GroveBendA15HermitMid:
+	text_far HC_WE_Grove_Mid_13
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveBendA15HermitLate:
+	text_far HC_WE_Grove_Late_06
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

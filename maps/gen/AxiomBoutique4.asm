@@ -32,7 +32,28 @@ AxiomBoutique4GreetText:
 	done
 
 AxiomBoutique4Npc0Script:
-	jumptextfaceplayer AxiomBoutique4Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomBoutique4Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBoutique4Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBoutique4Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBoutique4Npc0Text:
 	text "There are rumors"
@@ -58,4 +79,15 @@ AxiomBoutique4_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBoutique4ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBoutique4Npc0Script, -1
+
+
+AxiomBoutique4Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_10
+	text_far HC_WR_Axiom_Mid_matchmaker_00
+	text_end
+
+AxiomBoutique4Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_08
+	text_far HC_WR_Axiom_Late_matchmaker_03
+	text_end
 

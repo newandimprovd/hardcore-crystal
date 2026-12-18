@@ -120,8 +120,17 @@ DisFurnaceRoomHermit0:
 .Done:
 	writetext DisFurnaceRoomHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisFurnaceRoomHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisFurnaceRoomHermit0NoRoomText
@@ -163,10 +172,13 @@ DisFurnaceRoomHermit0AfterText:
 	done
 
 DisFurnaceRoomHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "No room in that"
+	line "pack. The Queue is"
+	para "full of such"
+	line "people. I've"
+	para "nothing better to"
+	line "do. In Dis that's"
+	para "a boast."
 	done
 
 DisFurnaceRoomHermit1:
@@ -194,8 +206,17 @@ DisFurnaceRoomHermit1:
 .Done:
 	writetext DisFurnaceRoomHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisFurnaceRoomHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisFurnaceRoomHermit1NoRoomText
@@ -237,10 +258,14 @@ DisFurnaceRoomHermit1AfterText:
 	done
 
 DisFurnaceRoomHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "That's all you can"
+	line "carry. In Dis it's"
+	para "all you can"
+	line "afford. The item"
+	para "is yours. The"
+	line "delay is mine."
+	para "We'll call it"
+	line "even."
 	done
 
 DisFurnaceRoomBALL0:
@@ -250,7 +275,20 @@ DisFurnaceRoomBALL1:
 	itemball MAX_ELIXER
 
 DisFurnaceRoomSign:
-	jumptext DisFurnaceRoomSignText
+	opentext
+	writetext DisFurnaceRoomSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisFurnaceRoomSignLate
+	waitbutton
+	closetext
+	end
+
 
 DisFurnaceRoomSignText:
 	text "THE FURNACE ROOM."
@@ -260,7 +298,20 @@ DisFurnaceRoomSignText:
 	done
 
 DisFurnaceRoomPlaque:
-	jumptext DisFurnaceRoomPlaqueText
+	opentext
+	writetext DisFurnaceRoomPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisFurnaceRoomPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 DisFurnaceRoomPlaqueText:
 	text "A brass dial reads"
@@ -298,4 +349,26 @@ DisFurnaceRoom_MapEvents:
 	object_event  8,  8, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisFurnaceRoomHermit1, -1
 	object_event 32, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFurnaceRoomBALL0, EVENT_GEN_DIS_FURNACE_ROOM_BALL0
 	object_event 41, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisFurnaceRoomBALL1, EVENT_GEN_DIS_FURNACE_ROOM_BALL1
+
+
+DisFurnaceRoomHermit0AfterLate:
+	text_far HC_WE_Dis_Late_08
+	text_far HC_WR_Dis_Late_hermit_00
+	text_end
+
+
+DisFurnaceRoomHermit1AfterLate:
+	text_far HC_WE_Dis_Late_09
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
+
+
+DisFurnaceRoomSignLate:
+	text_far HC_WS_Dis_Late_02
+	text_end
+
+
+DisFurnaceRoomPlaqueLate:
+	text_far HC_WS_Dis_Late_04
+	text_end
 

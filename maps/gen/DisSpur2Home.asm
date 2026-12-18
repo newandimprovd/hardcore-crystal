@@ -8,7 +8,21 @@ DisSpur2Home_MapScripts:
 	def_callbacks
 
 DisSpur2HomeNpc0Script:
-	jumptextfaceplayer DisSpur2HomeNpc0Text
+	faceplayer
+	opentext
+	writetext DisSpur2HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur2HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur2HomeNpc0Text:
 	text "I owe a debt to a"
@@ -32,4 +46,10 @@ DisSpur2Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisSpur2HomeNpc0Script, -1
+
+
+DisSpur2HomeNpc0ScriptLate:
+	text_far HC_WE_Dis_Late_10
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
 

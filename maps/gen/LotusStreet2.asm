@@ -13,7 +13,28 @@ LotusStreet2Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET2_HIDDEN
 
 LotusStreet2Hermit:
-	jumptextfaceplayer LotusStreet2HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet2HermitText:
 	text "Nobody here"
@@ -317,4 +338,15 @@ LotusStreet2_MapEvents:
 	object_event 20, 17, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer4, -1
 	object_event 14, 19, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer5, -1
 	object_event 14, 14, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer6, -1
+
+
+LotusStreet2HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusStreet2HermitLate:
+	text_far HC_WE_Lotus_Late_14
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

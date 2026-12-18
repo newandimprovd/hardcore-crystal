@@ -13,7 +13,21 @@ DisStreet1Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET1_HIDDEN
 
 DisStreet1Hermit:
-	jumptextfaceplayer DisStreet1HermitText
+	faceplayer
+	opentext
+	writetext DisStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet1HermitText:
 	text "Time is a flat"
@@ -315,4 +329,10 @@ DisStreet1_MapEvents:
 	object_event 16, 20, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer4, -1
 	object_event 16, 14, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer5, -1
 	object_event 21, 14, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer6, -1
+
+
+DisStreet1HermitLate:
+	text_far HC_WE_Dis_Late_08
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

@@ -7,7 +7,27 @@ AxiomSpur12_MapScripts:
 	def_callbacks
 
 AxiomSpur12Sign:
-	jumptext AxiomSpur12SignText
+	opentext
+	writetext AxiomSpur12SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur12SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur12SignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur12SignText:
 	text "CLOSED FOR AUDIT."
@@ -21,7 +41,28 @@ AxiomSpur12Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_SPUR12_HIDDEN
 
 AxiomSpur12Hermit:
-	jumptextfaceplayer AxiomSpur12HermitText
+	faceplayer
+	opentext
+	writetext AxiomSpur12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur12HermitText:
 	text "I have proven that"
@@ -45,4 +86,24 @@ AxiomSpur12_MapEvents:
 	def_object_events
 	object_event  9,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomSpur12Spur, EVENT_GEN_AXIOM_SPUR12_Spur
 	object_event 14, 10, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomSpur12Hermit, -1
+
+
+AxiomSpur12HermitMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomSpur12HermitLate:
+	text_far HC_WE_Axiom_Late_00
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
+
+
+AxiomSpur12SignMid:
+	text_far HC_WS_Axiom_Mid_00
+	text_end
+
+AxiomSpur12SignLate:
+	text_far HC_WS_Axiom_Late_05
+	text_end
 

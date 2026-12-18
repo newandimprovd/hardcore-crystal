@@ -52,6 +52,33 @@ HC_CheckStory:
 	ld [wScriptVar], a
 	ret
 
+HC_WorldTier::
+; For map scripts (callasm): how far the killings have gone, the second thing townsfolk and signs say depends on it.
+; wScriptVar = 0 before the killer is talked about (fewer than HC_WORLD_MID_KILLS kills), 1 once the killings are known, 2 after the tidal wave news.
+DEF HC_WORLD_MID_KILLS EQU 50
+	ld de, EVENT_HC_TIDAL_WAVE
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ld a, 2
+	jr nz, .done
+	ld hl, wHCKillCount
+	ld a, [hli]
+	ld c, a
+	ld a, [hl]
+	and a
+	ld a, 1
+	jr nz, .done
+	ld a, c
+	cp HC_WORLD_MID_KILLS
+	ld a, 1
+	jr nc, .done
+	xor a
+.done
+	ld [wScriptVar], a
+	ret
+
 HC_StoryDispatch::
 	ifequal 1, HC_MilestoneNews
 	ifequal 2, HC_RivalFalls

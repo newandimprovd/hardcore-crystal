@@ -47,7 +47,28 @@ LotusStreet6Pickup:
 	itemball MAX_REPEL
 
 LotusStreet6Hermit:
-	jumptextfaceplayer LotusStreet6HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet6HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet6HermitText:
 	text "I saw a trainer"
@@ -221,4 +242,15 @@ LotusStreet6_MapEvents:
 	object_event 23, 20, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer3, -1
 	object_event 16, 14, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer4, -1
 	object_event 21, 14, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer5, -1
+
+
+LotusStreet6HermitMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusStreet6HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

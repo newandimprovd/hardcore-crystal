@@ -12,7 +12,28 @@ LotusStreet2PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusStreet2PokecenterNpc0Script:
-	jumptextfaceplayer LotusStreet2PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext LotusStreet2PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet2PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet2PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet2PokecenterNpc0Text:
 	text "The beach is"
@@ -37,4 +58,15 @@ LotusStreet2Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterNpc0Script, -1
+
+
+LotusStreet2PokecenterNpc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_lifeguard_01
+	text_end
+
+LotusStreet2PokecenterNpc0ScriptLate:
+	text_far HC_WE_Lotus_Late_13
+	text_far HC_WR_Lotus_Late_lifeguard_03
+	text_end
 

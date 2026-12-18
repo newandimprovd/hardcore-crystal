@@ -9,7 +9,28 @@ AxiomStreet7Home_MapScripts:
 	def_callbacks
 
 AxiomStreet7HomeNpc0Script:
-	jumptextfaceplayer AxiomStreet7HomeNpc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet7HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet7HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet7HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet7HomeNpc0Text:
 	text "I submit a form"
@@ -21,7 +42,28 @@ AxiomStreet7HomeNpc0Text:
 	done
 
 AxiomStreet7HomeNpc1Script:
-	jumptextfaceplayer AxiomStreet7HomeNpc1Text
+	faceplayer
+	opentext
+	writetext AxiomStreet7HomeNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet7HomeNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet7HomeNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet7HomeNpc1Text:
 	text "Mother says"
@@ -46,4 +88,26 @@ AxiomStreet7Home_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet7HomeNpc0Script, -1
 	object_event  5,  5, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet7HomeNpc1Script, -1
+
+
+AxiomStreet7HomeNpc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_05
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomStreet7HomeNpc0ScriptLate:
+	text_far HC_WE_Axiom_Late_00
+	text_far HC_WR_Axiom_Late_serf_02
+	text_end
+
+
+AxiomStreet7HomeNpc1ScriptMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_doc_01
+	text_end
+
+AxiomStreet7HomeNpc1ScriptLate:
+	text_far HC_WE_Axiom_Late_07
+	text_far HC_WR_Axiom_Late_doc_00
+	text_end
 

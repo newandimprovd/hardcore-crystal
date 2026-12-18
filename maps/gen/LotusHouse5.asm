@@ -9,7 +9,28 @@ LotusHouse5_MapScripts:
 	def_callbacks
 
 LotusHouse5Npc0Script:
-	jumptextfaceplayer LotusHouse5Npc0Text
+	faceplayer
+	opentext
+	writetext LotusHouse5Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse5Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse5Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse5Npc0Text:
 	text "I'm a retired"
@@ -22,7 +43,28 @@ LotusHouse5Npc0Text:
 	done
 
 LotusHouse5Npc1Script:
-	jumptextfaceplayer LotusHouse5Npc1Text
+	faceplayer
+	opentext
+	writetext LotusHouse5Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse5Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse5Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse5Npc1Text:
 	text "I'm told there was"
@@ -47,4 +89,26 @@ LotusHouse5_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusHouse5Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusHouse5Npc1Script, -1
+
+
+LotusHouse5Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_13
+	text_far HC_WR_Lotus_Mid_sailor_00
+	text_end
+
+LotusHouse5Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_04
+	text_far HC_WR_Lotus_Late_sailor_01
+	text_end
+
+
+LotusHouse5Npc1ScriptMid:
+	text_far HC_WE_Lotus_Mid_00
+	text_far HC_WR_Lotus_Mid_sunbather_03
+	text_end
+
+LotusHouse5Npc1ScriptLate:
+	text_far HC_WE_Lotus_Late_01
+	text_far HC_WR_Lotus_Late_sunbather_01
+	text_end
 

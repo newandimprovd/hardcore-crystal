@@ -10,7 +10,28 @@ TitheBendB7Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B7_HIDDEN
 
 TitheBendB7Hermit:
-	jumptextfaceplayer TitheBendB7HermitText
+	faceplayer
+	opentext
+	writetext TitheBendB7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendB7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendB7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendB7HermitText:
 	text "They say the meek"
@@ -34,4 +55,15 @@ TitheBendB7_MapEvents:
 
 	def_object_events
 	object_event  6,  7, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
+
+
+TitheBendB7HermitMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheBendB7HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

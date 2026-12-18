@@ -7,7 +7,27 @@ AxiomSpur7_MapScripts:
 	def_callbacks
 
 AxiomSpur7Sign:
-	jumptext AxiomSpur7SignText
+	opentext
+	writetext AxiomSpur7SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur7SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur7SignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur7SignText:
 	text "FORM 14 REQUIRED"
@@ -24,7 +44,28 @@ AxiomSpur7Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_SPUR7_HIDDEN
 
 AxiomSpur7Hermit:
-	jumptextfaceplayer AxiomSpur7HermitText
+	faceplayer
+	opentext
+	writetext AxiomSpur7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur7HermitText:
 	text "We call the"
@@ -49,4 +90,24 @@ AxiomSpur7_MapEvents:
 	def_object_events
 	object_event 13,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomSpur7Spur, EVENT_GEN_AXIOM_SPUR7_Spur
 	object_event  8, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomSpur7Hermit, -1
+
+
+AxiomSpur7HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomSpur7HermitLate:
+	text_far HC_WE_Axiom_Late_02
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
+
+
+AxiomSpur7SignMid:
+	text_far HC_WS_Axiom_Mid_00
+	text_end
+
+AxiomSpur7SignLate:
+	text_far HC_WS_Axiom_Late_03
+	text_end
 

@@ -12,7 +12,21 @@ DisStreet9PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 DisStreet9PokecenterNpc0Script:
-	jumptextfaceplayer DisStreet9PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext DisStreet9PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet9PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet9PokecenterNpc0Text:
 	text "I stopped"
@@ -36,4 +50,10 @@ DisStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterNpc0Script, -1
+
+
+DisStreet9PokecenterNpc0ScriptLate:
+	text_far HC_WE_Dis_Late_15
+	text_far HC_WR_Dis_Late_damned_02
+	text_end
 

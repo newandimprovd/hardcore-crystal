@@ -30,7 +30,28 @@ GroveBoutique6GreetText:
 	done
 
 GroveBoutique6Npc0Script:
-	jumptextfaceplayer GroveBoutique6Npc0Text
+	faceplayer
+	opentext
+	writetext GroveBoutique6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBoutique6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBoutique6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBoutique6Npc0Text:
 	text "Careful with the"
@@ -54,4 +75,15 @@ GroveBoutique6_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveBoutique6ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBoutique6Npc0Script, -1
+
+
+GroveBoutique6Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_01
+	text_far HC_WR_Grove_Mid_kid_00
+	text_end
+
+GroveBoutique6Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_02
+	text_far HC_WR_Grove_Late_kid_01
+	text_end
 

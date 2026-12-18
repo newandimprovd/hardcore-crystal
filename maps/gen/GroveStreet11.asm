@@ -50,7 +50,28 @@ GroveStreet11Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET11_HIDDEN
 
 GroveStreet11Hermit:
-	jumptextfaceplayer GroveStreet11HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet11HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet11HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet11HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet11HermitText:
 	text "This tree is my"
@@ -228,4 +249,15 @@ GroveStreet11_MapEvents:
 	object_event 14, 20, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet11Trainer3, -1
 	object_event 19, 20, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet11Trainer4, -1
 	object_event 19, 14, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet11Trainer5, -1
+
+
+GroveStreet11HermitMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet11HermitLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

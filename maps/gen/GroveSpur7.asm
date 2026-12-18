@@ -7,7 +7,27 @@ GroveSpur7_MapScripts:
 	def_callbacks
 
 GroveSpur7Sign:
-	jumptext GroveSpur7SignText
+	opentext
+	writetext GroveSpur7SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur7SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur7SignLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur7SignText:
 	text "The elder asks you"
@@ -23,7 +43,28 @@ GroveSpur7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_SPUR7_HIDDEN
 
 GroveSpur7Hermit:
-	jumptextfaceplayer GroveSpur7HermitText
+	faceplayer
+	opentext
+	writetext GroveSpur7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur7HermitText:
 	text "I tried to join"
@@ -48,4 +89,24 @@ GroveSpur7_MapEvents:
 	def_object_events
 	object_event  2, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveSpur7Spur, EVENT_GEN_GROVE_SPUR7_Spur
 	object_event 17, 12, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveSpur7Hermit, -1
+
+
+GroveSpur7HermitMid:
+	text_far HC_WE_Grove_Mid_09
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveSpur7HermitLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
+
+
+GroveSpur7SignMid:
+	text_far HC_WS_Grove_Mid_04
+	text_end
+
+GroveSpur7SignLate:
+	text_far HC_WS_Grove_Late_00
+	text_end
 

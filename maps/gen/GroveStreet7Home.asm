@@ -8,7 +8,28 @@ GroveStreet7Home_MapScripts:
 	def_callbacks
 
 GroveStreet7HomeNpc0Script:
-	jumptextfaceplayer GroveStreet7HomeNpc0Text
+	faceplayer
+	opentext
+	writetext GroveStreet7HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet7HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet7HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet7HomeNpc0Text:
 	text "The commune owns"
@@ -34,4 +55,15 @@ GroveStreet7Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet7HomeNpc0Script, -1
+
+
+GroveStreet7HomeNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_elder_01
+	text_end
+
+GroveStreet7HomeNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_02
+	text_far HC_WR_Grove_Late_elder_01
+	text_end
 

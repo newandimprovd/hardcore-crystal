@@ -20,8 +20,24 @@ TitheRoadHutDweller:
 .Done:
 	writetext TitheRoadHutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheRoadHutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRoadHutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheRoadHutDwellerNoRoomText
@@ -47,11 +63,11 @@ TitheRoadHutDwellerAfterText:
 	done
 
 TitheRoadHutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "No room in that"
+	line "bag. The zones got"
+	para "smaller. Come back"
+	line "lighter. I've"
+	para "nothing else on."
 	done
 
 TitheRoadHut_MapEvents:
@@ -67,4 +83,15 @@ TitheRoadHut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheRoadHutDweller, -1
+
+
+TitheRoadHutDwellerAfterMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheRoadHutDwellerAfterLate:
+	text_far HC_WE_Tithe_Late_12
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

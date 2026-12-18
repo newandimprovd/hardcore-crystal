@@ -122,8 +122,24 @@ LotusLastCabanaHermit0:
 .Done:
 	writetext LotusLastCabanaHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusLastCabanaHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusLastCabanaHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusLastCabanaHermit0NoRoomText
@@ -163,10 +179,14 @@ LotusLastCabanaHermit0AfterText:
 	done
 
 LotusLastCabanaHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "No room in your"
+	line "tote. The"
+	para "cloakroom is full"
+	line "of people who"
+	para "stayed. I'll wait."
+	line "I've nothing else"
+	para "on. Nothing else"
+	line "is on at all."
 	done
 
 LotusLastCabanaHermit1:
@@ -194,8 +214,24 @@ LotusLastCabanaHermit1:
 .Done:
 	writetext LotusLastCabanaHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusLastCabanaHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusLastCabanaHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusLastCabanaHermit1NoRoomText
@@ -237,10 +273,14 @@ LotusLastCabanaHermit1AfterText:
 	done
 
 LotusLastCabanaHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "You can't take"
+	line "another thing. Not"
+	para "even the sun fits"
+	line "in that bag. Come"
+	para "back after your"
+	line "swim. I'm always"
+	para "here. It's the"
+	line "Season."
 	done
 
 LotusLastCabanaBALL0:
@@ -250,7 +290,27 @@ LotusLastCabanaBALL1:
 	itemball MAX_ELIXER
 
 LotusLastCabanaSign:
-	jumptext LotusLastCabanaSignText
+	opentext
+	writetext LotusLastCabanaSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusLastCabanaSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusLastCabanaSignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusLastCabanaSignText:
 	text "THE LAST CABANA."
@@ -259,7 +319,27 @@ LotusLastCabanaSignText:
 	done
 
 LotusLastCabanaPlaque:
-	jumptext LotusLastCabanaPlaqueText
+	opentext
+	writetext LotusLastCabanaPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusLastCabanaPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusLastCabanaPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 LotusLastCabanaPlaqueText:
 	text "A guest book, damp"
@@ -296,4 +376,44 @@ LotusLastCabana_MapEvents:
 	object_event 44, 34, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusLastCabanaHermit1, -1
 	object_event 25, 40, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusLastCabanaBALL0, EVENT_GEN_LOTUS_LAST_CABANA_BALL0
 	object_event 27, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusLastCabanaBALL1, EVENT_GEN_LOTUS_LAST_CABANA_BALL1
+
+
+LotusLastCabanaHermit0AfterMid:
+	text_far HC_WE_Lotus_Mid_10
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusLastCabanaHermit0AfterLate:
+	text_far HC_WE_Lotus_Late_04
+	text_far HC_WR_Lotus_Late_hermit_00
+	text_end
+
+
+LotusLastCabanaHermit1AfterMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusLastCabanaHermit1AfterLate:
+	text_far HC_WE_Lotus_Late_00
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
+
+
+LotusLastCabanaSignMid:
+	text_far HC_WS_Lotus_Mid_03
+	text_end
+
+LotusLastCabanaSignLate:
+	text_far HC_WS_Lotus_Late_00
+	text_end
+
+
+LotusLastCabanaPlaqueMid:
+	text_far HC_WS_Lotus_Mid_02
+	text_end
+
+LotusLastCabanaPlaqueLate:
+	text_far HC_WS_Lotus_Late_02
+	text_end
 

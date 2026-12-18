@@ -13,7 +13,28 @@ TitheStreet1Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET1_HIDDEN
 
 TitheStreet1Hermit:
-	jumptextfaceplayer TitheStreet1HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet1HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet1HermitText:
 	text "A trainer called"
@@ -339,4 +360,15 @@ TitheStreet1_MapEvents:
 	object_event 25, 26, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer4, -1
 	object_event 23, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer5, -1
 	object_event 12, 14, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer6, -1
+
+
+TitheStreet1HermitMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheStreet1HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

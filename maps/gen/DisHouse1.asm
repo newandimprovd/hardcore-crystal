@@ -10,7 +10,21 @@ DisHouse1_MapScripts:
 	def_callbacks
 
 DisHouse1Npc0Script:
-	jumptextfaceplayer DisHouse1Npc0Text
+	faceplayer
+	opentext
+	writetext DisHouse1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse1Npc0Text:
 	text "I'm a damned soul"
@@ -21,7 +35,21 @@ DisHouse1Npc0Text:
 	done
 
 DisHouse1Npc1Script:
-	jumptextfaceplayer DisHouse1Npc1Text
+	faceplayer
+	opentext
+	writetext DisHouse1Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse1Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse1Npc1Text:
 	text "The walls whisper"
@@ -33,7 +61,21 @@ DisHouse1Npc1Text:
 	done
 
 DisHouse1Npc2Script:
-	jumptextfaceplayer DisHouse1Npc2Text
+	faceplayer
+	opentext
+	writetext DisHouse1Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisHouse1Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisHouse1Npc2Text:
 	text "I own a house with"
@@ -58,4 +100,22 @@ DisHouse1_MapEvents:
 	object_event  3,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse1Npc0Script, -1
 	object_event  7,  2, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisHouse1Npc1Script, -1
 	object_event  9,  9, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisHouse1Npc2Script, -1
+
+
+DisHouse1Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_03
+	text_far HC_WR_Dis_Late_damned_00
+	text_end
+
+
+DisHouse1Npc1ScriptLate:
+	text_far HC_WE_Dis_Late_07
+	text_far HC_WR_Dis_Late_imp_01
+	text_end
+
+
+DisHouse1Npc2ScriptLate:
+	text_far HC_WE_Dis_Late_09
+	text_far HC_WR_Dis_Late_damned_03
+	text_end
 

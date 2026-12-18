@@ -12,7 +12,21 @@ DisPokecenter2NurseScript:
 	jumpstd PokecenterNurseScript
 
 DisPokecenter2Npc0Script:
-	jumptextfaceplayer DisPokecenter2Npc0Text
+	faceplayer
+	opentext
+	writetext DisPokecenter2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPokecenter2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisPokecenter2Npc0Text:
 	text "The bed is on"
@@ -36,4 +50,10 @@ DisPokecenter2_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter2NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter2Npc0Script, -1
+
+
+DisPokecenter2Npc0ScriptLate:
+	text_far HC_WE_Dis_Late_00
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
 

@@ -125,8 +125,24 @@ LotusDryPoolHermit0:
 .Done:
 	writetext LotusDryPoolHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusDryPoolHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusDryPoolHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusDryPoolHermit0NoRoomText
@@ -169,10 +185,12 @@ LotusDryPoolHermit0AfterText:
 	done
 
 LotusDryPoolHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "The Season is"
+	line "generous. Your bag"
+	para "less so. Come back"
+	line "after your swim."
+	para "I'm always here."
+	line "It's the Season."
 	done
 
 LotusDryPoolHermit1:
@@ -200,8 +218,24 @@ LotusDryPoolHermit1:
 .Done:
 	writetext LotusDryPoolHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusDryPoolHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusDryPoolHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusDryPoolHermit1NoRoomText
@@ -244,10 +278,14 @@ LotusDryPoolHermit1AfterText:
 	done
 
 LotusDryPoolHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. I'll"
+	line "hold it at the"
+	para "desk. The desk"
+	line "never closes."
 	done
 
 LotusDryPoolBALL0:
@@ -257,7 +295,27 @@ LotusDryPoolBALL1:
 	itemball PP_UP
 
 LotusDryPoolSign:
-	jumptext LotusDryPoolSignText
+	opentext
+	writetext LotusDryPoolSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusDryPoolSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusDryPoolSignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusDryPoolSignText:
 	text "THE DRY POOL. No"
@@ -266,7 +324,27 @@ LotusDryPoolSignText:
 	done
 
 LotusDryPoolPlaque:
-	jumptext LotusDryPoolPlaqueText
+	opentext
+	writetext LotusDryPoolPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusDryPoolPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusDryPoolPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 LotusDryPoolPlaqueText:
 	text "Tiles spell out a"
@@ -301,4 +379,44 @@ LotusDryPool_MapEvents:
 	object_event 36, 12, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusDryPoolHermit1, -1
 	object_event 20, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusDryPoolBALL0, EVENT_GEN_LOTUS_DRY_POOL_BALL0
 	object_event 12, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusDryPoolBALL1, EVENT_GEN_LOTUS_DRY_POOL_BALL1
+
+
+LotusDryPoolHermit0AfterMid:
+	text_far HC_WE_Lotus_Mid_06
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusDryPoolHermit0AfterLate:
+	text_far HC_WE_Lotus_Late_12
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
+
+
+LotusDryPoolHermit1AfterMid:
+	text_far HC_WE_Lotus_Mid_02
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusDryPoolHermit1AfterLate:
+	text_far HC_WE_Lotus_Late_00
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
+
+
+LotusDryPoolSignMid:
+	text_far HC_WS_Lotus_Mid_02
+	text_end
+
+LotusDryPoolSignLate:
+	text_far HC_WS_Lotus_Late_04
+	text_end
+
+
+LotusDryPoolPlaqueMid:
+	text_far HC_WS_Lotus_Mid_04
+	text_end
+
+LotusDryPoolPlaqueLate:
+	text_far HC_WS_Lotus_Late_03
+	text_end
 

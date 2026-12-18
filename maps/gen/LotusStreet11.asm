@@ -49,7 +49,28 @@ LotusStreet11Hidden:
 	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET11_HIDDEN
 
 LotusStreet11Hermit:
-	jumptextfaceplayer LotusStreet11HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet11HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet11HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet11HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet11HermitText:
 	text "I used to be a"
@@ -219,4 +240,15 @@ LotusStreet11_MapEvents:
 	object_event  6, 20, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer4, -1
 	object_event 11, 20, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer5, -1
 	object_event  6, 14, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer6, -1
+
+
+LotusStreet11HermitMid:
+	text_far HC_WE_Lotus_Mid_09
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusStreet11HermitLate:
+	text_far HC_WE_Lotus_Late_12
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

@@ -10,7 +10,28 @@ TitheBendA2Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_BEND_A2_HIDDEN
 
 TitheBendA2Hermit:
-	jumptextfaceplayer TitheBendA2HermitText
+	faceplayer
+	opentext
+	writetext TitheBendA2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendA2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendA2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendA2HermitText:
 	text "The streetlights"
@@ -33,4 +54,15 @@ TitheBendA2_MapEvents:
 
 	def_object_events
 	object_event  7, 16, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA2Hermit, -1
+
+
+TitheBendA2HermitMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheBendA2HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

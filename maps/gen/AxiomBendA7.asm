@@ -10,7 +10,28 @@ AxiomBendA7Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_BEND_A7_HIDDEN
 
 AxiomBendA7Hermit:
-	jumptextfaceplayer AxiomBendA7HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendA7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendA7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendA7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendA7HermitText:
 	text "Form 27-B:"
@@ -33,4 +54,15 @@ AxiomBendA7_MapEvents:
 
 	def_object_events
 	object_event 12, 15, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
+
+
+AxiomBendA7HermitMid:
+	text_far HC_WE_Axiom_Mid_08
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomBendA7HermitLate:
+	text_far HC_WE_Axiom_Late_03
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

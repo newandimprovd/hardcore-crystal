@@ -20,8 +20,17 @@ DisSpur10HutDweller:
 .Done:
 	writetext DisSpur10HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisSpur10HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisSpur10HutDwellerNoRoomText
@@ -46,11 +55,13 @@ DisSpur10HutDwellerAfterText:
 	done
 
 DisSpur10HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "I can't give you"
+	line "that. Your bag is"
+	para "already guilty of"
+	line "something. Go"
+	para "lighten up. It's"
+	line "the one weight the"
+	para "dead can't hold."
 	done
 
 DisSpur10Hut_MapEvents:
@@ -66,4 +77,10 @@ DisSpur10Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisSpur10HutDweller, -1
+
+
+DisSpur10HutDwellerAfterLate:
+	text_far HC_WE_Dis_Late_11
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
 

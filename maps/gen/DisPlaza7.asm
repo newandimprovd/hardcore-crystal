@@ -7,7 +7,20 @@ DisPlaza7_MapScripts:
 	def_callbacks
 
 DisPlaza7Fountain0:
-	jumptext DisPlaza7Fountain0Text
+	opentext
+	writetext DisPlaza7Fountain0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Fountain0Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Fountain0Text:
 	text "LETHEATRE"
@@ -20,7 +33,21 @@ DisPlaza7Fountain0Text:
 	done
 
 DisPlaza7DebateA:
-	jumptextfaceplayer DisPlaza7DebateAText
+	faceplayer
+	opentext
+	writetext DisPlaza7DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7DebateALate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7DebateAText:
 	text "FINNEGAN is the"
@@ -31,7 +58,21 @@ DisPlaza7DebateAText:
 	done
 
 DisPlaza7DebateB:
-	jumptextfaceplayer DisPlaza7DebateBText
+	faceplayer
+	opentext
+	writetext DisPlaza7DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7DebateBText:
 	text "He's a typo. A"
@@ -55,8 +96,17 @@ DisPlaza7Giver:
 .Done:
 	writetext DisPlaza7GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisPlaza7GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisPlaza7GiverNoRoomText
@@ -85,13 +135,30 @@ DisPlaza7GiverAfterText:
 	done
 
 DisPlaza7GiverNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	text "That's all you can"
+	line "carry. In Dis it's"
+	para "all you can"
+	line "afford. Take your"
+	para "time. Nobody here"
+	line "is hurried."
 	done
 
 DisPlaza7Persona0:
-	jumptextfaceplayer DisPlaza7Persona0Text
+	faceplayer
+	opentext
+	writetext DisPlaza7Persona0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Persona0Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Persona0Text:
 	text "CLERK MORTIMER:"
@@ -103,7 +170,21 @@ DisPlaza7Persona0Text:
 	done
 
 DisPlaza7Persona1:
-	jumptextfaceplayer DisPlaza7Persona1Text
+	faceplayer
+	opentext
+	writetext DisPlaza7Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Persona1Text:
 	text "IMP SNIX: I have"
@@ -115,7 +196,21 @@ DisPlaza7Persona1Text:
 	done
 
 DisPlaza7Persona4:
-	jumptextfaceplayer DisPlaza7Persona4Text
+	faceplayer
+	opentext
+	writetext DisPlaza7Persona4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Persona4Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Persona4Text:
 	text "HAG BERTA: I have"
@@ -129,7 +224,21 @@ DisPlaza7Persona4Text:
 	done
 
 DisPlaza7Persona5:
-	jumptextfaceplayer DisPlaza7Persona5Text
+	faceplayer
+	opentext
+	writetext DisPlaza7Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Persona5Text:
 	text "WARDEN KROLL: I"
@@ -141,7 +250,21 @@ DisPlaza7Persona5Text:
 	done
 
 DisPlaza7Persona6:
-	jumptextfaceplayer DisPlaza7Persona6Text
+	faceplayer
+	opentext
+	writetext DisPlaza7Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Persona6Text:
 	text "JESTER JAPE: I"
@@ -154,7 +277,21 @@ DisPlaza7Persona6Text:
 	done
 
 DisPlaza7Townie6:
-	jumptextfaceplayer DisPlaza7Townie6Text
+	faceplayer
+	opentext
+	writetext DisPlaza7Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 DisPlaza7Townie6Text:
 	text "Sorry about the"
@@ -189,4 +326,58 @@ DisPlaza7_MapEvents:
 	object_event 35, 23, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona5, -1
 	object_event 31, 23, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona6, -1
 	object_event 24, 10, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Townie6, -1
+
+
+DisPlaza7DebateALate:
+	text_far HC_WE_Dis_Late_12
+	text_far HC_WR_Dis_Late_firebreather_02
+	text_end
+
+
+DisPlaza7DebateBLate:
+	text_far HC_WE_Dis_Late_15
+	text_far HC_WR_Dis_Late_judge_00
+	text_end
+
+
+DisPlaza7Persona0Late:
+	text_far HC_WE_Dis_Late_13
+	text_end
+
+
+DisPlaza7Persona1Late:
+	text_far HC_WE_Dis_Late_07
+	text_end
+
+
+DisPlaza7Persona4Late:
+	text_far HC_WE_Dis_Late_06
+	text_end
+
+
+DisPlaza7Persona5Late:
+	text_far HC_WE_Dis_Late_05
+	text_end
+
+
+DisPlaza7Persona6Late:
+	text_far HC_WE_Dis_Late_17
+	text_end
+
+
+DisPlaza7Townie6Late:
+	text_far HC_WE_Dis_Late_08
+	text_far HC_WR_Dis_Late_brute_03
+	text_end
+
+
+DisPlaza7GiverAfterLate:
+	text_far HC_WE_Dis_Late_10
+	text_far HC_WR_Dis_Late_firebreather_01
+	text_end
+
+
+DisPlaza7Fountain0Late:
+	text_far HC_WS_Dis_Late_05
+	text_end
 

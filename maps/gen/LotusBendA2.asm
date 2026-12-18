@@ -7,7 +7,28 @@ LotusBendA2_MapScripts:
 	def_callbacks
 
 LotusBendA2Hermit:
-	jumptextfaceplayer LotusBendA2HermitText
+	faceplayer
+	opentext
+	writetext LotusBendA2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendA2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendA2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendA2HermitText:
 	text "I keep a journal."
@@ -29,4 +50,15 @@ LotusBendA2_MapEvents:
 
 	def_object_events
 	object_event 27, 17, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA2Hermit, -1
+
+
+LotusBendA2HermitMid:
+	text_far HC_WE_Lotus_Mid_06
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusBendA2HermitLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_hermit_02
+	text_end
 

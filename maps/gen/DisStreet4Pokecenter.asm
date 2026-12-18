@@ -12,7 +12,21 @@ DisStreet4PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 DisStreet4PokecenterNpc0Script:
-	jumptextfaceplayer DisStreet4PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext DisStreet4PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet4PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet4PokecenterNpc0Text:
 	text "The wind comes"
@@ -37,4 +51,10 @@ DisStreet4Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterNpc0Script, -1
+
+
+DisStreet4PokecenterNpc0ScriptLate:
+	text_far HC_WE_Dis_Late_07
+	text_far HC_WR_Dis_Late_damned_03
+	text_end
 

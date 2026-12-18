@@ -10,7 +10,28 @@ TitheStreet15Pickup:
 	itemball ETHER
 
 TitheStreet15Hermit:
-	jumptextfaceplayer TitheStreet15HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet15HermitText:
 	text "I have been"
@@ -172,4 +193,15 @@ TitheStreet15_MapEvents:
 	object_event 20, 12, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer3, -1
 	object_event 14, 19, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer4, -1
 	object_event 14, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer5, -1
+
+
+TitheStreet15HermitMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet15HermitLate:
+	text_far HC_WE_Tithe_Late_13
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
 

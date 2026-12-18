@@ -13,7 +13,28 @@ TitheStreet14Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_STREET14_HIDDEN
 
 TitheStreet14Hermit:
-	jumptextfaceplayer TitheStreet14HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet14HermitText:
 	text "They offered me a"
@@ -200,4 +221,15 @@ TitheStreet14_MapEvents:
 	object_event 12, 20, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer3, -1
 	object_event 17, 20, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer4, -1
 	object_event 23, 14, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet14Trainer5, -1
+
+
+TitheStreet14HermitMid:
+	text_far HC_WE_Tithe_Mid_06
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheStreet14HermitLate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
 

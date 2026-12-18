@@ -291,6 +291,7 @@ INCLUDE "data/hardcore/gen_trainer_table.asm"
 
 INCLUDE "data/hardcore/gen_trainer_data.asm"
 INCLUDE "data/hardcore/area_text.asm"
+INCLUDE "data/hardcore/world_text.asm"
 
 
 SECTION "Hardcore Story", ROMX

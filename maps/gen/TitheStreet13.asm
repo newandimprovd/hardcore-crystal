@@ -10,7 +10,28 @@ TitheStreet13Pickup:
 	itemball TM_ENDURE
 
 TitheStreet13Hermit:
-	jumptextfaceplayer TitheStreet13HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet13HermitText:
 	text "Shh. The trainers"
@@ -210,4 +231,15 @@ TitheStreet13_MapEvents:
 	object_event 11,  7, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer3, -1
 	object_event 17,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer4, -1
 	object_event 23,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer5, -1
+
+
+TitheStreet13HermitMid:
+	text_far HC_WE_Tithe_Mid_06
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheStreet13HermitLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

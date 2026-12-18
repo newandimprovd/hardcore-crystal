@@ -29,7 +29,28 @@ GroveBoutique2GreetText:
 	done
 
 GroveBoutique2Npc0Script:
-	jumptextfaceplayer GroveBoutique2Npc0Text
+	faceplayer
+	opentext
+	writetext GroveBoutique2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBoutique2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBoutique2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBoutique2Npc0Text:
 	text "We have no locks,"
@@ -53,4 +74,15 @@ GroveBoutique2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveBoutique2ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBoutique2Npc0Script, -1
+
+
+GroveBoutique2Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_08
+	text_far HC_WR_Grove_Mid_kid_03
+	text_end
+
+GroveBoutique2Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_15
+	text_far HC_WR_Grove_Late_kid_03
+	text_end
 

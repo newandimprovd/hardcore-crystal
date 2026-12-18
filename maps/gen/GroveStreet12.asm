@@ -13,7 +13,28 @@ GroveStreet12Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET12_HIDDEN
 
 GroveStreet12Hermit:
-	jumptextfaceplayer GroveStreet12HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet12HermitText:
 	text "The ancestors"
@@ -193,4 +214,15 @@ GroveStreet12_MapEvents:
 	object_event 20, 17, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer4, -1
 	object_event 14, 11, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer5, -1
 	object_event 14,  6, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet12Trainer6, -1
+
+
+GroveStreet12HermitMid:
+	text_far HC_WE_Grove_Mid_15
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet12HermitLate:
+	text_far HC_WE_Grove_Late_10
+	text_far HC_WR_Grove_Late_hermit_02
+	text_end
 

@@ -166,8 +166,24 @@ AxiomVault1Hermit0:
 .Done:
 	writetext AxiomVault1Hermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomVault1Hermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomVault1Hermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomVault1Hermit0NoRoomText
@@ -208,10 +224,12 @@ AxiomVault1Hermit0AfterText:
 	done
 
 AxiomVault1Hermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "Item rejected."
+	line "Reason: you."
+	para "Please adjust. I"
+	line "will hold it for"
+	para "you. The hold fee"
+	line "is a smile."
 	done
 
 AxiomVault1Hermit1:
@@ -239,8 +257,24 @@ AxiomVault1Hermit1:
 .Done:
 	writetext AxiomVault1Hermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomVault1Hermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomVault1Hermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomVault1Hermit1NoRoomText
@@ -280,10 +314,15 @@ AxiomVault1Hermit1AfterText:
 	done
 
 AxiomVault1Hermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "I cannot issue"
+	line "this to a full"
+	para "bag. It would"
+	line "violate nothing,"
+	para "but I will still"
+	line "stop. Return when"
+	para "your pack is"
+	line "lighter. I will be"
+	para "in the same pose."
 	done
 
 AxiomVault1BALL0:
@@ -319,4 +358,26 @@ AxiomVault1_MapEvents:
 	object_event 22,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL0, EVENT_GEN_AXIOM_VAULT1_BALL0
 	object_event 26, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL1, EVENT_GEN_AXIOM_VAULT1_BALL1
 	object_event 36, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomVault1BALL2, EVENT_GEN_AXIOM_VAULT1_BALL2
+
+
+AxiomVault1Hermit0AfterMid:
+	text_far HC_WE_Axiom_Mid_06
+	text_far HC_WR_Axiom_Mid_hermit_02
+	text_end
+
+AxiomVault1Hermit0AfterLate:
+	text_far HC_WE_Axiom_Late_05
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
+
+
+AxiomVault1Hermit1AfterMid:
+	text_far HC_WE_Axiom_Mid_12
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomVault1Hermit1AfterLate:
+	text_far HC_WE_Axiom_Late_06
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

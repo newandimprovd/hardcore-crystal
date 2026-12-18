@@ -10,7 +10,28 @@ LotusBendB13Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_BEND_B13_HIDDEN
 
 LotusBendB13Hermit:
-	jumptextfaceplayer LotusBendB13HermitText
+	faceplayer
+	opentext
+	writetext LotusBendB13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendB13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendB13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendB13HermitText:
 	text "The tide took my"
@@ -31,4 +52,15 @@ LotusBendB13_MapEvents:
 
 	def_object_events
 	object_event 11, 28, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
+
+
+LotusBendB13HermitMid:
+	text_far HC_WE_Lotus_Mid_07
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusBendB13HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

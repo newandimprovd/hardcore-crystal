@@ -12,7 +12,28 @@ LotusStreet9PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusStreet9PokecenterNpc0Script:
-	jumptextfaceplayer LotusStreet9PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext LotusStreet9PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet9PokecenterNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet9PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet9PokecenterNpc0Text:
 	text "I've been lying on"
@@ -36,4 +57,15 @@ LotusStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterNpc0Script, -1
+
+
+LotusStreet9PokecenterNpc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_05
+	text_far HC_WR_Lotus_Mid_lifeguard_01
+	text_end
+
+LotusStreet9PokecenterNpc0ScriptLate:
+	text_far HC_WE_Lotus_Late_07
+	text_far HC_WR_Lotus_Late_lifeguard_01
+	text_end
 

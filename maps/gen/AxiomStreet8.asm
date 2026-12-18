@@ -13,7 +13,28 @@ AxiomStreet8Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET8_HIDDEN
 
 AxiomStreet8Hermit:
-	jumptextfaceplayer AxiomStreet8HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet8HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet8HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet8HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet8HermitText:
 	text "This glade is not"
@@ -204,4 +225,15 @@ AxiomStreet8_MapEvents:
 	object_event 18, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet8Trainer4, -1
 	object_event 23, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet8Trainer5, -1
 	object_event 16, 14, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet8Trainer6, -1
+
+
+AxiomStreet8HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet8HermitLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

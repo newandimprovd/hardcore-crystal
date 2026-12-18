@@ -10,7 +10,28 @@ GroveStreet15Pickup:
 	itemball TM_RAIN_DANCE
 
 GroveStreet15Hermit:
-	jumptextfaceplayer GroveStreet15HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet15HermitText:
 	text "Have you tried not"
@@ -172,4 +193,15 @@ GroveStreet15_MapEvents:
 	object_event 23, 22, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet15Trainer4, -1
 	object_event 23, 27, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet15Trainer5, -1
 	object_event 29, 16, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet15Trainer6, -1
+
+
+GroveStreet15HermitMid:
+	text_far HC_WE_Grove_Mid_09
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet15HermitLate:
+	text_far HC_WE_Grove_Late_01
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

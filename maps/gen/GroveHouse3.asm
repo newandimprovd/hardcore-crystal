@@ -9,7 +9,28 @@ GroveHouse3_MapScripts:
 	def_callbacks
 
 GroveHouse3Npc0Script:
-	jumptextfaceplayer GroveHouse3Npc0Text
+	faceplayer
+	opentext
+	writetext GroveHouse3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse3Npc0Text:
 	text "I gave up my name"
@@ -21,7 +42,28 @@ GroveHouse3Npc0Text:
 	done
 
 GroveHouse3Npc1Script:
-	jumptextfaceplayer GroveHouse3Npc1Text
+	faceplayer
+	opentext
+	writetext GroveHouse3Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveHouse3Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveHouse3Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveHouse3Npc1Text:
 	text "I teach children"
@@ -45,4 +87,26 @@ GroveHouse3_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveHouse3Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveHouse3Npc1Script, -1
+
+
+GroveHouse3Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_07
+	text_far HC_WR_Grove_Mid_elder_02
+	text_end
+
+GroveHouse3Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_13
+	text_far HC_WR_Grove_Late_elder_02
+	text_end
+
+
+GroveHouse3Npc1ScriptMid:
+	text_far HC_WE_Grove_Mid_06
+	text_far HC_WR_Grove_Mid_kid_01
+	text_end
+
+GroveHouse3Npc1ScriptLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_kid_00
+	text_end
 

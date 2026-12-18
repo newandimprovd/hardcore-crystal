@@ -7,7 +7,27 @@ AxiomSpur14_MapScripts:
 	def_callbacks
 
 AxiomSpur14Sign:
-	jumptext AxiomSpur14SignText
+	opentext
+	writetext AxiomSpur14SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur14SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur14SignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur14SignText:
 	text "SIDE ROAD 7B."
@@ -23,7 +43,28 @@ AxiomSpur14Hidden:
 	hiddenitem ELIXER, EVENT_GEN_AXIOM_SPUR14_HIDDEN
 
 AxiomSpur14Hermit:
-	jumptextfaceplayer AxiomSpur14HermitText
+	faceplayer
+	opentext
+	writetext AxiomSpur14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur14HermitText:
 	text "Don't speak"
@@ -45,4 +86,24 @@ AxiomSpur14_MapEvents:
 	def_object_events
 	object_event 27, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomSpur14Spur, EVENT_GEN_AXIOM_SPUR14_Spur
 	object_event 19, 16, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomSpur14Hermit, -1
+
+
+AxiomSpur14HermitMid:
+	text_far HC_WE_Axiom_Mid_07
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomSpur14HermitLate:
+	text_far HC_WE_Axiom_Late_04
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
+
+
+AxiomSpur14SignMid:
+	text_far HC_WS_Axiom_Mid_02
+	text_end
+
+AxiomSpur14SignLate:
+	text_far HC_WS_Axiom_Late_05
+	text_end
 

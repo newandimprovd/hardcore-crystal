@@ -10,7 +10,28 @@ GroveBendA2Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_A2_HIDDEN
 
 GroveBendA2Hermit:
-	jumptextfaceplayer GroveBendA2HermitText
+	faceplayer
+	opentext
+	writetext GroveBendA2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveBendA2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveBendA2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveBendA2HermitText:
 	text "Nobody is in"
@@ -34,4 +55,15 @@ GroveBendA2_MapEvents:
 
 	def_object_events
 	object_event 19, 17, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendA2Hermit, -1
+
+
+GroveBendA2HermitMid:
+	text_far HC_WE_Grove_Mid_05
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveBendA2HermitLate:
+	text_far HC_WE_Grove_Late_13
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

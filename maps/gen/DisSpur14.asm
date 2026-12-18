@@ -7,7 +7,20 @@ DisSpur14_MapScripts:
 	def_callbacks
 
 DisSpur14Sign:
-	jumptext DisSpur14SignText
+	opentext
+	writetext DisSpur14SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur14SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur14SignText:
 	text "LOWER CITY ANNEX."
@@ -20,7 +33,21 @@ DisSpur14Spur:
 	itemball BIG_PEARL
 
 DisSpur14Hermit:
-	jumptextfaceplayer DisSpur14HermitText
+	faceplayer
+	opentext
+	writetext DisSpur14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur14HermitText:
 	text "I'm not dead. I'm"
@@ -42,4 +69,15 @@ DisSpur14_MapEvents:
 	def_object_events
 	object_event  8,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur14Spur, EVENT_GEN_DIS_SPUR14_Spur
 	object_event  7, 11, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisSpur14Hermit, -1
+
+
+DisSpur14HermitLate:
+	text_far HC_WE_Dis_Late_08
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
+
+
+DisSpur14SignLate:
+	text_far HC_WS_Dis_Late_00
+	text_end
 

@@ -7,7 +7,27 @@ TithePlaza7_MapScripts:
 	def_callbacks
 
 TithePlaza7Fountain0:
-	jumptext TithePlaza7Fountain0Text
+	opentext
+	writetext TithePlaza7Fountain0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Fountain0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Fountain0Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Fountain0Text:
 	text "SPOUTIFF FOUNTAIN."
@@ -20,7 +40,28 @@ TithePlaza7Fountain0Text:
 	done
 
 TithePlaza7DebateA:
-	jumptextfaceplayer TithePlaza7DebateAText
+	faceplayer
+	opentext
+	writetext TithePlaza7DebateAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7DebateAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7DebateALate
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7DebateAText:
 	text "Heaven is a queue."
@@ -30,7 +71,28 @@ TithePlaza7DebateAText:
 	done
 
 TithePlaza7DebateB:
-	jumptextfaceplayer TithePlaza7DebateBText
+	faceplayer
+	opentext
+	writetext TithePlaza7DebateBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7DebateBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7DebateBLate
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7DebateBText:
 	text "Heaven is a queue"
@@ -55,8 +117,24 @@ TithePlaza7Giver:
 .Done:
 	writetext TithePlaza7GiverAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TithePlaza7GiverAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7GiverAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TithePlaza7GiverNoRoomText
@@ -85,12 +163,35 @@ TithePlaza7GiverAfterText:
 
 TithePlaza7GiverNoRoomText:
 	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
+	line "Even the Parish"
+	para "rations less. No"
+	line "hurry. Time here"
+	para "is a rumor."
 	done
 
 TithePlaza7Persona0:
-	jumptextfaceplayer TithePlaza7Persona0Text
+	faceplayer
+	opentext
+	writetext TithePlaza7Persona0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Persona0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Persona0Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Persona0Text:
 	text "SISTER AGNES: The"
@@ -104,7 +205,28 @@ TithePlaza7Persona0Text:
 	done
 
 TithePlaza7Persona1:
-	jumptextfaceplayer TithePlaza7Persona1Text
+	faceplayer
+	opentext
+	writetext TithePlaza7Persona1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Persona1Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Persona1Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Persona1Text:
 	text "BROTHER ANSELM: If"
@@ -116,7 +238,28 @@ TithePlaza7Persona1Text:
 	done
 
 TithePlaza7Persona4:
-	jumptextfaceplayer TithePlaza7Persona4Text
+	faceplayer
+	opentext
+	writetext TithePlaza7Persona4Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Persona4Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Persona4Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Persona4Text:
 	text "WIDOW MARSH: I am"
@@ -129,7 +272,28 @@ TithePlaza7Persona4Text:
 	done
 
 TithePlaza7Persona5:
-	jumptextfaceplayer TithePlaza7Persona5Text
+	faceplayer
+	opentext
+	writetext TithePlaza7Persona5Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Persona5Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Persona5Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Persona5Text:
 	text "LITTLE TOBY: When"
@@ -142,7 +306,28 @@ TithePlaza7Persona5Text:
 	done
 
 TithePlaza7Persona6:
-	jumptextfaceplayer TithePlaza7Persona6Text
+	faceplayer
+	opentext
+	writetext TithePlaza7Persona6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Persona6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Persona6Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Persona6Text:
 	text "DEACON THEO:"
@@ -155,7 +340,28 @@ TithePlaza7Persona6Text:
 	done
 
 TithePlaza7Townie6:
-	jumptextfaceplayer TithePlaza7Townie6Text
+	faceplayer
+	opentext
+	writetext TithePlaza7Townie6Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Townie6Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Townie6Late
+	waitbutton
+	closetext
+	end
+
 
 TithePlaza7Townie6Text:
 	text "Prices went up"
@@ -195,4 +401,102 @@ TithePlaza7_MapEvents:
 	object_event 46, 29, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona5, -1
 	object_event  6, 17, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona6, -1
 	object_event  8,  7, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Townie6, -1
+
+
+TithePlaza7DebateAMid:
+	text_far HC_WE_Tithe_Mid_08
+	text_far HC_WR_Tithe_Mid_clergy_03
+	text_end
+
+TithePlaza7DebateALate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_clergy_01
+	text_end
+
+
+TithePlaza7DebateBMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_clergy_01
+	text_end
+
+TithePlaza7DebateBLate:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_clergy_03
+	text_end
+
+
+TithePlaza7Persona0Mid:
+	text_far HC_WE_Tithe_Mid_05
+	text_end
+
+TithePlaza7Persona0Late:
+	text_far HC_WE_Tithe_Late_06
+	text_end
+
+
+TithePlaza7Persona1Mid:
+	text_far HC_WE_Tithe_Mid_06
+	text_end
+
+TithePlaza7Persona1Late:
+	text_far HC_WE_Tithe_Late_12
+	text_end
+
+
+TithePlaza7Persona4Mid:
+	text_far HC_WE_Tithe_Mid_00
+	text_end
+
+TithePlaza7Persona4Late:
+	text_far HC_WE_Tithe_Late_14
+	text_end
+
+
+TithePlaza7Persona5Mid:
+	text_far HC_WE_Tithe_Mid_03
+	text_end
+
+TithePlaza7Persona5Late:
+	text_far HC_WE_Tithe_Late_08
+	text_end
+
+
+TithePlaza7Persona6Mid:
+	text_far HC_WE_Tithe_Mid_01
+	text_end
+
+TithePlaza7Persona6Late:
+	text_far HC_WE_Tithe_Late_02
+	text_end
+
+
+TithePlaza7Townie6Mid:
+	text_far HC_WE_Tithe_Mid_04
+	text_far HC_WR_Tithe_Mid_cop_02
+	text_end
+
+TithePlaza7Townie6Late:
+	text_far HC_WE_Tithe_Late_04
+	text_far HC_WR_Tithe_Late_cop_03
+	text_end
+
+
+TithePlaza7GiverAfterMid:
+	text_far HC_WE_Tithe_Mid_11
+	text_far HC_WR_Tithe_Mid_clergy_02
+	text_end
+
+TithePlaza7GiverAfterLate:
+	text_far HC_WE_Tithe_Late_13
+	text_far HC_WR_Tithe_Late_clergy_02
+	text_end
+
+
+TithePlaza7Fountain0Mid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TithePlaza7Fountain0Late:
+	text_far HC_WS_Tithe_Late_04
+	text_end
 

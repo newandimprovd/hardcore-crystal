@@ -12,7 +12,28 @@ LotusPokecenter1NurseScript:
 	jumpstd PokecenterNurseScript
 
 LotusPokecenter1Npc0Script:
-	jumptextfaceplayer LotusPokecenter1Npc0Text
+	faceplayer
+	opentext
+	writetext LotusPokecenter1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPokecenter1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPokecenter1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusPokecenter1Npc0Text:
 	text "Don't read the"
@@ -35,4 +56,15 @@ LotusPokecenter1_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter1NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter1Npc0Script, -1
+
+
+LotusPokecenter1Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_lifeguard_03
+	text_end
+
+LotusPokecenter1Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_06
+	text_far HC_WR_Lotus_Late_lifeguard_00
+	text_end
 

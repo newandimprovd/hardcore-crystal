@@ -128,8 +128,24 @@ TitheOssuaryHermit0:
 .Done:
 	writetext TitheOssuaryHermit0AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheOssuaryHermit0AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheOssuaryHermit0AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheOssuaryHermit0NoRoomText
@@ -169,10 +185,14 @@ TitheOssuaryHermit0AfterText:
 	done
 
 TitheOssuaryHermit0NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "You can't carry"
+	line "another thing. The"
+	para "Overlap would take"
+	line "it, but I"
+	para "wouldn't. I'll"
+	line "hold it till the"
+	para "bells change."
+	line "Either hour."
 	done
 
 TitheOssuaryHermit1:
@@ -200,8 +220,24 @@ TitheOssuaryHermit1:
 .Done:
 	writetext TitheOssuaryHermit1AfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext TitheOssuaryHermit1AfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheOssuaryHermit1AfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext TitheOssuaryHermit1NoRoomText
@@ -244,10 +280,13 @@ TitheOssuaryHermit1AfterText:
 	done
 
 TitheOssuaryHermit1NoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I."
-	line "That is what I do."
+	text "No room in that"
+	line "bag. The zones got"
+	para "smaller. It will"
+	line "keep. Things keep"
+	para "here. Or they"
+	line "don't. Come back"
+	para "and see."
 	done
 
 TitheOssuaryBALL0:
@@ -257,7 +296,27 @@ TitheOssuaryBALL1:
 	itemball HYPER_POTION
 
 TitheOssuarySign:
-	jumptext TitheOssuarySignText
+	opentext
+	writetext TitheOssuarySignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheOssuarySignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheOssuarySignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheOssuarySignText:
 	text "THE OSSUARY. Bones"
@@ -265,7 +324,27 @@ TitheOssuarySignText:
 	done
 
 TitheOssuaryPlaque:
-	jumptext TitheOssuaryPlaqueText
+	opentext
+	writetext TitheOssuaryPlaqueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheOssuaryPlaqueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheOssuaryPlaqueLate
+	waitbutton
+	closetext
+	end
+
 
 TitheOssuaryPlaqueText:
 	text "Each skull carries"
@@ -303,4 +382,44 @@ TitheOssuary_MapEvents:
 	object_event 42, 16, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheOssuaryHermit1, -1
 	object_event 34, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheOssuaryBALL0, EVENT_GEN_TITHE_OSSUARY_BALL0
 	object_event 27, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheOssuaryBALL1, EVENT_GEN_TITHE_OSSUARY_BALL1
+
+
+TitheOssuaryHermit0AfterMid:
+	text_far HC_WE_Tithe_Mid_13
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheOssuaryHermit0AfterLate:
+	text_far HC_WE_Tithe_Late_08
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
+
+
+TitheOssuaryHermit1AfterMid:
+	text_far HC_WE_Tithe_Mid_12
+	text_far HC_WR_Tithe_Mid_hermit_00
+	text_end
+
+TitheOssuaryHermit1AfterLate:
+	text_far HC_WE_Tithe_Late_11
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
+
+
+TitheOssuarySignMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TitheOssuarySignLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
+
+
+TitheOssuaryPlaqueMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TitheOssuaryPlaqueLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
 

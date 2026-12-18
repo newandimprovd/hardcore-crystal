@@ -8,7 +8,28 @@ GroveStreet11Home1_MapScripts:
 	def_callbacks
 
 GroveStreet11Home1Npc0Script:
-	jumptextfaceplayer GroveStreet11Home1Npc0Text
+	faceplayer
+	opentext
+	writetext GroveStreet11Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet11Home1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet11Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet11Home1Npc0Text:
 	text "We hold no private"
@@ -32,4 +53,15 @@ GroveStreet11Home1_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet11Home1Npc0Script, -1
+
+
+GroveStreet11Home1Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_12
+	text_far HC_WR_Grove_Mid_elder_01
+	text_end
+
+GroveStreet11Home1Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_01
+	text_far HC_WR_Grove_Late_elder_01
+	text_end
 

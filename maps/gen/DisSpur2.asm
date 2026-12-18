@@ -7,7 +7,20 @@ DisSpur2_MapScripts:
 	def_callbacks
 
 DisSpur2Sign:
-	jumptext DisSpur2SignText
+	opentext
+	writetext DisSpur2SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur2SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur2SignText:
 	text "He who goes in"
@@ -24,7 +37,21 @@ DisSpur2Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_SPUR2_HIDDEN
 
 DisSpur2Hermit:
-	jumptextfaceplayer DisSpur2HermitText
+	faceplayer
+	opentext
+	writetext DisSpur2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur2HermitText:
 	text "The demons are"
@@ -50,4 +77,15 @@ DisSpur2_MapEvents:
 	def_object_events
 	object_event 27, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur2Spur, EVENT_GEN_DIS_SPUR2_Spur
 	object_event 22, 14, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisSpur2Hermit, -1
+
+
+DisSpur2HermitLate:
+	text_far HC_WE_Dis_Late_05
+	text_far HC_WR_Dis_Late_hermit_00
+	text_end
+
+
+DisSpur2SignLate:
+	text_far HC_WS_Dis_Late_00
+	text_end
 

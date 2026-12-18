@@ -7,7 +7,27 @@ LotusSpur15_MapScripts:
 	def_callbacks
 
 LotusSpur15Sign:
-	jumptext LotusSpur15SignText
+	opentext
+	writetext LotusSpur15SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur15SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur15SignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur15SignText:
 	text "This sign used to"
@@ -23,7 +43,28 @@ LotusSpur15Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_SPUR15_HIDDEN
 
 LotusSpur15Hermit:
-	jumptextfaceplayer LotusSpur15HermitText
+	faceplayer
+	opentext
+	writetext LotusSpur15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur15HermitText:
 	text "I keep a journal."
@@ -48,4 +89,24 @@ LotusSpur15_MapEvents:
 	def_object_events
 	object_event 11,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusSpur15Spur, EVENT_GEN_LOTUS_SPUR15_Spur
 	object_event  8,  8, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusSpur15Hermit, -1
+
+
+LotusSpur15HermitMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusSpur15HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
+
+
+LotusSpur15SignMid:
+	text_far HC_WS_Lotus_Mid_00
+	text_end
+
+LotusSpur15SignLate:
+	text_far HC_WS_Lotus_Late_01
+	text_end
 

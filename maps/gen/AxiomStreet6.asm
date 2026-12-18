@@ -49,7 +49,28 @@ AxiomStreet6Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET6_HIDDEN
 
 AxiomStreet6Hermit:
-	jumptextfaceplayer AxiomStreet6HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet6HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet6HermitText:
 	text "Love is a clerical"
@@ -258,4 +279,15 @@ AxiomStreet6_MapEvents:
 	object_event 18, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet6Trainer4, -1
 	object_event 12, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet6Trainer5, -1
 	object_event 17, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet6Trainer6, -1
+
+
+AxiomStreet6HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet6HermitLate:
+	text_far HC_WE_Axiom_Late_03
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

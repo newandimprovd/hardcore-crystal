@@ -10,7 +10,28 @@ TitheRectory_MapScripts:
 	def_callbacks
 
 TitheRectoryNpc0Script:
-	jumptextfaceplayer TitheRectoryNpc0Text
+	faceplayer
+	opentext
+	writetext TitheRectoryNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheRectoryNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRectoryNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheRectoryNpc0Text:
 	text "Monsignor here."
@@ -24,7 +45,28 @@ TitheRectoryNpc0Text:
 	done
 
 TitheRectoryNpc1Script:
-	jumptextfaceplayer TitheRectoryNpc1Text
+	faceplayer
+	opentext
+	writetext TitheRectoryNpc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheRectoryNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRectoryNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheRectoryNpc1Text:
 	text "Father is at"
@@ -38,7 +80,28 @@ TitheRectoryNpc1Text:
 	done
 
 TitheRectoryNpc2Script:
-	jumptextfaceplayer TitheRectoryNpc2Text
+	faceplayer
+	opentext
+	writetext TitheRectoryNpc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheRectoryNpc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheRectoryNpc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheRectoryNpc2Text:
 	text "I joined to help"
@@ -66,4 +129,37 @@ TitheRectory_MapEvents:
 	object_event  5,  2, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheRectoryNpc0Script, -1
 	object_event  9,  3, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheRectoryNpc1Script, -1
 	object_event  9,  9, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheRectoryNpc2Script, -1
+
+
+TitheRectoryNpc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WR_Tithe_Mid_beggar_03
+	text_end
+
+TitheRectoryNpc0ScriptLate:
+	text_far HC_WE_Tithe_Late_07
+	text_far HC_WR_Tithe_Late_beggar_01
+	text_end
+
+
+TitheRectoryNpc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_05
+	text_far HC_WR_Tithe_Mid_choir_02
+	text_end
+
+TitheRectoryNpc1ScriptLate:
+	text_far HC_WE_Tithe_Late_06
+	text_far HC_WR_Tithe_Late_choir_00
+	text_end
+
+
+TitheRectoryNpc2ScriptMid:
+	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_beggar_02
+	text_end
+
+TitheRectoryNpc2ScriptLate:
+	text_far HC_WE_Tithe_Late_04
+	text_far HC_WR_Tithe_Late_beggar_00
+	text_end
 

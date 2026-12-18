@@ -10,7 +10,28 @@ GroveStreet8Pickup:
 	itemball ETHER
 
 GroveStreet8Hermit:
-	jumptextfaceplayer GroveStreet8HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet8HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet8HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet8HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet8HermitText:
 	text "There is no"
@@ -173,4 +194,15 @@ GroveStreet8_MapEvents:
 	object_event 19, 20, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer3, -1
 	object_event 12, 14, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer4, -1
 	object_event 17, 14, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer5, -1
+
+
+GroveStreet8HermitMid:
+	text_far HC_WE_Grove_Mid_02
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveStreet8HermitLate:
+	text_far HC_WE_Grove_Late_09
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

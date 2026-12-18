@@ -7,7 +7,27 @@ LotusSpur12_MapScripts:
 	def_callbacks
 
 LotusSpur12Sign:
-	jumptext LotusSpur12SignText
+	opentext
+	writetext LotusSpur12SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur12SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur12SignLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur12SignText:
 	text "SHORTCUT TO WHERE"
@@ -23,7 +43,28 @@ LotusSpur12Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_SPUR12_HIDDEN
 
 LotusSpur12Hermit:
-	jumptextfaceplayer LotusSpur12HermitText
+	faceplayer
+	opentext
+	writetext LotusSpur12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur12HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur12HermitText:
 	text "I gave up ambition"
@@ -46,4 +87,24 @@ LotusSpur12_MapEvents:
 	def_object_events
 	object_event 27,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusSpur12Spur, EVENT_GEN_LOTUS_SPUR12_Spur
 	object_event 25, 12, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusSpur12Hermit, -1
+
+
+LotusSpur12HermitMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusSpur12HermitLate:
+	text_far HC_WE_Lotus_Late_05
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
+
+
+LotusSpur12SignMid:
+	text_far HC_WS_Lotus_Mid_05
+	text_end
+
+LotusSpur12SignLate:
+	text_far HC_WS_Lotus_Late_04
+	text_end
 

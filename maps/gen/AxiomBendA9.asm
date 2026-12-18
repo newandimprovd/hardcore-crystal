@@ -10,7 +10,28 @@ AxiomBendA9Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_BEND_A9_HIDDEN
 
 AxiomBendA9Hermit:
-	jumptextfaceplayer AxiomBendA9HermitText
+	faceplayer
+	opentext
+	writetext AxiomBendA9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomBendA9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomBendA9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomBendA9HermitText:
 	text "A bot asked me for"
@@ -32,4 +53,15 @@ AxiomBendA9_MapEvents:
 
 	def_object_events
 	object_event 15, 18, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA9Hermit, -1
+
+
+AxiomBendA9HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomBendA9HermitLate:
+	text_far HC_WE_Axiom_Late_06
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

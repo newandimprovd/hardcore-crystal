@@ -1,6 +1,7 @@
 """The huts of alpha 3.3: a house in a glade of a street (areas/trail.py glade kind "hut"), with a small room behind its door and one person in it who
 hands over an item the first time and talks afterwards.  Built like a house interior (areas/layout.py) so the room is the same House1 map."""
 from .layout import FACE, MapDef, blk, hub
+from . import utility_lines
 from .text import Text
 
 
@@ -21,7 +22,7 @@ def hut_interior(g, w, name, outer_warp, landmark, sprite_pal, speech, after, it
         f".NoRoom:\n\twritetext {label}NoRoomText\n\twaitbutton\n\tclosetext\n\tend\n")
     m.scripts.append(Text(speech).emit(f"{label}Text"))
     m.scripts.append(Text(after).emit(f"{label}AfterText"))
-    m.scripts.append(Text("Your bag is full. Come back with a free hand. I'll be here. I'm always here.").emit(f"{label}NoRoomText"))
+    m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     sp, pal = sprite_pal
     m.obj(2, 3, sp, FACE["DOWN"], label, pal=pal)
     g.add(m)

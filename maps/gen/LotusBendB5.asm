@@ -10,7 +10,28 @@ LotusBendB5Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_BEND_B5_HIDDEN
 
 LotusBendB5Hermit:
-	jumptextfaceplayer LotusBendB5HermitText
+	faceplayer
+	opentext
+	writetext LotusBendB5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendB5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendB5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendB5HermitText:
 	text "My yacht is a deck"
@@ -30,4 +51,15 @@ LotusBendB5_MapEvents:
 
 	def_object_events
 	object_event  4, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
+
+
+LotusBendB5HermitMid:
+	text_far HC_WE_Lotus_Mid_04
+	text_far HC_WR_Lotus_Mid_hermit_01
+	text_end
+
+LotusBendB5HermitLate:
+	text_far HC_WE_Lotus_Late_08
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

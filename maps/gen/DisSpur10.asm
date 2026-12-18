@@ -7,7 +7,20 @@ DisSpur10_MapScripts:
 	def_callbacks
 
 DisSpur10Sign:
-	jumptext DisSpur10SignText
+	opentext
+	writetext DisSpur10SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur10SignLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur10SignText:
 	text "Do not apologize"
@@ -23,7 +36,21 @@ DisSpur10Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_DIS_SPUR10_HIDDEN
 
 DisSpur10Hermit:
-	jumptextfaceplayer DisSpur10HermitText
+	faceplayer
+	opentext
+	writetext DisSpur10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisSpur10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisSpur10HermitText:
 	text "Be careful. The"
@@ -46,4 +73,15 @@ DisSpur10_MapEvents:
 	def_object_events
 	object_event 13,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisSpur10Spur, EVENT_GEN_DIS_SPUR10_Spur
 	object_event 10,  5, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisSpur10Hermit, -1
+
+
+DisSpur10HermitLate:
+	text_far HC_WE_Dis_Late_01
+	text_far HC_WR_Dis_Late_hermit_02
+	text_end
+
+
+DisSpur10SignLate:
+	text_far HC_WS_Dis_Late_04
+	text_end
 

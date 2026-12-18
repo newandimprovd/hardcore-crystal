@@ -9,7 +9,28 @@ AxiomHouse3_MapScripts:
 	def_callbacks
 
 AxiomHouse3Npc0Script:
-	jumptextfaceplayer AxiomHouse3Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomHouse3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse3Npc0Text:
 	text "This apartment was"
@@ -20,7 +41,28 @@ AxiomHouse3Npc0Text:
 	done
 
 AxiomHouse3Npc1Script:
-	jumptextfaceplayer AxiomHouse3Npc1Text
+	faceplayer
+	opentext
+	writetext AxiomHouse3Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomHouse3Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomHouse3Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomHouse3Npc1Text:
 	text "I keep a pet rock."
@@ -46,4 +88,26 @@ AxiomHouse3_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomHouse3Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomHouse3Npc1Script, -1
+
+
+AxiomHouse3Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_02
+	text_far HC_WR_Axiom_Mid_serf_03
+	text_end
+
+AxiomHouse3Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_serf_03
+	text_end
+
+
+AxiomHouse3Npc1ScriptMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_matchmaker_00
+	text_end
+
+AxiomHouse3Npc1ScriptLate:
+	text_far HC_WE_Axiom_Late_09
+	text_far HC_WR_Axiom_Late_matchmaker_00
+	text_end
 

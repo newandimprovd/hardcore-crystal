@@ -18,7 +18,28 @@ TitheStreet11Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_STREET11_HIDDEN
 
 TitheStreet11Hermit:
-	jumptextfaceplayer TitheStreet11HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet11HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet11HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet11HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet11HermitText:
 	text "I used to audit"
@@ -249,4 +270,15 @@ TitheStreet11_MapEvents:
 	object_event  4, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer4, -1
 	object_event  4, 14, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer5, -1
 	object_event  9, 14, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer6, -1
+
+
+TitheStreet11HermitMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet11HermitLate:
+	text_far HC_WE_Tithe_Late_01
+	text_far HC_WR_Tithe_Late_hermit_03
+	text_end
 

@@ -10,7 +10,28 @@ TitheBendB3Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B3_HIDDEN
 
 TitheBendB3Hermit:
-	jumptextfaceplayer TitheBendB3HermitText
+	faceplayer
+	opentext
+	writetext TitheBendB3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendB3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendB3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendB3HermitText:
 	text "The pigeons here"
@@ -31,4 +52,15 @@ TitheBendB3_MapEvents:
 
 	def_object_events
 	object_event 10, 16, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+
+
+TitheBendB3HermitMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_hermit_03
+	text_end
+
+TitheBendB3HermitLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
 

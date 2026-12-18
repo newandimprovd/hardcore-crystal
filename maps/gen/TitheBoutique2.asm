@@ -30,7 +30,28 @@ TitheBoutique2GreetText:
 	done
 
 TitheBoutique2Npc0Script:
-	jumptextfaceplayer TitheBoutique2Npc0Text
+	faceplayer
+	opentext
+	writetext TitheBoutique2Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBoutique2Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBoutique2Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBoutique2Npc0Text:
 	text "I own this whole"
@@ -55,4 +76,15 @@ TitheBoutique2_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBoutique2ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBoutique2Npc0Script, -1
+
+
+TitheBoutique2Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_04
+	text_far HC_WR_Tithe_Mid_choir_00
+	text_end
+
+TitheBoutique2Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_choir_01
+	text_end
 

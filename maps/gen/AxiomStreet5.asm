@@ -13,7 +13,28 @@ AxiomStreet5Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET5_HIDDEN
 
 AxiomStreet5Hermit:
-	jumptextfaceplayer AxiomStreet5HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet5HermitText:
 	text "I fell in love"
@@ -243,4 +264,15 @@ AxiomStreet5_MapEvents:
 	object_event 21, 26, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer4, -1
 	object_event 15, 20, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer5, -1
 	object_event 10, 14, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer6, -1
+
+
+AxiomStreet5HermitMid:
+	text_far HC_WE_Axiom_Mid_00
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet5HermitLate:
+	text_far HC_WE_Axiom_Late_02
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

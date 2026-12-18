@@ -15,7 +15,28 @@ LotusMart7ClerkScript:
 	end
 
 LotusMart7Npc0Script:
-	jumptextfaceplayer LotusMart7Npc0Text
+	faceplayer
+	opentext
+	writetext LotusMart7Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusMart7Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusMart7Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusMart7Npc0Text:
 	text "I used to hate my"
@@ -39,4 +60,15 @@ LotusMart7_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusMart7ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusMart7Npc0Script, -1
+
+
+LotusMart7Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_03
+	text_far HC_WR_Lotus_Mid_tourist_02
+	text_end
+
+LotusMart7Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_15
+	text_far HC_WR_Lotus_Late_tourist_01
+	text_end
 

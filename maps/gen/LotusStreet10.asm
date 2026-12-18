@@ -13,7 +13,28 @@ LotusStreet10Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_STREET10_HIDDEN
 
 LotusStreet10Hermit:
-	jumptextfaceplayer LotusStreet10HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet10HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet10HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet10HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet10HermitText:
 	text "They say a"
@@ -188,4 +209,15 @@ LotusStreet10_MapEvents:
 	object_event 21, 20, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet10Trainer4, -1
 	object_event 14, 14, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet10Trainer5, -1
 	object_event 19, 14, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet10Trainer6, -1
+
+
+LotusStreet10HermitMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet10HermitLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_hermit_00
+	text_end
 

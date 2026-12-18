@@ -15,7 +15,28 @@ GroveMart3ClerkScript:
 	end
 
 GroveMart3Npc0Script:
-	jumptextfaceplayer GroveMart3Npc0Text
+	faceplayer
+	opentext
+	writetext GroveMart3Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveMart3Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveMart3Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveMart3Npc0Text:
 	text "Take what you"
@@ -39,4 +60,15 @@ GroveMart3_MapEvents:
 	def_object_events
 	object_event  1,  3, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveMart3ClerkScript, -1
 	object_event  7,  6, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveMart3Npc0Script, -1
+
+
+GroveMart3Npc0ScriptMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_hippie_02
+	text_end
+
+GroveMart3Npc0ScriptLate:
+	text_far HC_WE_Grove_Late_05
+	text_far HC_WR_Grove_Late_hippie_01
+	text_end
 

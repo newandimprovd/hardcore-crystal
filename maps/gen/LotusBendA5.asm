@@ -10,7 +10,28 @@ LotusBendA5Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A5_HIDDEN
 
 LotusBendA5Hermit:
-	jumptextfaceplayer LotusBendA5HermitText
+	faceplayer
+	opentext
+	writetext LotusBendA5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendA5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendA5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendA5HermitText:
 	text "The cocktails here"
@@ -33,4 +54,15 @@ LotusBendA5_MapEvents:
 
 	def_object_events
 	object_event 15, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
+
+
+LotusBendA5HermitMid:
+	text_far HC_WE_Lotus_Mid_07
+	text_far HC_WR_Lotus_Mid_hermit_00
+	text_end
+
+LotusBendA5HermitLate:
+	text_far HC_WE_Lotus_Late_15
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

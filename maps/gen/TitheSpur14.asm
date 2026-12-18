@@ -7,7 +7,27 @@ TitheSpur14_MapScripts:
 	def_callbacks
 
 TitheSpur14Sign:
-	jumptext TitheSpur14SignText
+	opentext
+	writetext TitheSpur14SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur14SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur14SignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur14SignText:
 	text "This path was"
@@ -25,7 +45,28 @@ TitheSpur14Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_SPUR14_HIDDEN
 
 TitheSpur14Hermit:
-	jumptextfaceplayer TitheSpur14HermitText
+	faceplayer
+	opentext
+	writetext TitheSpur14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheSpur14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheSpur14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheSpur14HermitText:
 	text "The Church says"
@@ -51,4 +92,24 @@ TitheSpur14_MapEvents:
 	def_object_events
 	object_event 27, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheSpur14Spur, EVENT_GEN_TITHE_SPUR14_Spur
 	object_event 11, 15, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheSpur14Hermit, -1
+
+
+TitheSpur14HermitMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheSpur14HermitLate:
+	text_far HC_WE_Tithe_Late_12
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
+
+
+TitheSpur14SignMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TitheSpur14SignLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
 

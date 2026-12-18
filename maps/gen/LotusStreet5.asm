@@ -13,7 +13,28 @@ LotusStreet5Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET5_HIDDEN
 
 LotusStreet5Hermit:
-	jumptextfaceplayer LotusStreet5HermitText
+	faceplayer
+	opentext
+	writetext LotusStreet5HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet5HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet5HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusStreet5HermitText:
 	text "I speak with the"
@@ -218,4 +239,15 @@ LotusStreet5_MapEvents:
 	object_event 23,  2, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer4, -1
 	object_event 29,  8, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer5, -1
 	object_event 29, 13, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet5Trainer6, -1
+
+
+LotusStreet5HermitMid:
+	text_far HC_WE_Lotus_Mid_01
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusStreet5HermitLate:
+	text_far HC_WE_Lotus_Late_09
+	text_far HC_WR_Lotus_Late_hermit_03
+	text_end
 

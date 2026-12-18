@@ -18,7 +18,27 @@ PurgThreshold_MapScripts:
 	callback MAPCALLBACK_OBJECTS, PurgThresholdRival4RivalScriptAppear
 
 PurgThresholdSealedScript:
-	jumptext PurgThresholdSealedText
+	opentext
+	writetext PurgThresholdSealedText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdSealedScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdSealedScriptLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdSealedText:
 	text "The mouth in the"
@@ -81,8 +101,24 @@ PurgThresholdSteiner3DuelScript:
 .After:
 	writetext PurgThresholdSteiner3DuelScriptAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext PurgThresholdSteiner3DuelScriptAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdSteiner3DuelScriptAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext PurgThresholdSteiner3DuelScriptNoText
@@ -203,18 +239,20 @@ PurgThresholdSteiner3DuelScriptMoreText2:
 	done
 
 PurgThresholdSteiner3DuelScriptNoText:
-	text "Another day. I"
-	line "will be here. The"
-	para "road will wait"
-	line "too. The road has"
-	para "nothing else to"
-	line "do."
+	text "Walk on. The dark"
+	line "isn't going"
+	para "anywhere. Come"
+	line "back with a"
+	para "lantern."
 	done
 
 PurgThresholdSteiner3DuelScriptNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "No room in your"
+	line "pack. The stuck"
+	para "have kept less."
+	line "Drop something."
+	para "The cave will use"
+	line "it."
 	done
 
 PurgThresholdQadiDuelScript:
@@ -244,8 +282,24 @@ PurgThresholdQadiDuelScript:
 .After:
 	writetext PurgThresholdQadiDuelScriptAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext PurgThresholdQadiDuelScriptAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdQadiDuelScriptAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .No:
 	writetext PurgThresholdQadiDuelScriptNoText
@@ -413,18 +467,18 @@ PurgThresholdQadiDuelScriptMoreText3:
 	done
 
 PurgThresholdQadiDuelScriptNoText:
-	text "Another day. I"
-	line "will be here. The"
-	para "road will wait"
-	line "too. The road has"
-	para "nothing else to"
-	line "do."
+	text "Not now? Fine."
+	line "I'll keep the"
+	para "ghosts company."
 	done
 
 PurgThresholdQadiDuelScriptNoRoomText:
-	text "Your bag is full."
-	line "The prize will"
-	para "wait. So will I."
+	text "Full bag. Lose"
+	line "something. The"
+	para "dark takes"
+	line "anything. Drop"
+	para "something. The"
+	line "cave will use it."
 	done
 
 PurgThresholdRival4RivalScript:
@@ -494,7 +548,28 @@ PurgThresholdRival4RivalScriptAppear:
 	endcallback
 
 PurgThresholdNpc0Script:
-	jumptextfaceplayer PurgThresholdNpc0ScriptText
+	faceplayer
+	opentext
+	writetext PurgThresholdNpc0ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdNpc0ScriptText:
 	text "I came here to be"
@@ -506,7 +581,28 @@ PurgThresholdNpc0ScriptText:
 	done
 
 PurgThresholdNpc1Script:
-	jumptextfaceplayer PurgThresholdNpc1ScriptText
+	faceplayer
+	opentext
+	writetext PurgThresholdNpc1ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdNpc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdNpc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdNpc1ScriptText:
 	text "My cousin Dale is"
@@ -519,7 +615,28 @@ PurgThresholdNpc1ScriptText:
 	done
 
 PurgThresholdNpc2Script:
-	jumptextfaceplayer PurgThresholdNpc2ScriptText
+	faceplayer
+	opentext
+	writetext PurgThresholdNpc2ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdNpc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdNpc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdNpc2ScriptText:
 	text "Everybody in this"
@@ -532,7 +649,28 @@ PurgThresholdNpc2ScriptText:
 	done
 
 PurgThresholdNpc3Script:
-	jumptextfaceplayer PurgThresholdNpc3ScriptText
+	faceplayer
+	opentext
+	writetext PurgThresholdNpc3ScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdNpc3ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdNpc3ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdNpc3ScriptText:
 	text "The entrances to"
@@ -550,7 +688,27 @@ PurgThresholdNpc3ScriptText:
 	done
 
 PurgThresholdSign:
-	jumptext PurgThresholdSignText
+	opentext
+	writetext PurgThresholdSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdSignLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdSignText:
 	text "PURGATORIO. All"
@@ -562,7 +720,27 @@ PurgThresholdSignText:
 	done
 
 PurgThresholdSignDown:
-	jumptext PurgThresholdSignDownText
+	opentext
+	writetext PurgThresholdSignDownText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdSignDownMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdSignDownLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdSignDownText:
 	text "DOWNSTAIRS: the"
@@ -572,7 +750,27 @@ PurgThresholdSignDownText:
 	done
 
 PurgThresholdSignUp:
-	jumptext PurgThresholdSignUpText
+	opentext
+	writetext PurgThresholdSignUpText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext PurgThresholdSignUpMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext PurgThresholdSignUpLate
+	waitbutton
+	closetext
+	end
+
 
 PurgThresholdSignUpText:
 	text "UPSTAIRS: the dead"
@@ -619,4 +817,106 @@ PurgThreshold_MapEvents:
 	object_event 35, 18, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, PurgThresholdNpc1Script, -1
 	object_event 17, 29, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, PurgThresholdNpc2Script, -1
 	object_event 31, 29, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, PurgThresholdNpc3Script, -1
+
+
+PurgThresholdNpc0ScriptMid:
+	text_far HC_WE_Purg_Mid_03
+	text_far HC_WR_Purg_Mid_plain_00
+	text_end
+
+PurgThresholdNpc0ScriptLate:
+	text_far HC_WE_Purg_Late_00
+	text_far HC_WR_Purg_Late_plain_02
+	text_end
+
+
+PurgThresholdNpc1ScriptMid:
+	text_far HC_WE_Purg_Mid_02
+	text_far HC_WR_Purg_Mid_plain_02
+	text_end
+
+PurgThresholdNpc1ScriptLate:
+	text_far HC_WE_Purg_Late_04
+	text_far HC_WR_Purg_Late_plain_03
+	text_end
+
+
+PurgThresholdNpc2ScriptMid:
+	text_far HC_WE_Purg_Mid_05
+	text_far HC_WR_Purg_Mid_plain_03
+	text_end
+
+PurgThresholdNpc2ScriptLate:
+	text_far HC_WE_Purg_Late_05
+	text_far HC_WR_Purg_Late_plain_00
+	text_end
+
+
+PurgThresholdNpc3ScriptMid:
+	text_far HC_WE_Purg_Mid_00
+	text_far HC_WR_Purg_Mid_plain_01
+	text_end
+
+PurgThresholdNpc3ScriptLate:
+	text_far HC_WE_Purg_Late_03
+	text_far HC_WR_Purg_Late_plain_01
+	text_end
+
+
+PurgThresholdSteiner3DuelScriptAfterMid:
+	text_far HC_WE_Purg_Mid_01
+	text_far HC_WR_Purg_Mid_plain_00
+	text_end
+
+PurgThresholdSteiner3DuelScriptAfterLate:
+	text_far HC_WE_Purg_Late_01
+	text_far HC_WR_Purg_Late_plain_01
+	text_end
+
+
+PurgThresholdQadiDuelScriptAfterMid:
+	text_far HC_WE_Purg_Mid_04
+	text_far HC_WR_Purg_Mid_plain_02
+	text_end
+
+PurgThresholdQadiDuelScriptAfterLate:
+	text_far HC_WE_Purg_Late_02
+	text_far HC_WR_Purg_Late_plain_00
+	text_end
+
+
+PurgThresholdSealedScriptMid:
+	text_far HC_WS_Purg_Mid_01
+	text_end
+
+PurgThresholdSealedScriptLate:
+	text_far HC_WS_Purg_Late_03
+	text_end
+
+
+PurgThresholdSignMid:
+	text_far HC_WS_Purg_Mid_02
+	text_end
+
+PurgThresholdSignLate:
+	text_far HC_WS_Purg_Late_01
+	text_end
+
+
+PurgThresholdSignDownMid:
+	text_far HC_WS_Purg_Mid_03
+	text_end
+
+PurgThresholdSignDownLate:
+	text_far HC_WS_Purg_Late_02
+	text_end
+
+
+PurgThresholdSignUpMid:
+	text_far HC_WS_Purg_Mid_00
+	text_end
+
+PurgThresholdSignUpLate:
+	text_far HC_WS_Purg_Late_00
+	text_end
 

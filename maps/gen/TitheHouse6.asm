@@ -9,7 +9,28 @@ TitheHouse6_MapScripts:
 	def_callbacks
 
 TitheHouse6Npc0Script:
-	jumptextfaceplayer TitheHouse6Npc0Text
+	faceplayer
+	opentext
+	writetext TitheHouse6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse6Npc0Text:
 	text "I collect hymnals."
@@ -21,7 +42,28 @@ TitheHouse6Npc0Text:
 	done
 
 TitheHouse6Npc1Script:
-	jumptextfaceplayer TitheHouse6Npc1Text
+	faceplayer
+	opentext
+	writetext TitheHouse6Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse6Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse6Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse6Npc1Text:
 	text "This place used to"
@@ -32,7 +74,28 @@ TitheHouse6Npc1Text:
 	done
 
 TitheHouse6YakuzaScript:
-	jumptextfaceplayer TitheHouse6YakuzaScriptText
+	faceplayer
+	opentext
+	writetext TitheHouse6YakuzaScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheHouse6YakuzaScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheHouse6YakuzaScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheHouse6YakuzaScriptText:
 	text "My boss gave a"
@@ -74,4 +137,37 @@ TitheHouse6_MapEvents:
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheHouse6Npc0Script, -1
 	object_event  5,  5, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheHouse6Npc1Script, -1
 	object_event  5,  2, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheHouse6YakuzaScript, -1
+
+
+TitheHouse6Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_beggar_01
+	text_end
+
+TitheHouse6Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_14
+	text_far HC_WR_Tithe_Late_beggar_01
+	text_end
+
+
+TitheHouse6Npc1ScriptMid:
+	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WR_Tithe_Mid_choir_02
+	text_end
+
+TitheHouse6Npc1ScriptLate:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_choir_01
+	text_end
+
+
+TitheHouse6YakuzaScriptMid:
+	text_far HC_WE_Tithe_Mid_03
+	text_far HC_WR_Tithe_Mid_street_00
+	text_end
+
+TitheHouse6YakuzaScriptLate:
+	text_far HC_WE_Tithe_Late_09
+	text_far HC_WR_Tithe_Late_street_00
+	text_end
 

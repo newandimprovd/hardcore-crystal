@@ -10,7 +10,28 @@ LotusHouse7_MapScripts:
 	def_callbacks
 
 LotusHouse7Npc0Script:
-	jumptextfaceplayer LotusHouse7Npc0Text
+	faceplayer
+	opentext
+	writetext LotusHouse7Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse7Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse7Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse7Npc0Text:
 	text "I keep a diary."
@@ -21,7 +42,28 @@ LotusHouse7Npc0Text:
 	done
 
 LotusHouse7Npc1Script:
-	jumptextfaceplayer LotusHouse7Npc1Text
+	faceplayer
+	opentext
+	writetext LotusHouse7Npc1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse7Npc1ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse7Npc1ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse7Npc1Text:
 	text "I paint the same"
@@ -33,7 +75,28 @@ LotusHouse7Npc1Text:
 	done
 
 LotusHouse7Npc2Script:
-	jumptextfaceplayer LotusHouse7Npc2Text
+	faceplayer
+	opentext
+	writetext LotusHouse7Npc2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusHouse7Npc2ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusHouse7Npc2ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusHouse7Npc2Text:
 	text "Please be quiet."
@@ -60,4 +123,37 @@ LotusHouse7_MapEvents:
 	object_event  3,  3, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusHouse7Npc0Script, -1
 	object_event  7,  2, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusHouse7Npc1Script, -1
 	object_event  9,  9, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusHouse7Npc2Script, -1
+
+
+LotusHouse7Npc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_01
+	text_far HC_WR_Lotus_Mid_sailor_02
+	text_end
+
+LotusHouse7Npc0ScriptLate:
+	text_far HC_WE_Lotus_Late_08
+	text_far HC_WR_Lotus_Late_sailor_00
+	text_end
+
+
+LotusHouse7Npc1ScriptMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_sunbather_01
+	text_end
+
+LotusHouse7Npc1ScriptLate:
+	text_far HC_WE_Lotus_Late_15
+	text_far HC_WR_Lotus_Late_sunbather_00
+	text_end
+
+
+LotusHouse7Npc2ScriptMid:
+	text_far HC_WE_Lotus_Mid_11
+	text_far HC_WR_Lotus_Mid_sailor_03
+	text_end
+
+LotusHouse7Npc2ScriptLate:
+	text_far HC_WE_Lotus_Late_13
+	text_far HC_WR_Lotus_Late_sailor_02
+	text_end
 

@@ -13,7 +13,28 @@ TitheStreet3Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET3_HIDDEN
 
 TitheStreet3Hermit:
-	jumptextfaceplayer TitheStreet3HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet3HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet3HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet3HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet3HermitText:
 	text "I have a theory"
@@ -276,4 +297,15 @@ TitheStreet3_MapEvents:
 	object_event 17, 25, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer3, -1
 	object_event 23, 20, SPRITE_HC_SUIT2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer4, -1
 	object_event 23, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer5, -1
+
+
+TitheStreet3HermitMid:
+	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet3HermitLate:
+	text_far HC_WE_Tithe_Late_04
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

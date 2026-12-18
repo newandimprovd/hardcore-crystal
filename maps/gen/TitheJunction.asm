@@ -10,7 +10,27 @@ TitheJunction_MapScripts:
 	callback MAPCALLBACK_OBJECTS, TitheJunctionJoyceAppear
 
 TitheJunctionSign:
-	jumptext TitheJunctionSignText
+	opentext
+	writetext TitheJunctionSignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheJunctionSignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheJunctionSignLate
+	waitbutton
+	closetext
+	end
+
 
 TitheJunctionSignText:
 	text "EAST: PURGATORIO."
@@ -441,4 +461,13 @@ TitheJunction_MapEvents:
 	def_object_events
 	object_event 14,  6, SPRITE_HC_JOYCE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheJunctionJoyceScript, EVENT_JOYCE_ABSENT
 	object_event 19, 15, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheJunctionRival0RivalScript, EVENT_NAMED_RIVAL0_DONE
+
+
+TitheJunctionSignMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TitheJunctionSignLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
 

@@ -13,7 +13,21 @@ DisStreet4Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET4_HIDDEN
 
 DisStreet4Hermit:
-	jumptextfaceplayer DisStreet4HermitText
+	faceplayer
+	opentext
+	writetext DisStreet4HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet4HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet4HermitText:
 	text "Hell is not other"
@@ -253,4 +267,10 @@ DisStreet4_MapEvents:
 	object_event 23, 18, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer4, -1
 	object_event 23, 23, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer5, -1
 	object_event 29, 12, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet4Trainer6, -1
+
+
+DisStreet4HermitLate:
+	text_far HC_WE_Dis_Late_15
+	text_far HC_WR_Dis_Late_hermit_00
+	text_end
 

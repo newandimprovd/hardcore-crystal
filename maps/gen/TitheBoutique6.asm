@@ -29,7 +29,28 @@ TitheBoutique6GreetText:
 	done
 
 TitheBoutique6Npc0Script:
-	jumptextfaceplayer TitheBoutique6Npc0Text
+	faceplayer
+	opentext
+	writetext TitheBoutique6Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBoutique6Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBoutique6Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBoutique6Npc0Text:
 	text "My husband is in"
@@ -52,4 +73,15 @@ TitheBoutique6_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBoutique6ClerkScript, -1
 	object_event  5,  5, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBoutique6Npc0Script, -1
+
+
+TitheBoutique6Npc0ScriptMid:
+	text_far HC_WE_Tithe_Mid_11
+	text_far HC_WR_Tithe_Mid_choir_02
+	text_end
+
+TitheBoutique6Npc0ScriptLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_choir_02
+	text_end
 

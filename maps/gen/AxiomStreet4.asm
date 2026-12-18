@@ -25,8 +25,24 @@ AxiomStreet4GiftHermit:
 .Done:
 	writetext AxiomStreet4GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext AxiomStreet4GiftHermitAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet4GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext AxiomStreet4GiftHermitNoRoomText
@@ -55,11 +71,14 @@ AxiomStreet4GiftHermitAfterText:
 	done
 
 AxiomStreet4GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "Citizen, your"
+	line "inventory is at"
+	para "capacity. Please"
+	line "dispose of"
+	para "something. Please"
+	line "make room and come"
+	para "back. Time is on"
+	line "the Union's side."
 	done
 
 AxiomStreet4AfterText:
@@ -262,4 +281,15 @@ AxiomStreet4_MapEvents:
 	object_event 25, 20, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer3, -1
 	object_event 18, 14, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer4, -1
 	object_event 23, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer5, -1
+
+
+AxiomStreet4GiftHermitAfterMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet4GiftHermitAfterLate:
+	text_far HC_WE_Axiom_Late_12
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

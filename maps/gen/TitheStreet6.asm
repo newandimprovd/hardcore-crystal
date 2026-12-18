@@ -46,7 +46,28 @@ TitheStreet6Pickup:
 	itemball TM_SLEEP_TALK
 
 TitheStreet6Hermit:
-	jumptextfaceplayer TitheStreet6HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet6HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet6HermitText:
 	text "I've lived here"
@@ -322,4 +343,15 @@ TitheStreet6_MapEvents:
 	object_event 19, 26, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet6Trainer4, -1
 	object_event 19, 20, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet6Trainer5, -1
 	object_event 12, 14, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet6Trainer6, -1
+
+
+TitheStreet6HermitMid:
+	text_far HC_WE_Tithe_Mid_10
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet6HermitLate:
+	text_far HC_WE_Tithe_Late_10
+	text_far HC_WR_Tithe_Late_hermit_02
+	text_end
 

@@ -8,7 +8,28 @@ GroveSpur2Home_MapScripts:
 	def_callbacks
 
 GroveSpur2HomeNpc0Script:
-	jumptextfaceplayer GroveSpur2HomeNpc0Text
+	faceplayer
+	opentext
+	writetext GroveSpur2HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur2HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur2HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur2HomeNpc0Text:
 	text "Take off your"
@@ -32,4 +53,15 @@ GroveSpur2Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveSpur2HomeNpc0Script, -1
+
+
+GroveSpur2HomeNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_10
+	text_far HC_WR_Grove_Mid_elder_00
+	text_end
+
+GroveSpur2HomeNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_07
+	text_far HC_WR_Grove_Late_elder_01
+	text_end
 

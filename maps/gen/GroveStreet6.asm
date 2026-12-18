@@ -52,7 +52,28 @@ GroveStreet6Hidden:
 	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET6_HIDDEN
 
 GroveStreet6Hermit:
-	jumptextfaceplayer GroveStreet6HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet6HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet6HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet6HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet6HermitText:
 	text "I grow my own"
@@ -264,4 +285,15 @@ GroveStreet6_MapEvents:
 	object_event 10, 20, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer4, -1
 	object_event 12, 14, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer5, -1
 	object_event 17, 14, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer6, -1
+
+
+GroveStreet6HermitMid:
+	text_far HC_WE_Grove_Mid_12
+	text_far HC_WR_Grove_Mid_hermit_01
+	text_end
+
+GroveStreet6HermitLate:
+	text_far HC_WE_Grove_Late_04
+	text_far HC_WR_Grove_Late_hermit_00
+	text_end
 

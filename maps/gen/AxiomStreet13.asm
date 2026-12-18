@@ -13,7 +13,28 @@ AxiomStreet13Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET13_HIDDEN
 
 AxiomStreet13Hermit:
-	jumptextfaceplayer AxiomStreet13HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet13HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet13HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet13HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet13HermitText:
 	text "Every baby has the"
@@ -162,4 +183,15 @@ AxiomStreet13_MapEvents:
 	object_event 17, 23, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer3, -1
 	object_event 23, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer4, -1
 	object_event 23, 19, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer5, -1
+
+
+AxiomStreet13HermitMid:
+	text_far HC_WE_Axiom_Mid_01
+	text_far HC_WR_Axiom_Mid_hermit_01
+	text_end
+
+AxiomStreet13HermitLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

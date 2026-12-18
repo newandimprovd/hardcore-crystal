@@ -8,7 +8,28 @@ LotusGate_MapScripts:
 	def_callbacks
 
 LotusGateNpc0Script:
-	jumptextfaceplayer LotusGateNpc0Text
+	faceplayer
+	opentext
+	writetext LotusGateNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusGateNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusGateNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusGateNpc0Text:
 	text "Welcome to the"
@@ -34,4 +55,15 @@ LotusGate_MapEvents:
 
 	def_object_events
 	object_event  0,  4, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusGateNpc0Script, -1
+
+
+LotusGateNpc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_04
+	text_far HC_WR_Lotus_Mid_lifeguard_03
+	text_end
+
+LotusGateNpc0ScriptLate:
+	text_far HC_WE_Lotus_Late_11
+	text_far HC_WR_Lotus_Late_lifeguard_03
+	text_end
 

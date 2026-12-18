@@ -10,7 +10,28 @@ LotusBendB15Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_BEND_B15_HIDDEN
 
 LotusBendB15Hermit:
-	jumptextfaceplayer LotusBendB15HermitText
+	faceplayer
+	opentext
+	writetext LotusBendB15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBendB15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBendB15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 LotusBendB15HermitText:
 	text "The beach is"
@@ -33,4 +54,15 @@ LotusBendB15_MapEvents:
 
 	def_object_events
 	object_event 14, 22, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
+
+
+LotusBendB15HermitMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusBendB15HermitLate:
+	text_far HC_WE_Lotus_Late_00
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

@@ -8,7 +8,28 @@ GroveSpur14Home_MapScripts:
 	def_callbacks
 
 GroveSpur14HomeNpc0Script:
-	jumptextfaceplayer GroveSpur14HomeNpc0Text
+	faceplayer
+	opentext
+	writetext GroveSpur14HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveSpur14HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveSpur14HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 GroveSpur14HomeNpc0Text:
 	text "A shaman moved in"
@@ -33,4 +54,15 @@ GroveSpur14Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveSpur14HomeNpc0Script, -1
+
+
+GroveSpur14HomeNpc0ScriptMid:
+	text_far HC_WE_Grove_Mid_04
+	text_far HC_WR_Grove_Mid_elder_01
+	text_end
+
+GroveSpur14HomeNpc0ScriptLate:
+	text_far HC_WE_Grove_Late_08
+	text_far HC_WR_Grove_Late_elder_02
+	text_end
 

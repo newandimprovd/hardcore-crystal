@@ -10,7 +10,28 @@ TitheBendB9Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_BEND_B9_HIDDEN
 
 TitheBendB9Hermit:
-	jumptextfaceplayer TitheBendB9HermitText
+	faceplayer
+	opentext
+	writetext TitheBendB9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheBendB9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheBendB9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheBendB9HermitText:
 	text "Do not drink from"
@@ -30,4 +51,15 @@ TitheBendB9_MapEvents:
 
 	def_object_events
 	object_event 20,  8, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
+
+
+TitheBendB9HermitMid:
+	text_far HC_WE_Tithe_Mid_13
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheBendB9HermitLate:
+	text_far HC_WE_Tithe_Late_11
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

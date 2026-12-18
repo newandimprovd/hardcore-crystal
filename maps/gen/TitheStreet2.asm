@@ -10,7 +10,28 @@ TitheStreet2Pickup:
 	itemball TM_DOUBLE_TEAM
 
 TitheStreet2Hermit:
-	jumptextfaceplayer TitheStreet2HermitText
+	faceplayer
+	opentext
+	writetext TitheStreet2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 TitheStreet2HermitText:
 	text "I have been"
@@ -291,4 +312,15 @@ TitheStreet2_MapEvents:
 	object_event 17, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer3, -1
 	object_event 23, 12, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer4, -1
 	object_event 23, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer5, -1
+
+
+TitheStreet2HermitMid:
+	text_far HC_WE_Tithe_Mid_14
+	text_far HC_WR_Tithe_Mid_hermit_02
+	text_end
+
+TitheStreet2HermitLate:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
 

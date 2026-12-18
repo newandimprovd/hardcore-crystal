@@ -20,8 +20,24 @@ LotusSpur9HutDweller:
 .Done:
 	writetext LotusSpur9HutDwellerAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
 	closetext
 	end
+
+.Mid:
+	writetext LotusSpur9HutDwellerAfterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur9HutDwellerAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext LotusSpur9HutDwellerNoRoomText
@@ -45,11 +61,12 @@ LotusSpur9HutDwellerAfterText:
 	done
 
 LotusSpur9HutDwellerNoRoomText:
-	text "Your bag is full."
-	line "Come back with a"
-	para "free hand. I'll be"
-	line "here. I'm always"
-	para "here."
+	text "That bag is jammed"
+	line "tighter than the"
+	para "ferry. I'll wait."
+	line "I've nothing else"
+	para "on. Nothing else"
+	line "is on at all."
 	done
 
 LotusSpur9Hut_MapEvents:
@@ -65,4 +82,15 @@ LotusSpur9Hut_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusSpur9HutDweller, -1
+
+
+LotusSpur9HutDwellerAfterMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_hermit_02
+	text_end
+
+LotusSpur9HutDwellerAfterLate:
+	text_far HC_WE_Lotus_Late_10
+	text_far HC_WR_Lotus_Late_hermit_00
+	text_end
 

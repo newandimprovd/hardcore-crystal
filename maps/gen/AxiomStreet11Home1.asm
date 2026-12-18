@@ -8,7 +8,28 @@ AxiomStreet11Home1_MapScripts:
 	def_callbacks
 
 AxiomStreet11Home1Npc0Script:
-	jumptextfaceplayer AxiomStreet11Home1Npc0Text
+	faceplayer
+	opentext
+	writetext AxiomStreet11Home1Npc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet11Home1Npc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet11Home1Npc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet11Home1Npc0Text:
 	text "The road is"
@@ -33,4 +54,15 @@ AxiomStreet11Home1_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet11Home1Npc0Script, -1
+
+
+AxiomStreet11Home1Npc0ScriptMid:
+	text_far HC_WE_Axiom_Mid_13
+	text_far HC_WR_Axiom_Mid_serf_01
+	text_end
+
+AxiomStreet11Home1Npc0ScriptLate:
+	text_far HC_WE_Axiom_Late_03
+	text_far HC_WR_Axiom_Late_serf_00
+	text_end
 

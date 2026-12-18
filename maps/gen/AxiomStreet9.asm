@@ -13,7 +13,28 @@ AxiomStreet9Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET9_HIDDEN
 
 AxiomStreet9Hermit:
-	jumptextfaceplayer AxiomStreet9HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet9HermitText:
 	text "I knit a flag from"
@@ -193,4 +214,15 @@ AxiomStreet9_MapEvents:
 	object_event 20, 15, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet9Trainer4, -1
 	object_event 14, 21, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet9Trainer5, -1
 	object_event 14, 16, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet9Trainer6, -1
+
+
+AxiomStreet9HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet9HermitLate:
+	text_far HC_WE_Axiom_Late_10
+	text_far HC_WR_Axiom_Late_hermit_01
+	text_end
 

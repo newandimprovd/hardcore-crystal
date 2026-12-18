@@ -7,7 +7,27 @@ AxiomSpur9_MapScripts:
 	def_callbacks
 
 AxiomSpur9Sign:
-	jumptext AxiomSpur9SignText
+	opentext
+	writetext AxiomSpur9SignText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur9SignMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur9SignLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur9SignText:
 	text "PATH MAINTENANCE:"
@@ -20,7 +40,28 @@ AxiomSpur9Spur:
 	itemball MAX_REVIVE
 
 AxiomSpur9Hermit:
-	jumptextfaceplayer AxiomSpur9HermitText
+	faceplayer
+	opentext
+	writetext AxiomSpur9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomSpur9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomSpur9HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomSpur9HermitText:
 	text "If you are a"
@@ -45,4 +86,24 @@ AxiomSpur9_MapEvents:
 	def_object_events
 	object_event  6, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomSpur9Spur, EVENT_GEN_AXIOM_SPUR9_Spur
 	object_event  9, 22, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomSpur9Hermit, -1
+
+
+AxiomSpur9HermitMid:
+	text_far HC_WE_Axiom_Mid_14
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomSpur9HermitLate:
+	text_far HC_WE_Axiom_Late_11
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
+
+
+AxiomSpur9SignMid:
+	text_far HC_WS_Axiom_Mid_00
+	text_end
+
+AxiomSpur9SignLate:
+	text_far HC_WS_Axiom_Late_04
+	text_end
 

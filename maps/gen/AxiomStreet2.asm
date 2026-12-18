@@ -13,7 +13,28 @@ AxiomStreet2Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET2_HIDDEN
 
 AxiomStreet2Hermit:
-	jumptextfaceplayer AxiomStreet2HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet2HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet2HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet2HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet2HermitText:
 	text "I am a human"
@@ -325,4 +346,15 @@ AxiomStreet2_MapEvents:
 	object_event 20, 15, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer4, -1
 	object_event 20, 10, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer5, -1
 	object_event 14, 21, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet2Trainer6, -1
+
+
+AxiomStreet2HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_03
+	text_end
+
+AxiomStreet2HermitLate:
+	text_far HC_WE_Axiom_Late_11
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

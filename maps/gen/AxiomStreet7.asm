@@ -13,7 +13,28 @@ AxiomStreet7Hidden:
 	hiddenitem ELIXER, EVENT_GEN_AXIOM_STREET7_HIDDEN
 
 AxiomStreet7Hermit:
-	jumptextfaceplayer AxiomStreet7HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet7HermitText:
 	text "The machines here"
@@ -173,4 +194,15 @@ AxiomStreet7_MapEvents:
 	object_event 17, 18, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet7Trainer3, -1
 	object_event 17, 23, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet7Trainer4, -1
 	object_event 23, 21, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet7Trainer5, -1
+
+
+AxiomStreet7HermitMid:
+	text_far HC_WE_Axiom_Mid_10
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet7HermitLate:
+	text_far HC_WE_Axiom_Late_03
+	text_far HC_WR_Axiom_Late_hermit_00
+	text_end
 

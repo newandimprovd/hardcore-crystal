@@ -22,8 +22,17 @@ DisStreet5GiftHermit:
 .Done:
 	writetext DisStreet5GiftHermitAfterText
 	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
 	closetext
 	end
+
+.Late:
+	writetext DisStreet5GiftHermitAfterLate
+	waitbutton
+	closetext
+	end
+
 
 .NoRoom:
 	writetext DisStreet5GiftHermitNoRoomText
@@ -51,11 +60,15 @@ DisStreet5GiftHermitAfterText:
 	done
 
 DisStreet5GiftHermitNoRoomText:
-	text "Your bag is full."
-	line "The gift will"
-	para "wait. So will I. I"
-	line "have nothing else"
-	para "on."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "I'll hold it till"
+	line "the Stillness"
+	para "ends. Which is"
+	line "never. So I'll"
+	para "hold it."
 	done
 
 DisStreet5AfterText:
@@ -204,4 +217,10 @@ DisStreet5_MapEvents:
 	object_event 17, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer3, -1
 	object_event 23,  6, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer4, -1
 	object_event 23, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer5, -1
+
+
+DisStreet5GiftHermitAfterLate:
+	text_far HC_WE_Dis_Late_01
+	text_far HC_WR_Dis_Late_hermit_03
+	text_end
 

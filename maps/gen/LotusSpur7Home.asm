@@ -8,7 +8,28 @@ LotusSpur7Home_MapScripts:
 	def_callbacks
 
 LotusSpur7HomeNpc0Script:
-	jumptextfaceplayer LotusSpur7HomeNpc0Text
+	faceplayer
+	opentext
+	writetext LotusSpur7HomeNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusSpur7HomeNpc0ScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusSpur7HomeNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 LotusSpur7HomeNpc0Text:
 	text "The seeds taste"
@@ -33,4 +54,15 @@ LotusSpur7Home_MapEvents:
 
 	def_object_events
 	object_event  2,  3, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusSpur7HomeNpc0Script, -1
+
+
+LotusSpur7HomeNpc0ScriptMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_sailor_02
+	text_end
+
+LotusSpur7HomeNpc0ScriptLate:
+	text_far HC_WE_Lotus_Late_02
+	text_far HC_WR_Lotus_Late_sailor_01
+	text_end
 

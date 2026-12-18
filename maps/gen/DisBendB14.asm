@@ -7,7 +7,21 @@ DisBendB14_MapScripts:
 	def_callbacks
 
 DisBendB14Hermit:
-	jumptextfaceplayer DisBendB14HermitText
+	faceplayer
+	opentext
+	writetext DisBendB14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisBendB14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 DisBendB14HermitText:
 	text "The cold teaches"
@@ -29,4 +43,10 @@ DisBendB14_MapEvents:
 
 	def_object_events
 	object_event 21, 15, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB14Hermit, -1
+
+
+DisBendB14HermitLate:
+	text_far HC_WE_Dis_Late_18
+	text_far HC_WR_Dis_Late_hermit_01
+	text_end
 

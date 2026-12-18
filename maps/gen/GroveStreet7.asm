@@ -10,7 +10,28 @@ GroveStreet7Pickup:
 	itemball TM_FIRE_PUNCH
 
 GroveStreet7Hermit:
-	jumptextfaceplayer GroveStreet7HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet7HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet7HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet7HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet7HermitText:
 	text "I left the commune"
@@ -244,4 +265,15 @@ GroveStreet7_MapEvents:
 	object_event 24, 20, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer4, -1
 	object_event 22, 14, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer5, -1
 	object_event 27, 14, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer6, -1
+
+
+GroveStreet7HermitMid:
+	text_far HC_WE_Grove_Mid_14
+	text_far HC_WR_Grove_Mid_hermit_02
+	text_end
+
+GroveStreet7HermitLate:
+	text_far HC_WE_Grove_Late_07
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

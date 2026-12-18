@@ -13,7 +13,28 @@ AxiomStreet14Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET14_HIDDEN
 
 AxiomStreet14Hermit:
-	jumptextfaceplayer AxiomStreet14HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet14HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet14HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet14HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet14HermitText:
 	text "I am hiding from"
@@ -185,4 +206,15 @@ AxiomStreet14_MapEvents:
 	object_event 20, 20, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer4, -1
 	object_event 14, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer5, -1
 	object_event 19, 14, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet14Trainer6, -1
+
+
+AxiomStreet14HermitMid:
+	text_far HC_WE_Axiom_Mid_05
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet14HermitLate:
+	text_far HC_WE_Axiom_Late_00
+	text_far HC_WR_Axiom_Late_hermit_02
+	text_end
 

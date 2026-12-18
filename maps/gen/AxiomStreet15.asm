@@ -13,7 +13,28 @@ AxiomStreet15Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET15_HIDDEN
 
 AxiomStreet15Hermit:
-	jumptextfaceplayer AxiomStreet15HermitText
+	faceplayer
+	opentext
+	writetext AxiomStreet15HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomStreet15HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomStreet15HermitLate
+	waitbutton
+	closetext
+	end
+
 
 AxiomStreet15HermitText:
 	text "The sensors here"
@@ -184,4 +205,15 @@ AxiomStreet15_MapEvents:
 	object_event 10, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer4, -1
 	object_event 12, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer5, -1
 	object_event 17, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer6, -1
+
+
+AxiomStreet15HermitMid:
+	text_far HC_WE_Axiom_Mid_15
+	text_far HC_WR_Axiom_Mid_hermit_00
+	text_end
+
+AxiomStreet15HermitLate:
+	text_far HC_WE_Axiom_Late_13
+	text_far HC_WR_Axiom_Late_hermit_03
+	text_end
 

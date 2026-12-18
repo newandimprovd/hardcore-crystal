@@ -13,7 +13,28 @@ GroveStreet1Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_GROVE_STREET1_HIDDEN
 
 GroveStreet1Hermit:
-	jumptextfaceplayer GroveStreet1HermitText
+	faceplayer
+	opentext
+	writetext GroveStreet1HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GroveStreet1HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GroveStreet1HermitLate
+	waitbutton
+	closetext
+	end
+
 
 GroveStreet1HermitText:
 	text "I walk around"
@@ -296,4 +317,15 @@ GroveStreet1_MapEvents:
 	object_event  9, 20, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet1Trainer4, -1
 	object_event 10, 14, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet1Trainer5, -1
 	object_event 15, 14, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet1Trainer6, -1
+
+
+GroveStreet1HermitMid:
+	text_far HC_WE_Grove_Mid_01
+	text_far HC_WR_Grove_Mid_hermit_00
+	text_end
+
+GroveStreet1HermitLate:
+	text_far HC_WE_Grove_Late_08
+	text_far HC_WR_Grove_Late_hermit_03
+	text_end
 

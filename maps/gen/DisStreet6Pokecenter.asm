@@ -12,7 +12,21 @@ DisStreet6PokecenterNurseScript:
 	jumpstd PokecenterNurseScript
 
 DisStreet6PokecenterNpc0Script:
-	jumptextfaceplayer DisStreet6PokecenterNpc0Text
+	faceplayer
+	opentext
+	writetext DisStreet6PokecenterNpc0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisStreet6PokecenterNpc0ScriptLate
+	waitbutton
+	closetext
+	end
+
 
 DisStreet6PokecenterNpc0Text:
 	text "Come back in a"
@@ -36,4 +50,10 @@ DisStreet6Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterNpc0Script, -1
+
+
+DisStreet6PokecenterNpc0ScriptLate:
+	text_far HC_WE_Dis_Late_19
+	text_far HC_WR_Dis_Late_damned_01
+	text_end
 
