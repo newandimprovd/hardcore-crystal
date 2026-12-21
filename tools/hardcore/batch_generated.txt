@@ -1,0 +1,22 @@
+# Files and folders that gen_areas.py writes. They are never edited by hand and never conflict-resolved by hand:
+# in a merge of batches they are taken from either side and then regenerated (batch.sh merge-all does this).
+# One path prefix per line. Keep in step with what gen_areas.py writes (check with: touch marker; run gen_areas.py; find -newer marker).
+maps/gen/
+constants/area_
+data/maps/area_
+data/maps/attributes.asm
+data/items/area_mart
+data/hardcore/area_text.asm
+data/hardcore/corkboard.asm
+data/hardcore/gen_trainer_data.asm
+data/hardcore/gen_trainer_table.asm
+data/hardcore/gen_wild_grass.asm
+data/hardcore/purg_obj_areas.asm
+data/hardcore/story_bosses.asm
+data/hardcore/world_text.asm
+docs/WILD.md
+gfx/overworld/area_npc.pal
+gfx/tilesets/area_bg.pal
+gfx/tilesets/area_roofs.pal
+tools/hardcore/spawns.json
+tools/hardcore/wild_out.json
