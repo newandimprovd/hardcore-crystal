@@ -71,3 +71,7 @@ What the numbers say: Digimon Crystal keeps the most of vanilla's layout, so Cry
 3. Digimon: the species data and name tables, to see how a full roster change was stored.
 4. Coral: the bank map of the 4 MB ROM and how maps are stored, to compare with our space plan.
 5. All three: overworld and town layouts (map blocks, connections, how many exits a town has), measured with the Crystal map header format once the map group table is located with `locate_routines.py`.
+
+## Reference study 2 (map design, encounters, overworld sprites)
+
+Results, numbers and what was not measured are in `docs/REFERENCE_STUDY_2.md`. Short version: Digimon Crystal keeps every vanilla map layout, crystal16-bit changed 38 of 394 maps, Ambrosia has 405 maps of which 214 are new or changed (all 23 towns, 59 of 63 routes), and Coral's map format differs from Crystal's and was only seen in play. The survey tools are `tools/hardcore/refstudy/mapscan.py`, `maprender.py`, `sprites_scan.py`, `sprite_sheet.py` and `outdoor_stats.py`.
