@@ -1,3 +1,5 @@
+> **After Beta 1 (21 Dec 2026) read `docs/HANDOFF.md` first.** It holds the current state, the user's rules, the commands and the open items; this log is older.
+
 # Progress log (read this first after any reset or context loss)
 
 Goal: a complete, ready-to-run Hardcore Crystal .gbc (2 MB MBC3), built as clean source edits on pret/pokecrystal

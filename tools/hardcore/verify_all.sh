@@ -1,12 +1,14 @@
 #!/bin/bash
 # The single combined pass: builds the real ROM and every test ROM, runs every test, one summary line each.
 # usage: verify_all.sh      logs in /home/claude/scratch/verify/, summary in /home/claude/scratch/verify/summary.txt
+#        FROM=step_name verify_all.sh   resumes at that step (after a pause killed the run), appending to the summary; the test ROMs of the earlier steps must still be in /home/claude/scratch
 cd "$(dirname "$0")/../.."
 export PATH=/home/claude/bin:$PATH
-V=/home/claude/scratch/verify; mkdir -p $V; : > $V/summary.txt
+V=/home/claude/scratch/verify; mkdir -p $V; [ -z "$FROM" ] && : > $V/summary.txt
 TB=tools/hardcore/testbuild.sh
 step() { # name, command...
   local n=$1; shift
+  if [ -n "$FROM" ]; then [ "$n" = "$FROM" ] && FROM= || return 0; fi
   if "$@" > $V/$n.log 2>&1; then echo "ok    $n: $(tail -1 $V/$n.log | cut -c1-120)" >> $V/summary.txt
   else echo "FAIL  $n: $(tail -1 $V/$n.log | cut -c1-120)" >> $V/summary.txt; fi
 }
