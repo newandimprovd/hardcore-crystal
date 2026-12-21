@@ -37,3 +37,10 @@ gfx/pokemon/*/frames.asm
 *.sn*
 *.sa*
 *.sg1
+
+# reference ROM side files written by the emulator
+!research/roms/*.gbc
+research/**/*.ram
+research/**/*.rtc
+research/**/*.state
+research/**/*.png

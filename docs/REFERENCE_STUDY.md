@@ -1,3 +1,5 @@
+> The reference ROMs are catalogued in `research/README.md` (six games: vanilla Crystal, crystal16-bit, Grandia and, since 21 December, Pokemon Ambrosia, Digimon Crystal and Pokemon Coral), with how to read them and a study queue.
+
 # Reference ROM study: crystal16-bit and Grandia: Parallel Trippers
 
 Done after alpha 3.1. This is a study, nothing in the game changed. Every number below was measured in the emulator or from the ROM files with the scripts in
