@@ -23,6 +23,12 @@ Written at the end of the chat that built Beta 1, for the next chat that works o
 * The user is on the free plan with a small window. Work sequentially and economically, no parallel agents, short status messages when asked.
 * The user's standing design requests are in the memory file `/areas/pokemon-crystal-hardcore-hack.md`. Key ones: 500 mandatory kills, at most 650 battles, tsunami at kill 400; level bands 5 to 25, 25 to 50, 50 to 75, 75 to 100, 100; free healing only in Cherrygrove; Gen 8 battle feel with Showdown as the oracle; dialogue of substance with each person speaking in their own voice about their own mangled timelines as everyday life; variety of towns, maps and dialogue matters more than NPC count; crude humor stays text only.
 
+## Set up first (two minutes, before any work)
+
+* Run `tools/hardcore/bootstrap.sh check` (and `install` when something is missing). It reports and, with `install`, sets up the folders, both clones, RGBDS 1.0.4, the Python packages, the PATH line, the palette pre-step and a first build. If the container is new, clone the repo first: `git clone -b hardcore-crystal https://github.com/newandimprovd/hardcore-crystal /home/claude/pokecrystal`, then run the script from it. The script was tested by installing everything from scratch in a throwaway folder (clones, RGBDS build, first build, about 4 minutes), and the ROM it built was byte for byte the delivered Beta 1 (same sha256), so builds are reproducible.
+* Load the chat tools you will need up front with ToolSearch (`select:Name1,Name2`), for those not callable yet: `SendUserMessage` (short status messages, the user wants one whenever the system says they have not heard from you), `SendUserFile` (ROMs and docs, files in `/home/claude/deliverables/` are not shown automatically), `TaskCreate`, `TaskUpdate`, `TaskGet`, `TaskList` (task list widget), `AskUserQuestion`, and the memory tools `mcp__memory__memory_read`, `memory_append`, `memory_str_replace`. The plan has no browser or scheduled tasks.
+* New work goes into batches, see `docs/BATCH_RULES.md` and `tools/hardcore/batch.sh`. Nothing is merged or compiled until the user commands a compile.
+
 ## Environment (a fresh container needs all of this)
 
 * Paths are hard coded in the scripts: the working repo at `/home/claude/pokecrystal` (clone branch `hardcore-crystal`), the backup clone at `/home/claude/hardcore-crystal`, scratch at `/home/claude/scratch`, tools in `/home/claude/bin`. Every new shell needs `export PATH=/home/claude/bin:$PATH`.
@@ -62,7 +68,7 @@ Written at the end of the chat that built Beta 1, for the next chat that works o
 
 ## Suggested start for the next chat
 
-1. `git fetch && git status` in `/home/claude/pokecrystal` (clone it if the container is new), set the PATH, check `make -j2 crystal11` builds and the sha256 above matches the delivered ROM.
+1. `tools/hardcore/bootstrap.sh install`, `git fetch && git status` in `/home/claude/pokecrystal`, check that `make -j2 crystal11` builds and that the ROM's sha256 matches the one above (the build should be reproducible while only docs and tools change).
 2. Take the beta reviews from the user and write them into `docs/BETA1_REVIEWS.md`, one line each, tagged as crash or soft lock, rules or balance, content or dialogue, visuals, or wish.
-3. Reproduce crashes and soft locks first with `testbuild.sh` spawns and the emulator, fix them, then do balance, then content. Each fix gets a regression check where one fits.
-4. Rerun `verify_all.sh` before any new ROM and wait for the user's command before compiling.
+3. Open a batch per kind of work (`batch.sh new crashes "..."`), reproduce crashes and soft locks first with `testbuild.sh` spawns and the emulator, fix them, then balance, then content. Each fix gets a regression check where one fits.
+4. On the user's compile command only: `batch.sh merge-all --compile-requested`, `verify_all.sh`, send the ROM and changelog, `batch.sh land` (full sequence in `docs/BATCH_RULES.md`).
