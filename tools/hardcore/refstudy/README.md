@@ -26,3 +26,8 @@ Grandia world database, palettes and tiles (see `docs/GRANDIA_ENGINE_STUDY.md`, 
 - `grandia_palettes.py ROM OUTDIR [--crystal gfx/tilesets/bg_tiles.pal]`: draws the 48 palette sets and prints hue and saturation statistics, with Crystal's tileset palettes for comparison.
 - `grandia_atlas.py ROM OUTDIR [--tilesets gfx/tilesets]`: one picture with a representative room per area and a statistics table. Pictures show the original game's art, so keep them out of the repo.
 - `explore/`: the scratch tools for walking the school block of the opening (`gnav.goto2`, pit aware planning in `gcrawl3`, `gsweep2.live_grid`, `gexplore.clear_dialogue`). They import each other and `drive.py`, take their save states from `crawl/` and `gr_s4.state` in the working directory, and are kept as a record of how the study went, not as a polished tool.
+
+Research ROM survey (see `research/README.md`)
+- `survey_rom.py ROM`: header and checksums, bank fill, species and move name tables, share of each bank equal to vanilla, longest text runs. ROM file only.
+- `locate_routines.py ROM`: finds this project's home bank routines (from `pokecrystal11.sym`) inside another Crystal lineage ROM and lists the offsets, as anchors for a disassembly. Vanilla itself scores 92 of 247 routines, so compare hits against that.
+- `boot.py` also knows the keys `ambrosia`, `digicrys` and `coral`.
