@@ -20,7 +20,7 @@ Section 1 says how far the numbers can be trusted. Sections 2 to 4 are measured 
 | Digimon Crystal | 386 | 0 | 36,740 |
 | crystal16-bit | 394 | 38 (10 towns, 18 routes, 8 caves, 2 indoor) | 38,230 |
 | Ambrosia v3.2.0 | 405 | 214 (23 towns, 59 routes, 27 caves, 11 dungeons, 93 indoor, 1 gate) | 49,335 (+34 % over vanilla) |
-| Coral demo v1.2 | not measured | scan finds only 2 records, so its map format differs | not measured |
+| Coral demo v1.2 | 257, read later | not measured | its map format is Polished Crystal's, see `CORAL_STUDY.md` |
 
 So Digimon Crystal has nothing to teach about maps (every layout is vanilla's), crystal16-bit changed a small part, and Ambrosia replaced every town and nearly every route.
 
@@ -58,7 +58,7 @@ Maps seen as pictures (half scale, grayscale):
 * The three largest new towns are three different shapes: a tall 33 by 15 town whose path winds along a cliff or water edge with houses strung along it, an 18 by 20 forest village whose dirt paths wander between masses of trees, and an 18 by 20 dense grid city with a plaza and what looks like a rail or bridge line. Vanilla towns are mostly one clearing with buildings around it.
 * Two of the biggest "routes" are not ordinary routes: a 30 by 30 outdoor area with no connections and 17 warps (clusters of small buildings around open plazas, reached by warp), and a 54 by 10 long route with terrain bands and ledges.
 
-Coral (seen in play, not measured): the intro passes with about 740 presses of A and Start and ends with the player in the bedroom (the Start presses then open the pause menu, which B closes). From the bedroom start position the way out is right 4, up 2, right 3, up 1 to the stairs. After pressing A through the scene downstairs, it is down 3, left 2, down 4 to the door. The first town is called SUNSET BAY and shows a landmark banner. At about one screen in each direction it is dense with props: houses with blue roofs and flower boxes on their corners, wide pink brick plazas, picket fences, street lamps, flower beds, trees, a brown earth strip with a dark rail edge, and NPCs in several colours. One building seen from inside has a pink carpet entrance and potted plants. Only a few screens were walked.
+Coral (first look in play; the full study is now in `CORAL_STUDY.md`): the intro passes with about 740 presses of A and Start and ends with the player in the bedroom (the Start presses then open the pause menu, which B closes). From the bedroom start position the way out is right 4, up 2, right 3, up 1 to the stairs. After pressing A through the scene downstairs, it is down 3, left 2, down 4 to the door. The first town is called SUNSET BAY and shows a landmark banner. At about one screen in each direction it is dense with props: houses with blue roofs and flower boxes on their corners, wide pink brick plazas, picket fences, street lamps, flower beds, trees, a brown earth strip with a dark rail edge, and NPCs in several colours. One building seen from inside has a pink carpet entrance and potted plants. Only a few screens were walked.
 
 ## 4. Encounters and sprites, measured
 
@@ -74,7 +74,7 @@ Trainers and talkers are in the table above. Beyond that:
 * Wild encounter tables. A scan produced mixed results (real grass tables and other data in the same runs), so no species or level figures are reported.
 * Trainer party contents, and how trainer teams are built.
 * What Ambrosia's added movement function does, and how its NPCs actually behave in play.
-* Coral's maps, tilesets and sprites by number (format differs, not decoded), and its trainers and encounters.
+* Coral's trainers and encounters. Its maps, tilesets and sprites were decoded afterwards (`CORAL_STUDY.md`).
 * Sprite colours and palettes, and animation timing in play (no emulator capture of the sprite attributes was taken for the new ROMs).
 * crystal16-bit and Grandia were not restudied: crystal16-bit's maps are 90 % vanilla, and Grandia was covered in `docs/GRANDIA_ENGINE_STUDY.md`.
 

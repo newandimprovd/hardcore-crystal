@@ -62,7 +62,7 @@ What the numbers say: Digimon Crystal keeps the most of vanilla's layout, so Cry
 * **Seen in play:** a black notice screen first (a fan made modification of Crystal, not for sale, report scammers), a CORALDEV logo, a demo note ("probably the last before the full release"), a long scripted intro with a professor and a Munchlax, a custom bordered name entry screen, a rival with his own sprite, and a differently furnished bedroom.
 * **ROM facts:** mixed case interface text, a version byte of 48, about two thirds of the home routines that vanilla shares with ours are changed or missing, half of the 4 MB is unused. Strings: Fairy, Ability, Nature, Mega, Shiny, Steel, Dark.
 * **Look at it for:** a full engine rewrite on a 4 MB MBC3 cartridge, bank layout for a large game, a polished intro and UI frames (notice screen, name entry, demo message), mixed case text on screen.
-* **Not measured yet:** map and species counts, how the added banks are used, battle changes.
+* **Not measured yet:** species counts, how the added banks are used, battle changes. Maps are covered in `docs/CORAL_STUDY.md`.
 
 ## Study queue (do one when a design question needs it, then write it up in `docs/`)
 
@@ -74,4 +74,4 @@ What the numbers say: Digimon Crystal keeps the most of vanilla's layout, so Cry
 
 ## Reference study 2 (map design, encounters, overworld sprites)
 
-Results, numbers and what was not measured are in `docs/REFERENCE_STUDY_2.md`. Short version: Digimon Crystal keeps every vanilla map layout, crystal16-bit changed 38 of 394 maps, Ambrosia has 405 maps of which 214 are new or changed (all 23 towns, 59 of 63 routes), and Coral's map format differs from Crystal's and was only seen in play. The survey tools are `tools/hardcore/refstudy/mapscan.py`, `maprender.py`, `sprites_scan.py`, `sprite_sheet.py` and `outdoor_stats.py`.
+Results, numbers and what was not measured are in `docs/REFERENCE_STUDY_2.md`. Short version: Digimon Crystal keeps every vanilla map layout, crystal16-bit changed 38 of 394 maps, Ambrosia has 405 maps of which 214 are new or changed (all 23 towns, 59 of 63 routes), and Coral stores its maps in Polished Crystal's format (decoded later, see `docs/CORAL_STUDY.md`). The survey tools are `tools/hardcore/refstudy/mapscan.py`, `maprender.py`, `sprites_scan.py`, `sprite_sheet.py` and `outdoor_stats.py`.
