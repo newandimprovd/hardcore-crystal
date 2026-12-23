@@ -34,6 +34,10 @@ Em dashes and emoji.
 
 The sources were written about encyclopedia prose. A character may say "they say", hedge, ramble or repeat themselves. The likeliest problem in a game is many people talking in the same shape. Read a run of speeches from different people one after another and break up any pattern they share.
 
+## Length and questions
+
+Counted on 24 December 2026, only 1% of our speeches fit in one box, against 44% in Crystal's maps. Ours average 3.2 boxes and 3% contain a question, against 2.2 and 21%. In the rewrite, let many people say one thing and stop, and let some ask the player something. The full count is in `PRESENTATION_STUDY.md` (batch 04).
+
 ## Where the text is and how to check it
 
 Edit the text modules and generators in `tools/hardcore/areas/`, never `maps/gen/` or the generated `data/hardcore` files. The first kill narration comes from `tools/hardcore/gen_story.py`. Story scenes are written by hand in `engine/hardcore/`. After editing, run `gen_areas.py`, then `check_text.py` (18 column text box) and `check_variety.py`.
