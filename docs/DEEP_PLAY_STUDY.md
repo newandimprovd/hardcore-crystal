@@ -50,6 +50,24 @@ Route 1 is a wide field of grass broken up by ledges, clumps of trees and flower
 ### Screens
 Wild fights use the same flashes and wipe as Crystal. The move box shows the type, the power, the accuracy and the remaining uses.
 
+## Ambrosia
+
+Version 3.2.0 was played from the start through the starter, the first friend fight, the first route and Cherrygrove City. No shortcuts were used.
+
+### Opening
+The first thing on screen is a nightmare in which a king of Hoenn punishes traitors. The player wakes, picks a look and a hair colour, and comes downstairs. The parent asks "How much of a hurry are you in?" and that line opens a screen with three speeds for walking and three for battles. The options menu also has a difficulty setting and a switch for extra battle information.
+
+The parent then hands over an Escape Pod and says to use it when stuck or lost.
+
+### Stakes
+The lab errand is about a war. A champion warns that not all trainers are good. The professor says that if there is a secret weapon that can win a war, Professor Oak will find it. The friend fight at the edge of town opens on a full screen with a large VS and the rival's portrait. The fight can be lost and the story carries on. Afterwards the friend names the whole goal of the game in a few lines, says sorry, hopes you find your father and gives you a music player.
+
+### Helps for the player
+The starter walks behind the hero. An aide carries a portable healing machine. The shop in Cherrygrove gives a type chart as a key item. The healing centre has a changing room upstairs. The move box shows type, power and accuracy.
+
+### Places
+The first route is 60 steps wide and 26 tall with several lanes, ledges, a house in the middle and many people. Cherrygrove has drifting petals and a changed palette at night.
+
 ## What this suggests for Hardcore Crystal
 
 These are opinions and none of them is built.
@@ -63,3 +81,5 @@ Gates that a person explains, with a joke, suit this story better than a silent 
 Teach a route's rule through someone standing on it before the player needs the rule.
 
 Let a boss win cost something, as the ruined leaf does.
+
+A type chart as a key item would help new players without making any fight easier in itself. A way out for a stuck player matters more in our game than in Ambrosia, because a soft lock ends a beta tester's run.
