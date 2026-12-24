@@ -60,13 +60,19 @@ The first thing on screen is a nightmare in which a king of Hoenn punishes trait
 The parent then hands over an Escape Pod and says to use it when stuck or lost.
 
 ### Stakes
-The lab errand is about a war. A champion warns that not all trainers are good. The professor says that if there is a secret weapon that can win a war, Professor Oak will find it. The friend fight at the edge of town opens on a full screen with a large VS and the rival's portrait. The fight can be lost and the story carries on. Afterwards the friend names the whole goal of the game in a few lines, says sorry, hopes you find your father and gives you a music player.
+The lab errand is tied to a war. A champion warns that not all trainers are good. The professor says that if there is a secret weapon that can win a war, Professor Oak will find it. The friend fight at the edge of town opens on a full screen with a large VS and the rival's portrait. The fight can be lost and the story carries on. Afterwards the friend names the whole goal of the game in a few lines, says sorry, hopes you find your father and gives you a music player.
 
 ### Helps for the player
-The starter walks behind the hero. An aide carries a portable healing machine. The shop in Cherrygrove gives a type chart as a key item. The healing centre has a changing room upstairs. The move box shows type, power and accuracy.
+The starter walks behind the hero. An aide carries a portable healing machine. The shop in Cherrygrove gives a type chart as a key item. A person in the healing centre says there is a changing room upstairs. The move box shows type, power and accuracy.
 
 ### Places
-The first route is 60 steps wide and 26 tall with several lanes, ledges, a house in the middle and many people. Cherrygrove has drifting petals and a changed palette at night.
+The first route is 60 steps wide and 26 tall with several lanes, ledges, a house in the middle and many people. Cherrygrove has drifting petals.
+
+## DigiCrys
+
+The build dated 11-2-2024 was played from the house through the choice of a partner and one wild fight on the first route. No shortcuts were used.
+
+It keeps the first town, the house, the lab, the route and the professor's lines from Crystal and changes the creature words to DIGIMON. The partner received was Pichimon and the first wild creature was Punimon. The move box says whether a move is physical or special. Over this short stretch the game reads as Crystal with other creatures in it, which shows how little a change of sprites does on its own. New maps and new lines are what make a place feel new.
 
 ## What this suggests for Hardcore Crystal
 
@@ -82,4 +88,4 @@ Teach a route's rule through someone standing on it before the player needs the 
 
 Let a boss win cost something, as the ruined leaf does.
 
-A type chart as a key item would help new players without making any fight easier in itself. A way out for a stuck player matters more in our game than in Ambrosia, because a soft lock ends a beta tester's run.
+A type chart as a key item would help a new player plan between fights. Our move list already marks strong and weak moves inside a fight, so this matters less to us than to Ambrosia. A way out for a stuck player matters more in our game than in Ambrosia, because a soft lock ends a beta tester's run.
