@@ -85,9 +85,15 @@ HC_CorkboardPage::
 ; wScriptVar = the page chosen (1 .. HC_CORK_NOTES + 1), 0 when the player left the board
 	call LoadStandardMenuHeader
 	call ClearSprites ; the player and the people of the map must not show through the page
+	call LoadStandardFont ; after a note the letters and the blank still carry the map's colours, load the plain ones
+	call LoadFontsExtra
 	hlcoord 0, 0
 	ld bc, SCREEN_AREA
 	ld a, ' '
+	call ByteFill
+	hlcoord 0, 0, wAttrmap ; after a note the map's colours and VRAM banks are still under the page
+	ld bc, SCREEN_AREA
+	ld a, PAL_BG_TEXT
 	call ByteFill
 	hlcoord 0, 0
 	lb bc, 1, 18
@@ -107,6 +113,7 @@ HC_CorkboardPage::
 	hlcoord 0, 3
 	lb bc, 13, 18
 	call Textbox
+	call WaitBGMap2 ; push the colours as well as the tiles (the list itself only pushes tiles)
 	ld hl, HC_CorkMenuHeader
 	call CopyMenuHeader
 	call ScrollingMenu
@@ -459,6 +466,8 @@ CorkboardScript::
 	closetext
 	sjump .page
 .done:
+	refreshmap
+	closetext
 	end
 
 CorkEmptyText:

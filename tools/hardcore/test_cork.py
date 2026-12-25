@@ -76,11 +76,13 @@ t.tick(40)
 pb.button("up", 4)  # still on the list or in a text, harmless
 t.shot(f"{SHOTS}/read.png", 3)
 print("after A:", text())
-for _ in range(6):
+for _ in range(10):  # the note has several paragraphs, B steps through them before it can leave the board
     pb.button("b", 4)
-    t.tick(40)
+    t.tick(60)
 wk.settle()
 check("B leaves the board for the overworld", not wk.busy(), text())
+# Beta 1 review 1: the script ended with the screen still in text mode, and the next steps drew letters over the town
+check("the map screen is handed back", not t.mem("wStateFlags") & 0x40, hex(t.mem("wStateFlags")))
 t.stop()
 print("PASS" if not bad else "FAIL: " + ", ".join(bad))
 sys.exit(1 if bad else 0)
