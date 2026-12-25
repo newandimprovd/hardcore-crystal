@@ -76,12 +76,12 @@ GrovePlaza2DebateBText:
 	text "They watch us"
 	line "because we're"
 	para "beautiful. Also"
-	line "because we"
-	para "fertilize them"
-	line "with the compost."
-	para "Also with the"
-	line "other thing. Eat"
-	para "the apple."
+	line "because we feed"
+	para "them. Compost,"
+	line "fish guts, my"
+	para "uncle. He asked"
+	line "nicely. Eat the"
+	para "apple."
 	done
 
 GrovePlaza2Giver:

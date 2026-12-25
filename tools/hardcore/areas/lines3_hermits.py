@@ -34,7 +34,7 @@ HERMIT_TITHE = [
 ]
 
 HERMIT_GROVE = [
-    "I walk around naked because the bears do not judge. The mosquitoes do. They are critics.",
+    "I talk to myself out here because the bears do not judge. The mosquitoes do. They are critics.",
     "The commune shares everything. Last week it shared my cold. I call it the free market.",
     "I am the commune's official loner. It is a rotating post. I have held it since spring.",
     "A shaman told me the forest has a body and I am its appendix. I have felt inflamed since.",
@@ -45,7 +45,7 @@ HERMIT_GROVE = [
     "The elders say all things are shared. I asked for their stew. They said not that one.",
     "A mushroom told me to leave the tribe. I did. It was the same mushroom that told me to join.",
     "We have no money. We have favours. I owe the whole forest and it is collecting.",
-    "I stopped wearing clothes. The cold has opinions. The bees have complaints.",
+    "I stopped wearing shoes. The cold has opinions. The bees have complaints.",
     "I fell in love with a tree. It was mutual and it was rooted in commitment.",
     "The commune holds a meeting for everything. I came here for the one place without a quorum.",
     "I was promised an equal share of the sunset. I got the dark part.",

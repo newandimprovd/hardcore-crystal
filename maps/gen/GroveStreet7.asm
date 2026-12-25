@@ -64,19 +64,19 @@ GroveStreet7Trainer0SeenText:
 	done
 
 GroveStreet7Trainer0BeatenText:
-	text "Cover my face. The"
-	line "rest of me doesn't"
-	para "mind."
+	text "Put my hat over my"
+	line "face. The sun's"
+	para "had enough of it."
 	done
 
 GroveStreet7Trainer0AfterText:
-	text "Shame is a thing"
+	text "Worry is a thing"
 	line "the cities"
 	para "invented to sell"
-	line "clothes. The"
-	para "Commune has a"
-	line "cheaper cure. It's"
-	para "called not caring."
+	line "locks. The Commune"
+	para "has a cheaper"
+	line "cure. It's called"
+	para "not caring."
 	done
 
 GroveStreet7Trainer0AfterScript:
@@ -140,17 +140,18 @@ GroveStreet7Trainer3SeenText:
 	done
 
 GroveStreet7Trainer3BeatenText:
-	text "Well, you've seen"
-	line "everything I own."
-	para "That seems fair,"
-	line "now I've seen your"
-	para "shoes."
+	text "Well, that's"
+	line "everything I own"
+	para "on the ground."
+	line "Help yourself."
+	para "It's mostly"
+	line "leaves."
 	done
 
 GroveStreet7Trainer3AfterText:
 	text "In the Commune"
 	line "nobody owns a"
-	para "body, even their"
+	para "life, even their"
 	line "own. It's a"
 	para "tenancy. It ends"
 	line "when the lease"

@@ -91,13 +91,13 @@ GroveStreet9AfterScript:
 
 GroveStreet9Trainer0SeenText:
 	text "The Commune never"
-	line "taught me to be"
-	para "ashamed. It taught"
+	line "taught me to plan"
+	para "ahead. It taught"
 	line "me to be cold. I'm"
 	para "cold, and I'm not"
-	line "ashamed, and"
-	para "you're staring at"
-	line "the wrong thing."
+	line "sorry, and you're"
+	para "standing in my"
+	line "sun."
 	done
 
 GroveStreet9Trainer0BeatenText:

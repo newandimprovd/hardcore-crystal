@@ -2273,9 +2273,9 @@ HC_WR_Grove_Mid_bather_02::
 	text ""
 	para "In a pool we're"
 	line "all equal and all"
-	para "naked. The one"
-	line "place he can't"
-	para "tell who's strong."
+	para "wet. The one place"
+	line "he can't tell"
+	para "who's strong."
 	done
 
 HC_WR_Grove_Mid_bather_03::

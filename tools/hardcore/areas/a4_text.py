@@ -31,7 +31,7 @@ SEEN = [
     "Welcome to the Lotus Coast, where yesterday never happened. Today is a battle.",
     "My doctor says I'm a glowing example of recovery. I glow because I'm on fire.",
     "I don't mind that my husband forgot me. I mind that he forgot me in the middle of dinner.",
-    "Are you here for the memory massage? No? Then you're here for the other thing.",
+    "Are you here for the memory facial? No? Then you're here for the punching.",
     "Don't take it hard. I'll forget this in the morning. You'll forget it forever.",
     "My bathing suit is on backwards. I forgot. That's the whole point of this place.",
     "I'm a professional smiler. I smile at funerals. It pays well. Now fight.",
@@ -110,7 +110,7 @@ HOUSE = [
     "I'm a guest here. I think. Or a patient. The wristband doesn't say.",
     "I run the grief clinic. Business is booming. People keep forgetting to leave.",
     "I'm the world's best cabana boy. I'm also an accountant. And a priest. I forgot which one pays.",
-    "The couple next door signed up for the jealousy and guilt removal. They're both very happy. I think they're both sleeping with the lifeguard.",
+    "The couple next door signed up for the jealousy and guilt removal. They're both very happy. They forgot whose turn it is to hate the other one.",
     "I'm trying to stay sober on forgetting. It's harder than it sounds. I forgot why I started.",
 ]
 GATE = ["Welcome to the Lotus Coast! Please sign this form. It forgets itself after signing."]
@@ -128,21 +128,21 @@ CABANA_AFTER = "Everything on this coast is buried. That's the secret. Dig gentl
 MANSION_SEEN = ("So you made it. You killed my henchmen, my chefs and my accountant. The first two I can replace. "
                 "The accountant was irreplaceable. You're going to pay for that. Slowly. Twice.")
 MANSION_BEATEN = "No. No, no, no. This was supposed to be my ending. Take the house. Take the maids. Take... take everything."
-MANSION_AFTER = "The mansion is yours now. The maids will see you upstairs. Don't forget to close the door when you die."
+MANSION_AFTER = "The mansion is yours now. The maids will show you the stairs. Don't forget to close the door when you die."
 
 # the mansion after the rival fell: the player owns it, the staff stays (humor stays at innuendo)
 HALL_MAIDS = [
-    "Welcome home, <PLAYER>. We changed the sheets. Twice. Please don't ask about the first time.",
-    "I was the previous owner's maid. Now I'm yours. The contract says it transfers with the owner. I read it once, quickly, standing up.",
-    "The old master kept a very specific collection of dusting tools. I've thrown most of it out. Keep the feather duster. Ask me nothing.",
-    "I'm here to serve. In the traditional sense. The legal sense. Mostly the cleaning sense.",
+    "Welcome home, <PLAYER>. We mopped. Twice. Please don't ask about the first time.",
+    "I cleaned for the previous owner. Now I clean for you. The contract transfers with the house. I read it once, quickly, standing up.",
+    "The old master kept a very specific collection of knives. I've thrown most of them out. Keep the bread knife. Ask me nothing.",
+    "I'm here to help. In the traditional sense. The legal sense. Mostly the mopping sense.",
     "There's a lot of blood on the carpet. We told the cleaners it was wine. They said, in this economy?",
     "We have a staff meeting at nine. It's a short meeting. Everyone says 'yes, sir' or 'yes, ma'am' and then we stare at the floor.",
-    "The master bedroom has a mirror on the ceiling. We've told the cleaners to ignore it. They keep volunteering.",
+    "The master bathroom has a gold toilet. We've told the cleaners to ignore it. They keep volunteering.",
     "I'm told you're a murderer. I'm also told the pay is excellent. I'm choosing to be flexible.",
 ]
-HALL_BUTLER = ("The house has forty-one rooms. Thirty-nine of them are bedrooms. The previous owner had unusually "
-               "large ambitions and a very small number of friends.")
+HALL_BUTLER = ("The house has forty-one rooms. Thirty-nine of them are bathrooms. The previous owner had unusual "
+               "ambitions and very bad shellfish.")
 HALL_CHAUFFEUR = "The limousine is ready. Shall I drive you to what remains of NEW BARK TOWN?"
 HALL_CHAUFFEUR_GO = "Very good. It's a crater now, so please keep your arms and legs inside the car."
 HALL_CHAUFFEUR_NO = "As you wish. The engine is running. It is always running. The meter is also running. It's free."

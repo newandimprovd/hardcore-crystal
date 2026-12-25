@@ -363,9 +363,9 @@ HC_AfterText_A2_4:
 	para "others. That was"
 	line "an hour ago. I'm"
 	para "worried and"
-	line "slightly aroused."
-	para "That's just how I"
-	line "get."
+	line "slightly hungry."
+	para "Mostly hungry."
+	line "That's bad, right?"
 	done
 
 HC_AfterText_A2_5:

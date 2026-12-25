@@ -31,13 +31,11 @@ GrovePlaza5DebateA:
 
 
 GrovePlaza5DebateAText:
-	text "Harvest-time"
-	line "nudity is a"
-	para "sacrament. We come"
-	line "into the world"
-	para "bare and we ought"
-	line "to leave the barn"
-	para "the same way."
+	text "Harvest dancing is"
+	line "a sacrament. We"
+	para "stamp the ground"
+	line "and the ground"
+	para "gives us turnips."
 	done
 
 GrovePlaza5DebateB:
@@ -65,12 +63,11 @@ GrovePlaza5DebateB:
 
 
 GrovePlaza5DebateBText:
-	text "I say the"
-	line "sacrament is the"
-	para "hay. I have a rash"
-	line "that agrees with"
-	para "me. Wear a hat."
-	line "Wear several."
+	text "The ground gives"
+	line "us turnips because"
+	para "I planted turnips."
+	line "Your stamping gave"
+	para "me a migraine."
 	done
 
 GrovePlaza5Giver:

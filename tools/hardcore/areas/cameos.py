@@ -59,12 +59,12 @@ def area2(w, g, rng, roster):
 
 
 AMPH_WOMEN = [
-    "The jars are for later. Do not touch the jars. The jars have been touched enough.",
+    "The jars are for later. Don't touch the jars. One of them bites.",
     "He is very dedicated. It is almost moving. In the way a fire alarm is moving.",
     "We vote on everything here. We voted yes on this. It was unanimous. Mostly.",
-    "My husband is in the other circle. He is also very happy. We compare notes at breakfast.",
+    "My husband's in the other circle. Theirs caught a bigger one. He won't shut up about it.",
     "I came for the foraging. I stayed for the ceremony. The foraging is not as good.",
-    "Do not worry about the towel. The towel is a technicality. Bring it anyway.",
+    "Bring a towel. The smoke makes you sweat like a bastard.",
 ]
 
 

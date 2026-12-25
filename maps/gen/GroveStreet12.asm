@@ -118,8 +118,8 @@ GroveStreet12Trainer2:
 GroveStreet12Trainer3SeenText:
 	text "Nobody in the"
 	line "Commune owns a"
-	para "pair of trousers."
-	line "A man from before"
+	para "pair of shoes. A"
+	line "man from before"
 	para "tried to sell some"
 	line "for a flint. We"
 	para "gave him a berry."

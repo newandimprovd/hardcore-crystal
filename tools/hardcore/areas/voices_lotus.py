@@ -68,7 +68,7 @@ VOICES = {
         ],
         beaten=[
             "Oh good. A shadow. I've been waiting for one.",
-            "Rub some oil on my back. It's the last thing I'll ever ask.",
+            "Move my chair into the sun. It's the last thing I'll ever ask.",
             "Turn me. I'd like to be even.",
         ],
         after=[
@@ -79,7 +79,7 @@ VOICES = {
     "L_LOUNGER": dict(
         seen=[
             "I've been in this chair since the Long Weekend began. It has been reupholstered twice, in two centuries. I hadn't noticed.",
-            "I've achieved perfect rest. Don't ruin it. Move a little left, you're blocking my cabana boy from 1924.",
+            "I've achieved perfect rest. Don't ruin it. Move a little left, you're blocking my drink from 1924.",
             "Ambition is a disease of the cold. Here it's warm. I'm cured.",
             "A man brings me a drink every hour. Last week he was a robot. The week before he was a monk. It's the same drink.",
             "I'm told there's a fight on the beach. I'm told that for the third time. The third time I'm going to stand up.",

@@ -217,17 +217,17 @@ GroveStreet11Trainer4:
 	trainer G_SPROUT, 137, EVENT_GEN_GROVE_STREET11_4, GroveStreet11Trainer4SeenText, GroveStreet11Trainer4BeatenText, 0, GroveStreet11AfterScript
 
 GroveStreet11Trainer5SeenText:
-	text "My body is a place"
+	text "My head is a place"
 	line "I live in, like"
 	para "the Commune. Some"
 	line "rooms are bigger."
 	para "Some are drafty."
-	line "All are open to"
-	para "visitors."
+	line "One is full of"
+	para "bees."
 	done
 
 GroveStreet11Trainer5BeatenText:
-	text "Hand me a leaf."
+	text "Hand me a blanket."
 	line "Hand me anything."
 	para "I'm cold and a"
 	line "little embarrassed"

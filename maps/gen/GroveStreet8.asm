@@ -137,9 +137,9 @@ GroveStreet8Trainer3SeenText:
 
 GroveStreet8Trainer3BeatenText:
 	text "Fine. Take my"
-	line "boots. They were"
-	para "the only thing I"
-	line "was wearing."
+	line "boots. I only had"
+	para "them for the"
+	line "thistles."
 	done
 
 GroveStreet8Trainer3:
@@ -165,7 +165,7 @@ GroveStreet8Trainer4:
 	trainer G_BIRDER, 132, EVENT_GEN_GROVE_STREET8_4, GroveStreet8Trainer4SeenText, GroveStreet8Trainer4BeatenText, 0, GroveStreet8AfterScript
 
 GroveStreet8Trainer5SeenText:
-	text "Clothes are a"
+	text "Shoes are a"
 	line "costume from the"
 	para "tithe folk. We"
 	line "wear weather."
@@ -176,9 +176,9 @@ GroveStreet8Trainer5SeenText:
 
 GroveStreet8Trainer5BeatenText:
 	text "A fine fight. It's"
-	line "good to be seen."
-	para "It's even better"
-	line "to be seen losing."
+	line "good to have a"
+	para "witness. Even to"
+	line "this."
 	done
 
 GroveStreet8Trainer5:

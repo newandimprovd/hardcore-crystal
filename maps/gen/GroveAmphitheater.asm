@@ -262,10 +262,9 @@ GroveAmphitheaterWoman0Script:
 
 GroveAmphitheaterWoman0ScriptText:
 	text "The jars are for"
-	line "later. Do not"
-	para "touch the jars."
-	line "The jars have been"
-	para "touched enough."
+	line "later. Don't touch"
+	para "the jars. One of"
+	line "them bites."
 	done
 
 GroveAmphitheaterWoman1Script:
@@ -357,12 +356,12 @@ GroveAmphitheaterWoman3Script:
 
 
 GroveAmphitheaterWoman3ScriptText:
-	text "My husband is in"
+	text "My husband's in"
 	line "the other circle."
-	para "He is also very"
-	line "happy. We compare"
-	para "notes at"
-	line "breakfast."
+	para "Theirs caught a"
+	line "bigger one. He"
+	para "won't shut up"
+	line "about it."
 	done
 
 GroveAmphitheaterWoman4Script:
@@ -422,11 +421,10 @@ GroveAmphitheaterWoman5Script:
 
 
 GroveAmphitheaterWoman5ScriptText:
-	text "Do not worry about"
-	line "the towel. The"
-	para "towel is a"
-	line "technicality."
-	para "Bring it anyway."
+	text "Bring a towel. The"
+	line "smoke makes you"
+	para "sweat like a"
+	line "bastard."
 	done
 
 GroveAmphitheaterSeat0Script:
@@ -518,9 +516,10 @@ GroveAmphitheaterSeat2Script:
 
 GroveAmphitheaterSeat2ScriptText:
 	text "My blanket is"
-	line "wool. It was not a"
-	para "good idea. I will"
-	line "say no more."
+	line "wool. I've been"
+	para "itching like hell"
+	line "since the second"
+	para "drum."
 	done
 
 GroveAmphitheaterSeat3Script:
@@ -615,7 +614,7 @@ GroveAmphitheaterSeat5ScriptText:
 	text "Everyone wants the"
 	line "front row. The"
 	para "front row gets"
-	line "splashed. I am in"
+	line "possessed. I'm in"
 	para "row nine."
 	done
 
@@ -673,11 +672,12 @@ GroveAmphitheaterSeat7Script:
 
 
 GroveAmphitheaterSeat7ScriptText:
-	text "I have been to"
-	line "three of these. I"
-	para "leave lighter and"
-	line "a little confused"
-	para "each time."
+	text "I've been to three"
+	line "of these. Last"
+	para "time I went home"
+	line "speaking Aramaic."
+	para "My wife was"
+	line "pissed."
 	done
 
 GroveAmphitheaterCrowdHide:
@@ -805,7 +805,7 @@ GroveAmphitheaterSceneText0:
 	line "circle. Women sit"
 	para "along the edges in"
 	line "blankets, holding"
-	para "small clay jars."
+	para "empty clay jars."
 	para "It is very quiet."
 	line "Somewhere, a"
 	para "single drum."
@@ -813,18 +813,22 @@ GroveAmphitheaterSceneText0:
 
 GroveAmphitheaterSceneText1:
 	text "Crowley stands on"
-	line "the dais in his"
-	para "coat, which is"
-	line "open, and nothing"
-	para "else is."
+	line "the dais in a red"
+	para "robe and a paper"
+	line "crown. There is a"
+	para "triangle chalked"
+	line "at his feet."
 	para "CROWLEY: Welcome,"
 	line "<PLAYER>. Sit. Do"
-	para "not take notes."
+	para "not step on the"
+	line "fucking chalk."
 	para "CROWLEY: The"
 	line "Commune asked me"
-	para "to lead a small"
-	line "ritual. I could"
-	para "hardly say no."
+	para "to call something"
+	line "up for the"
+	para "harvest. I said"
+	line "yes before I asked"
+	para "what it paid."
 	para "The drums begin."
 	done
 
@@ -836,16 +840,17 @@ GroveAmphitheaterSceneText2:
 	para "WOMAN: That was a"
 	line "good one,"
 	para "Aleister."
-	para "WOMAN: Did you get"
-	line "the jar? I got the"
-	para "jar. The sacred"
-	line "white liquid keeps"
-	para "for a week if you"
-	line "keep it cool."
+	para "WOMAN: Did you"
+	line "catch one? I"
+	para "caught one. It's"
+	line "in the jar and it"
+	para "won't shut up."
 	para "WOMAN: Last time I"
-	line "put it in the"
-	para "soup. The whole"
-	line "Commune glowed."
+	line "left the lid off."
+	para "It moved into my"
+	line "goat. The goat's"
+	para "on the council"
+	line "now."
 	done
 
 GroveAmphitheaterMidText:

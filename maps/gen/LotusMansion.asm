@@ -44,11 +44,11 @@ LotusMansionBossBeatenText:
 LotusMansionBossAfterText:
 	text "The mansion is"
 	line "yours now. The"
-	para "maids will see you"
-	line "upstairs. Don't"
-	para "forget to close"
-	line "the door when you"
-	para "die."
+	para "maids will show"
+	line "you the stairs."
+	para "Don't forget to"
+	line "close the door"
+	para "when you die."
 	done
 
 LotusMansion_MapEvents:

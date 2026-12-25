@@ -41,11 +41,10 @@ LotusHallMaid0Script:
 LotusHallMaid0Text:
 	text "Welcome home,"
 	line "<PLAYER>. We"
-	para "changed the"
-	line "sheets. Twice."
-	para "Please don't ask"
-	line "about the first"
-	para "time."
+	para "mopped. Twice."
+	line "Please don't ask"
+	para "about the first"
+	line "time."
 	done
 
 LotusHallMaid1Script:
@@ -73,12 +72,12 @@ LotusHallMaid1Script:
 
 
 LotusHallMaid1Text:
-	text "I was the previous"
-	line "owner's maid. Now"
-	para "I'm yours. The"
-	line "contract says it"
+	text "I cleaned for the"
+	line "previous owner."
+	para "Now I clean for"
+	line "you. The contract"
 	para "transfers with the"
-	line "owner. I read it"
+	line "house. I read it"
 	para "once, quickly,"
 	line "standing up."
 	done
@@ -112,12 +111,11 @@ LotusHallMaid2Text:
 	line "kept a very"
 	para "specific"
 	line "collection of"
-	para "dusting tools."
-	line "I've thrown most"
-	para "of it out. Keep"
-	line "the feather"
-	para "duster. Ask me"
-	line "nothing."
+	para "knives. I've"
+	line "thrown most of"
+	para "them out. Keep the"
+	line "bread knife. Ask"
+	para "me nothing."
 	done
 
 LotusHallMaid3Script:
@@ -145,11 +143,11 @@ LotusHallMaid3Script:
 
 
 LotusHallMaid3Text:
-	text "I'm here to serve."
+	text "I'm here to help."
 	line "In the traditional"
 	para "sense. The legal"
 	line "sense. Mostly the"
-	para "cleaning sense."
+	para "mopping sense."
 	done
 
 LotusHallMaid4Script:
@@ -249,12 +247,12 @@ LotusHallButlerText:
 	text "The house has"
 	line "forty-one rooms."
 	para "Thirty-nine of"
-	line "them are bedrooms."
-	para "The previous owner"
-	line "had unusually"
-	para "large ambitions"
-	line "and a very small"
-	para "number of friends."
+	line "them are"
+	para "bathrooms. The"
+	line "previous owner had"
+	para "unusual ambitions"
+	line "and very bad"
+	para "shellfish."
 	done
 
 LotusHallChauffeurScript:

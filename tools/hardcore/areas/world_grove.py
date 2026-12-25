@@ -59,7 +59,7 @@ REACT = {
         "mid": [
             "I bathe with my back to the water now. If he comes, I'd rather he finds me from behind.",
             "The hot spring doesn't stop for killers. It never stops for anything. That's why I trust it.",
-            "In a pool we're all equal and all naked. The one place he can't tell who's strong.",
+            "In a pool we're all equal and all wet. The one place he can't tell who's strong.",
             "Wash hard. Whoever's next will want to look their best.",
         ],
         "late": [

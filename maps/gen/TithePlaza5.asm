@@ -31,11 +31,11 @@ TithePlaza5DebateA:
 
 
 TithePlaza5DebateAText:
-	text "Celibacy is the"
-	line "purest romance."
-	para "Forty years"
-	line "devoted to one"
-	para "hand."
+	text "I gave up coffee"
+	line "for the Lord."
+	para "Forty days. I've"
+	line "never been closer"
+	para "to murder."
 	done
 
 TithePlaza5DebateB:
@@ -63,14 +63,13 @@ TithePlaza5DebateB:
 
 
 TithePlaza5DebateBText:
-	text "That is not"
-	line "purity, that is a"
-	para "monogamous"
-	line "relationship with"
-	para "a callus. Leave"
-	line "the Church out of"
-	para "it, it has enough"
-	line "on its plate."
+	text "That's not"
+	line "holiness, that's a"
+	para "headache. The Lord"
+	line "didn't ask. Drink"
+	para "the damn coffee"
+	line "and be nice to"
+	para "somebody."
 	done
 
 TithePlaza5Giver:

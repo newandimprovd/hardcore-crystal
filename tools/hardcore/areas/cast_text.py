@@ -63,15 +63,15 @@ SATOSHI = N.SATOSHI
 # ----------------------------------------------------------------------------------------------- Sabbah (Area 3)
 # ----------------------------------------------------------------------------------------------- Cioran (Area 4)
 # ----------------------------------------------------------------------------------------------- Amphitheater scene
-AMPH_0 = """The Amphitheater. Stone seats climb the hill in a half circle. Women sit along the edges in blankets, holding small clay jars.
+AMPH_0 = """The Amphitheater. Stone seats climb the hill in a half circle. Women sit along the edges in blankets, holding empty clay jars.
 
 It is very quiet. Somewhere, a single drum."""
 
-AMPH_1 = """Crowley stands on the dais in his coat, which is open, and nothing else is.
+AMPH_1 = """Crowley stands on the dais in a red robe and a paper crown. There is a triangle chalked at his feet.
 
-CROWLEY: Welcome, <PLAYER>. Sit. Do not take notes.
+CROWLEY: Welcome, <PLAYER>. Sit. Do not step on the fucking chalk.
 
-CROWLEY: The Commune asked me to lead a small ritual. I could hardly say no.
+CROWLEY: The Commune asked me to call something up for the harvest. I said yes before I asked what it paid.
 
 The drums begin."""
 
@@ -79,19 +79,19 @@ AMPH_2 = """The drums stop. The seats are full now. Nobody saw them arrive.
 
 WOMAN: That was a good one, Aleister.
 
-WOMAN: Did you get the jar? I got the jar. The sacred white liquid keeps for a week if you keep it cool.
+WOMAN: Did you catch one? I caught one. It's in the jar and it won't shut up.
 
-WOMAN: Last time I put it in the soup. The whole Commune glowed."""
+WOMAN: Last time I left the lid off. It moved into my goat. The goat's on the council now."""
 
 AMPH_CROWD = [
     "First time? Breathe. Then clap. Then stop asking questions.",
     "I came for the lecture. I stay for the ritual. The lecture is also a ritual.",
-    "My blanket is wool. It was not a good idea. I will say no more.",
+    "My blanket is wool. I've been itching like hell since the second drum.",
     "He quotes a dead poet who wrote about the Beast. I think the poet would want royalties.",
     "The jars have lids now. We had a vote. It was close.",
-    "Everyone wants the front row. The front row gets splashed. I am in row nine.",
+    "Everyone wants the front row. The front row gets possessed. I'm in row nine.",
     "Is it wrong that I came for the soup?",
-    "I have been to three of these. I leave lighter and a little confused each time.",
+    "I've been to three of these. Last time I went home speaking Aramaic. My wife was pissed.",
 ]
 
 # ----------------------------------------------------------------------------------------------- Bruno (Nick's Landing)

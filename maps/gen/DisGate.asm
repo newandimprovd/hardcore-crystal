@@ -28,9 +28,9 @@ DisGateNpc0Text:
 	text "Abandon all hope,"
 	line "ye who enter here."
 	para "Also all weapons."
-	line "Also all pants. We"
-	para "kid. Not about the"
-	line "hope."
+	line "Also all snacks."
+	para "We kid. Not about"
+	line "the hope."
 	done
 
 DisGate_MapEvents:

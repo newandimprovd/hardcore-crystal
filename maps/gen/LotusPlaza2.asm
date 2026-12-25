@@ -31,12 +31,13 @@ LotusPlaza2DebateA:
 
 
 LotusPlaza2DebateAText:
-	text "An orgy needs an"
-	line "RSVP, a seating"
-	para "chart and a safe"
-	line "word that's also a"
-	para "vintage. Anything"
-	line "else is chaos."
+	text "A beach party"
+	line "needs an RSVP, a"
+	para "seating chart and"
+	line "a safe word that's"
+	para "also a vintage."
+	line "Anything else is"
+	para "chaos."
 	done
 
 LotusPlaza2DebateB:

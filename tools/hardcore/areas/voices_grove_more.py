@@ -72,7 +72,7 @@ MORE = {
         ],
         beaten=[
             "Far out. That's what it feels like to lose. I'd like to try that again, but later.",
-            "Peace. Seriously. I mean it. Also my pockets are not empty, check my left one.",
+            "Peace. Seriously. I mean it. Also I sat on my sandwich.",
             "I'll see you on the other side. The other side of what, I don't know. There's a lot of sides.",
             "Cool. That's cool. Don't worry about me, I'm already somewhere else.",
         ]),
@@ -123,14 +123,14 @@ MORE = {
         ]),
     "G_NATURISTF": dict(
         seen=[
-            "The Commune never taught me to be ashamed. It taught me to be cold. I'm cold, and I'm not ashamed, and you're staring at the wrong thing.",
+            "The Commune never taught me to plan ahead. It taught me to be cold. I'm cold, and I'm not sorry, and you're standing in my sun.",
             "The wind is on my side today. It's pushing from the east. That's the direction your defeat is coming from.",
         ],
         beaten=[
-            "Hand me a leaf. Hand me anything. I'm cold and a little embarrassed for you.",
-            "Fine. I lost. I'll keep my dignity. It's the only thing I'm wearing.",
+            "Hand me a blanket. Hand me anything. I'm cold and a little embarrassed for you.",
+            "Fine. I lost. I'll keep my dignity. It's the only thing I didn't trade for soup.",
             "I'll be at the stream. The stream doesn't judge. It only reflects.",
-            "A fine fight. It's good to be seen. It's even better to be seen losing.",
+            "A fine fight. It's good to have a witness. Even to this.",
         ]),
     "G_NATURISTM": dict(
         seen=[
@@ -140,7 +140,7 @@ MORE = {
         beaten=[
             "A fair loss. Nothing to take, nothing to hide, nothing to complain about.",
             "My sunburn is going to be worse than my defeat. Pass the aloe.",
-            "Fine. Take my boots. They were the only thing I was wearing.",
+            "Fine. Take my boots. I only had them for the thistles.",
             "Don't look so smug. I'm freezing and I'm still dignified.",
         ]),
     "G_SCOUT": dict(

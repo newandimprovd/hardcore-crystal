@@ -31,12 +31,13 @@ LotusPlaza6DebateA:
 
 
 LotusPlaza6DebateAText:
-	text "Tantra is the slow"
-	line "food of sex. Four"
-	para "hours of breathing"
-	line "and then a modest,"
-	para "deeply meaningful"
-	line "snack."
+	text "Breathwork is the"
+	line "slow food of the"
+	para "soul. Four hours"
+	line "of breathing and"
+	para "then a modest,"
+	line "deeply meaningful"
+	para "snack."
 	done
 
 LotusPlaza6DebateB:
@@ -64,15 +65,15 @@ LotusPlaza6DebateB:
 
 
 LotusPlaza6DebateBText:
-	text "A quickie is fast"
-	line "food, and I'm not"
-	para "ashamed. Sometimes"
-	line "I want a burger."
-	para "Sometimes I want a"
-	line "drive-through."
-	para "Sometimes it's"
-	line "both, and a"
-	para "cheerful cashier."
+	text "I breathe at"
+	line "drive-through"
+	para "speed and I'm not"
+	line "ashamed. Sometimes"
+	para "I want a burger."
+	line "Sometimes I want"
+	para "air. Sometimes"
+	line "it's both, and I"
+	para "choke."
 	done
 
 LotusPlaza6Giver:

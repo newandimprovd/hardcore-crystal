@@ -66,11 +66,11 @@ GroveHouse7Npc1Script:
 
 
 GroveHouse7Npc1Text:
-	text "We all sleep"
-	line "together in the"
-	para "big tent. For"
-	line "warmth. And for"
-	para "warmth."
+	text "We all sleep in"
+	line "the big tent for"
+	para "warmth. Also"
+	line "because Dave sold"
+	para "the other tents."
 	done
 
 GroveHouse7Npc2Script:

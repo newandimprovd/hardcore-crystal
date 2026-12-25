@@ -175,9 +175,8 @@ DisStreet7Trainer5SeenText:
 DisStreet7Trainer5BeatenText:
 	text "Pass through me."
 	line "It's the most"
-	para "intimate thing"
-	line "I've had in"
-	para "centuries."
+	para "company I've had"
+	line "in centuries."
 	done
 
 DisStreet7Trainer5AfterText:

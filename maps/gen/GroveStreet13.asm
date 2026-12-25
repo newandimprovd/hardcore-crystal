@@ -99,8 +99,8 @@ GroveStreet13Trainer1:
 	trainer G_HIKER, 139, EVENT_GEN_GROVE_STREET13_1, GroveStreet13Trainer1SeenText, GroveStreet13Trainer1BeatenText, 0, GroveStreet13AfterScript
 
 GroveStreet13Trainer2SeenText:
-	text "I haven't worn a"
-	line "stitch since the"
+	text "I haven't been"
+	line "indoors since the"
 	para "Turn. The sun"
 	line "tells me I look"
 	para "wonderful. The sun"

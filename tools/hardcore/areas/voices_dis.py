@@ -224,7 +224,7 @@ VOICES = {
             "I was a general once. I betrayed my own army to a stranger for a quiet farm. The farm is in the Lake. It's very green.",
             "I drift. I have no hand to hold a sword. It's a relief. It's the first rest I've had.",
         ],
-        beaten=["Pass through me. It's the most intimate thing I've had in centuries."],
+        beaten=["Pass through me. It's the most company I've had in centuries."],
         after=["Spectres don't die. We just get less specific."],
     ),
 }

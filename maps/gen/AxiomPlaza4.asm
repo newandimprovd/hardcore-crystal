@@ -62,11 +62,12 @@ AxiomPlaza4DebateA:
 
 
 AxiomPlaza4DebateAText:
-	text "Efficiency in bed"
-	line "is a virtue."
-	para "Eleven minutes, no"
-	line "reruns, a signed"
-	para "receipt."
+	text "Efficiency at"
+	line "dinner is a"
+	para "virtue. Eleven"
+	line "minutes, no"
+	para "seconds, a signed"
+	line "receipt."
 	done
 
 AxiomPlaza4DebateB:
@@ -97,10 +98,10 @@ AxiomPlaza4DebateBText:
 	text "Eleven minutes?"
 	line "You've confused a"
 	para "performance review"
-	line "with intimacy."
-	para "Though the receipt"
-	line "is a fine touch."
-	para "I'd frame it."
+	line "with a meal. The"
+	para "receipt is a nice"
+	line "touch. I'd frame"
+	para "it."
 	done
 
 AxiomPlaza4Giver:

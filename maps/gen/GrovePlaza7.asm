@@ -62,8 +62,8 @@ GrovePlaza7DebateA:
 
 
 GrovePlaza7DebateAText:
-	text "Every orgy is just"
-	line "a very long"
+	text "Every ritual is"
+	line "just a very long"
 	para "potluck."
 	done
 
@@ -92,14 +92,14 @@ GrovePlaza7DebateB:
 
 
 GrovePlaza7DebateBText:
-	text "No no no. A"
-	line "potluck is"
-	para "voluntary and you"
-	line "know who brings"
-	para "what. An orgy is a"
-	line "potluck with a"
-	para "surprise ending"
-	line "and no casserole."
+	text "No. A potluck is"
+	line "voluntary and you"
+	para "know who brings"
+	line "what. A ritual is"
+	para "a potluck where"
+	line "something shows up"
+	para "uninvited and eats"
+	line "the casserole."
 	done
 
 GrovePlaza7Giver:

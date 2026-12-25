@@ -94,11 +94,11 @@ GroveStreet4Trainer0:
 	trainer G_SPROUT, 128, EVENT_GEN_GROVE_STREET4_0, GroveStreet4Trainer0SeenText, GroveStreet4Trainer0BeatenText, 0, GroveStreet4Trainer0AfterScript
 
 GroveStreet4Trainer1SeenText:
-	text "Free love isn't a"
+	text "Peace isn't a"
 	line "slogan here. It's"
-	para "a roster. Somebody"
-	line "keeps it on a"
-	para "stone."
+	para "a chore. Somebody"
+	line "keeps the rota on"
+	para "a stone."
 	done
 
 GroveStreet4Trainer1BeatenText:

@@ -6,7 +6,7 @@ listed below) and regenerate: the entry replaces the written line wherever the k
 box, around two to four short lines, and put the author's own punctuation in it.
 
 Keys in use:
-  CROWLEY_WHITE_STAINS   the lines of the hymn Crowley speaks at the playground (WHITE STAINS)
+  CROWLEY_HYMN           the lines of the hymn Crowley speaks while the mob chases him
   CROWLEY_LAW            the line about the Law that he repeats in the Amphitheater (THE BOOK OF THE LAW)
 """
 QUOTES = {}
