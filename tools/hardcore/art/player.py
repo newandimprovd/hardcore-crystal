@@ -13,6 +13,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import bigfig  # noqa: E402
+import chibi2  # noqa: E402
 import npcs  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -107,7 +108,7 @@ def back(who="chris"):
 
 
 def overworld(who="chris"):
-    return npcs.sheet_rows(KRIS if who == "kris" else CHRIS)
+    return chibi2.rows("kris" if who == "kris" else "chris")
 
 
 def write_all():

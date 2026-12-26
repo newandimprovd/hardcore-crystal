@@ -1,6 +1,7 @@
 """Recipes for the chibi figures.  A slug listed in CHIBI is drawn from the chibi kit, every other slug keeps its generated drawing.
 Colour numbers: 1 skin or light, 2 cloth colour of the palette, 3 dark.   fx names are details drawn over the base figure."""
 import chibi
+import chibi2
 
 def _row(y, xs, v):
     return [(x, y, v) for x in xs]
@@ -130,8 +131,25 @@ def variant_of(base, map_name):
     vs = [base] + list(VARIANTS.get(base, {}))
     return vs[zlib.crc32((map_name + "/" + base).encode()) % len(vs)]
 
+def _step(g, view):
+    """A walking frame made from a standing one: the upper body drops a row and one foot comes off the ground (side view: feet apart)."""
+    w = [["."] * 16] + [list(r) for r in g[0:13]] + [list(g[14]), list(g[15])]
+    if view in "FB":
+        w[15][8:] = ["."] * 8
+    else:
+        low = w[15]
+        new = ["."] * 16
+        for x, ch in enumerate(low):
+            if ch != ".":
+                new[max(0, min(15, x - 1 if x < 8 else x + 1))] = ch
+        w[15] = new
+    return ["".join(r) for r in w]
+
+
 def rows(slug):
-    """-> 96 rows (stand down, up, left; the walk frames repeat them) for a chibi slug."""
+    """-> 96 rows (stand down, up, left, then walk down, up, left) for a chibi slug."""
+    if slug in chibi2.PEOPLE:
+        return chibi2.rows(slug)
     r = CHIBI[slug]
     out = []
     for v in "FBL":
@@ -142,7 +160,6 @@ def rows(slug):
                 g[y][x] = "." if c == 0 else str(c)
         out.append(["".join(x) for x in g])
     sheet = []
-    for rep in range(2):
-        for g in out:
-            sheet += [[int(c) if c != "." else 0 for c in row] for row in g]
+    for g in out + [_step(g, v) for g, v in zip(out, "FBL")]:
+        sheet += [[int(c) if c != "." else 0 for c in row] for row in g]
     return sheet
