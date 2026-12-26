@@ -54,12 +54,9 @@ TitheBoutique2Npc0Script:
 
 
 TitheBoutique2Npc0Text:
-	text "I own this whole"
-	line "apartment. The"
-	para "rest of the block"
-	line "is my closet. We"
-	para "don't talk about"
-	line "the closet."
+	text "The cathedral bell"
+	line "is a recording."
+	para "Don't tell anyone."
 	done
 
 TitheBoutique2_MapEvents:

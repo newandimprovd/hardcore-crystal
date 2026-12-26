@@ -34,11 +34,10 @@ TitheHouse2Npc0Script:
 
 
 TitheHouse2Npc0Text:
-	text "I paint miniature"
-	line "saints. The"
-	para "smaller they are,"
-	line "the fewer prayers"
-	para "they can ignore."
+	text "My cat is a better"
+	line "Christian than I"
+	para "am. She hides"
+	line "every Sunday."
 	done
 
 TitheHouse2Npc1Script:
@@ -66,11 +65,11 @@ TitheHouse2Npc1Script:
 
 
 TitheHouse2Npc1Text:
-	text "My father was a"
-	line "confession booth."
-	para "That's not a"
-	line "metaphor. He was"
-	para "very big."
+	text "I paint miniature"
+	line "saints. The"
+	para "smaller they are,"
+	line "the fewer prayers"
+	para "they can ignore."
 	done
 
 TitheHouse2Npc2Script:
@@ -98,9 +97,11 @@ TitheHouse2Npc2Script:
 
 
 TitheHouse2Npc2Text:
-	text "The cathedral bell"
-	line "is a recording."
-	para "Don't tell anyone."
+	text "My father was a"
+	line "confession booth."
+	para "That's not a"
+	line "metaphor. He was"
+	para "very big."
 	done
 
 TitheHouse2_MapEvents:

@@ -53,11 +53,10 @@ TitheBoutique4Npc0Script:
 
 
 TitheBoutique4Npc0Text:
-	text "I haven't seen the"
-	line "sun since the"
-	para "towers got built."
-	line "I'm fine. I'm"
-	para "pale. I'm fine."
+	text "The roof leaks"
+	line "holy water. Nobody"
+	para "can fix it. It's"
+	line "under a blessing."
 	done
 
 TitheBoutique4_MapEvents:

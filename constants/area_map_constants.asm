@@ -3,11 +3,11 @@
 	newgroup AREA1                ; 27
 	map_const TITHE_ROAD,                              16, 19 ;  1
 	map_const TITHE_ROAD_HUT,                           4,  4 ;  2
-	map_const TITHE_PLAZA1,                            17, 15 ;  3
+	map_const TITHE_PLAZA1,                            16, 15 ;  3
 	map_const TITHE_CHECKPOINT,                         5,  4 ;  4
 	map_const TITHE_POKECENTER1,                        5,  4 ;  5
 	map_const TITHE_MART1,                              6,  4 ;  6
-	map_const TITHE_HOUSE1,                             6,  6 ;  7
+	map_const TITHE_HOUSE1,                             4,  4 ;  7
 	map_const TITHE_STREET1,                           16, 22 ;  8
 	map_const TITHE_STREET1_POKECENTER,                 5,  4 ;  9
 	map_const TITHE_STREET1_HOME1,                      4,  4 ; 10

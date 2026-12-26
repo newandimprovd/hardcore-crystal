@@ -506,20 +506,20 @@
  "TithePlaza1": {
   "const": "TITHE_PLAZA1",
   "grass": [
-   26,
-   19,
+   6,
+   21,
    3
   ],
   "h": 15,
   "spawn": [
-   17,
-   8
+   8,
+   10
   ],
   "street": [
-   11,
-   11
+   13,
+   15
   ],
-  "w": 17
+  "w": 16
  },
  "TithePlaza2": {
   "const": "TITHE_PLAZA2",

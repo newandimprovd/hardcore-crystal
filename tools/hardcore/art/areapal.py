@@ -16,13 +16,13 @@ TEXT = S((31, 31, 16), (31, 31, 16), (14, 9, 0), (0, 0, 0))
 AREAS = {
     # TITHE CITY: overcast gothic stone, gold windows, crimson trim
     "AREA1": dict(
-        out=[S((11, 13, 19), (21, 23, 29), (6, 7, 12), (1, 1, 5)),        # gray: stone (base = dark slate walls, 1 = street light)
-             S((11, 13, 19), (31, 10, 20), (17, 3, 9), (1, 1, 5)),         # red: neon, wine
-             S((11, 13, 19), (9, 21, 12), (3, 11, 8), (1, 1, 5)),          # green: moss
-             S((11, 13, 19), (11, 21, 31), (3, 7, 21), (1, 1, 5)),         # water: glass, puddles
-             S((11, 13, 19), (31, 28, 8), (22, 12, 2), (1, 1, 5)),         # yellow: lit windows, gold
-             S((11, 13, 19), (20, 12, 8), (10, 5, 5), (1, 1, 5)),          # brown: wood
-             S((11, 13, 19), (15, 17, 28), (8, 9, 18), (1, 1, 5)),         # roof: slate
+        out=[S((25, 25, 26), (19, 19, 22), (12, 12, 16), (3, 3, 6)),        # gray: pale paving, mid and dark stone
+             S((25, 25, 26), (28, 11, 10), (18, 4, 8), (3, 3, 6)),          # red: Pokecenter roof, signs
+             S((25, 25, 26), (11, 20, 11), (4, 12, 9), (2, 4, 4)),          # green: trees, grass
+             S((25, 25, 26), (12, 20, 29), (5, 9, 22), (3, 3, 6)),          # water: glass, ponds, Mart roof
+             S((25, 25, 26), (31, 27, 9), (21, 13, 3), (3, 3, 6)),          # yellow: lit windows, gold
+             S((25, 25, 26), (22, 16, 11), (13, 8, 6), (3, 3, 6)),          # brown: wood
+             S((25, 25, 26), (15, 14, 22), (9, 8, 15), (3, 3, 6)),          # roof: slate
              TEXT],
         road=[S((22, 24, 29), (15, 17, 24), (9, 10, 17), (3, 3, 8)),        # gray: stone and streets
              S((22, 24, 29), (28, 14, 16), (20, 5, 9), (3, 3, 8)),         # red: trim, carpets

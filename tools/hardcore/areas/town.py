@@ -15,6 +15,7 @@ m.spawn_cell (the cell below the Pokecenter door) and m.npc_cells (free floor ce
 named characters of cameos.py).  Layout choices come from a random source seeded by the map name."""
 import random
 
+from . import handmade
 from .layout import autotile, reach
 from .people import sign
 from .wayfolk import FOUNTAIN
@@ -25,6 +26,8 @@ DECOR = ["park", "market", "garden", "terrace", "lake", "orchard", "cloister", "
 
 def plaza2(g, name, kit, rng, **kw):
     """Builds the town, trying new street and district layouts until every door, the exit and the grass can be walked to."""
+    if name in handmade.TOWNS:  # laid out by hand (handmade.py)
+        return handmade.build(g, name, kit, **kw)
     for attempt in range(40):
         m, doors = build_plaza(g, name, kit, random.Random(f"town:{name}:{attempt}"), **kw)
         if m.bad:

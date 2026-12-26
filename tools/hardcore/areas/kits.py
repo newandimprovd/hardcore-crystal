@@ -129,7 +129,7 @@ def _art_kit(tileset, mod, weights):
                mart=[[ids["cr_l"], ids["cr_r"]], [ids["m_door_r"], ids["m_sign"]]],
                house=[ids["h_door_r"], ids["h_win2"]], house_double=[ids["h_door_r"], ids["h_door"]],
                house_roof=[ids["hr_l"], ids["hr_r"]], upper=list(r["upper"]), gate_signs=list(r["gate_sign"]), rift=ids["rift"],
-               border=ids["border"], auto=auto, grass=r["grass"], scn=t.scn, style=STYLE[tileset])
+               border=ids["border"], auto=auto, grass=r["grass"], scn=t.scn, style=STYLE[tileset], ids=ids)
 
 
 def tithe():

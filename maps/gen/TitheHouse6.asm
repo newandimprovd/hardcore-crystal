@@ -33,12 +33,11 @@ TitheHouse6Npc0Script:
 
 
 TitheHouse6Npc0Text:
-	text "I collect hymnals."
-	line "Not for the hymns."
-	para "The margins are"
-	line "full of"
-	para "confessions. Don't"
-	line "tell."
+	text "The cops come"
+	line "twice a week to"
+	para "collect. It's"
+	line "called community"
+	para "policing."
 	done
 
 TitheHouse6Npc1Script:
@@ -66,11 +65,12 @@ TitheHouse6Npc1Script:
 
 
 TitheHouse6Npc1Text:
-	text "This place used to"
-	line "be a chapel. The"
-	para "pews are still"
-	line "here. I rent them"
-	para "out."
+	text "I collect hymnals."
+	line "Not for the hymns."
+	para "The margins are"
+	line "full of"
+	para "confessions. Don't"
+	line "tell."
 	done
 
 TitheHouse6YakuzaScript:

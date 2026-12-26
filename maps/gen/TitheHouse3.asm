@@ -33,13 +33,11 @@ TitheHouse3Npc0Script:
 
 
 TitheHouse3Npc0Text:
-	text "I'm a retired"
-	line "gravedigger."
-	para "Business was"
-	line "always up."
-	para "Retirement is"
-	line "better. It's"
-	para "quieter."
+	text "I once saw the"
+	line "Mayor cry. It was"
+	para "a Tuesday. Nobody"
+	line "believes me. It"
+	para "was an onion."
 	done
 
 TitheHouse3Npc1Script:
@@ -67,11 +65,13 @@ TitheHouse3Npc1Script:
 
 
 TitheHouse3Npc1Text:
-	text "The bell tower has"
-	line "been ringing nine"
-	para "times at noon for"
-	line "a week. Nobody"
-	para "asked it to."
+	text "I'm a retired"
+	line "gravedigger."
+	para "Business was"
+	line "always up."
+	para "Retirement is"
+	line "better. It's"
+	para "quieter."
 	done
 
 TitheHouse3_MapEvents:

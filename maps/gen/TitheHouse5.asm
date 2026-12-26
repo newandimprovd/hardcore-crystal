@@ -33,11 +33,10 @@ TitheHouse5Npc0Script:
 
 
 TitheHouse5Npc0Text:
-	text "I used to sing in"
-	line "the choir. They"
-	para "asked me to stop."
-	line "Quietly. With a"
-	para "pillow."
+	text "I've lived here"
+	line "eleven years."
+	para "Nobody knows. Not"
+	line "even the building."
 	done
 
 TitheHouse5Npc1Script:
@@ -65,11 +64,11 @@ TitheHouse5Npc1Script:
 
 
 TitheHouse5Npc1Text:
-	text "The cops come"
-	line "twice a week to"
-	para "collect. It's"
-	line "called community"
-	para "policing."
+	text "I used to sing in"
+	line "the choir. They"
+	para "asked me to stop."
+	line "Quietly. With a"
+	para "pillow."
 	done
 
 TitheHouse5_MapEvents:

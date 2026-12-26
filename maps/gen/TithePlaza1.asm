@@ -16,6 +16,95 @@ TithePlaza1_MapScripts:
 
 	def_callbacks
 
+TithePlaza1Statue:
+	opentext
+	writetext TithePlaza1StatueText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1StatueMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1StatueLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza1StatueText:
+	text "THE COLLECTOR. He"
+	line "counted every coin"
+	para "in this town. Then"
+	line "he counted yours."
+	done
+
+TithePlaza1Grave:
+	opentext
+	writetext TithePlaza1GraveText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1GraveMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1GraveLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza1GraveText:
+	text "Here lies Gary. He"
+	line "still owes the"
+	para "Parish forty."
+	done
+
+TithePlaza1Post:
+	opentext
+	writetext TithePlaza1PostText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1PostMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1PostLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza1PostText:
+	text "TITHE CITY. Give"
+	line "till it hurts."
+	para "Then keep giving,"
+	line "you cheap bastard."
+	done
+
 TithePlaza1DebateA:
 	faceplayer
 	opentext
@@ -624,40 +713,42 @@ TithePlaza1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 12, 29, TITHE_CHECKPOINT, 1
-	warp_event 17,  7, TITHE_POKECENTER1, 1
-	warp_event 27,  9, TITHE_MART1, 1
-	warp_event  3, 15, TITHE_HOUSE1, 1
-	warp_event  4, 15, TITHE_HOUSE1, 1
+	warp_event 14, 29, TITHE_CHECKPOINT, 1
+	warp_event  8,  9, TITHE_POKECENTER1, 1
+	warp_event 24,  9, TITHE_MART1, 1
+	warp_event 22, 21, TITHE_HOUSE1, 1
 
 	def_coord_events
-	coord_event 20,  4, -1, TithePlaza1SteinerBearerScriptTrigger
-	coord_event 21,  4, -1, TithePlaza1SteinerBearerScriptTrigger
-	coord_event 22,  4, -1, TithePlaza1SteinerBearerScriptTrigger
-	coord_event 23,  4, -1, TithePlaza1SteinerBearerScriptTrigger
-	coord_event 24,  4, -1, TithePlaza1SteinerBearerScriptTrigger
-	coord_event 25,  4, -1, TithePlaza1SteinerBearerScriptTrigger
-	coord_event 20,  1, -1, TithePlaza1SteinerBlockScript
-	coord_event 21,  1, -1, TithePlaza1SteinerBlockScript
-	coord_event 22,  1, -1, TithePlaza1SteinerBlockScript
-	coord_event 23,  1, -1, TithePlaza1SteinerBlockScript
-	coord_event 24,  1, -1, TithePlaza1SteinerBlockScript
-	coord_event 25,  1, -1, TithePlaza1SteinerBlockScript
+	coord_event 12,  4, -1, TithePlaza1SteinerBearerScriptTrigger
+	coord_event 13,  4, -1, TithePlaza1SteinerBearerScriptTrigger
+	coord_event 14,  4, -1, TithePlaza1SteinerBearerScriptTrigger
+	coord_event 15,  4, -1, TithePlaza1SteinerBearerScriptTrigger
+	coord_event 16,  4, -1, TithePlaza1SteinerBearerScriptTrigger
+	coord_event 17,  4, -1, TithePlaza1SteinerBearerScriptTrigger
+	coord_event 12,  1, -1, TithePlaza1SteinerBlockScript
+	coord_event 13,  1, -1, TithePlaza1SteinerBlockScript
+	coord_event 14,  1, -1, TithePlaza1SteinerBlockScript
+	coord_event 15,  1, -1, TithePlaza1SteinerBlockScript
+	coord_event 16,  1, -1, TithePlaza1SteinerBlockScript
+	coord_event 17,  1, -1, TithePlaza1SteinerBlockScript
 
 	def_bg_events
+	bg_event 15, 15, BGEVENT_READ, TithePlaza1Statue
+	bg_event  6, 18, BGEVENT_READ, TithePlaza1Grave
+	bg_event 18, 22, BGEVENT_READ, TithePlaza1Post
 
 	def_object_events
-	object_event 26, 25, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1DebateA, -1
-	object_event 27, 25, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1DebateB, -1
-	object_event  8,  8, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1Giver, -1
-	object_event  9, 17, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona0, -1
-	object_event 26, 14, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona2, -1
-	object_event 10, 16, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona3, -1
-	object_event  5, 17, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona5, -1
-	object_event 26, 11, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona7, -1
-	object_event 15, 19, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Townie6, -1
-	object_event 22,  3, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza1SteinerBearerScript, -1
-	object_event 24, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza1Duel, -1
+	object_event 14, 17, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1DebateA, -1
+	object_event 15, 17, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1DebateB, -1
+	object_event 10, 11, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1Giver, -1
+	object_event 21, 11, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona0, -1
+	object_event  7, 17, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona2, -1
+	object_event 21, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona3, -1
+	object_event  9, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona5, -1
+	object_event 19,  5, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1Persona7, -1
+	object_event 24, 20, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza1Townie6, -1
+	object_event 14,  3, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza1SteinerBearerScript, -1
+	object_event 19, 22, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza1Duel, -1
 
 
 TithePlaza1DebateAMid:
@@ -768,5 +859,32 @@ TithePlaza1DuelAfterMid:
 TithePlaza1DuelAfterLate:
 	text_far HC_WE_Tithe_Late_09
 	text_far HC_WR_Tithe_Late_clergy_01
+	text_end
+
+
+TithePlaza1StatueMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TithePlaza1StatueLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
+
+
+TithePlaza1GraveMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TithePlaza1GraveLate:
+	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TithePlaza1PostMid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TithePlaza1PostLate:
+	text_far HC_WS_Tithe_Late_05
 	text_end
 

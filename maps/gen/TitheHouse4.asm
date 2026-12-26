@@ -34,11 +34,11 @@ TitheHouse4Npc0Script:
 
 
 TitheHouse4Npc0Text:
-	text "I'm a slumlord."
-	line "It's very"
-	para "stressful."
-	line "Everyone hates me."
-	para "I own a yacht."
+	text "The bell tower has"
+	line "been ringing nine"
+	para "times at noon for"
+	line "a week. Nobody"
+	para "asked it to."
 	done
 
 TitheHouse4Npc1Script:
@@ -66,11 +66,11 @@ TitheHouse4Npc1Script:
 
 
 TitheHouse4Npc1Text:
-	text "I make candles"
-	line "from the ends of"
-	para "other candles. A"
-	line "thrifty man's"
-	para "salvation."
+	text "I'm a slumlord."
+	line "It's very"
+	para "stressful."
+	line "Everyone hates me."
+	para "I own a yacht."
 	done
 
 TitheHouse4Npc2Script:
@@ -98,10 +98,11 @@ TitheHouse4Npc2Script:
 
 
 TitheHouse4Npc2Text:
-	text "The roof leaks"
-	line "holy water. Nobody"
-	para "can fix it. It's"
-	line "under a blessing."
+	text "I make candles"
+	line "from the ends of"
+	para "other candles. A"
+	line "thrifty man's"
+	para "salvation."
 	done
 
 TitheHouse4MafiaScript:

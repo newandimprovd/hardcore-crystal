@@ -53,10 +53,11 @@ TitheBoutique6Npc0Script:
 
 
 TitheBoutique6Npc0Text:
-	text "My husband is in"
-	line "the walls. I mean"
-	para "he's remodeling."
-	line "In the walls."
+	text "This place used to"
+	line "be a chapel. The"
+	para "pews are still"
+	line "here. I rent them"
+	para "out."
 	done
 
 TitheBoutique6_MapEvents:
