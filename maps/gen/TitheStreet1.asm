@@ -6,6 +6,36 @@ TitheStreet1_MapScripts:
 
 	def_callbacks
 
+TitheStreet1Post:
+	opentext
+	writetext TitheStreet1PostText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet1PostMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet1PostLate
+	waitbutton
+	closetext
+	end
+
+
+TitheStreet1PostText:
+	text "FORECLOSED by"
+	line "order of the"
+	para "Parish. Squatters"
+	line "will be prayed at."
+	done
+
 TitheStreet1Pickup:
 	itemball TM_ROCK_SMASH
 
@@ -341,24 +371,25 @@ TitheStreet1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 11, TITHE_STREET1_POKECENTER, 1
-	warp_event  3, 31, TITHE_STREET1_HOME1, 1
+	warp_event 22, 15, TITHE_STREET1_POKECENTER, 1
+	warp_event  6, 31, TITHE_STREET1_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 22,  9, BGEVENT_ITEM, TitheStreet1Hidden
+	bg_event  8, 16, BGEVENT_READ, TitheStreet1Post
+	bg_event  6, 20, BGEVENT_ITEM, TitheStreet1Hidden
 
 	def_object_events
-	object_event 29, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet1Pickup, EVENT_GEN_TITHE_STREET1_PICKUP
-	object_event 23, 15, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet1Hermit, -1
-	object_event 12, 38, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer0, -1
-	object_event 12, 32, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer1, -1
-	object_event 17, 32, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer2, -1
-	object_event 12, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer3, -1
-	object_event 17, 26, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer4, -1
-	object_event 19, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer5, -1
-	object_event 12, 14, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer6, -1
+	object_event  6, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet1Pickup, EVENT_GEN_TITHE_STREET1_PICKUP
+	object_event  8, 22, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet1Hermit, -1
+	object_event 12, 39, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer0, -1
+	object_event 17, 34, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer1, -1
+	object_event 12, 27, SPRITE_HC_NUN2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer2, -1
+	object_event 17, 22, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer3, -1
+	object_event 12, 17, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer4, -1
+	object_event 17, 11, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer5, -1
+	object_event 12,  5, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer6, -1
 
 
 TitheStreet1HermitMid:
@@ -369,5 +400,14 @@ TitheStreet1HermitMid:
 TitheStreet1HermitLate:
 	text_far HC_WE_Tithe_Late_02
 	text_far HC_WR_Tithe_Late_hermit_00
+	text_end
+
+
+TitheStreet1PostMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TitheStreet1PostLate:
+	text_far HC_WS_Tithe_Late_04
 	text_end
 

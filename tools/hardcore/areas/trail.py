@@ -15,6 +15,7 @@ a random source of their own (seeded by the map name), so the parties and flags 
 import random
 
 from . import counts
+from . import handmade
 from .layout import Slot, autotile, gate_objects, reach
 from .model import MapDef
 from .waystations import way_mark, way_wanted
@@ -386,6 +387,8 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
     pairs = trainers - rows
     gap = counts.GAP  # block rows between two trainer rows: fewer fighters, the same long lane
     H = rows * gap + 7
+    if name in handmade.ROADS:  # laid out by hand (handmade.py)
+        return handmade.road(g, name, kit, trainers=trainers, landmark=landmark, music=music, w=w, pal=pal)
     R = random.Random("trail:" + name)
     m = MapDef(g.key, name, W, H, kit.tileset, "ROUTE", landmark, music, border=kit.extra["border"], pal=pal)
     base = S["tree"] if style == "wild" else None

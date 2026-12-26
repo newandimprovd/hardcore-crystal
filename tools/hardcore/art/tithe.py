@@ -516,6 +516,7 @@ def build():
     for key, slot in (("b_center_roof", RED), ("b_mart_roof", WATER), ("b_home_roof", ROOF)):
         t.ids[key + "_l"] = t.add(roof(slot, "w"), "WALL", key + "_l")
         t.ids[key + "_r"] = t.add(roof(slot, "e", chimney=slot == ROOF), "WALL", key + "_r")
+    t.ids["b_home_roof_n"] = t.add(roof(ROOF, "e"), "WALL", "b_home_roof_n")  # the right half without a chimney
     for key, (left, right) in (("b_center", shop_front(RED, "POKE")), ("b_mart", shop_front(WATER, "MART")),
                                ("b_home", home_front())):
         t.ids[key + "_l"] = t.add(left, "WALL", key + "_l")

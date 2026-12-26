@@ -6,8 +6,10 @@ The contract with the rest of the generator is the one of town.build_plaza: retu
 Rules for a layout
   * every block has a job: it is a way, a building, the wall around the town, the landmark, or a place with something to do
   * the edge is trees, a building has a paved way to its door, and nothing is scattered for decoration alone"""
+from .layout import Slot
 from .model import MapDef
 from .people import sign
+from .waystations import way_mark
 
 # token -> block id of the tileset: ("id", name in art/<area>.py ids), ("scn", scenery name) or ("grass", index)
 KEY = {
@@ -16,10 +18,12 @@ KEY = {
     "^^": ("id", "curb_n"), "__": ("id", "curb_s"),
     "Cr": ("id", "b_center_roof_l"), "cR": ("id", "b_center_roof_r"), "Cf": ("id", "b_center_l"), "cF": ("id", "b_center_r"),
     "Mr": ("id", "b_mart_roof_l"), "mR": ("id", "b_mart_roof_r"), "Mf": ("id", "b_mart_l"), "mF": ("id", "b_mart_r"),
-    "Hr": ("id", "b_home_roof_l"), "hR": ("id", "b_home_roof_r"), "Hf": ("id", "b_home_l"), "hF": ("id", "b_home_r"),
+    "Hr": ("id", "b_home_roof_l"), "hR": ("id", "b_home_roof_r"), "Hf": ("id", "b_home_l"), "hF": ("id", "b_home_r"), "hN": ("id", "b_home_roof_n"),
     "ST": ("id", "statue"), "St": ("id", "statue_top"), "PL": ("id", "planter"), "Le": ("id", "lamp_e"), "Lw": ("id", "lamp_w"), "SP": ("id", "signpost"),
     "GV": ("id", "graves"), "G1": ("id", "grave_nw"), "G2": ("id", "grave_se"), "gg": ("grass", 0),
     "fh": ("scn", "fence_h"), "fl": ("scn", "fence_vl"), "**": ("flowers", 0), "MT": ("scn", "mat"),
+    # terraced houses without a door: window fronts and shop fronts
+    "U0": ("upper", 0), "U1": ("upper", 1), "U2": ("upper", 2), "S0": ("sign", 0), "S1": ("sign", 1), "S2": ("sign", 2),
 }
 
 TOWNS = {
@@ -58,8 +62,50 @@ TOWNS = {
 }
 
 
+ROADS = {
+    # The road north out of the first square: a pine avenue, the old churchyard corner off to the west (the reward for looking),
+    # the Pokecenter halfway, and the first rows of houses of the city at the top.
+    "TitheStreet1": dict(
+        rows=[
+            "TT TT Hr hR Hr hN [= == =] Hr hN Hr hR TT TT TT",
+            "TT TT U0 U1 U2 U0 [= == =] U1 U2 U0 U1 TT TT TT",
+            "TT TT .. .. .. .. [= == =] .. .. .. .. TT TT TT",
+            "TT TT Hr hN Hr hR [= == =] Hr hR Hr hN TT TT TT",
+            "TT TT U1 S0 U0 S2 [= == =] U2 S1 U1 U0 TT TT TT",
+            "TT TT .. .. .. Le [= == =] Lw .. .. .. TT TT TT",
+            "TT TT Hr hN Hr hN [= == =] .. Cr cR .. .. TT TT",
+            "TT TT S2 S2 S2 S2 [= == =] .. Cf cF PL .. TT TT",
+            "TT TT .. .. SP .. [= == == == == == .. .. TT TT",
+            "TT TT TT TT PL PL [= == =] .. .. .. .. .. TT TT",
+            "TT GV GV .. GV TT [= == =] TT TT TT TT TT TT TT",
+            "TT .. .. .. .. == == == =] TT TT TT TT TT TT TT",
+            "TT GV .. .. GV TT [= == =] TT TT TT TT TT TT TT",
+            "TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT",
+            "TT TT Hr hR .. TT [= == =] TT TT TT TT TT TT TT",
+            "TT TT Hf hF .. TT [= == =] TT TT TT TT TT TT TT",
+            "TT TT .. == == == == == =] TT TT TT TT TT TT TT",
+            "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
+            "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
+            "TT TT TT TT TT Le [= == =] Lw TT TT TT TT TT TT",
+            "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
+            "TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT",
+        ],
+        column=6,
+        center=(10, 7), home=(2, 15),           # left blocks of the two building fronts
+        nook=(1, 4, 10, 12),                    # blocks x0..x1, y0..y1: the item ball, the hidden item and the talker go here
+        # trainers from the bottom up: (row in cells, side they stand on)
+        trainers=[(39, "W"), (34, "E"), (27, "W"), (22, "E"), (17, "W"), (11, "E"), (5, "W")],
+        signs=[((8, 16), "Post", "FORECLOSED by order of the Parish. Squatters will be prayed at.")],
+    ),
+}
+
+
 def block_id(kit, token):
     kind, key = KEY[token]
+    if kind == "upper":
+        return kit.extra["upper"][key]
+    if kind == "sign":
+        return kit.extra["gate_signs"][key]
     if kind == "id":
         return kit.extra["ids"][key]
     if kind == "scn":
@@ -108,3 +154,34 @@ def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", **_):
     m.npc_cells = list(d["people"])
     g.add(m)
     return m, doors
+
+
+def road(g, name, kit, *, trainers, landmark, music, w=None, pal="PALETTE_DAY"):
+    """A hand laid road. Same contract as trail.trail: returns (map, trainer slots); the caller adds the item ball, the hidden
+    item, the talker and the rooms behind the two doors."""
+    d = ROADS[name]
+    rows = [r.split() for r in d["rows"]]
+    W, H = len(rows[0]), len(rows)
+    assert all(len(r) == W for r in rows), f"{name}: rows differ in width {[len(r) for r in rows]}"
+    assert len(d["trainers"]) >= trainers, f"{name}: not enough trainer spots"
+    m = MapDef(g.key, name, W, H, kit.tileset, "ROUTE", landmark, music, border=kit.extra["border"], pal=pal)
+    for y, row in enumerate(rows):
+        for x, token in enumerate(row):
+            m.set(x, y, block_id(kit, token))
+    a = d["column"]
+    m.a, m.a_out, m.cw, m.door = a, a, 3, None
+    m.huts = [m.warp(2 * (x + 1), 2 * y + 1) for x, y in (d["center"], d["home"])]
+    m.way = True  # the first door is a Pokecenter
+    way_mark(w, name)  # it is the healing stop of this stretch of road (waystations.py)
+
+    def walkable(x, y):
+        return kit.coll[m.get(x // 2, y // 2)][(x % 2) + 2 * (y % 2)] in ("FLOOR", "TALL_GRASS")
+
+    x0, x1, y0, y1 = d["nook"]
+    m.glades = [{"cells": [(x, y) for y in range(2 * y0, 2 * y1 + 2) for x in range(2 * x0, 2 * x1 + 2) if walkable(x, y)]}]
+    for (x, y), tag, text in d["signs"]:
+        sign(m, x, y, f"{name}{tag}", text)
+    slots = [Slot(2 * a, y, "RIGHT", 5) if side == "W" else Slot(2 * a + 5, y, "LEFT", 5) for y, side in d["trainers"][:trainers]]
+    assert all(walkable(s.x, s.y) for s in slots), name
+    g.add(m)
+    return m, slots
