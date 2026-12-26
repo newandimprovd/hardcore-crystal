@@ -86,6 +86,24 @@ def emit_flags(w):
     write("constants/area_event_flags.asm", "\n".join(o) + "\n")
 
 
+def outdoor_people(g):
+    """The group's outdoor list: its own list plus anyone standing on an outdoor map who is missing from it.  Sprite memory holds walking
+    pictures for the player and the next nine people only, so the rival comes first, then the figures who fight (they walk up to the player),
+    the most frequent first."""
+    sprites = list(g.sprites)
+    fights = {}
+    for m in g.maps:
+        if m.env not in ("TOWN", "ROUTE"):
+            continue
+        for ob in m.objects:
+            s = ob["sprite"]
+            if s not in sprites and s != "SPRITE_CORPSE":
+                sprites.append(s)
+            if ob["otype"] == "OBJECTTYPE_TRAINER":
+                fights[s] = fights.get(s, 0) + 1
+    return sorted(sprites, key=lambda s: (s != "SPRITE_RIVAL", -fights.get(s, 0)))
+
+
 def emit_group_tables(w):
     roofs = [HEADER]
     sgb = [HEADER]
@@ -96,7 +114,7 @@ def emit_group_tables(w):
         sgb.append(f"\tdb {g.sgb} ; {key}")
         sp_ptr.append(f"\tdw {g.camel}GroupSprites")
         sp_lists.append(f"{g.camel}GroupSprites:")
-        sprites = list(g.sprites)
+        sprites = outdoor_people(g)
         assert len(sprites) <= 23, (key, len(sprites))
         sprites += ["SPRITE_NONE"] * (23 - len(sprites))
         for s in sprites:

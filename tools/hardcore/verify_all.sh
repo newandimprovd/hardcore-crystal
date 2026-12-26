@@ -97,5 +97,6 @@ step b_d4 $TB d4 TEST_MAP=TITHE_PLAZA3 TEST_X=17 TEST_Y=8 TEST_MON=CTHULUDON TES
 step door_4x4 python3 tools/hardcore/test_door.py /home/claude/scratch/d4.gbc 4 4
 step continuity python3 tools/hardcore/check_continuity.py
 step variety python3 tools/hardcore/check_variety.py --quiet
+step outdoor_people python3 tools/hardcore/check_outdoor_people.py
 step waystations python3 tools/hardcore/check_waystations.py
 echo "done" >> $V/summary.txt

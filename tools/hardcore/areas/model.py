@@ -134,7 +134,11 @@ class MapDef:
     def sprite_variants(self):
         """Look-alike variants for the common figures, so one role does not look the same on every map.  A map swaps a figure only when
         every object using it is an ordinary townsperson or trainer (a named character keeps his face) and all of them take the same
-        variant, so the number of different figures on a map never grows.  The choice is a hash of the map name, not a random draw."""
+        variant, so the number of different figures on a map never grows.  The choice is a hash of the map name, not a random draw.
+        Indoors only: an outdoor map loads its group's fixed list of people (emit_group_tables), and a variant that is not on it is
+        drawn with the player's tiles."""
+        if self.env in ("TOWN", "ROUTE"):
+            return {}
         import sys
         art = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "art")
         if art not in sys.path:

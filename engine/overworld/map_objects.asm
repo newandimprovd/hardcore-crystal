@@ -2904,6 +2904,14 @@ InitSprites:
 	xor a
 .nope1
 	add [hl]
+; Hardcore: sprites in the second half of sprite VRAM (d has no OAM_BANK1) have no walking pictures, see GetUsedSprite.
+; Their walking tile ids, $80 and up, would show the font, so keep the standing picture while they move.
+	bit ABSOLUTE_TILE_ID_F, e
+	jr nz, .got_tile
+	bit B_OAM_BANK1, d
+	jr nz, .got_tile
+	and $7f
+.got_tile
 	inc hl
 	ld [bc], a ; tile id
 	inc c
