@@ -10,7 +10,7 @@ DisStreet7Pickup:
 	itemball REVIVE
 
 DisStreet7Hidden:
-	hiddenitem PP_UP, EVENT_GEN_DIS_STREET7_HIDDEN
+	hiddenitem MAX_REVIVE, EVENT_GEN_DIS_STREET7_HIDDEN
 
 DisStreet7Hermit:
 	faceplayer
@@ -30,12 +30,12 @@ DisStreet7Hermit:
 
 
 DisStreet7HermitText:
-	text "I came to Judecca"
-	line "for the view."
-	para "There is no view."
-	line "Only a very still"
-	para "lake and a man who"
-	line "snores."
+	text "The walls whisper"
+	line "my name in the"
+	para "voice of everyone"
+	line "I let down. It is"
+	para "a chorus. They"
+	line "harmonise."
 	done
 
 DisStreet7AfterText:
@@ -222,11 +222,11 @@ DisStreet7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13, 27, BGEVENT_ITEM, DisStreet7Hidden
+	bg_event 39, 18, BGEVENT_ITEM, DisStreet7Hidden
 
 	def_object_events
-	object_event 37, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet7Pickup, EVENT_GEN_DIS_STREET7_PICKUP
-	object_event 38, 19, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet7Hermit, -1
+	object_event 34, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet7Pickup, EVENT_GEN_DIS_STREET7_PICKUP
+	object_event 38, 26, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet7Hermit, -1
 	object_event 38, 13, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer0, -1
 	object_event 38,  8, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer1, -1
 	object_event 32,  7, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet7Trainer2, -1

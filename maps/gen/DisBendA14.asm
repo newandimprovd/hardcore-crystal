@@ -6,6 +6,12 @@ DisBendA14_MapScripts:
 
 	def_callbacks
 
+DisBendA14Pocket0:
+	itemball FULL_HEAL
+
+DisBendA14Hidden:
+	hiddenitem MAX_REVIVE, EVENT_GEN_DIS_BEND_A14_HIDDEN
+
 DisBendA14Hermit:
 	faceplayer
 	opentext
@@ -24,13 +30,10 @@ DisBendA14Hermit:
 
 
 DisBendA14HermitText:
-	text "The lake rings"
-	line "when someone turns"
-	para "in their sleep. I"
-	line "think it is"
-	para "Finnegan dreaming"
-	line "of us. It is"
-	para "flattering."
+	text "I have a theory"
+	line "that the fire is"
+	para "only paperwork. It"
+	line "burns the same."
 	done
 
 DisBendA14_MapEvents:
@@ -41,9 +44,11 @@ DisBendA14_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  7, 19, BGEVENT_ITEM, DisBendA14Hidden
 
 	def_object_events
-	object_event  7, 18, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisBendA14Hermit, -1
+	object_event 10, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA14Pocket0, EVENT_GEN_DIS_BEND_A14_POCKET0
+	object_event  4, 19, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendA14Hermit, -1
 
 
 DisBendA14HermitLate:

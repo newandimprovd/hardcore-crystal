@@ -348,16 +348,6 @@ HC_WR_Axiom_Late_matchmaker_00::
 	para "courtesy."
 	done
 
-HC_WR_Axiom_Late_matchmaker_01::
-	text ""
-	para "A survivor asked"
-	line "me to match him"
-	para "with the sea. I"
-	line "said it's a Grade"
-	para "E. He said that's"
-	line "fine."
-	done
-
 HC_WR_Axiom_Late_matchmaker_02::
 	text ""
 	para "The wave split a"
@@ -477,16 +467,6 @@ HC_WS_Axiom_Late_04::
 	line "a happy face on"
 	para "it. It was not"
 	line "approved."
-	done
-
-HC_WS_Axiom_Late_05::
-	text ""
-	para "Taped on: FLOOD"
-	line "RELIEF FORM 17B."
-	para "Page one of"
-	line "seventeen. Pages"
-	para "two to seventeen"
-	line "are in the sea."
 	done
 
 ENDSECTION
@@ -762,16 +742,6 @@ HC_WR_Axiom_Mid_exec_00::
 	para "be on commission."
 	done
 
-HC_WR_Axiom_Mid_exec_01::
-	text ""
-	para "Citizen, the"
-	line "killings are a"
-	para "proprietary"
-	line "opportunity. We"
-	para "are adding a tier"
-	line "of Premium Safety."
-	done
-
 HC_WR_Axiom_Mid_exec_02::
 	text ""
 	para "My quarterly"
@@ -835,15 +805,6 @@ HC_WR_Axiom_Mid_matchmaker_00::
 	para "fewer misses. I'm"
 	line "delighted and"
 	para "slightly ill."
-	done
-
-HC_WR_Axiom_Mid_matchmaker_01::
-	text ""
-	para "I paired two Grade"
-	line "As last week."
-	para "They're still"
-	line "alive. A record in"
-	para "this climate."
 	done
 
 HC_WR_Axiom_Mid_matchmaker_02::
@@ -951,15 +912,6 @@ HC_WS_Axiom_Mid_01::
 	line "is nervous."
 	done
 
-HC_WS_Axiom_Mid_02::
-	text ""
-	para "Added in red:"
-	line "CURFEW 21:00."
-	para "Beneath, in"
-	line "pencil: In which"
-	para "century?"
-	done
-
 HC_WS_Axiom_Mid_03::
 	text ""
 	para "A strip of tape"
@@ -968,6 +920,16 @@ HC_WS_Axiom_Mid_03::
 	line "keep walking at"
 	para "1.2 meters per"
 	line "second."
+	done
+
+HC_WS_Axiom_Mid_04::
+	text ""
+	para "Someone scratched"
+	line "out Grade A. They"
+	para "didn't replace it."
+	line "The Union calls it"
+	para "vandalism and a"
+	line "mood."
 	done
 
 HC_WS_Axiom_Mid_05::
@@ -1768,15 +1730,6 @@ HC_WR_Grove_Late_birder_02::
 	para "hadn't read that."
 	done
 
-HC_WR_Grove_Late_birder_03::
-	text ""
-	para "The flyway moved."
-	line "Birds reroute over"
-	para "the damp now."
-	line "Their route is the"
-	para "new Wheel."
-	done
-
 HC_WR_Grove_Late_elder_00::
 	text ""
 	para "I've lived through"
@@ -1899,14 +1852,6 @@ HC_WR_Grove_Late_hermit_00::
 	line "It sounded like a"
 	para "very large woman"
 	line "sitting down."
-	done
-
-HC_WR_Grove_Late_hermit_01::
-	text ""
-	para "The glade is damp."
-	line "It didn't use to"
-	para "be. I take it"
-	line "personally."
 	done
 
 HC_WR_Grove_Late_hermit_02::
@@ -2074,12 +2019,13 @@ HC_WS_Grove_Late_03::
 	para "unimpressed."
 	done
 
-HC_WS_Grove_Late_05::
+HC_WS_Grove_Late_04::
 	text ""
-	para "Chalked below: THE"
-	line "WHEEL HAS A NEW"
-	para "LEG. It's the damp"
-	line "one. Walk lightly."
+	para "A row of small"
+	line "stones lines the"
+	para "base. One for each"
+	line "drowned. The new"
+	para "ones are talking."
 	done
 
 ENDSECTION
@@ -2580,6 +2526,15 @@ HC_WS_Grove_Mid_01::
 	line "come home."
 	done
 
+HC_WS_Grove_Mid_02::
+	text ""
+	para "Below, in"
+	line "charcoal: Do not"
+	para "walk the Wheel"
+	line "alone. Under that:"
+	para "You will anyway."
+	done
+
 HC_WS_Grove_Mid_03::
 	text ""
 	para "A stone on the"
@@ -2901,25 +2856,6 @@ HC_WR_Lotus_Late_sailor_00::
 	line "town. I felt it in"
 	para "the rigging like a"
 	line "bad tooth."
-	done
-
-HC_WR_Lotus_Late_sailor_01::
-	text ""
-	para "I'd say the sea is"
-	line "sorry but I know"
-	para "the sea. It's"
-	line "never sorry. It's"
-	para "busy."
-	done
-
-HC_WR_Lotus_Late_sailor_02::
-	text ""
-	para "The wave pushed my"
-	line "boat two miles"
-	para "inland. The boat"
-	line "likes it. It's"
-	para "seeing the"
-	line "countryside."
 	done
 
 HC_WR_Lotus_Late_sailor_03::
@@ -3505,14 +3441,6 @@ HC_WR_Lotus_Mid_swimmer_00::
 	line "way to keep fit."
 	done
 
-HC_WR_Lotus_Mid_swimmer_02::
-	text ""
-	para "I only swim the"
-	line "shallow end now."
-	para "The deep end has"
-	line "opinions."
-	done
-
 HC_WR_Lotus_Mid_swimmer_03::
 	text ""
 	para "My coach says hold"
@@ -3612,6 +3540,16 @@ HC_WS_Lotus_Mid_00::
 	line "KINDLY REMINDED"
 	para "THAT CHECKING OUT"
 	line "IS FINAL."
+	done
+
+HC_WS_Lotus_Mid_01::
+	text ""
+	para "A new line has"
+	line "been added to the"
+	para "brochure: The"
+	line "Management is not"
+	para "responsible for"
+	line "the killer."
 	done
 
 HC_WS_Lotus_Mid_02::
@@ -4148,14 +4086,6 @@ HC_WR_Tithe_Late_choir_03::
 	para "wrote the part for"
 	line "a goat. Nobody can"
 	para "tell."
-	done
-
-HC_WR_Tithe_Late_clergy_00::
-	text ""
-	para "The Flood was a"
-	line "clerical error."
-	para "I'd know. Mine was"
-	line "the signature."
 	done
 
 HC_WR_Tithe_Late_clergy_01::

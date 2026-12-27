@@ -219,14 +219,11 @@ GroveAmphitheaterAmphBearerScriptNoText:
 	done
 
 GroveAmphitheaterAmphBearerScriptNoRoomText:
-	text "You carry a lot"
-	line "for someone"
-	para "walking. Put"
-	line "something down at"
-	para "the fire. Go"
-	line "lighten up. The"
-	para "valley will tell"
-	line "you what to drop."
+	text "Your bag is"
+	line "stuffed like a"
+	para "sitter's larder."
+	line "It'll keep. I"
+	para "keep. We're alike."
 	done
 
 GroveAmphitheaterAmphBearerScriptWaitText:
@@ -891,7 +888,7 @@ GroveAmphitheater_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  8, 17, GROVE_PLAZA2, 4
+	warp_event  8, 17, GROVE_PLAZA2, 3
 
 	def_coord_events
 	coord_event  8, 16, -1, GroveAmphitheaterSceneScript

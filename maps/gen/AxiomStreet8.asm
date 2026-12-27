@@ -37,11 +37,12 @@ AxiomStreet8Hermit:
 
 
 AxiomStreet8HermitText:
-	text "This glade is not"
-	line "on the map. I am"
-	para "not on the map. We"
-	line "are a perfect"
-	para "couple."
+	text "I used to be a"
+	line "gene auditor. I"
+	para "audited myself"
+	line "once. I have been"
+	para "in this glade ever"
+	line "since."
 	done
 
 AxiomStreet8AfterText:
@@ -234,11 +235,11 @@ AxiomStreet8_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4, 13, BGEVENT_ITEM, AxiomStreet8Hidden
+	bg_event 13, 10, BGEVENT_ITEM, AxiomStreet8Hidden
 
 	def_object_events
-	object_event 11, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet8Pickup, EVENT_GEN_AXIOM_STREET8_PICKUP
-	object_event 14, 29, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet8Hermit, -1
+	object_event  4, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet8Pickup, EVENT_GEN_AXIOM_STREET8_PICKUP
+	object_event  7, 15, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet8Hermit, -1
 	object_event 14, 38, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet8Trainer0, -1
 	object_event 20, 32, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet8Trainer1, -1
 	object_event 25, 32, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet8Trainer2, -1

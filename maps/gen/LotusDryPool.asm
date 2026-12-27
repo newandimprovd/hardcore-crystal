@@ -185,12 +185,15 @@ LotusDryPoolHermit0AfterText:
 	done
 
 LotusDryPoolHermit0NoRoomText:
-	text "The Season is"
-	line "generous. Your bag"
-	para "less so. Come back"
-	line "after your swim."
-	para "I'm always here."
-	line "It's the Season."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. Check"
+	line "something out and"
+	para "come back. Not"
+	line "like that. The"
+	para "other way."
 	done
 
 LotusDryPoolHermit1:
@@ -278,14 +281,14 @@ LotusDryPoolHermit1AfterText:
 	done
 
 LotusDryPoolHermit1NoRoomText:
-	text "I'd press it on"
-	line "you but you'd have"
-	para "to carry it, and"
-	line "you're dripping"
-	para "with stuff. I'll"
-	line "hold it at the"
-	para "desk. The desk"
-	line "never closes."
+	text "A full bag is a"
+	line "happy tourist."
+	para "Check one item"
+	line "out, though. Check"
+	para "something out and"
+	line "come back. Not"
+	para "like that. The"
+	line "other way."
 	done
 
 LotusDryPoolBALL0:

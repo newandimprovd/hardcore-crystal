@@ -1,6 +1,5 @@
-"""The people in the roadside homes (alpha 3.4, areas/homes.py): RESIDENT is the one who opens the door, KIN the second person some of the homes have.  Drawn from a
-shuffled deck per area (builder.fresh_line), so no line is spoken twice in an area before the pool is used up.  Each area has its own voice: the parish counts, the
-commune shares, the state sorts, the shore forgets, the ice remembers."""
+"""Lines written for the people who used to live in roadside homes.  The homes are gone, the people are not: they are heard through
+the windows of the town house fronts (areas/fronts.py), after the lines of the old town houses."""
 
 RESIDENT = {
     "Tithe": [

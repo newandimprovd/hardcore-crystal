@@ -10,7 +10,7 @@ AxiomStreet15Pickup:
 	itemball TM_PSYCH_UP
 
 AxiomStreet15Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET15_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET15_HIDDEN
 
 AxiomStreet15Hermit:
 	faceplayer
@@ -37,12 +37,12 @@ AxiomStreet15Hermit:
 
 
 AxiomStreet15HermitText:
-	text "The sensors here"
-	line "are down. The"
-	para "sensors are always"
-	line "down. It is how"
-	para "the sensors"
-	line "survive."
+	text "If you are a"
+	line "human, do not hum."
+	para "Humming is"
+	line "deviant. My heart"
+	para "still does it"
+	line "every night."
 	done
 
 AxiomStreet15AfterText:
@@ -207,23 +207,22 @@ AxiomStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 13, AXIOM_STREET15_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 29, 19, BGEVENT_ITEM, AxiomStreet15Hidden
+	bg_event 29, 11, BGEVENT_ITEM, AxiomStreet15Hidden
 
 	def_object_events
-	object_event 22, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet15Pickup, EVENT_GEN_AXIOM_STREET15_PICKUP
-	object_event 25, 10, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet15Hermit, -1
-	object_event  4, 38, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer0, -1
-	object_event  9, 38, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer1, -1
-	object_event 10, 32, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer2, -1
-	object_event 13, 26, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer3, -1
-	object_event 10, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer4, -1
-	object_event 12, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer5, -1
-	object_event 17, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer6, -1
+	object_event 24, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet15Pickup, EVENT_GEN_AXIOM_STREET15_PICKUP
+	object_event 28, 12, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet15Hermit, -1
+	object_event  2, 38, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer0, -1
+	object_event  7, 38, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer1, -1
+	object_event  8, 32, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer2, -1
+	object_event 11, 26, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer3, -1
+	object_event  8, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer4, -1
+	object_event 14, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer5, -1
+	object_event 19, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet15Trainer6, -1
 
 
 AxiomStreet15HermitMid:

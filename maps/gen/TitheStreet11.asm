@@ -15,7 +15,7 @@ TitheStreet11Pickup:
 	itemball ETHER
 
 TitheStreet11Hidden:
-	hiddenitem AWAKENING, EVENT_GEN_TITHE_STREET11_HIDDEN
+	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET11_HIDDEN
 
 TitheStreet11Hermit:
 	faceplayer
@@ -42,12 +42,12 @@ TitheStreet11Hermit:
 
 
 TitheStreet11HermitText:
-	text "I used to audit"
-	line "the collection"
-	para "plate. The numbers"
-	line "were holy. They"
-	para "also did not add"
-	line "up."
+	text "The noise of the"
+	line "city followed me"
+	para "here and sat down."
+	line "We do not speak."
+	para "It is a mutual"
+	line "understanding."
 	done
 
 TitheStreet11AfterText:
@@ -263,18 +263,17 @@ TitheStreet11_MapEvents:
 
 	def_warp_events
 	warp_event 25, 21, TITHE_STREET11_POKECENTER, 1
-	warp_event 27, 35, TITHE_STREET11_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 20, BGEVENT_ITEM, TitheStreet11Hidden
+	bg_event 29, 35, BGEVENT_ITEM, TitheStreet11Hidden
 
 	def_object_events
 	object_event 16, 40, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet11BoulderScript, -1
 	object_event 17, 40, SPRITE_BOULDER, SPRITEMOVEDATA_STRENGTH_BOULDER, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet11BoulderScript, -1
-	object_event 23, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet11Pickup, EVENT_GEN_TITHE_STREET11_PICKUP
-	object_event 19, 27, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet11Hermit, -1
+	object_event 29, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet11Pickup, EVENT_GEN_TITHE_STREET11_PICKUP
+	object_event 26, 35, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet11Hermit, -1
 	object_event 14, 38, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer0, -1
 	object_event 13, 32, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer1, -1
 	object_event  8, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet11Trainer2, -1

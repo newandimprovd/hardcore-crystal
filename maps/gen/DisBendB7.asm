@@ -6,6 +6,9 @@ DisBendB7_MapScripts:
 
 	def_callbacks
 
+DisBendB7Pocket0:
+	itemball HYPER_POTION
+
 DisBendB7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_BEND_B7_HIDDEN
 
@@ -27,11 +30,11 @@ DisBendB7Hermit:
 
 
 DisBendB7HermitText:
-	text "The ice here is"
-	line "very honest. It"
-	para "never melts for"
-	line "anyone. I find it"
-	para "refreshing."
+	text "I used to be a"
+	line "king. Now I am an"
+	para "ice sculpture. The"
+	line "reviews are"
+	para "better."
 	done
 
 DisBendB7_MapEvents:
@@ -42,10 +45,11 @@ DisBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18,  7, BGEVENT_ITEM, DisBendB7Hidden
+	bg_event 19,  7, BGEVENT_ITEM, DisBendB7Hidden
 
 	def_object_events
-	object_event 20, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB7Hermit, -1
+	object_event 14,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB7Pocket0, EVENT_GEN_DIS_BEND_B7_POCKET0
+	object_event 21, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB7Hermit, -1
 
 
 DisBendB7HermitLate:

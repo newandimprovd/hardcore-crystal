@@ -6,6 +6,9 @@ LotusBendB9_MapScripts:
 
 	def_callbacks
 
+LotusBendB9Pocket0:
+	itemball REVIVE
+
 LotusBendB9Hidden:
 	hiddenitem ELIXER, EVENT_GEN_LOTUS_BEND_B9_HIDDEN
 
@@ -34,11 +37,11 @@ LotusBendB9Hermit:
 
 
 LotusBendB9HermitText:
-	text "I live in a shell."
-	line "I cannot remember"
-	para "who was in it"
-	line "before. We share"
-	para "the lease."
+	text "Everyone is so"
+	line "relaxed here."
+	para "That's what giving"
+	line "up looks like with"
+	para "a tan."
 	done
 
 LotusBendB9_MapEvents:
@@ -49,10 +52,11 @@ LotusBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18,  5, BGEVENT_ITEM, LotusBendB9Hidden
+	bg_event 19,  5, BGEVENT_ITEM, LotusBendB9Hidden
 
 	def_object_events
-	object_event 20,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
+	object_event 17,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendB9Pocket0, EVENT_GEN_LOTUS_BEND_B9_POCKET0
+	object_event 21,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB9Hermit, -1
 
 
 LotusBendB9HermitMid:

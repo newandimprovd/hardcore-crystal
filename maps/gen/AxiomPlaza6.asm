@@ -6,6 +6,39 @@ AxiomPlaza6_MapScripts:
 
 	def_callbacks
 
+AxiomPlaza6Window0:
+	opentext
+	writetext AxiomPlaza6Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza6Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza6Window0Late
+	waitbutton
+	closetext
+	end
+
+
+AxiomPlaza6Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I'm a night"
+	line "watchman. I watch"
+	para "the night. The"
+	line "night is a very"
+	para "quiet citizen."
+	done
+
 AxiomPlaza6DebateA:
 	faceplayer
 	opentext
@@ -671,27 +704,27 @@ AxiomPlaza6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 23, 13, AXIOM_POKECENTER6, 1
-	warp_event 35, 13, AXIOM_MART6, 1
-	warp_event 13, 11, AXIOM_HOUSE6, 1
-	warp_event 37,  7, AXIOM_BOUTIQUE6, 1
+	warp_event 13, 13, AXIOM_POKECENTER6, 1
+	warp_event 33, 15, AXIOM_MART6, 1
+	warp_event 31, 23, AXIOM_BOUTIQUE6, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  9, 27, BGEVENT_READ, AxiomPlaza6Window0
 
 	def_object_events
-	object_event  3, 26, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6DebateA, -1
-	object_event  4, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6DebateB, -1
-	object_event  5, 17, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Giver, -1
-	object_event 38, 12, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona1, -1
-	object_event 22, 28, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona2, -1
-	object_event 38, 24, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona3, -1
-	object_event 18, 22, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona6, -1
-	object_event  5, 26, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona7, -1
-	object_event 34,  6, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Townie6, -1
-	object_event 11, 21, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6SuhrawardiDuelScript, -1
-	object_event 39, 18, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Duel, -1
+	object_event 22, 20, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6DebateA, -1
+	object_event 23, 20, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6DebateB, -1
+	object_event 26, 24, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Giver, -1
+	object_event 34, 24, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona1, -1
+	object_event 20,  6, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona2, -1
+	object_event  3, 17, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona3, -1
+	object_event 17, 11, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona6, -1
+	object_event 31, 26, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Persona7, -1
+	object_event 28, 24, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Townie6, -1
+	object_event 24, 20, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6SuhrawardiDuelScript, -1
+	object_event 33, 25, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza6Duel, -1
 
 
 AxiomPlaza6DebateAMid:
@@ -802,5 +835,14 @@ AxiomPlaza6DuelAfterMid:
 AxiomPlaza6DuelAfterLate:
 	text_far HC_WE_Axiom_Late_05
 	text_far HC_WR_Axiom_Late_enforcer_01
+	text_end
+
+
+AxiomPlaza6Window0Mid:
+	text_far HC_WS_Axiom_Mid_03
+	text_end
+
+AxiomPlaza6Window0Late:
+	text_far HC_WS_Axiom_Late_00
 	text_end
 

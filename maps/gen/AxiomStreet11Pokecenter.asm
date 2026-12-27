@@ -36,13 +36,12 @@ AxiomStreet11PokecenterNpc0Script:
 
 
 AxiomStreet11PokecenterNpc0Text:
-	text "The mayor is a"
-	line "machine with a"
-	para "smile. Smile one"
-	line "is for parades,"
-	para "smile two is for"
-	line "executions. They"
-	para "look alike."
+	text "We call the"
+	line "executions a clean"
+	para "exit. I wish"
+	line "someone would"
+	para "clean up after"
+	line "them."
 	done
 
 AxiomStreet11Pokecenter_MapEvents:

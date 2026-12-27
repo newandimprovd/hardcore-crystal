@@ -176,12 +176,13 @@ DisFilingPitHermit0AfterText:
 	done
 
 DisFilingPitHermit0NoRoomText:
-	text "No room in that"
-	line "pack. The Queue is"
-	para "full of such"
-	line "people. Take your"
-	para "time. Nobody here"
-	line "is hurried."
+	text "That's all you can"
+	line "carry. In Dis it's"
+	para "all you can"
+	line "afford. It will"
+	para "wait. Everything"
+	line "waits here. It's"
+	para "three o'clock."
 	done
 
 DisFilingPitHermit1:
@@ -261,12 +262,14 @@ DisFilingPitHermit1AfterText:
 	done
 
 DisFilingPitHermit1NoRoomText:
-	text "I can't give you"
-	line "that. Your bag is"
-	para "already guilty of"
-	line "something. Take"
-	para "your time. Nobody"
-	line "here is hurried."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "Drop a few things,"
+	line "if you dare. They"
+	para "keep them in the"
+	line "Ice."
 	done
 
 DisFilingPitBALL0:

@@ -36,11 +36,12 @@ TitheStreet11PokecenterNpc0Script:
 
 
 TitheStreet11PokecenterNpc0Text:
-	text "Take the roots."
-	line "Take the berries."
-	para "Take whatever. I'm"
-	line "not the"
-	para "government."
+	text "My landlord is the"
+	line "church and my"
+	para "church is the"
+	line "landlord. I pray"
+	para "rent and I pay"
+	line "prayers."
 	done
 
 TitheStreet11Pokecenter_MapEvents:

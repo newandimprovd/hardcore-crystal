@@ -50,8 +50,8 @@ CocytusIceHall_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  4, 17, DIS_PLAZA5, 4
-	warp_event  5, 17, DIS_PLAZA5, 4
+	warp_event  4, 17, DIS_PLAZA5, 3
+	warp_event  5, 17, DIS_PLAZA5, 3
 
 	def_coord_events
 

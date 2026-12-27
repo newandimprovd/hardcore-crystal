@@ -10,7 +10,7 @@ DisStreet1Pickup:
 	itemball TM_FRUSTRATION
 
 DisStreet1Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET1_HIDDEN
+	hiddenitem MAX_REVIVE, EVENT_GEN_DIS_STREET1_HIDDEN
 
 DisStreet1Hermit:
 	faceplayer
@@ -30,10 +30,12 @@ DisStreet1Hermit:
 
 
 DisStreet1HermitText:
-	text "Time is a flat"
-	line "circle down here."
-	para "The circle is also"
-	line "frozen."
+	text "The walls of Dis"
+	line "are tall to keep"
+	para "the rest of hell"
+	line "out. The rest of"
+	para "hell does not want"
+	line "in."
 	done
 
 DisStreet1AfterText:
@@ -324,16 +326,15 @@ DisStreet1_MapEvents:
 
 	def_warp_events
 	warp_event  3, 11, DIS_STREET1_POKECENTER, 1
-	warp_event 27, 29, DIS_STREET1_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 22, 32, BGEVENT_ITEM, DisStreet1Hidden
+	bg_event 26, 31, BGEVENT_ITEM, DisStreet1Hidden
 
 	def_object_events
-	object_event  9, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet1Pickup, EVENT_GEN_DIS_STREET1_PICKUP
-	object_event  9, 10, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet1Hermit, -1
+	object_event 23, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet1Pickup, EVENT_GEN_DIS_STREET1_PICKUP
+	object_event 20, 34, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet1Hermit, -1
 	object_event 16, 38, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer0, -1
 	object_event 21, 38, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer1, -1
 	object_event 10, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet1Trainer2, -1

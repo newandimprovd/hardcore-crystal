@@ -6,6 +6,9 @@ AxiomBendB13_MapScripts:
 
 	def_callbacks
 
+AxiomBendB13Pocket0:
+	itemball REVIVE
+
 AxiomBendB13Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_BEND_B13_HIDDEN
 
@@ -34,12 +37,11 @@ AxiomBendB13Hermit:
 
 
 AxiomBendB13HermitText:
-	text "My neighbour"
-	line "reported me for"
-	para "singing. I sang"
-	line "louder from a"
-	para "better angle. He"
-	line "was transferred."
+	text "My circuits are"
+	line "faulty. Instead of"
+	para "obeying I wonder."
+	line "It is the cheapest"
+	para "rebellion."
 	done
 
 AxiomBendB13_MapEvents:
@@ -50,10 +52,11 @@ AxiomBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4,  4, BGEVENT_ITEM, AxiomBendB13Hidden
+	bg_event  5,  5, BGEVENT_ITEM, AxiomBendB13Hidden
 
 	def_object_events
-	object_event  8, 11, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
+	object_event  9,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB13Pocket0, EVENT_GEN_AXIOM_BEND_B13_POCKET0
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
 
 
 AxiomBendB13HermitMid:

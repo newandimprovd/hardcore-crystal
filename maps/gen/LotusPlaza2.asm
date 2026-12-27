@@ -6,6 +6,39 @@ LotusPlaza2_MapScripts:
 
 	def_callbacks
 
+LotusPlaza2Window0:
+	opentext
+	writetext LotusPlaza2Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza2Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza2Window0Late
+	waitbutton
+	closetext
+	end
+
+
+LotusPlaza2Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "We do not sleep"
+	line "here. We drift."
+	para "The difference is"
+	line "mostly the"
+	para "paperwork."
+	done
+
 LotusPlaza2DebateA:
 	faceplayer
 	opentext
@@ -431,40 +464,39 @@ LotusPlaza2DuelNoText:
 	done
 
 LotusPlaza2DuelNoRoomText:
-	text "No room in your"
-	line "tote. The"
-	para "cloakroom is full"
-	line "of people who"
-	para "stayed. The gift"
-	line "will wait by the"
-	para "bar. It's company"
-	line "for the Forgotten."
+	text "The Season is"
+	line "generous. Your bag"
+	para "less so. No hurry."
+	line "It's Friday"
+	para "evening. It's"
+	line "always Friday"
+	para "evening."
 	done
 
 LotusPlaza2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 15, 17, LOTUS_POKECENTER2, 1
-	warp_event 31, 13, LOTUS_MART2, 1
-	warp_event 35, 25, LOTUS_HOUSE2, 1
-	warp_event 13,  7, LOTUS_BOUTIQUE2, 1
+	warp_event 15, 15, LOTUS_POKECENTER2, 1
+	warp_event 37, 13, LOTUS_MART2, 1
+	warp_event 31,  9, LOTUS_BOUTIQUE2, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 25, 11, BGEVENT_READ, LotusPlaza2Window0
 
 	def_object_events
-	object_event  6,  6, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza2DebateA, -1
-	object_event  7,  6, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza2DebateB, -1
-	object_event 27, 26, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Giver, -1
-	object_event 21,  8, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona1, -1
-	object_event 14,  9, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona2, -1
-	object_event 34, 18, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona4, -1
-	object_event 12, 20, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona6, -1
-	object_event 29,  7, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Townie5, -1
-	object_event 12, 19, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Townie6, -1
-	object_event 19, 24, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Duel, -1
+	object_event 22, 22, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza2DebateA, -1
+	object_event 23, 22, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza2DebateB, -1
+	object_event 25, 15, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Giver, -1
+	object_event 20, 25, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona1, -1
+	object_event 22, 12, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona2, -1
+	object_event 18, 26, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona4, -1
+	object_event  6, 13, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Persona6, -1
+	object_event 37,  6, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Townie5, -1
+	object_event 24, 20, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Townie6, -1
+	object_event 22, 21, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza2Duel, -1
 
 
 LotusPlaza2DebateAMid:
@@ -566,5 +598,14 @@ LotusPlaza2DuelAfterMid:
 LotusPlaza2DuelAfterLate:
 	text_far HC_WE_Lotus_Late_11
 	text_far HC_WR_Lotus_Late_lifeguard_02
+	text_end
+
+
+LotusPlaza2Window0Mid:
+	text_far HC_WS_Lotus_Mid_02
+	text_end
+
+LotusPlaza2Window0Late:
+	text_far HC_WS_Lotus_Late_04
 	text_end
 

@@ -9,6 +9,9 @@ LotusStreet15_MapScripts:
 LotusStreet15Pickup:
 	itemball TM_HIDDEN_POWER
 
+LotusStreet15Hidden:
+	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET15_HIDDEN
+
 LotusStreet15Hermit:
 	faceplayer
 	opentext
@@ -34,9 +37,11 @@ LotusStreet15Hermit:
 
 
 LotusStreet15HermitText:
-	text "The cocktails are"
-	line "free. Meaning is"
-	para "extra."
+	text "I've been lying on"
+	line "this beach for"
+	para "eleven years. The"
+	line "tide has asked me"
+	para "to move twice."
 	done
 
 LotusStreet15AfterText:
@@ -175,15 +180,16 @@ LotusStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 29, 21, LOTUS_STREET15_POKECENTER, 1
+	warp_event 31, 21, LOTUS_STREET15_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 10,  6, BGEVENT_ITEM, LotusStreet15Hidden
 
 	def_object_events
-	object_event 27, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet15Pickup, EVENT_GEN_LOTUS_STREET15_PICKUP
-	object_event 27, 16, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet15Hermit, -1
+	object_event 10,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet15Pickup, EVENT_GEN_LOTUS_STREET15_PICKUP
+	object_event  8,  2, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet15Hermit, -1
 	object_event 32,  9, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer0, -1
 	object_event 32,  4, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer1, -1
 	object_event 26,  9, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet15Trainer2, -1

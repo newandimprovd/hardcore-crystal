@@ -6,6 +6,38 @@ TithePlaza5_MapScripts:
 
 	def_callbacks
 
+TithePlaza5Window0:
+	opentext
+	writetext TithePlaza5Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza5Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza5Window0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza5Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I asked the saint"
+	line "if he was real. He"
+	para "sent me an"
+	line "invoice."
+	done
+
 TithePlaza5DebateA:
 	faceplayer
 	opentext
@@ -134,11 +166,9 @@ TithePlaza5GiverNoRoomText:
 	line "another thing. The"
 	para "Overlap would take"
 	line "it, but I"
-	para "wouldn't. It will"
-	line "keep. Things keep"
-	para "here. Or they"
-	line "don't. Come back"
-	para "and see."
+	para "wouldn't. No"
+	line "hurry. Time here"
+	para "is a rumor."
 	done
 
 TithePlaza5Persona0:
@@ -430,12 +460,13 @@ TithePlaza5DuelNoText:
 	done
 
 TithePlaza5DuelNoRoomText:
-	text "Your bag is full."
-	line "Even the Parish"
-	para "rations less. Make"
-	line "room. I'll wait in"
-	para "whatever century"
-	line "you like."
+	text "That bag is"
+	line "stuffed like a"
+	para "collection plate."
+	line "The gift will"
+	para "wait. It's very"
+	line "patient. It's from"
+	para "before."
 	done
 
 TithePlaza5_MapEvents:
@@ -444,24 +475,24 @@ TithePlaza5_MapEvents:
 	def_warp_events
 	warp_event 25, 15, TITHE_POKECENTER5, 1
 	warp_event 21, 21, TITHE_MART5, 1
-	warp_event 13, 23, TITHE_HOUSE5, 1
 	warp_event  9, 15, TITHE_EVIDENCE_ROOM, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 13, 23, BGEVENT_READ, TithePlaza5Window0
 
 	def_object_events
-	object_event 32, 28, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza5DebateA, -1
-	object_event 33, 28, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza5DebateB, -1
-	object_event 35, 24, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza5Giver, -1
-	object_event 28, 28, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona0, -1
-	object_event 33, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona4, -1
-	object_event 10, 10, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona5, -1
-	object_event 27, 30, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona7, -1
-	object_event 22, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza5Townie5, -1
-	object_event 15, 13, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza5Townie6, -1
-	object_event 13, 10, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza5Duel, -1
+	object_event 30, 10, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza5DebateA, -1
+	object_event 31, 10, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza5DebateB, -1
+	object_event 18, 11, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza5Giver, -1
+	object_event 27, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona0, -1
+	object_event 28, 13, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona4, -1
+	object_event 30,  6, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona5, -1
+	object_event 24,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza5Persona7, -1
+	object_event 11, 11, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza5Townie5, -1
+	object_event 29, 22, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza5Townie6, -1
+	object_event 10, 17, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza5Duel, -1
 
 
 TithePlaza5DebateAMid:
@@ -563,5 +594,14 @@ TithePlaza5DuelAfterMid:
 TithePlaza5DuelAfterLate:
 	text_far HC_WE_Tithe_Late_07
 	text_far HC_WR_Tithe_Late_suit_00
+	text_end
+
+
+TithePlaza5Window0Mid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TithePlaza5Window0Late:
+	text_far HC_WS_Tithe_Late_05
 	text_end
 

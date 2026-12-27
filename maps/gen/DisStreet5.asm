@@ -9,6 +9,9 @@ DisStreet5_MapScripts:
 DisStreet5Pickup:
 	itemball TM_HYPER_BEAM
 
+DisStreet5Hidden:
+	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET5_HIDDEN
+
 DisStreet5GiftHermit:
 	faceplayer
 	opentext
@@ -60,15 +63,15 @@ DisStreet5GiftHermitAfterText:
 	done
 
 DisStreet5GiftHermitNoRoomText:
-	text "Capacity reached."
-	line "The Registry would"
-	para "call that a sin. I"
-	line "call it a bag."
-	para "I'll hold it till"
-	line "the Stillness"
-	para "ends. Which is"
-	line "never. So I'll"
-	para "hold it."
+	text "The bag is full."
+	line "I'd say drop"
+	para "something, but"
+	line "things you drop"
+	para "here keep falling."
+	line "Drop a few things,"
+	para "if you dare. They"
+	line "keep them in the"
+	para "Ice."
 	done
 
 DisStreet5AfterText:
@@ -206,10 +209,11 @@ DisStreet5_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 14, 29, BGEVENT_ITEM, DisStreet5Hidden
 
 	def_object_events
-	object_event 25, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet5Pickup, EVENT_GEN_DIS_STREET5_PICKUP
-	object_event  8, 27, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet5GiftHermit, -1
+	object_event  9, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet5Pickup, EVENT_GEN_DIS_STREET5_PICKUP
+	object_event 16, 27, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet5GiftHermit, -1
 	object_event  5, 10, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer0, -1
 	object_event  5, 15, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer1, -1
 	object_event 11, 10, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet5Trainer2, -1

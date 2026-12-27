@@ -30,11 +30,10 @@ DisStreet3Hermit:
 
 
 DisStreet3HermitText:
-	text "A trainer told me"
-	line "this is not real."
-	para "I told him that is"
-	line "exactly what real"
-	para "says."
+	text "Time is a flat"
+	line "circle down here."
+	para "The circle is also"
+	line "frozen."
 	done
 
 DisStreet3AfterText:
@@ -308,11 +307,11 @@ DisStreet3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 22, 16, BGEVENT_ITEM, DisStreet3Hidden
+	bg_event 22, 15, BGEVENT_ITEM, DisStreet3Hidden
 
 	def_object_events
-	object_event 28, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet3Pickup, EVENT_GEN_DIS_STREET3_PICKUP
-	object_event 18, 36, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet3Hermit, -1
+	object_event 24, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet3Pickup, EVENT_GEN_DIS_STREET3_PICKUP
+	object_event 29, 14, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet3Hermit, -1
 	object_event 22, 38, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet3Trainer0, -1
 	object_event 27, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet3Trainer1, -1
 	object_event 18, 26, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet3Trainer2, -1

@@ -6,6 +6,9 @@ TitheBendA2_MapScripts:
 
 	def_callbacks
 
+TitheBendA2Pocket0:
+	itemball ANTIDOTE
+
 TitheBendA2Hidden:
 	hiddenitem REVIVE, EVENT_GEN_TITHE_BEND_A2_HIDDEN
 
@@ -34,12 +37,11 @@ TitheBendA2Hermit:
 
 
 TitheBendA2HermitText:
-	text "The streetlights"
-	line "of the city never"
-	para "reached this"
-	line "glade. I consider"
-	para "that a gift and a"
-	line "lawsuit."
+	text "A nun told me this"
+	line "glade is blessed."
+	para "It is not. She was"
+	line "just selling the"
+	para "deed."
 	done
 
 TitheBendA2_MapEvents:
@@ -50,9 +52,10 @@ TitheBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 23, BGEVENT_ITEM, TitheBendA2Hidden
+	bg_event 21, 22, BGEVENT_ITEM, TitheBendA2Hidden
 
 	def_object_events
+	object_event 21, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA2Pocket0, EVENT_GEN_TITHE_BEND_A2_POCKET0
 	object_event 28, 14, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA2Hermit, -1
 
 

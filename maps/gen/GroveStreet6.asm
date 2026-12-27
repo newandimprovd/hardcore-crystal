@@ -76,10 +76,11 @@ GroveStreet6Hermit:
 
 
 GroveStreet6HermitText:
-	text "I grow my own"
-	line "food. I also grow"
-	para "my own problems."
-	line "Both are organic."
+	text "I'm founding a"
+	line "cult of one."
+	para "Membership is"
+	line "great. The leader"
+	para "is a little tired."
 	done
 
 GroveStreet6AfterText:
@@ -278,18 +279,17 @@ GroveStreet6_MapEvents:
 
 	def_warp_events
 	warp_event  3, 29, GROVE_STREET6_POKECENTER, 1
-	warp_event 27, 11, GROVE_STREET6_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 24, 17, BGEVENT_ITEM, GroveStreet6Hidden
+	bg_event 27, 14, BGEVENT_ITEM, GroveStreet6Hidden
 
 	def_object_events
 	object_event 26, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6GateScript, EVENT_GEN_GROVE_STREET6_GATE
 	object_event 27, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6GateScript, EVENT_GEN_GROVE_STREET6_GATE
-	object_event  2, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet6Pickup, EVENT_GEN_GROVE_STREET6_PICKUP
-	object_event 26, 17, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6Hermit, -1
+	object_event 28, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet6Pickup, EVENT_GEN_GROVE_STREET6_PICKUP
+	object_event 29, 14, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6Hermit, -1
 	object_event 24, 38, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer0, -1
 	object_event 29, 38, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer1, -1
 	object_event 18, 32, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet6Trainer2, -1

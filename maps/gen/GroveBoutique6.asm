@@ -54,19 +54,19 @@ GroveBoutique6Npc0Script:
 
 
 GroveBoutique6Npc0Text:
-	text "Careful with the"
-	line "floor. The"
-	para "mushrooms are"
-	line "communal but the"
-	para "mold is mine."
+	text "Grandpa talks to"
+	line "the moss. The"
+	para "moss, I believe,"
+	line "is winning the"
+	para "argument."
 	done
 
 GroveBoutique6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, GROVE_PLAZA6, 5
-	warp_event  3,  7, GROVE_PLAZA6, 5
+	warp_event  2,  7, GROVE_PLAZA6, 3
+	warp_event  3,  7, GROVE_PLAZA6, 3
 
 	def_coord_events
 

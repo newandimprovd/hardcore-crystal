@@ -10,7 +10,7 @@ DisStreet9Pickup:
 	itemball ULTRA_BALL
 
 DisStreet9Hidden:
-	hiddenitem ELIXER, EVENT_GEN_DIS_STREET9_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_DIS_STREET9_HIDDEN
 
 DisStreet9Hermit:
 	faceplayer
@@ -30,11 +30,11 @@ DisStreet9Hermit:
 
 
 DisStreet9HermitText:
-	text "There is no fire"
-	line "here. There is"
-	para "only the absence"
-	line "of it. That is the"
-	para "cruelty."
+	text "Come back in a"
+	line "century. I will be"
+	para "less angry. Or the"
+	line "same. The numbers"
+	para "are close."
 	done
 
 DisStreet9AfterText:
@@ -195,16 +195,15 @@ DisStreet9_MapEvents:
 
 	def_warp_events
 	warp_event 25,  9, DIS_STREET9_POKECENTER, 1
-	warp_event 11,  9, DIS_STREET9_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 15,  7, BGEVENT_ITEM, DisStreet9Hidden
+	bg_event 16,  5, BGEVENT_ITEM, DisStreet9Hidden
 
 	def_object_events
-	object_event 28,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet9Pickup, EVENT_GEN_DIS_STREET9_PICKUP
-	object_event 24, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet9Hermit, -1
+	object_event  9,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet9Pickup, EVENT_GEN_DIS_STREET9_PICKUP
+	object_event 16,  7, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet9Hermit, -1
 	object_event  5,  8, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer0, -1
 	object_event  5, 13, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer1, -1
 	object_event 11, 14, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet9Trainer2, -1

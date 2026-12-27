@@ -36,10 +36,12 @@ GroveStreet11PokecenterNpc0Script:
 
 
 GroveStreet11PokecenterNpc0Text:
-	text "I am not lost. The"
-	line "forest is simply"
-	para "taking the long"
-	line "way around me."
+	text "A shaman told me"
+	line "the forest has a"
+	para "body and I am its"
+	line "appendix. I have"
+	para "felt inflamed"
+	line "since."
 	done
 
 GroveStreet11Pokecenter_MapEvents:

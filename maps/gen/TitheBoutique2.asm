@@ -54,17 +54,20 @@ TitheBoutique2Npc0Script:
 
 
 TitheBoutique2Npc0Text:
-	text "The cathedral bell"
-	line "is a recording."
-	para "Don't tell anyone."
+	text "Mother says never"
+	line "trust a man in a"
+	para "collar. Father is"
+	line "a man in a collar."
+	para "We eat in separate"
+	line "rooms."
 	done
 
 TitheBoutique2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, TITHE_PLAZA2, 5
-	warp_event  3,  7, TITHE_PLAZA2, 5
+	warp_event  2,  7, TITHE_PLAZA2, 3
+	warp_event  3,  7, TITHE_PLAZA2, 3
 
 	def_coord_events
 

@@ -10,7 +10,7 @@ GroveStreet2Pickup:
 	itemball TM_ATTRACT
 
 GroveStreet2Hidden:
-	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET2_HIDDEN
+	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET2_HIDDEN
 
 GroveStreet2Hermit:
 	faceplayer
@@ -37,10 +37,10 @@ GroveStreet2Hermit:
 
 
 GroveStreet2HermitText:
-	text "I came for"
-	line "silence. The birds"
-	para "are very loud"
-	line "about it."
+	text "I was promised an"
+	line "equal share of the"
+	para "sunset. I got the"
+	line "dark part."
 	done
 
 GroveStreet2AfterText:
@@ -289,16 +289,16 @@ GroveStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  9, 21, GROVE_STREET2_POKECENTER, 1
+	warp_event 15, 25, GROVE_STREET2_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 26, BGEVENT_ITEM, GroveStreet2Hidden
+	bg_event  5, 18, BGEVENT_ITEM, GroveStreet2Hidden
 
 	def_object_events
-	object_event  8, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet2Pickup, EVENT_GEN_GROVE_STREET2_PICKUP
-	object_event 13, 21, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveStreet2Hermit, -1
+	object_event  9, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet2Pickup, EVENT_GEN_GROVE_STREET2_PICKUP
+	object_event  5, 22, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet2Hermit, -1
 	object_event  5,  8, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer0, -1
 	object_event 11,  6, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer1, -1
 	object_event 11, 11, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet2Trainer2, -1

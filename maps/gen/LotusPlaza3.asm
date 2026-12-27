@@ -6,6 +6,40 @@ LotusPlaza3_MapScripts:
 
 	def_callbacks
 
+LotusPlaza3Window0:
+	opentext
+	writetext LotusPlaza3Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza3Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza3Window0Late
+	waitbutton
+	closetext
+	end
+
+
+LotusPlaza3Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I paint the same"
+	line "sunset every day."
+	para "People say it's"
+	line "different each"
+	para "time. I wouldn't"
+	line "know."
+	done
+
 LotusPlaza3DebateA:
 	faceplayer
 	opentext
@@ -129,14 +163,14 @@ LotusPlaza3GiverAfterText:
 	done
 
 LotusPlaza3GiverNoRoomText:
-	text "You can't take"
-	line "another thing. Not"
-	para "even the sun fits"
-	line "in that bag. The"
-	para "gift will wait by"
-	line "the bar. It's"
-	para "company for the"
-	line "Forgotten."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. Make"
+	line "room, then return."
+	para "I'll be on the"
+	line "same lounger."
 	done
 
 LotusPlaza3Persona0:
@@ -425,12 +459,15 @@ LotusPlaza3DuelNoText:
 	done
 
 LotusPlaza3DuelNoRoomText:
-	text "The Season is"
-	line "generous. Your bag"
-	para "less so. Make"
-	line "room, then return."
-	para "I'll be on the"
-	line "same lounger."
+	text "No room in your"
+	line "tote. The"
+	para "cloakroom is full"
+	line "of people who"
+	para "stayed. No hurry."
+	line "It's Friday"
+	para "evening. It's"
+	line "always Friday"
+	para "evening."
 	done
 
 LotusPlaza3_MapEvents:
@@ -439,24 +476,24 @@ LotusPlaza3_MapEvents:
 	def_warp_events
 	warp_event 17, 27, LOTUS_POKECENTER3, 1
 	warp_event 31,  7, LOTUS_MART3, 1
-	warp_event 33, 13, LOTUS_HOUSE3, 1
 	warp_event  9, 11, LOTUS_CLINIC, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 33, 13, BGEVENT_READ, LotusPlaza3Window0
 
 	def_object_events
-	object_event 17, 22, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3DebateA, -1
-	object_event 18, 22, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3DebateB, -1
-	object_event 15, 28, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Giver, -1
-	object_event 30, 24, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona0, -1
-	object_event 19, 29, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona3, -1
-	object_event 30,  9, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona4, -1
-	object_event 34, 28, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona6, -1
-	object_event 23, 12, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona7, -1
-	object_event 14, 27, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Townie6, -1
-	object_event 27,  7, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Duel, -1
+	object_event 34, 27, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3DebateA, -1
+	object_event 35, 27, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3DebateB, -1
+	object_event  7, 25, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Giver, -1
+	object_event 12, 24, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona0, -1
+	object_event 18, 31, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona3, -1
+	object_event 17, 12, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona4, -1
+	object_event 22, 26, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona6, -1
+	object_event  6, 29, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Persona7, -1
+	object_event 30, 25, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Townie6, -1
+	object_event 10,  7, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza3Duel, -1
 
 
 LotusPlaza3DebateAMid:
@@ -556,5 +593,14 @@ LotusPlaza3DuelAfterMid:
 LotusPlaza3DuelAfterLate:
 	text_far HC_WE_Lotus_Late_07
 	text_far HC_WR_Lotus_Late_clinician_00
+	text_end
+
+
+LotusPlaza3Window0Mid:
+	text_far HC_WS_Lotus_Mid_01
+	text_end
+
+LotusPlaza3Window0Late:
+	text_far HC_WS_Lotus_Late_03
 	text_end
 

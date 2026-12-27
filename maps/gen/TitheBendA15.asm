@@ -6,6 +6,9 @@ TitheBendA15_MapScripts:
 
 	def_callbacks
 
+TitheBendA15Pocket0:
+	itemball PARLYZ_HEAL
+
 TitheBendA15Hidden:
 	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_A15_HIDDEN
 
@@ -34,12 +37,13 @@ TitheBendA15Hermit:
 
 
 TitheBendA15HermitText:
-	text "I came out here to"
-	line "avoid the census."
-	para "Now I count the"
-	line "trees. They do not"
-	para "respond but they"
-	line "do not charge."
+	text "They say the meek"
+	line "shall inherit the"
+	para "earth. The meek"
+	line "are still on a"
+	para "waitlist. I am"
+	line "number nine"
+	para "thousand."
 	done
 
 TitheBendA15_MapEvents:
@@ -50,10 +54,11 @@ TitheBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 25, 21, BGEVENT_ITEM, TitheBendA15Hidden
+	bg_event 26, 20, BGEVENT_ITEM, TitheBendA15Hidden
 
 	def_object_events
-	object_event 27, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
+	object_event 29, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA15Pocket0, EVENT_GEN_TITHE_BEND_A15_POCKET0
+	object_event 28, 22, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendA15Hermit, -1
 
 
 TitheBendA15HermitMid:

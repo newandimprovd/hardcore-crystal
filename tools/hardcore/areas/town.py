@@ -35,6 +35,7 @@ def plaza2(g, name, kit, rng, **kw):
         e, xo, jr = m.street
         r = reach(m, kit, (2 * e + 1, 2 * (m.h - 2) + 1))
         ok = all(((wp.x, wp.y - 1) if wp.y == 2 * m.h - 1 else (wp.x, wp.y + 1)) in r for wp in m.warps) and ((2 * xo + 1, 0) in r or kw.get("grand"))  # a mat is read from above (the Parish close has no way out to the north)
+        ok = ok and all((2 * bx + 1, 2 * (by + h)) in r for bx, by, h in m.facades)  # every window can be read
         ok = ok and all((2 * fx + dx, 2 * fy + 4) in r for fx, fy in getattr(m, "fountains", []) for dx in (1, 2))  # the plaque can be read
         if kit.extra.get("grass"):  # every town has tall grass (wild.py gives each plaza a table), and it can be walked to
             ok = ok and bool(getattr(m, "grass_cell", None)) and m.grass_cell[:2] in r
@@ -113,7 +114,7 @@ def free_rects(free, minw=3, minh=3):
 
 
 def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra=0, south="open", pal="PALETTE_DAY",
-                index=0, cw=3, width=None, grand=None):
+                index=0, cw=3, width=None, grand=None, open_doors=0):
     """A town of buildings that stand apart (alpha 3.2, "like the maps of Sinnoh and Unova"): every building is a free standing block of two by two
     on open ground with at least one block of grass between it and the next, its own yard, a doormat of paving in front of the door and a path from
     there to the street.  Layout is in blocks (a block is two by two cells)."""
@@ -211,13 +212,15 @@ def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra
     # the buildings, one after the other: a spot with a free block all round it, a front block under the door that a path can reach
     kinds = ["center", "mart"] + ["house"] * houses + ["extra"] * (0 if grand == "cathedral" else extra) + (["rift"] if rift else [])
     R.shuffle(kinds[2:])
-    # some houses are townhouses: a third row (a floor of windows under the roof), a double door in the middle of the front and a hall inside
-    # that is three times the size of a house (layout.townhouse_interior).  The last house of a town with a boutique stays a house (it is the shop).
+    # A house only has a door when something is behind it (the boutique, the Amphitheater).  Every other house is a solid front
+    # with a window you can read (areas/fronts.py): there are no rooms without a purpose.
+    at = [i for i, k in enumerate(kinds) if k == "house"]
+    for i in at[:len(at) - open_doors]:
+        kinds[i] = "facade"
+    # some fronts are three rows tall: a floor of windows under the roof
     tall_ok = bool(kit.extra.get("house_double"))
-    heights = {}
-    for i, k in enumerate(kinds):
-        last_house = max((j for j, kk in enumerate(kinds) if kk == "house"), default=-1)
-        heights[i] = 3 if k == "house" and tall_ok and (grand or (R.random() < 0.5 and (i != last_house or houses == 1))) else 2
+    heights = {i: 3 if k == "facade" and tall_ok and (grand or R.random() < 0.5) else 2 for i, k in enumerate(kinds)}
+    m.facades = []
     foot, halo, centers = set(), set(), []
     paved = set(street)
     paths = set()
@@ -279,7 +282,7 @@ def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra
             hl = {(x + dx, y + dy) for (x, y) in fp for dx in (-1, 0, 1) for dy in (-1, 0, 1)}
             free = {(x, y) for y in range(2, H - 1) for x in range(1, W - 1)
                     if (x, y) not in foot and (x, y) not in fp and (x, y) not in reserved and (x, y) not in street}
-            path = path_between(front, paved, free, halo | hl, R)
+            path = [] if k == "facade" else path_between(front, paved, free, halo | hl, R)
             if path is None:
                 continue
             foot |= fp
@@ -306,19 +309,19 @@ def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra
                 for dx in range(2):
                     m.set(bx + dx, by + dy, mt[dy][dx])
             doors["mart"] = m.warp(*kit.door_cell(bx, by + 1, mt[1][0]))
-        elif front[1] - by == 3:  # the townhouse: roof, a floor of windows, the ground floor with its double door
-            hd, up = kit.extra["house_double"], kit.extra["upper"]
+        elif k == "facade":
+            up, plain = kit.extra["upper"], hs[1]
             m.set(bx, by, kit.extra["house_roof"][0])
             m.set(bx + 1, by, kit.extra["house_roof"][1])
-            m.set(bx, by + 1, R.choice(up))
-            m.set(bx + 1, by + 1, R.choice(up))
-            m.set(bx, by + 2, hd[0])
-            m.set(bx + 1, by + 2, hd[1])
-            wp = m.warp(*kit.door_cell(bx, by + 2, hd[0]))
-            wp.tall = True
-            wp.twin = m.warp(*kit.door_cell(bx + 1, by + 2, hd[1]))
-            wp.twin.twin_of = wp
-            doors["houses"].append(wp)
+            if front[1] - by == 3:
+                m.set(bx, by + 1, R.choice(up))
+                m.set(bx + 1, by + 1, R.choice(up))
+                pair = (plain, plain)
+            else:
+                pair = R.choice([(plain, plain), (up[0], plain), (plain, up[1]), (up[2], up[2])])
+            m.set(bx, front[1] - 1, pair[0])
+            m.set(bx + 1, front[1] - 1, pair[1])
+            m.facades.append((bx, by, front[1] - by))
         else:
             m.set(bx, by + 1, hs[0])
             m.set(bx + 1, by + 1, hs[1])

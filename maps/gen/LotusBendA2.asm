@@ -6,6 +6,12 @@ LotusBendA2_MapScripts:
 
 	def_callbacks
 
+LotusBendA2Pocket0:
+	itemball REVIVE
+
+LotusBendA2Hidden:
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_BEND_A2_HIDDEN
+
 LotusBendA2Hermit:
 	faceplayer
 	opentext
@@ -31,12 +37,9 @@ LotusBendA2Hermit:
 
 
 LotusBendA2HermitText:
-	text "I keep a journal."
-	line "Today's entry:"
-	para "'Same.'"
-	line "Yesterday's:"
-	para "'Same.' The day"
-	line "before: 'Same.'"
+	text "The cocktails are"
+	line "free. Meaning is"
+	para "extra."
 	done
 
 LotusBendA2_MapEvents:
@@ -47,9 +50,11 @@ LotusBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 28, 20, BGEVENT_ITEM, LotusBendA2Hidden
 
 	def_object_events
-	object_event 27, 17, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA2Hermit, -1
+	object_event 27, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA2Pocket0, EVENT_GEN_LOTUS_BEND_A2_POCKET0
+	object_event 21, 15, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendA2Hermit, -1
 
 
 LotusBendA2HermitMid:

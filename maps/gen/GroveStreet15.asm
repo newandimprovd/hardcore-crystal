@@ -9,6 +9,9 @@ GroveStreet15_MapScripts:
 GroveStreet15Pickup:
 	itemball TM_RAIN_DANCE
 
+GroveStreet15Hidden:
+	hiddenitem ETHER, EVENT_GEN_GROVE_STREET15_HIDDEN
+
 GroveStreet15Hermit:
 	faceplayer
 	opentext
@@ -34,11 +37,12 @@ GroveStreet15Hermit:
 
 
 GroveStreet15HermitText:
-	text "Have you tried not"
-	line "fighting? I've"
-	para "been not fighting"
-	line "for years. Nobody"
-	para "asked me to stop."
+	text "Everyone here is"
+	line "beautiful and"
+	para "nobody cares. I"
+	line "wish someone would"
+	para "at least pretend"
+	line "to notice."
 	done
 
 GroveStreet15AfterText:
@@ -203,15 +207,15 @@ GroveStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  7, 25, GROVE_STREET15_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  8, 25, BGEVENT_ITEM, GroveStreet15Hidden
 
 	def_object_events
-	object_event  9, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet15Pickup, EVENT_GEN_GROVE_STREET15_PICKUP
-	object_event 10, 28, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet15Hermit, -1
+	object_event  7, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet15Pickup, EVENT_GEN_GROVE_STREET15_PICKUP
+	object_event  5, 26, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet15Hermit, -1
 	object_event  5,  8, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet15Trainer0, -1
 	object_event 11, 19, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet15Trainer1, -1
 	object_event 17, 20, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet15Trainer2, -1

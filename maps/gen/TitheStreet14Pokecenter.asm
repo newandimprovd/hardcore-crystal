@@ -36,11 +36,11 @@ TitheStreet14PokecenterNpc0Script:
 
 
 TitheStreet14PokecenterNpc0Text:
-	text "The pond is clean."
-	line "That is because"
-	para "I've been drinking"
-	line "all the dirty"
-	para "bits."
+	text "Everything in the"
+	line "city is for sale,"
+	para "including the"
+	line "sale. I came here"
+	para "to be unlisted."
 	done
 
 TitheStreet14Pokecenter_MapEvents:

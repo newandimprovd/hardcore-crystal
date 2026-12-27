@@ -36,10 +36,12 @@ AxiomStreet6PokecenterNpc0Script:
 
 
 AxiomStreet6PokecenterNpc0Text:
-	text "Every axiom here"
-	line "is true until it"
-	para "becomes"
-	line "inconvenient."
+	text "I keep a plant. It"
+	line "has not been"
+	para "assigned a group."
+	line "It is the freest"
+	para "thing in the"
+	line "country."
 	done
 
 AxiomStreet6Pokecenter_MapEvents:

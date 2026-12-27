@@ -9,6 +9,9 @@ TitheStreet7_MapScripts:
 TitheStreet7Pickup:
 	itemball ETHER
 
+TitheStreet7Hidden:
+	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET7_HIDDEN
+
 TitheStreet7Hermit:
 	faceplayer
 	opentext
@@ -34,12 +37,11 @@ TitheStreet7Hermit:
 
 
 TitheStreet7HermitText:
-	text "I swept the"
-	line "cathedral steps"
-	para "for twenty years."
-	line "They never once"
-	para "swept me. I take"
-	line "that personally."
+	text "Do not look for"
+	line "the exit. The exit"
+	para "looks for you. It"
+	line "carries a"
+	para "clipboard."
 	done
 
 TitheStreet7AfterText:
@@ -266,15 +268,15 @@ TitheStreet7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  5, 21, TITHE_STREET7_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  5, 17, BGEVENT_ITEM, TitheStreet7Hidden
 
 	def_object_events
 	object_event 10, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet7Pickup, EVENT_GEN_TITHE_STREET7_PICKUP
-	object_event  7, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet7Hermit, -1
+	object_event  4, 17, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet7Hermit, -1
 	object_event  5,  6, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer0, -1
 	object_event  5, 11, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer1, -1
 	object_event 11,  6, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet7Trainer2, -1

@@ -10,12 +10,20 @@ LotusStreet9Pickup:
 	itemball TM_FIRE_BLAST
 
 LotusStreet9Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET9_HIDDEN
+	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET9_HIDDEN
 
-LotusStreet9Hermit:
+LotusStreet9GiftHermit:
 	faceplayer
 	opentext
-	writetext LotusStreet9HermitText
+	checkevent EVENT_GEN_LOTUS_STREET9_HGIFT
+	iftrue .Done
+	writetext LotusStreet9GiftHermitText
+	waitbutton
+	verbosegiveitem CALCIUM
+	iffalse .NoRoom
+	setevent EVENT_GEN_LOTUS_STREET9_HGIFT
+.Done:
+	writetext LotusStreet9GiftHermitAfterText
 	waitbutton
 	callasm HC_WorldTier
 	ifequal 1, .Mid
@@ -24,24 +32,49 @@ LotusStreet9Hermit:
 	end
 
 .Mid:
-	writetext LotusStreet9HermitMid
+	writetext LotusStreet9GiftHermitAfterMid
 	waitbutton
 	closetext
 	end
 
 .Late:
-	writetext LotusStreet9HermitLate
+	writetext LotusStreet9GiftHermitAfterLate
 	waitbutton
 	closetext
 	end
 
 
-LotusStreet9HermitText:
-	text "I lie so still the"
-	line "seagulls file me"
-	para "as furniture. I"
-	line "have been rated"
-	para "very comfortable."
+.NoRoom:
+	writetext LotusStreet9GiftHermitNoRoomText
+	waitbutton
+	closetext
+	end
+
+LotusStreet9GiftHermitText:
+	text "Milk of the sea."
+	line "Don't ask. It's"
+	para "CALCIUM. It builds"
+	line "bones. Mostly"
+	para "other people's,"
+	line "I'm told."
+	done
+
+LotusStreet9GiftHermitAfterText:
+	text "The sea gives. The"
+	line "sea also takes."
+	para "Today it's in a"
+	line "giving mood."
+	done
+
+LotusStreet9GiftHermitNoRoomText:
+	text "A full bag is a"
+	line "happy tourist."
+	para "Check one item"
+	line "out, though. No"
+	para "hurry. It's Friday"
+	line "evening. It's"
+	para "always Friday"
+	line "evening."
 	done
 
 LotusStreet9AfterText:
@@ -178,16 +211,16 @@ LotusStreet9_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 31, 25, LOTUS_STREET9_POKECENTER, 1
+	warp_event 31, 23, LOTUS_STREET9_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 26, 27, BGEVENT_ITEM, LotusStreet9Hidden
+	bg_event 18, 28, BGEVENT_ITEM, LotusStreet9Hidden
 
 	def_object_events
-	object_event 33, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet9Pickup, EVENT_GEN_LOTUS_STREET9_PICKUP
-	object_event 33, 20, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet9Hermit, -1
+	object_event 18, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet9Pickup, EVENT_GEN_LOTUS_STREET9_PICKUP
+	object_event 11, 26, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet9GiftHermit, -1
 	object_event 32, 15, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer0, -1
 	object_event 32, 10, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer1, -1
 	object_event 26, 13, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer2, -1
@@ -196,12 +229,12 @@ LotusStreet9_MapEvents:
 	object_event 14, 12, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet9Trainer5, -1
 
 
-LotusStreet9HermitMid:
+LotusStreet9GiftHermitAfterMid:
 	text_far HC_WE_Lotus_Mid_05
 	text_far HC_WR_Lotus_Mid_hermit_02
 	text_end
 
-LotusStreet9HermitLate:
+LotusStreet9GiftHermitAfterLate:
 	text_far HC_WE_Lotus_Late_02
 	text_far HC_WR_Lotus_Late_hermit_03
 	text_end

@@ -6,6 +6,9 @@ TitheBendB13_MapScripts:
 
 	def_callbacks
 
+TitheBendB13Pocket0:
+	itemball ANTIDOTE
+
 TitheBendB13Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B13_HIDDEN
 
@@ -34,12 +37,12 @@ TitheBendB13Hermit:
 
 
 TitheBendB13HermitText:
-	text "I left the city to"
-	line "escape the tithe."
-	para "The trees also"
-	line "want ten percent."
-	para "Of what, they"
-	line "won't say."
+	text "I used to be a"
+	line "priest. Now I am a"
+	para "hermit. The pay is"
+	line "identical and the"
+	para "confessions are"
+	line "shorter."
 	done
 
 TitheBendB13_MapEvents:
@@ -50,9 +53,10 @@ TitheBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 12,  6, BGEVENT_ITEM, TitheBendB13Hidden
+	bg_event  5,  9, BGEVENT_ITEM, TitheBendB13Hidden
 
 	def_object_events
+	object_event 12,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB13Pocket0, EVENT_GEN_TITHE_BEND_B13_POCKET0
 	object_event  5,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB13Hermit, -1
 
 

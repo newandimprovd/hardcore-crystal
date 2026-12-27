@@ -53,19 +53,18 @@ TitheBoutique6Npc0Script:
 
 
 TitheBoutique6Npc0Text:
-	text "This place used to"
-	line "be a chapel. The"
-	para "pews are still"
-	line "here. I rent them"
-	para "out."
+	text "My cat is a better"
+	line "Christian than I"
+	para "am. She hides"
+	line "every Sunday."
 	done
 
 TitheBoutique6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, TITHE_PLAZA6, 4
-	warp_event  3,  7, TITHE_PLAZA6, 4
+	warp_event  2,  7, TITHE_PLAZA6, 3
+	warp_event  3,  7, TITHE_PLAZA6, 3
 
 	def_coord_events
 

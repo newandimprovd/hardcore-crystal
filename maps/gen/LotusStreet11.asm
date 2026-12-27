@@ -46,7 +46,7 @@ LotusStreet11Pickup:
 	itemball TM_BLIZZARD
 
 LotusStreet11Hidden:
-	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET11_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_LOTUS_STREET11_HIDDEN
 
 LotusStreet11Hermit:
 	faceplayer
@@ -73,12 +73,12 @@ LotusStreet11Hermit:
 
 
 LotusStreet11HermitText:
-	text "I used to be a"
-	line "hitman. Now I am a"
-	para "beach chair"
-	line "attendant. The"
-	para "targets are much"
-	line "quieter."
+	text "The boss has maids"
+	line "and a moat. I have"
+	para "a towel and a"
+	line "conscience. The"
+	para "towel is more"
+	line "useful."
 	done
 
 LotusStreet11AfterText:
@@ -242,18 +242,17 @@ LotusStreet11_MapEvents:
 
 	def_warp_events
 	warp_event 27, 25, LOTUS_STREET11_POKECENTER, 1
-	warp_event 27, 11, LOTUS_STREET11_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 27, 14, BGEVENT_ITEM, LotusStreet11Hidden
+	bg_event 22, 16, BGEVENT_ITEM, LotusStreet11Hidden
 
 	def_object_events
 	object_event 12, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet11GateScript, EVENT_GEN_LOTUS_STREET11_GATE
 	object_event 13, 40, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet11GateScript, EVENT_GEN_LOTUS_STREET11_GATE
-	object_event 20, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet11Pickup, EVENT_GEN_LOTUS_STREET11_PICKUP
-	object_event 25, 23, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet11Hermit, -1
+	object_event 25, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet11Pickup, EVENT_GEN_LOTUS_STREET11_PICKUP
+	object_event 20, 17, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet11Hermit, -1
 	object_event 10, 38, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer0, -1
 	object_event 15, 32, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer1, -1
 	object_event  6, 26, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet11Trainer2, -1

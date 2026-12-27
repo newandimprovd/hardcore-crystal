@@ -76,7 +76,7 @@ INTERIOR_HOUSE = [
     "My husband and my wife are friends. I'm the third in a very polite triangle.",
     "I dig the graves. They don't ask me to. I just like having something to do.",
     "I'm the commune's cook. I make a stew from whatever we lose each week.",
-    "Careful with the floor. The mushrooms are communal but the mold is mine.",
+    "Careful with the sill. The mushrooms are communal but the mold is mine.",
     "They elected me mayor by accident. I refused. They elected me again. It's called democracy.",
     "I'm writing a sacred text. It's half done. The other half is a grocery list.",
 ]

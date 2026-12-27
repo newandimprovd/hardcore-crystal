@@ -172,13 +172,14 @@ DisFurnaceRoomHermit0AfterText:
 	done
 
 DisFurnaceRoomHermit0NoRoomText:
-	text "No room in that"
-	line "pack. The Queue is"
-	para "full of such"
-	line "people. I've"
-	para "nothing better to"
-	line "do. In Dis that's"
-	para "a boast."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag. It"
+	para "will wait."
+	line "Everything waits"
+	para "here. It's three"
+	line "o'clock."
 	done
 
 DisFurnaceRoomHermit1:
@@ -258,14 +259,12 @@ DisFurnaceRoomHermit1AfterText:
 	done
 
 DisFurnaceRoomHermit1NoRoomText:
-	text "That's all you can"
-	line "carry. In Dis it's"
-	para "all you can"
-	line "afford. The item"
-	para "is yours. The"
-	line "delay is mine."
-	para "We'll call it"
-	line "even."
+	text "No room in that"
+	line "pack. The Queue is"
+	para "full of such"
+	line "people. Take your"
+	para "time. Nobody here"
+	line "is hurried."
 	done
 
 DisFurnaceRoomBALL0:

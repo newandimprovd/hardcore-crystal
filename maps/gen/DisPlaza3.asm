@@ -6,6 +6,33 @@ DisPlaza3_MapScripts:
 
 	def_callbacks
 
+DisPlaza3Window0:
+	opentext
+	writetext DisPlaza3Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza3Window0Late
+	waitbutton
+	closetext
+	end
+
+
+DisPlaza3Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "This is a cell."
+	line "It's also a"
+	para "sitting room. It's"
+	line "hard to tell the"
+	para "difference down"
+	line "here."
+	done
+
 DisPlaza3DebateA:
 	faceplayer
 	opentext
@@ -107,13 +134,15 @@ DisPlaza3GiverAfterText:
 	done
 
 DisPlaza3GiverNoRoomText:
-	text "A full bag."
-	line "Impressive for"
-	para "someone who hasn't"
-	line "died yet. Drop a"
-	para "few things, if you"
-	line "dare. They keep"
-	para "them in the Ice."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "I'll hold it till"
+	line "the Stillness"
+	para "ends. Which is"
+	line "never. So I'll"
+	para "hold it."
 	done
 
 DisPlaza3Persona0:
@@ -356,13 +385,13 @@ DisPlaza3DuelNoText:
 	done
 
 DisPlaza3DuelNoRoomText:
-	text "Your bag is full."
-	line "Even the damned"
-	para "travel lighter."
-	line "I've nothing"
-	para "better to do. In"
-	line "Dis that's a"
-	para "boast."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. It will"
+	para "wait. Everything"
+	line "waits here. It's"
+	para "three o'clock."
 	done
 
 DisPlaza3_MapEvents:
@@ -371,25 +400,24 @@ DisPlaza3_MapEvents:
 	def_warp_events
 	warp_event 21, 13, DIS_POKECENTER3, 1
 	warp_event 11, 21, DIS_MART3, 1
-	warp_event  5, 11, DIS_HOUSE3, 1
-	warp_event  6, 11, DIS_HOUSE3, 1
 	warp_event 23,  7, DIS_GATEHOUSE, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  5, 11, BGEVENT_READ, DisPlaza3Window0
 
 	def_object_events
-	object_event 14, 15, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza3DebateA, -1
-	object_event 15, 15, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza3DebateB, -1
-	object_event 22, 17, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza3Giver, -1
-	object_event 26, 19, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona0, -1
-	object_event  7, 26, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona3, -1
-	object_event  9, 11, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona4, -1
-	object_event 38, 16, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona6, -1
-	object_event 12, 13, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona7, -1
-	object_event 25, 26, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza3Townie6, -1
-	object_event 10, 14, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza3Duel, -1
+	object_event 16,  9, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza3DebateA, -1
+	object_event 17,  9, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza3DebateB, -1
+	object_event 25, 15, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza3Giver, -1
+	object_event 38, 10, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona0, -1
+	object_event 12,  9, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona3, -1
+	object_event  8, 13, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona4, -1
+	object_event 32, 22, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona6, -1
+	object_event 20,  9, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza3Persona7, -1
+	object_event 16, 23, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza3Townie6, -1
+	object_event 37, 16, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza3Duel, -1
 
 
 DisPlaza3DebateALate:
@@ -444,5 +472,10 @@ DisPlaza3GiverAfterLate:
 DisPlaza3DuelAfterLate:
 	text_far HC_WE_Dis_Late_13
 	text_far HC_WR_Dis_Late_witch_01
+	text_end
+
+
+DisPlaza3Window0Late:
+	text_far HC_WS_Dis_Late_03
 	text_end
 

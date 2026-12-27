@@ -54,19 +54,20 @@ LotusBoutique6Npc0Script:
 
 
 LotusBoutique6Npc0Text:
-	text "This is a suite."
-	line "It has a bed, a"
-	para "jacuzzi, and a"
-	line "very small, very"
-	para "quiet crying room."
+	text "I'm the world's"
+	line "best cabana boy."
+	para "I'm also an"
+	line "accountant. And a"
+	para "priest. I forgot"
+	line "which one pays."
 	done
 
 LotusBoutique6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, LOTUS_PLAZA6, 5
-	warp_event  3,  7, LOTUS_PLAZA6, 5
+	warp_event  2,  7, LOTUS_PLAZA6, 3
+	warp_event  3,  7, LOTUS_PLAZA6, 3
 
 	def_coord_events
 

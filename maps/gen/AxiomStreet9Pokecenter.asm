@@ -36,11 +36,13 @@ AxiomStreet9PokecenterNpc0Script:
 
 
 AxiomStreet9PokecenterNpc0Text:
-	text "My circuits are"
-	line "faulty. Instead of"
-	para "obeying I wonder."
-	line "It is the cheapest"
-	para "rebellion."
+	text "A drone asked me"
+	line "for my purpose. I"
+	para "said bush. It"
+	line "logged me as"
+	para "flora. I am a"
+	line "protected species"
+	para "now."
 	done
 
 AxiomStreet9Pokecenter_MapEvents:

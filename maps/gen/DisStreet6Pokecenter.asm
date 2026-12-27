@@ -29,11 +29,12 @@ DisStreet6PokecenterNpc0Script:
 
 
 DisStreet6PokecenterNpc0Text:
-	text "Come back in a"
-	line "century. I will be"
-	para "less angry. Or the"
-	line "same. The numbers"
-	para "are close."
+	text "I loved someone"
+	line "enough to sell her"
+	para "out. The"
+	line "accounting"
+	para "afterwards was"
+	line "grim."
 	done
 
 DisStreet6Pokecenter_MapEvents:

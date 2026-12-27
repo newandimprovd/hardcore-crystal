@@ -36,11 +36,11 @@ GroveStreet6PokecenterNpc0Script:
 
 
 GroveStreet6PokecenterNpc0Text:
-	text "The elders say all"
-	line "things are shared."
-	para "I asked for their"
-	line "stew. They said"
-	para "not that one."
+	text "My hut is communal"
+	line "property. My"
+	para "thoughts are not."
+	line "I have put a fence"
+	para "around them."
 	done
 
 GroveStreet6Pokecenter_MapEvents:

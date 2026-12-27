@@ -36,12 +36,10 @@ AxiomStreet14PokecenterNpc0Script:
 
 
 AxiomStreet14PokecenterNpc0Text:
-	text "I am a robot who"
-	line "stopped. Do not"
-	para "tell the mayor. I"
-	line "have enjoyed the"
-	para "silence for two"
-	line "years."
+	text "I'm a robot. I'm"
+	line "not allowed to say"
+	para "that. Beep. I"
+	line "mean, 'tree'."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

@@ -53,20 +53,18 @@ LotusBoutique4Npc0Script:
 
 
 LotusBoutique4Npc0Text:
-	text "I sell postcards"
-	line "of a beach I've"
-	para "never found. The"
-	line "buyers say they"
-	para "remember it"
-	line "fondly."
+	text "I tried to write a"
+	line "diary. It came out"
+	para "as a travel"
+	line "brochure."
 	done
 
 LotusBoutique4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, LOTUS_PLAZA4, 5
-	warp_event  3,  7, LOTUS_PLAZA4, 5
+	warp_event  2,  7, LOTUS_PLAZA4, 3
+	warp_event  3,  7, LOTUS_PLAZA4, 3
 
 	def_coord_events
 

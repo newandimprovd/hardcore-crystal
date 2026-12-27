@@ -10,7 +10,7 @@ GroveStreet4Pickup:
 	itemball PARLYZ_HEAL
 
 GroveStreet4Hidden:
-	hiddenitem ETHER, EVENT_GEN_GROVE_STREET4_HIDDEN
+	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET4_HIDDEN
 
 GroveStreet4Hermit:
 	faceplayer
@@ -37,12 +37,10 @@ GroveStreet4Hermit:
 
 
 GroveStreet4HermitText:
-	text "I tried to hunt a"
-	line "deer. We stared at"
-	para "each other. We"
-	line "both went home and"
-	para "thought about our"
-	line "lives."
+	text "I came for"
+	line "silence. The birds"
+	para "are very loud"
+	line "about it."
 	done
 
 GroveStreet4AfterText:
@@ -260,11 +258,11 @@ GroveStreet4_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13, 34, BGEVENT_ITEM, GroveStreet4Hidden
+	bg_event  7,  8, BGEVENT_ITEM, GroveStreet4Hidden
 
 	def_object_events
-	object_event 12, 36, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet4Pickup, EVENT_GEN_GROVE_STREET4_PICKUP
-	object_event 11, 35, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet4Hermit, -1
+	object_event 12,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet4Pickup, EVENT_GEN_GROVE_STREET4_PICKUP
+	object_event 10,  8, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveStreet4Hermit, -1
 	object_event 24, 38, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer0, -1
 	object_event 18, 32, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer1, -1
 	object_event 23, 32, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet4Trainer2, -1

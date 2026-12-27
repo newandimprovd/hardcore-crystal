@@ -10,7 +10,7 @@ GroveStreet1Pickup:
 	itemball TM_FURY_CUTTER
 
 GroveStreet1Hidden:
-	hiddenitem ANTIDOTE, EVENT_GEN_GROVE_STREET1_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET1_HIDDEN
 
 GroveStreet1Hermit:
 	faceplayer
@@ -37,12 +37,13 @@ GroveStreet1Hermit:
 
 
 GroveStreet1HermitText:
-	text "I walk around"
-	line "naked because the"
-	para "bears do not"
-	line "judge. The"
-	para "mosquitoes do."
-	line "They are critics."
+	text "A trainer came to"
+	line "take my berries. I"
+	para "offered him the"
+	line "whole bush. He"
+	para "felt awkward and"
+	line "left. That is"
+	para "communism."
 	done
 
 GroveStreet1AfterText:
@@ -304,11 +305,11 @@ GroveStreet1_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 22, 30, BGEVENT_ITEM, GroveStreet1Hidden
+	bg_event  2,  9, BGEVENT_ITEM, GroveStreet1Hidden
 
 	def_object_events
-	object_event 23, 36, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet1Pickup, EVENT_GEN_GROVE_STREET1_PICKUP
-	object_event 23, 37, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet1Hermit, -1
+	object_event  5, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet1Pickup, EVENT_GEN_GROVE_STREET1_PICKUP
+	object_event  4,  9, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet1Hermit, -1
 	object_event 10, 38, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet1Trainer0, -1
 	object_event 15, 32, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet1Trainer1, -1
 	object_event  6, 26, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet1Trainer2, -1

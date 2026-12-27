@@ -48,20 +48,20 @@ DisBoutique4Npc0Script:
 
 
 DisBoutique4Npc0Text:
-	text "I sell mirrors."
-	line "Everyone who looks"
-	para "into them says"
-	line "it's not what they"
-	para "expected. Business"
-	line "is excellent."
+	text "Everyone in this"
+	line "house betrayed"
+	para "someone. We eat in"
+	line "silence. It is the"
+	para "only courtesy we"
+	line "can afford."
 	done
 
 DisBoutique4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, DIS_PLAZA4, 4
-	warp_event  3,  7, DIS_PLAZA4, 4
+	warp_event  2,  7, DIS_PLAZA4, 3
+	warp_event  3,  7, DIS_PLAZA4, 3
 
 	def_coord_events
 

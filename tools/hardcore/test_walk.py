@@ -499,11 +499,12 @@ def auto_plan(world, first, prefix=None):
     while cur and guard < 200:
         guard += 1
         gate_next = None
-        huts = []  # a hut stands beyond the gate of its street (the gate is at the street's entrance), so it is visited after the gate
         mp = maps[cur]
         add(cur)
         for gg in bearer_goals(world, cur):
             add(gg)
+        if any(o["script"].endswith(("GateScript", "BoulderScript")) for o in mp.objects):
+            add("gate:" + cur)  # the gate stands at the entrance, so it is opened before any door beyond it
         # gatehouses and doors to other generated maps from this one
         for (x, y, dest, dw) in mp.warps:
             dm = world.consts.get(dest)
@@ -514,15 +515,13 @@ def auto_plan(world, first, prefix=None):
                 continue
             if "Pokecenter" in n:
                 add("heal:" + n)
-            elif "Mart" in n or "House" in n:
+            elif "Mart" in n:
                 add(n)
             elif "Checkpoint" in n or n.endswith("Gate"):
                 add(n)
                 gate_next = next((world.consts[d].name for (_, _, d, _) in dm.warps
                                   if d in world.consts and world.consts[d].name != cur
                                   and world.consts[d].name.startswith(prefix)), None)
-            elif n.endswith(tuple("Hut" + d for d in ("", "1", "2", "3"))):
-                huts.append(n)
             else:  # a boss room
                 m_item = re.search(r"itemball (\w+)", open(os.path.join(ROOT, f"maps/gen/{n}.asm")).read())
                 if m_item:
@@ -532,11 +531,6 @@ def auto_plan(world, first, prefix=None):
                 for gg in bearer_goals(world, n):
                     add(gg)
                 add(cur)
-        if any(o["script"].endswith(("GateScript", "BoulderScript")) for o in mp.objects):
-            add("gate:" + cur)
-        for n in huts:
-            add(n)
-            add(cur)
         nxt = next((mp.conns[d] for d in ("north", "east", "west") if d in mp.conns and mp.conns[d][0] in maps
                     and mp.conns[d][0] not in seen), None)  # the road turns east and west since alpha 3.2: follow whichever way is new
         cur = nxt[0] if nxt else gate_next
@@ -550,8 +544,8 @@ def main():
         goals = auto_plan(World(), sys.argv[2].partition(":")[2] or "TitheRoad")
         print("plan:", ",".join(goals))
     goals = goals or [
-        "TitheRoad", "TitheCheckpoint", "TithePlaza1", "TithePokecenter1", "TitheMart1", "TitheHouse1",
-        "TitheStreet1", "TitheStreet2", "TitheStreet3", "TithePlaza2", "TithePokecenter2", "TitheMart2", "TitheHouse2"]
+        "TitheRoad", "TitheCheckpoint", "TithePlaza1", "TithePokecenter1", "TitheMart1",
+        "TitheStreet1", "TitheStreet2", "TitheStreet3", "TithePlaza2", "TithePokecenter2", "TitheMart2"]
     wk = Walker(rom)
     wk.seen_map()
     ok = True

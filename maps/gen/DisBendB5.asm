@@ -6,6 +6,9 @@ DisBendB5_MapScripts:
 
 	def_callbacks
 
+DisBendB5Pocket0:
+	itemball HYPER_POTION
+
 DisBendB5Hidden:
 	hiddenitem ELIXER, EVENT_GEN_DIS_BEND_B5_HIDDEN
 
@@ -27,9 +30,12 @@ DisBendB5Hermit:
 
 
 DisBendB5HermitText:
-	text "The river is not"
-	line "water. It's"
-	para "deadlines."
+	text "The wind comes"
+	line "from the wings of"
+	para "something large. I"
+	line "choose not to look"
+	para "up. I have good"
+	line "habits."
 	done
 
 DisBendB5_MapEvents:
@@ -40,10 +46,11 @@ DisBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4,  8, BGEVENT_ITEM, DisBendB5Hidden
+	bg_event  5,  9, BGEVENT_ITEM, DisBendB5Hidden
 
 	def_object_events
-	object_event  8,  6, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
+	object_event 11,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB5Pocket0, EVENT_GEN_DIS_BEND_B5_POCKET0
+	object_event  9,  7, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
 
 
 DisBendB5HermitLate:

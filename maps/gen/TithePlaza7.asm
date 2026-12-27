@@ -39,6 +39,176 @@ TithePlaza7Fountain0Text:
 	para "pigeons."
 	done
 
+TithePlaza7Window0:
+	opentext
+	writetext TithePlaza7Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Window0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza7Window0Text:
+	text "RECTORY. Sins"
+	line "heard Monday to"
+	para "Friday. Weekends"
+	line "cost extra, you"
+	para "animal."
+	para "Somebody inside"
+	line "starts talking."
+	para "Monsignor here."
+	line "Sin is a"
+	para "subscription,"
+	line "child. You were"
+	para "auto-renewed at"
+	line "the baptism. The"
+	para "grace period ended"
+	line "at the sneeze."
+	para "Father is at"
+	line "prayer. By prayer"
+	para "I mean the"
+	line "collection plate."
+	para "He has counted it"
+	line "nine times. It"
+	para "hasn't grown. He"
+	line "thinks it is shy."
+	para "I joined to help"
+	line "people. They gave"
+	para "me a ledger. Ask"
+	line "me about arrears."
+	para "Do not ask me"
+	line "about absolution."
+	para "That was"
+	line "outsourced."
+	done
+
+TithePlaza7Window1:
+	opentext
+	writetext TithePlaza7Window1Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Window1Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Window1Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza7Window1Text:
+	text "PARISH SCHOOL."
+	line "Obey. Tithe. Don't"
+	para "look under the"
+	line "cathedral. Exams"
+	para "on Friday."
+	para "Somebody inside"
+	line "starts talking."
+	para "Class is in"
+	line "session. Today's"
+	para "lesson is how to"
+	line "be quiet near"
+	para "authority."
+	line "Tomorrow's is how"
+	para "to be quiet near"
+	line "the other"
+	para "authority."
+	para "I got an A in"
+	line "catechism. Father"
+	para "says A is for"
+	line "Arrears. I don't"
+	para "know what that is"
+	line "but my mother"
+	para "cried."
+	para "When I grow up I"
+	line "will be a cop or a"
+	para "priest. Both carry"
+	line "something heavy"
+	para "and nobody ever"
+	line "asks them a"
+	para "question."
+	done
+
+TithePlaza7Window2:
+	opentext
+	writetext TithePlaza7Window2Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza7Window2Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza7Window2Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza7Window2Text:
+	text "ALMSHOUSE. Free"
+	line "soup for the"
+	para "faithful. The pot"
+	line "hasn't been washed"
+	para "since the last"
+	line "census."
+	para "Somebody inside"
+	line "starts talking."
+	para "Soup is free for"
+	line "the faithful."
+	para "Faith is checked"
+	line "at the door by the"
+	para "man with the"
+	line "clipboard. He had"
+	para "a bad year,"
+	line "spiritually. He's"
+	para "strict."
+	para "I gave this parish"
+	line "forty years and a"
+	para "kidney. They gave"
+	line "me a bowl. It's a"
+	para "good bowl. I'm"
+	line "told it is"
+	para "blessed."
+	para "The officer"
+	line "outside says"
+	para "loitering is a sin"
+	line "now. He says it"
+	para "kindly. That is"
+	line "the part that"
+	para "frightens me."
+	done
+
 TithePlaza7DebateA:
 	faceplayer
 	opentext
@@ -162,11 +332,12 @@ TithePlaza7GiverAfterText:
 	done
 
 TithePlaza7GiverNoRoomText:
-	text "Your bag is full."
-	line "Even the Parish"
-	para "rations less. No"
-	line "hurry. Time here"
-	para "is a rumor."
+	text "The bag is full."
+	line "Mine used to be."
+	para "Then the Turn. Go"
+	line "on, drop"
+	para "something. The"
+	line "gutter is hungry."
 	done
 
 TithePlaza7Persona0:
@@ -375,32 +546,29 @@ TithePlaza7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 23, 13, TITHE_CATHEDRAL, 1
-	warp_event 24, 13, TITHE_CATHEDRAL, 1
-	warp_event 17, 25, TITHE_POKECENTER7, 1
-	warp_event 29, 19, TITHE_MART7, 1
-	warp_event  5,  9, TITHE_RECTORY, 1
-	warp_event  6,  9, TITHE_RECTORY, 1
-	warp_event 13, 13, TITHE_SCHOOL, 1
-	warp_event 14, 13, TITHE_SCHOOL, 1
-	warp_event 37, 19, TITHE_ALMSHOUSE, 1
-	warp_event 38, 19, TITHE_ALMSHOUSE, 1
+	warp_event 31, 13, TITHE_CATHEDRAL, 1
+	warp_event 32, 13, TITHE_CATHEDRAL, 1
+	warp_event 13, 29, TITHE_POKECENTER7, 1
+	warp_event 45, 15, TITHE_MART7, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 26, 29, BGEVENT_READ, TithePlaza7Fountain0
+	bg_event 42, 31, BGEVENT_READ, TithePlaza7Fountain0
+	bg_event 23, 29, BGEVENT_READ, TithePlaza7Window0
+	bg_event 13, 19, BGEVENT_READ, TithePlaza7Window1
+	bg_event 19,  9, BGEVENT_READ, TithePlaza7Window2
 
 	def_object_events
-	object_event 43, 28, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateA, -1
-	object_event 44, 28, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateB, -1
-	object_event 10,  7, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza7Giver, -1
-	object_event 46, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona0, -1
-	object_event 49, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona1, -1
-	object_event 48, 22, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona4, -1
-	object_event 46, 29, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona5, -1
-	object_event  6, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona6, -1
-	object_event  8,  7, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Townie6, -1
+	object_event  2, 24, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateA, -1
+	object_event  3, 24, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateB, -1
+	object_event  7,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza7Giver, -1
+	object_event 30, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona0, -1
+	object_event 23, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona1, -1
+	object_event 27, 33, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona4, -1
+	object_event 40, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona5, -1
+	object_event 53, 21, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona6, -1
+	object_event 42,  6, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Townie6, -1
 
 
 TithePlaza7DebateAMid:
@@ -498,5 +666,32 @@ TithePlaza7Fountain0Mid:
 
 TithePlaza7Fountain0Late:
 	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TithePlaza7Window0Mid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TithePlaza7Window0Late:
+	text_far HC_WS_Tithe_Late_01
+	text_end
+
+
+TithePlaza7Window1Mid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TithePlaza7Window1Late:
+	text_far HC_WS_Tithe_Late_02
+	text_end
+
+
+TithePlaza7Window2Mid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TithePlaza7Window2Late:
+	text_far HC_WS_Tithe_Late_00
 	text_end
 

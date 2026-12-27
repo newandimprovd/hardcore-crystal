@@ -6,6 +6,9 @@ AxiomBendB7_MapScripts:
 
 	def_callbacks
 
+AxiomBendB7Pocket0:
+	itemball FULL_HEAL
+
 AxiomBendB7Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_BEND_B7_HIDDEN
 
@@ -34,12 +37,12 @@ AxiomBendB7Hermit:
 
 
 AxiomBendB7HermitText:
-	text "Do not tell them"
-	line "where I am. They"
-	para "will say they"
-	line "already know. It"
-	para "is a bluff."
-	line "Probably."
+	text "I fell in love"
+	line "with someone of"
+	para "the wrong type. We"
+	line "meet here. The"
+	para "trees have not"
+	line "reported us."
 	done
 
 AxiomBendB7_MapEvents:
@@ -50,10 +53,11 @@ AxiomBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 14, BGEVENT_ITEM, AxiomBendB7Hidden
+	bg_event  6, 14, BGEVENT_ITEM, AxiomBendB7Hidden
 
 	def_object_events
-	object_event 12, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
+	object_event 13,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB7Pocket0, EVENT_GEN_AXIOM_BEND_B7_POCKET0
+	object_event 14, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
 
 
 AxiomBendB7HermitMid:

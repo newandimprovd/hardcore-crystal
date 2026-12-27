@@ -6,8 +6,11 @@ TitheBendB3_MapScripts:
 
 	def_callbacks
 
+TitheBendB3Pocket0:
+	itemball POTION
+
 TitheBendB3Hidden:
-	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B3_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_B3_HIDDEN
 
 TitheBendB3Hermit:
 	faceplayer
@@ -34,10 +37,12 @@ TitheBendB3Hermit:
 
 
 TitheBendB3HermitText:
-	text "The pigeons here"
-	line "are unionised. The"
-	para "strikes are mostly"
-	line "about breadcrumbs."
+	text "The streetlights"
+	line "of the city never"
+	para "reached this"
+	line "glade. I consider"
+	para "that a gift and a"
+	line "lawsuit."
 	done
 
 TitheBendB3_MapEvents:
@@ -48,10 +53,11 @@ TitheBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 17, BGEVENT_ITEM, TitheBendB3Hidden
+	bg_event  9,  8, BGEVENT_ITEM, TitheBendB3Hidden
 
 	def_object_events
-	object_event 10, 16, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
+	object_event  4,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB3Pocket0, EVENT_GEN_TITHE_BEND_B3_POCKET0
+	object_event 11, 14, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB3Hermit, -1
 
 
 TitheBendB3HermitMid:

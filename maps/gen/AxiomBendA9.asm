@@ -6,6 +6,9 @@ AxiomBendA9_MapScripts:
 
 	def_callbacks
 
+AxiomBendA9Pocket0:
+	itemball ELIXER
+
 AxiomBendA9Hidden:
 	hiddenitem PP_UP, EVENT_GEN_AXIOM_BEND_A9_HIDDEN
 
@@ -34,11 +37,10 @@ AxiomBendA9Hermit:
 
 
 AxiomBendA9HermitText:
-	text "A bot asked me for"
-	line "ID. I showed it a"
-	para "leaf. It accepted."
-	line "We are now"
-	para "partners."
+	text "Every axiom here"
+	line "is true until it"
+	para "becomes"
+	line "inconvenient."
 	done
 
 AxiomBendA9_MapEvents:
@@ -49,9 +51,10 @@ AxiomBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 20, BGEVENT_ITEM, AxiomBendA9Hidden
+	bg_event 19, 21, BGEVENT_ITEM, AxiomBendA9Hidden
 
 	def_object_events
+	object_event 18, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA9Pocket0, EVENT_GEN_AXIOM_BEND_A9_POCKET0
 	object_event 15, 18, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA9Hermit, -1
 
 

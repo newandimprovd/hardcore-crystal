@@ -36,11 +36,10 @@ GroveStreet9PokecenterNpc0Script:
 
 
 GroveStreet9PokecenterNpc0Text:
-	text "I am the commune's"
-	line "official loner. It"
-	para "is a rotating"
-	line "post. I have held"
-	para "it since spring."
+	text "I sleep outside"
+	line "because the tent"
+	para "has too many"
+	line "opinions."
 	done
 
 GroveStreet9Pokecenter_MapEvents:

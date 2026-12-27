@@ -37,12 +37,11 @@ AxiomStreet3Hermit:
 
 
 AxiomStreet3HermitText:
-	text "I keep a plant. It"
-	line "has not been"
-	para "assigned a group."
-	line "It is the freest"
-	para "thing in the"
-	line "country."
+	text "I escaped the"
+	line "Registry. I'm no"
+	para "longer a number."
+	line "I'm a letter. The"
+	para "letter is Q."
 	done
 
 AxiomStreet3AfterText:
@@ -308,17 +307,15 @@ AxiomStreet3_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11, 25, AXIOM_STREET3_HOME, 1
-	warp_event 35,  5, AXIOM_STREET3_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 27, BGEVENT_ITEM, AxiomStreet3Hidden
+	bg_event 15, 19, BGEVENT_ITEM, AxiomStreet3Hidden
 
 	def_object_events
-	object_event 11, 28, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet3Pickup, EVENT_GEN_AXIOM_STREET3_PICKUP
-	object_event  9, 21, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet3Hermit, -1
+	object_event 11, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet3Pickup, EVENT_GEN_AXIOM_STREET3_PICKUP
+	object_event 12, 27, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet3Hermit, -1
 	object_event 38, 23, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer0, -1
 	object_event 32, 12, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer1, -1
 	object_event 26, 11, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet3Trainer2, -1

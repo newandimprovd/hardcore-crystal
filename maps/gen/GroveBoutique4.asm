@@ -54,19 +54,19 @@ GroveBoutique4Npc0Script:
 
 
 GroveBoutique4Npc0Text:
-	text "My neighbor is a"
-	line "prophet. He"
-	para "predicted rain. It"
-	line "rained on him"
-	para "specifically."
+	text "We all sleep in"
+	line "the big tent. Last"
+	para "night the tent was"
+	line "very full. Also"
+	para "somebody sang."
 	done
 
 GroveBoutique4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, GROVE_PLAZA4, 5
-	warp_event  3,  7, GROVE_PLAZA4, 5
+	warp_event  2,  7, GROVE_PLAZA4, 3
+	warp_event  3,  7, GROVE_PLAZA4, 3
 
 	def_coord_events
 

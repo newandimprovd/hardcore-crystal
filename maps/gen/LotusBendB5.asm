@@ -6,6 +6,9 @@ LotusBendB5_MapScripts:
 
 	def_callbacks
 
+LotusBendB5Pocket0:
+	itemball REVIVE
+
 LotusBendB5Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_BEND_B5_HIDDEN
 
@@ -34,9 +37,12 @@ LotusBendB5Hermit:
 
 
 LotusBendB5HermitText:
-	text "My yacht is a deck"
-	line "chair with"
-	para "ambition."
+	text "The lotus does not"
+	line "heal. It just"
+	para "turns the volume"
+	line "down. Sometimes"
+	para "that is all you"
+	line "can afford."
 	done
 
 LotusBendB5_MapEvents:
@@ -47,10 +53,11 @@ LotusBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 11, 19, BGEVENT_ITEM, LotusBendB5Hidden
+	bg_event  8, 19, BGEVENT_ITEM, LotusBendB5Hidden
 
 	def_object_events
-	object_event  4, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
+	object_event 11, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendB5Pocket0, EVENT_GEN_LOTUS_BEND_B5_POCKET0
+	object_event  7, 20, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB5Hermit, -1
 
 
 LotusBendB5HermitMid:

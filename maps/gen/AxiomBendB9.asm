@@ -6,6 +6,12 @@ AxiomBendB9_MapScripts:
 
 	def_callbacks
 
+AxiomBendB9Pocket0:
+	itemball REVIVE
+
+AxiomBendB9Hidden:
+	hiddenitem ELIXER, EVENT_GEN_AXIOM_BEND_B9_HIDDEN
+
 AxiomBendB9Hermit:
 	faceplayer
 	opentext
@@ -31,12 +37,12 @@ AxiomBendB9Hermit:
 
 
 AxiomBendB9HermitText:
-	text "The state counts"
-	line "my steps and my"
-	para "sins. Here I take"
-	line "them off the"
-	para "books. The books"
-	line "are still angry."
+	text "Form 27-B:"
+	line "'Request to leave"
+	para "Form 27-A'. I"
+	line "filed it. Nobody"
+	para "replied. This is"
+	line "freedom."
 	done
 
 AxiomBendB9_MapEvents:
@@ -47,9 +53,11 @@ AxiomBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 19, 14, BGEVENT_ITEM, AxiomBendB9Hidden
 
 	def_object_events
-	object_event 21, 16, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
+	object_event 20, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB9Pocket0, EVENT_GEN_AXIOM_BEND_B9_POCKET0
+	object_event 19,  8, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
 
 
 AxiomBendB9HermitMid:

@@ -37,6 +37,39 @@ GrovePlaza7Fountain0Text:
 	para "back."
 	done
 
+GrovePlaza7Window0:
+	opentext
+	writetext GrovePlaza7Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza7Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza7Window0Late
+	waitbutton
+	closetext
+	end
+
+
+GrovePlaza7Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "The tea is"
+	line "communal. So is"
+	para "the rash. Please"
+	line "do not look at me"
+	para "like that."
+	done
+
 GrovePlaza7DebateA:
 	faceplayer
 	opentext
@@ -163,13 +196,14 @@ GrovePlaza7GiverAfterText:
 	done
 
 GrovePlaza7GiverNoRoomText:
-	text "That pack is"
-	line "heavy. It will"
-	para "teach you the"
-	line "Wheel the hard"
-	para "way. The gift will"
-	line "wait by the fire."
-	para "Fires wait well."
+	text "You carry a lot"
+	line "for someone"
+	para "walking. Put"
+	line "something down at"
+	para "the fire. Come"
+	line "back after the"
+	para "Long Dusk. A good"
+	line "time for giving."
 	done
 
 GrovePlaza7Persona0:
@@ -378,25 +412,24 @@ GrovePlaza7_MapEvents:
 	def_warp_events
 	warp_event  3, 15, GROVE_POKECENTER7, 1
 	warp_event 29, 27, GROVE_MART7, 1
-	warp_event 37, 11, GROVE_HOUSE7, 1
-	warp_event 38, 11, GROVE_HOUSE7, 1
 	warp_event 19, 25, GROVE_COUNCIL, 1
 
 	def_coord_events
 
 	def_bg_events
 	bg_event 30,  9, BGEVENT_READ, GrovePlaza7Fountain0
+	bg_event 37, 11, BGEVENT_READ, GrovePlaza7Window0
 
 	def_object_events
-	object_event 33, 19, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7DebateA, -1
-	object_event 34, 19, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7DebateB, -1
+	object_event 26, 15, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7DebateA, -1
+	object_event 27, 15, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7DebateB, -1
 	object_event 13,  7, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Giver, -1
-	object_event 19, 12, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona0, -1
+	object_event 22, 12, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona0, -1
 	object_event  3,  6, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona1, -1
-	object_event 31, 31, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona4, -1
-	object_event 19, 17, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona5, -1
-	object_event 25, 20, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona6, -1
-	object_event 25, 21, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Townie6, -1
+	object_event 27, 31, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona4, -1
+	object_event 12, 26, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona5, -1
+	object_event 21, 20, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Persona6, -1
+	object_event 17, 15, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza7Townie6, -1
 
 
 GrovePlaza7DebateAMid:
@@ -494,5 +527,14 @@ GrovePlaza7Fountain0Mid:
 
 GrovePlaza7Fountain0Late:
 	text_far HC_WS_Grove_Late_03
+	text_end
+
+
+GrovePlaza7Window0Mid:
+	text_far HC_WS_Grove_Mid_03
+	text_end
+
+GrovePlaza7Window0Late:
+	text_far HC_WS_Grove_Late_00
 	text_end
 

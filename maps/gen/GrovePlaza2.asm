@@ -16,6 +16,39 @@ GrovePlaza2_MapScripts:
 
 	def_callbacks
 
+GrovePlaza2Window0:
+	opentext
+	writetext GrovePlaza2Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza2Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza2Window0Late
+	waitbutton
+	closetext
+	end
+
+
+GrovePlaza2Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I trade in"
+	line "secrets. Not mine."
+	para "I'm just a bad"
+	line "listener with a"
+	para "good memory."
+	done
+
 GrovePlaza2DebateA:
 	faceplayer
 	opentext
@@ -520,15 +553,13 @@ GrovePlaza2DuelNoText:
 	done
 
 GrovePlaza2DuelNoRoomText:
-	text "Full already."
-	line "Spring would say"
-	para "give. Winter would"
-	line "say keep. I say"
-	para "empty. It's not"
-	line "going anywhere."
-	para "Neither am I."
-	line "We're sitters"
-	para "today."
+	text "That pack is"
+	line "heavy. It will"
+	para "teach you the"
+	line "Wheel the hard"
+	para "way. The gift will"
+	line "wait by the fire."
+	para "Fires wait well."
 	done
 
 GrovePlaza2_MapEvents:
@@ -537,9 +568,8 @@ GrovePlaza2_MapEvents:
 	def_warp_events
 	warp_event 33, 11, GROVE_POKECENTER2, 1
 	warp_event 23, 19, GROVE_MART2, 1
-	warp_event 11,  7, GROVE_HOUSE2, 1
-	warp_event 19,  9, GROVE_AMPHITHEATER, 1
-	warp_event 21, 27, GROVE_BOUTIQUE2, 1
+	warp_event  7, 27, GROVE_AMPHITHEATER, 1
+	warp_event 19,  9, GROVE_BOUTIQUE2, 1
 
 	def_coord_events
 	coord_event 26,  1, -1, GrovePlaza2AmphBlockScript
@@ -556,19 +586,20 @@ GrovePlaza2_MapEvents:
 	coord_event 19, 30, -1, GrovePlaza2Rival2RivalScript
 
 	def_bg_events
+	bg_event 11,  7, BGEVENT_READ, GrovePlaza2Window0
 
 	def_object_events
-	object_event 36, 13, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2DebateA, -1
-	object_event 37, 13, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2DebateB, -1
-	object_event 35, 18, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Giver, -1
-	object_event 13, 20, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona1, -1
-	object_event 21, 11, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona2, -1
-	object_event 17, 29, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona4, -1
-	object_event  7, 19, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona6, -1
-	object_event 14, 11, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Townie5, -1
-	object_event 32, 13, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Townie6, -1
+	object_event 35,  6, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2DebateA, -1
+	object_event 36,  6, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2DebateB, -1
+	object_event  8, 19, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Giver, -1
+	object_event  4, 25, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona1, -1
+	object_event 33, 21, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona2, -1
+	object_event  6, 30, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona4, -1
+	object_event 35, 13, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Persona6, -1
+	object_event 37,  6, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Townie5, -1
+	object_event 19, 18, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Townie6, -1
 	object_event 17, 26, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Rival2RivalScript, EVENT_NAMED_RIVAL2_DONE
-	object_event  4, 19, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Duel, -1
+	object_event 10, 28, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza2Duel, -1
 
 
 GrovePlaza2DebateAMid:
@@ -670,5 +701,14 @@ GrovePlaza2DuelAfterMid:
 GrovePlaza2DuelAfterLate:
 	text_far HC_WE_Grove_Late_09
 	text_far HC_WR_Grove_Late_hippie_02
+	text_end
+
+
+GrovePlaza2Window0Mid:
+	text_far HC_WS_Grove_Mid_02
+	text_end
+
+GrovePlaza2Window0Late:
+	text_far HC_WS_Grove_Late_02
 	text_end
 

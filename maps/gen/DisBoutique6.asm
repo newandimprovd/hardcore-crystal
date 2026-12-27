@@ -48,20 +48,18 @@ DisBoutique6Npc0Script:
 
 
 DisBoutique6Npc0Text:
-	text "This house is"
-	line "cursed. It has a"
-	para "good mortgage"
-	line "though. The curse"
-	para "is what pays the"
-	line "mortgage."
+	text "We have a pet. It"
+	line "is also in the"
+	para "lake. It does not"
+	line "wave."
 	done
 
 DisBoutique6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, DIS_PLAZA6, 5
-	warp_event  3,  7, DIS_PLAZA6, 5
+	warp_event  2,  7, DIS_PLAZA6, 3
+	warp_event  3,  7, DIS_PLAZA6, 3
 
 	def_coord_events
 

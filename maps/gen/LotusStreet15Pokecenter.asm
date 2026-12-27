@@ -36,12 +36,12 @@ LotusStreet15PokecenterNpc0Script:
 
 
 LotusStreet15PokecenterNpc0Text:
-	text "I came for the"
-	line "sun. I stayed for"
-	para "the sunburn. It is"
-	line "the only thing"
-	para "that has ever"
-	line "clung to me."
+	text "Every crime here"
+	line "is paid in"
+	para "advance. It makes"
+	line "the weather"
+	para "pleasant and the"
+	line "murders polite."
 	done
 
 LotusStreet15Pokecenter_MapEvents:

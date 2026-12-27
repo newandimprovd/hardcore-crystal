@@ -16,6 +16,40 @@ AxiomPlaza2_MapScripts:
 
 	def_callbacks
 
+AxiomPlaza2Window0:
+	opentext
+	writetext AxiomPlaza2Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza2Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza2Window0Late
+	waitbutton
+	closetext
+	end
+
+
+AxiomPlaza2Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "A man in a grey"
+	line "coat asked if I"
+	para "felt observed. I"
+	line "said yes. He"
+	para "seemed relieved."
+	line "He wrote it down."
+	done
+
 AxiomPlaza2DebateA:
 	faceplayer
 	opentext
@@ -523,10 +557,9 @@ AxiomPlaza2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 37, 15, AXIOM_POKECENTER2, 1
-	warp_event 21, 21, AXIOM_MART2, 1
-	warp_event 35,  9, AXIOM_HOUSE2, 1
-	warp_event  5,  7, AXIOM_BOUTIQUE2, 1
+	warp_event 17,  7, AXIOM_POKECENTER2, 1
+	warp_event 35,  9, AXIOM_MART2, 1
+	warp_event 25,  9, AXIOM_BOUTIQUE2, 1
 
 	def_coord_events
 	coord_event 24, 28, -1, AxiomPlaza2Rival3RivalScript
@@ -537,19 +570,20 @@ AxiomPlaza2_MapEvents:
 	coord_event 29, 28, -1, AxiomPlaza2Rival3RivalScript
 
 	def_bg_events
+	bg_event 33, 19, BGEVENT_READ, AxiomPlaza2Window0
 
 	def_object_events
-	object_event 25,  7, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateA, -1
-	object_event 26,  7, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateB, -1
-	object_event 10, 10, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Giver, -1
-	object_event  6, 15, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona1, -1
-	object_event 21, 12, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona2, -1
-	object_event  6, 11, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona4, -1
-	object_event 20,  9, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona6, -1
-	object_event 19,  8, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie5, -1
-	object_event 38, 25, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie6, -1
+	object_event 21, 20, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateA, -1
+	object_event 22, 20, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateB, -1
+	object_event 38,  8, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Giver, -1
+	object_event 18, 13, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona1, -1
+	object_event  3, 22, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona2, -1
+	object_event 30, 23, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona4, -1
+	object_event 30,  7, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona6, -1
+	object_event 19, 13, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie5, -1
+	object_event 15, 27, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie6, -1
 	object_event 27, 24, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Rival3RivalScript, EVENT_NAMED_RIVAL3_DONE
-	object_event 14, 14, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Duel, -1
+	object_event  9, 20, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Duel, -1
 
 
 AxiomPlaza2DebateAMid:
@@ -651,5 +685,14 @@ AxiomPlaza2DuelAfterMid:
 AxiomPlaza2DuelAfterLate:
 	text_far HC_WE_Axiom_Late_09
 	text_far HC_WR_Axiom_Late_doc_00
+	text_end
+
+
+AxiomPlaza2Window0Mid:
+	text_far HC_WS_Axiom_Mid_05
+	text_end
+
+AxiomPlaza2Window0Late:
+	text_far HC_WS_Axiom_Late_04
 	text_end
 

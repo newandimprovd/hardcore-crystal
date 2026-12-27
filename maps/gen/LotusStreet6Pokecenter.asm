@@ -36,12 +36,12 @@ LotusStreet6PokecenterNpc0Script:
 
 
 LotusStreet6PokecenterNpc0Text:
-	text "The boss has maids"
-	line "and a moat. I have"
-	para "a towel and a"
-	line "conscience. The"
-	para "towel is more"
-	line "useful."
+	text "The cocktails here"
+	line "have names that"
+	para "sound like"
+	line "regrets. They"
+	para "taste like"
+	line "permission."
 	done
 
 LotusStreet6Pokecenter_MapEvents:

@@ -9,6 +9,7 @@
 	const TITHE_PLAZA4_OBJ6
 	const TITHE_PLAZA4_OBJ7
 	const TITHE_PLAZA4_OBJ8
+	const TITHE_PLAZA4_OBJ9
 	const TITHE_PLAZA4_RUNNER_CROWLEY
 	const TITHE_PLAZA4_MOB_CROWLEY_0
 	const TITHE_PLAZA4_MOB_CROWLEY_1
@@ -18,6 +19,71 @@ TithePlaza4_MapScripts:
 	def_scene_scripts
 
 	def_callbacks
+
+TithePlaza4Fountain0:
+	opentext
+	writetext TithePlaza4Fountain0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza4Fountain0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza4Fountain0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza4Fountain0Text:
+	text "AQUANCE FOUNTAIN."
+	line "Aqua plus finance."
+	para "Liquid assets, as"
+	line "promised in the"
+	para "brochure."
+	done
+
+TithePlaza4Window0:
+	opentext
+	writetext TithePlaza4Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza4Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza4Window0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza4Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I own this whole"
+	line "apartment. The"
+	para "rest of the block"
+	line "is my closet. We"
+	para "don't talk about"
+	line "the closet."
+	done
 
 TithePlaza4DebateA:
 	faceplayer
@@ -141,13 +207,12 @@ TithePlaza4GiverAfterText:
 	done
 
 TithePlaza4GiverNoRoomText:
-	text "Full again. You"
-	line "collect like a"
-	para "Cathar landlord."
-	line "It will keep."
-	para "Things keep here."
-	line "Or they don't."
-	para "Come back and see."
+	text "I'd hand it over"
+	line "but you've nowhere"
+	para "to put it. Go on,"
+	line "drop something."
+	para "The gutter is"
+	line "hungry."
 	done
 
 TithePlaza4Persona1:
@@ -345,6 +410,111 @@ TithePlaza4Townie6Text:
 	para "Don't look at the"
 	line "fountain. Don't"
 	para "wave. It knows."
+	done
+
+TithePlaza4MafiaScript:
+	faceplayer
+	opentext
+	checkevent EVENT_LORE_BEETLE
+	iftrue .Again
+	writetext TithePlaza4MafiaScriptText
+	waitbutton
+	setevent EVENT_LORE_BEETLE
+	closetext
+	end
+
+.Again:
+	writetext TithePlaza4MafiaScriptAgainText
+	waitbutton
+	closetext
+	end
+
+TithePlaza4MafiaScriptText:
+	text "Do not worry about"
+	line "the beard. The"
+	para "beard is how we"
+	line "recognize each"
+	para "other."
+	para "I run the"
+	line "wholesale. Spices,"
+	para "scrolls, certain"
+	line "rare birds,"
+	para "certain rarer"
+	line "rumors. And"
+	para "beetles. The"
+	line "Japanese jewel"
+	para "beetle, for the"
+	line "ornament trade."
+	para "Their wings were"
+	line "pressed into a"
+	para "shrine in Nara"
+	line "twelve hundred"
+	para "years ago. They"
+	line "never lose their"
+	para "shine."
+	para "A Yakuza boss owed"
+	line "me a favor. He"
+	para "sent me a crate of"
+	line "them. The crate"
+	para "had a hole. One"
+	line "beetle got out. It"
+	para "landed on a boy in"
+	line "Tokyo. The boy was"
+	para "called Satoshi."
+	para "I do not know what"
+	line "happened after. I"
+	para "hear he made a"
+	line "game about"
+	para "catching things."
+	line "How strange. I"
+	para "never caught a"
+	line "beetle in my life."
+	para "It always caught"
+	line "me."
+	done
+
+TithePlaza4MafiaScriptAgainText:
+	text "Do not worry about"
+	line "the beard. The"
+	para "beard is how we"
+	line "recognize each"
+	para "other."
+	para "I run the"
+	line "wholesale. Spices,"
+	para "scrolls, certain"
+	line "rare birds,"
+	para "certain rarer"
+	line "rumors. And"
+	para "beetles. The"
+	line "Japanese jewel"
+	para "beetle, for the"
+	line "ornament trade."
+	para "Their wings were"
+	line "pressed into a"
+	para "shrine in Nara"
+	line "twelve hundred"
+	para "years ago. They"
+	line "never lose their"
+	para "shine."
+	para "A Yakuza boss owed"
+	line "me a favor. He"
+	para "sent me a crate of"
+	line "them. The crate"
+	para "had a hole. One"
+	line "beetle got out. It"
+	para "landed on a boy in"
+	line "Tokyo. The boy was"
+	para "called Satoshi."
+	para "I do not know what"
+	line "happened after. I"
+	para "hear he made a"
+	line "game about"
+	para "catching things."
+	line "How strange. I"
+	para "never caught a"
+	line "beetle in my life."
+	para "It always caught"
+	line "me."
 	done
 
 TithePlaza4CrowleyBearerScriptMob0:
@@ -602,13 +772,13 @@ TithePlaza4CrowleyBearerScriptAfterText:
 	done
 
 TithePlaza4CrowleyBearerScriptNoRoomText:
-	text "Your pockets are"
-	line "tithed out. Empty"
-	para "one and come back."
-	line "The gift will"
-	para "wait. It's very"
-	line "patient. It's from"
-	para "before."
+	text "Full again. You"
+	line "collect like a"
+	para "Cathar landlord."
+	line "I'm not going"
+	para "anywhere. The"
+	line "street won't let"
+	para "me."
 	done
 
 TithePlaza4CrowleyBearerScriptMobText:
@@ -746,55 +916,57 @@ TithePlaza4DuelNoText:
 	done
 
 TithePlaza4DuelNoRoomText:
-	text "The bag is full."
-	line "Mine used to be."
-	para "Then the Turn. The"
-	line "gift will wait."
-	para "It's very patient."
-	line "It's from before."
+	text "Your pockets are"
+	line "tithed out. Empty"
+	para "one and come back."
+	line "The gift will"
+	para "wait. It's very"
+	line "patient. It's from"
+	para "before."
 	done
 
 TithePlaza4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 29, 15, TITHE_POKECENTER4, 1
-	warp_event 29,  7, TITHE_MART4, 1
-	warp_event  7, 11, TITHE_HOUSE4, 1
-	warp_event  8, 11, TITHE_HOUSE4, 1
-	warp_event 19, 19, TITHE_BOUTIQUE4, 1
+	warp_event 27, 25, TITHE_POKECENTER4, 1
+	warp_event 37, 15, TITHE_MART4, 1
+	warp_event  9, 17, TITHE_BOUTIQUE4, 1
 
 	def_coord_events
-	coord_event 22, 26, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 23, 26, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 24, 26, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 25, 26, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 26, 26, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 27, 26, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 14,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 15,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 16,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 17,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 18,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 19,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event  8, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event  9, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 10, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 11, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 12, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 13, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 24,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event 25,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event 26,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event 27,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event 28,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event 29,  1, -1, TithePlaza4CrowleyBlockScript
 
 	def_bg_events
+	bg_event 18,  9, BGEVENT_READ, TithePlaza4Fountain0
+	bg_event  5, 23, BGEVENT_READ, TithePlaza4Window0
 
 	def_object_events
-	object_event 13, 12, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateA, -1
-	object_event 14, 12, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateB, -1
-	object_event 21,  6, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Giver, -1
-	object_event 28, 25, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona1, -1
-	object_event 10, 13, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona2, -1
-	object_event 12, 22, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona3, -1
-	object_event 34, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona5, -1
-	object_event  8, 22, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie5, -1
-	object_event 34, 13, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie6, -1
-	object_event 25, 23, SPRITE_HC_CROWLEY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScript, EVENT_NAMED_CROWLEY_PAID
-	object_event 25, 22, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob0, EVENT_NAMED_CROWLEY_PAID
-	object_event 25, 21, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob1, EVENT_NAMED_CROWLEY_PAID
-	object_event 26, 21, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob2, EVENT_NAMED_CROWLEY_PAID
-	object_event 14, 19, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza4Duel, -1
+	object_event 20, 15, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateA, -1
+	object_event 21, 15, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateB, -1
+	object_event 36, 22, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Giver, -1
+	object_event 19, 24, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona1, -1
+	object_event 36, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona2, -1
+	object_event 12, 10, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona3, -1
+	object_event 22, 23, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona5, -1
+	object_event  2, 22, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie5, -1
+	object_event 36, 23, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie6, -1
+	object_event 13, 21, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4MafiaScript, -1
+	object_event 11, 27, SPRITE_HC_CROWLEY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScript, EVENT_NAMED_CROWLEY_PAID
+	object_event 11, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob0, EVENT_NAMED_CROWLEY_PAID
+	object_event 11, 25, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob1, EVENT_NAMED_CROWLEY_PAID
+	object_event 12, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob2, EVENT_NAMED_CROWLEY_PAID
+	object_event  8, 23, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza4Duel, -1
 
 
 TithePlaza4DebateAMid:
@@ -940,5 +1112,23 @@ TithePlaza4DuelAfterMid:
 TithePlaza4DuelAfterLate:
 	text_far HC_WE_Tithe_Late_06
 	text_far HC_WR_Tithe_Late_suit_00
+	text_end
+
+
+TithePlaza4Fountain0Mid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TithePlaza4Fountain0Late:
+	text_far HC_WS_Tithe_Late_03
+	text_end
+
+
+TithePlaza4Window0Mid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TithePlaza4Window0Late:
+	text_far HC_WS_Tithe_Late_02
 	text_end
 

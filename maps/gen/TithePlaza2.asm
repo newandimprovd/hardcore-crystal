@@ -16,6 +16,39 @@ TithePlaza2_MapScripts:
 
 	def_callbacks
 
+TithePlaza2Window0:
+	opentext
+	writetext TithePlaza2Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2Window0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I used to sing in"
+	line "the choir. They"
+	para "asked me to stop."
+	line "Quietly. With a"
+	para "pillow."
+	done
+
 TithePlaza2DebateA:
 	faceplayer
 	opentext
@@ -139,12 +172,11 @@ TithePlaza2GiverAfterText:
 	done
 
 TithePlaza2GiverNoRoomText:
-	text "I'd hand it over"
-	line "but you've nowhere"
-	para "to put it. Go on,"
-	line "drop something."
-	para "The gutter is"
-	line "hungry."
+	text "The bag is full."
+	line "Mine used to be."
+	para "Then the Turn. No"
+	line "hurry. Time here"
+	para "is a rumor."
 	done
 
 TithePlaza2Persona1:
@@ -491,45 +523,42 @@ TithePlaza2DuelNoText:
 TithePlaza2DuelNoRoomText:
 	text "Your bag is full."
 	line "Even the Parish"
-	para "rations less. I'm"
-	line "not going"
-	para "anywhere. The"
-	line "street won't let"
-	para "me."
+	para "rations less. No"
+	line "hurry. Time here"
+	para "is a rumor."
 	done
 
 TithePlaza2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 29, 15, TITHE_POKECENTER2, 1
-	warp_event 33, 25, TITHE_MART2, 1
-	warp_event 23, 13, TITHE_HOUSE2, 1
-	warp_event 24, 13, TITHE_HOUSE2, 1
-	warp_event 17, 23, TITHE_BOUTIQUE2, 1
+	warp_event 27, 21, TITHE_POKECENTER2, 1
+	warp_event 35,  7, TITHE_MART2, 1
+	warp_event 15, 13, TITHE_BOUTIQUE2, 1
 
 	def_coord_events
-	coord_event 22, 30, -1, TithePlaza2Rival1RivalScript
-	coord_event 23, 30, -1, TithePlaza2Rival1RivalScript
-	coord_event 24, 30, -1, TithePlaza2Rival1RivalScript
-	coord_event 25, 30, -1, TithePlaza2Rival1RivalScript
-	coord_event 26, 30, -1, TithePlaza2Rival1RivalScript
-	coord_event 27, 30, -1, TithePlaza2Rival1RivalScript
+	coord_event 30, 26, -1, TithePlaza2Rival1RivalScript
+	coord_event 31, 26, -1, TithePlaza2Rival1RivalScript
+	coord_event 32, 26, -1, TithePlaza2Rival1RivalScript
+	coord_event 33, 26, -1, TithePlaza2Rival1RivalScript
+	coord_event 34, 26, -1, TithePlaza2Rival1RivalScript
+	coord_event 35, 26, -1, TithePlaza2Rival1RivalScript
 
 	def_bg_events
+	bg_event 19, 21, BGEVENT_READ, TithePlaza2Window0
 
 	def_object_events
-	object_event  4, 10, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateA, -1
-	object_event  5, 10, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateB, -1
-	object_event 19, 10, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Giver, -1
-	object_event 16, 25, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona1, -1
-	object_event  3,  9, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona2, -1
-	object_event 18, 18, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona4, -1
-	object_event 30, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona6, -1
-	object_event 18, 15, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie5, -1
-	object_event 31, 19, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie6, -1
-	object_event 25, 26, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Rival1RivalScript, EVENT_NAMED_RIVAL1_DONE
-	object_event 15, 20, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Duel, -1
+	object_event 19, 13, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateA, -1
+	object_event 20, 13, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateB, -1
+	object_event 39,  9, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Giver, -1
+	object_event 29,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona1, -1
+	object_event  7, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona2, -1
+	object_event 20, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona4, -1
+	object_event 27,  7, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona6, -1
+	object_event 22, 19, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie5, -1
+	object_event 19,  7, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie6, -1
+	object_event 33, 22, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Rival1RivalScript, EVENT_NAMED_RIVAL1_DONE
+	object_event 21, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Duel, -1
 
 
 TithePlaza2DebateAMid:
@@ -631,5 +660,14 @@ TithePlaza2DuelAfterMid:
 TithePlaza2DuelAfterLate:
 	text_far HC_WE_Tithe_Late_02
 	text_far HC_WR_Tithe_Late_cop_02
+	text_end
+
+
+TithePlaza2Window0Mid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TithePlaza2Window0Late:
+	text_far HC_WS_Tithe_Late_04
 	text_end
 

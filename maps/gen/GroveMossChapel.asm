@@ -187,14 +187,13 @@ GroveMossChapelHermit0AfterText:
 	done
 
 GroveMossChapelHermit0NoRoomText:
-	text "Full already."
-	line "Spring would say"
-	para "give. Winter would"
-	line "say keep. I say"
-	para "empty. Go lighten"
-	line "up. The valley"
-	para "will tell you what"
-	line "to drop."
+	text "Your bag is"
+	line "stuffed like a"
+	para "sitter's larder."
+	line "Come back after"
+	para "the Long Dusk. A"
+	line "good time for"
+	para "giving."
 	done
 
 GroveMossChapelHermit1:
@@ -281,13 +280,12 @@ GroveMossChapelHermit1AfterText:
 	done
 
 GroveMossChapelHermit1NoRoomText:
-	text "A stone would"
-	line "carry less. Drop"
-	para "something and come"
-	line "back. Go lighten"
-	para "up. The valley"
-	line "will tell you what"
-	para "to drop."
+	text "I'd give it but"
+	line "the pack won't"
+	para "take it. Walk off"
+	line "some weight. Walk"
+	para "the Wheel. Return"
+	line "lighter."
 	done
 
 GroveMossChapelBALL0:

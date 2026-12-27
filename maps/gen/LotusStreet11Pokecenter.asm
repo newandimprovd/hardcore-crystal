@@ -36,10 +36,9 @@ LotusStreet11PokecenterNpc0Script:
 
 
 LotusStreet11PokecenterNpc0Text:
-	text "I drift. It is the"
-	line "only skill I have"
-	para "kept from my old"
-	line "career."
+	text "My yacht is a deck"
+	line "chair with"
+	para "ambition."
 	done
 
 LotusStreet11Pokecenter_MapEvents:

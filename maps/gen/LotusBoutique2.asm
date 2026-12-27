@@ -53,19 +53,21 @@ LotusBoutique2Npc0Script:
 
 
 LotusBoutique2Npc0Text:
-	text "My wife sleeps in"
-	line "the pool. My"
-	para "husband sleeps in"
-	line "the sand. I sleep"
-	para "in the other pool."
+	text "I run a cocktail"
+	line "bar from my"
+	para "kitchen. Every"
+	line "drink tastes like"
+	para "a different"
+	line "childhood. None of"
+	para "them mine."
 	done
 
 LotusBoutique2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, LOTUS_PLAZA2, 4
-	warp_event  3,  7, LOTUS_PLAZA2, 4
+	warp_event  2,  7, LOTUS_PLAZA2, 3
+	warp_event  3,  7, LOTUS_PLAZA2, 3
 
 	def_coord_events
 

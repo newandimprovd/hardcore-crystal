@@ -6,6 +6,42 @@ LotusPlaza5_MapScripts:
 
 	def_callbacks
 
+LotusPlaza5Window0:
+	opentext
+	writetext LotusPlaza5Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza5Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza5Window0Late
+	waitbutton
+	closetext
+	end
+
+
+LotusPlaza5Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I have not made a"
+	line "decision in six"
+	para "years. They have"
+	line "been the best six"
+	para "years of my life."
+	line "I will decide"
+	para "later whether to"
+	line "say so."
+	done
+
 LotusPlaza5DebateA:
 	faceplayer
 	opentext
@@ -129,13 +165,14 @@ LotusPlaza5GiverAfterText:
 	done
 
 LotusPlaza5GiverNoRoomText:
-	text "Your bag is full,"
-	line "sir. Even the"
-	para "resort has a"
-	line "baggage limit."
-	para "I'll hold it at"
-	line "the desk. The desk"
-	para "never closes."
+	text "The bag is at"
+	line "capacity. Check"
+	para "something out and"
+	line "check back. Check"
+	para "something out and"
+	line "come back. Not"
+	para "like that. The"
+	line "other way."
 	done
 
 LotusPlaza5Persona0:
@@ -423,15 +460,12 @@ LotusPlaza5DuelNoText:
 	done
 
 LotusPlaza5DuelNoRoomText:
-	text "I'd press it on"
-	line "you but you'd have"
-	para "to carry it, and"
-	line "you're dripping"
-	para "with stuff. Check"
-	line "something out and"
-	para "come back. Not"
-	line "like that. The"
-	para "other way."
+	text "The Season is"
+	line "generous. Your bag"
+	para "less so. Make"
+	line "room, then return."
+	para "I'll be on the"
+	line "same lounger."
 	done
 
 LotusPlaza5_MapEvents:
@@ -440,24 +474,24 @@ LotusPlaza5_MapEvents:
 	def_warp_events
 	warp_event  7,  9, LOTUS_POKECENTER5, 1
 	warp_event 35, 21, LOTUS_MART5, 1
-	warp_event  3, 17, LOTUS_HOUSE5, 1
 	warp_event 25,  7, LOTUS_CABANA, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  3, 17, BGEVENT_READ, LotusPlaza5Window0
 
 	def_object_events
-	object_event 38,  6, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza5DebateA, -1
-	object_event 39,  6, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5DebateB, -1
-	object_event 22, 11, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Giver, -1
-	object_event 32, 18, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona0, -1
-	object_event 32, 23, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona4, -1
-	object_event 28, 14, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona5, -1
-	object_event 32, 21, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona7, -1
-	object_event  7, 16, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Townie5, -1
-	object_event 32, 26, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Townie6, -1
-	object_event 23, 29, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Duel, -1
+	object_event  2, 13, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza5DebateA, -1
+	object_event  3, 13, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5DebateB, -1
+	object_event  8, 17, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Giver, -1
+	object_event 28,  7, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona0, -1
+	object_event  2,  8, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona4, -1
+	object_event 21, 18, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona5, -1
+	object_event 32, 19, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Persona7, -1
+	object_event 34, 24, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Townie5, -1
+	object_event 19,  9, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Townie6, -1
+	object_event 20, 23, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza5Duel, -1
 
 
 LotusPlaza5DebateAMid:
@@ -559,5 +593,14 @@ LotusPlaza5DuelAfterMid:
 LotusPlaza5DuelAfterLate:
 	text_far HC_WE_Lotus_Late_12
 	text_far HC_WR_Lotus_Late_waiter_02
+	text_end
+
+
+LotusPlaza5Window0Mid:
+	text_far HC_WS_Lotus_Mid_00
+	text_end
+
+LotusPlaza5Window0Late:
+	text_far HC_WS_Lotus_Late_01
 	text_end
 

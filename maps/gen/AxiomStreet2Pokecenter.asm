@@ -36,11 +36,12 @@ AxiomStreet2PokecenterNpc0Script:
 
 
 AxiomStreet2PokecenterNpc0Text:
-	text "I escaped the"
-	line "Registry. I'm no"
-	para "longer a number."
-	line "I'm a letter. The"
-	para "letter is Q."
+	text "I have not spoken"
+	line "to a robot in a"
+	para "month. I miss the"
+	line "arguments. They"
+	para "are always correct"
+	line "and never kind."
 	done
 
 AxiomStreet2Pokecenter_MapEvents:

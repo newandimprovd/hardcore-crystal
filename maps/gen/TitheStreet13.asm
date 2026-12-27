@@ -9,6 +9,9 @@ TitheStreet13_MapScripts:
 TitheStreet13Pickup:
 	itemball TM_ENDURE
 
+TitheStreet13Hidden:
+	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_STREET13_HIDDEN
+
 TitheStreet13Hermit:
 	faceplayer
 	opentext
@@ -34,11 +37,12 @@ TitheStreet13Hermit:
 
 
 TitheStreet13HermitText:
-	text "Shh. The trainers"
-	line "can't see you when"
-	para "you sit down. I"
-	line "have been sitting"
-	para "down since March."
+	text "I swept the"
+	line "cathedral steps"
+	para "for twenty years."
+	line "They never once"
+	para "swept me. I take"
+	line "that personally."
 	done
 
 TitheStreet13AfterText:
@@ -223,15 +227,15 @@ TitheStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 17, TITHE_STREET13_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 11, 23, BGEVENT_ITEM, TitheStreet13Hidden
 
 	def_object_events
-	object_event 20, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet13Pickup, EVENT_GEN_TITHE_STREET13_PICKUP
-	object_event 22, 25, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet13Hermit, -1
+	object_event  9, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet13Pickup, EVENT_GEN_TITHE_STREET13_PICKUP
+	object_event  8, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet13Hermit, -1
 	object_event  5,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer0, -1
 	object_event  5, 11, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer1, -1
 	object_event 11,  2, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet13Trainer2, -1

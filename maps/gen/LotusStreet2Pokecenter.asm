@@ -36,12 +36,12 @@ LotusStreet2PokecenterNpc0Script:
 
 
 LotusStreet2PokecenterNpc0Text:
-	text "The beach is"
-	line "crowded with the"
-	para "ones who gave up"
-	line "first. It is a"
-	para "very competitive"
-	line "hobby."
+	text "I keep a journal."
+	line "Today's entry:"
+	para "'Same.'"
+	line "Yesterday's:"
+	para "'Same.' The day"
+	line "before: 'Same.'"
 	done
 
 LotusStreet2Pokecenter_MapEvents:

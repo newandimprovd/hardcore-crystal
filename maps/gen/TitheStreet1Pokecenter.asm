@@ -36,11 +36,12 @@ TitheStreet1PokecenterNpc0Script:
 
 
 TitheStreet1PokecenterNpc0Text:
-	text "A nun told me this"
-	line "glade is blessed."
-	para "It is not. She was"
-	line "just selling the"
-	para "deed."
+	text "I left the city to"
+	line "escape the tithe."
+	para "The trees also"
+	line "want ten percent."
+	para "Of what, they"
+	line "won't say."
 	done
 
 TitheStreet1Pokecenter_MapEvents:

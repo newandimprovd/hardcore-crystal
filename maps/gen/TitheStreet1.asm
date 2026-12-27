@@ -36,11 +36,74 @@ TitheStreet1PostText:
 	line "will be prayed at."
 	done
 
+TitheStreet1StoneA:
+	opentext
+	writetext TitheStreet1StoneAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet1StoneAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet1StoneALate
+	waitbutton
+	closetext
+	end
+
+
+TitheStreet1StoneAText:
+	text "TIMMY, of"
+	line "Cherrygrove. His"
+	para "mother is paying"
+	line "the Parish for"
+	para "this plot in"
+	line "instalments."
+	para "Two to go."
+	done
+
+TitheStreet1StoneB:
+	opentext
+	writetext TitheStreet1StoneBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet1StoneBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet1StoneBLate
+	waitbutton
+	closetext
+	end
+
+
+TitheStreet1StoneBText:
+	text "A blank stone. The"
+	line "mason won't carve"
+	para "a name until"
+	line "somebody pays him."
+	done
+
 TitheStreet1Pickup:
 	itemball TM_ROCK_SMASH
 
 TitheStreet1Hidden:
-	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET1_HIDDEN
+	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_STREET1_HIDDEN
 
 TitheStreet1Hermit:
 	faceplayer
@@ -67,11 +130,11 @@ TitheStreet1Hermit:
 
 
 TitheStreet1HermitText:
-	text "A trainer called"
-	line "me a vagrant. I"
-	para "called him a"
-	line "customer. We both"
-	para "lost money."
+	text "The pond is clean."
+	line "That is because"
+	para "I've been drinking"
+	line "all the dirty"
+	para "bits."
 	done
 
 TitheStreet1AfterText:
@@ -372,17 +435,18 @@ TitheStreet1_MapEvents:
 
 	def_warp_events
 	warp_event 22, 15, TITHE_STREET1_POKECENTER, 1
-	warp_event  6, 31, TITHE_STREET1_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
 	bg_event  8, 16, BGEVENT_READ, TitheStreet1Post
-	bg_event  6, 20, BGEVENT_ITEM, TitheStreet1Hidden
+	bg_event  3, 21, BGEVENT_READ, TitheStreet1StoneA
+	bg_event  8, 21, BGEVENT_READ, TitheStreet1StoneB
+	bg_event  7, 21, BGEVENT_ITEM, TitheStreet1Hidden
 
 	def_object_events
 	object_event  6, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet1Pickup, EVENT_GEN_TITHE_STREET1_PICKUP
-	object_event  8, 22, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet1Hermit, -1
+	object_event  6, 20, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet1Hermit, -1
 	object_event 12, 39, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer0, -1
 	object_event 17, 34, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer1, -1
 	object_event 12, 27, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet1Trainer2, -1
@@ -409,5 +473,23 @@ TitheStreet1PostMid:
 
 TitheStreet1PostLate:
 	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TitheStreet1StoneAMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TitheStreet1StoneALate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
+
+
+TitheStreet1StoneBMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TitheStreet1StoneBLate:
+	text_far HC_WS_Tithe_Late_02
 	text_end
 

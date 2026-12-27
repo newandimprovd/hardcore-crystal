@@ -3,16 +3,16 @@ import random
 
 from .flags import flag_once
 from . import boutique as shops
-from .layout import (FACE, boss_room, chain, gatehouse, house_interior, townhouse_interior, annex_interior, boutique_interior, hub, lane, mart_interior, plaza, pokecenter_interior)
+from .layout import (FACE, boss_room, chain, gatehouse, boutique_interior, lane, mart_interior, plaza, pokecenter_interior)
 from .town import plaza2
 from .lines3 import AREA as L3
 from .lines3_hermits import HERMIT_NEW
-from . import homes, lines4_homes
+from . import fronts, lines4_homes
 from .wayfolk import GIFT, GIFT_AFTER, GIFT_HERMITS, GIFT_ITEMS, HERMIT, TOWNIE, TOWNIE2
 from . import persona
 from .trail import trail
 from . import hollows
-from . import turn, spur
+from . import turn
 from .party import make_party
 from . import utility_lines
 from .text import Text
@@ -51,6 +51,9 @@ class ActSpec:
         self.mart, self.texts, self.plaza_width = mart, texts or {}, plaza_width
         self.lane_names = lane_names
 
+
+# plazas that keep one more house with a door, because something is put behind it later: the Amphitheater (cameos.py)
+SPARE_DOORS = {("Grove", 2)}
 
 # TMs come in a fixed order, weak and handy ones first, so the player keeps finding better ones as the world opens up.
 TM_ORDER = [
@@ -91,8 +94,8 @@ def pickup(w, m, reserve=0, total_lanes=75):
     if hasattr(m, "corridor"):
         cells = [(x, 2 * r + dy) for r in range(2, m.h - 3) for dy in (0, 1) for x in range(2 * m.corridor[r] + 1, 2 * (m.corridor[r] + cw) - 1)
                  if (x, 2 * r + dy) not in taken]
-    gl = [cl for gd in getattr(m, "glades", []) for cl in gd["cells"] if cl not in taken]
-    if gl:  # the ball is the reward for leaving the road: it lies in a glade
+    gl = [cl for gd in open_pockets(m) for cl in gd["cells"] if cl not in taken]
+    if gl:  # the ball is the reward for leaving the road: it lies in a pocket
         cells = gl
     x, y = rnd.choice(cells)
     flag = w.flag(f"EVENT_GEN_{m.const}_PICKUP")
@@ -125,41 +128,46 @@ def area_tag(m):
     return next(t for t in ("Tithe", "Grove", "Axiom", "Lotus", "Dis") if m.name.startswith(t))
 
 
+def open_pockets(m):
+    """The pockets off the road that are not spoken for: not the waystation's and not the one that hides the way elsewhere."""
+    return [gd for gd in getattr(m, "glades", []) if gd.get("kind") != "hut" and not gd.get("secret") and gd["cells"]]
+
+
 def furnish_lane(w, g, m, reserve, total_lanes=75):
-    """What a glade holds besides the item ball: a hermit who talks (if the lane has an object left) and a hidden item under the
-    ground (a bg event, which costs no object).  Own random generator, seeded by the map name."""
+    """The waystation behind the door of a road, and what the pockets off the road hold: every open pocket has an item ball in plain
+    sight, one of them also a hidden item under the ground (a bg event, which costs no object) and a hermit who talks, if the lane
+    has an object left.  No pocket is left empty and there are no other rooms.  Own random generator, seeded by the map name."""
     import random
     from .people import plain_npc
     R = random.Random("furnish:" + m.name)
-    for hi_, door in enumerate(getattr(m, "huts", [])):  # a hut in a glade: the room behind the door, its dweller and what he gives
-        from .huts import hut_interior
+    for door in getattr(m, "huts", []):  # the only house on a road is its waystation, a Pokecenter (areas/waystations.py)
+        assert getattr(m, "way", False), (m.name, "a house on a road that is not a waystation")
         tag_ = area_tag(m)
-        item = R.choice(HIDDEN[min(2, ("Tithe", "Grove", "Axiom", "Lotus", "Dis").index(tag_) // 2)])
         pool = HERMIT[tag_] + persona.HERMIT_MORE[tag_] + HERMIT_NEW[tag_]
-        sprite_pal = hub(g, "house", 0, R.choice(people_sprites(g)), R.choice(NPC_PALS))
-        if hi_ >= 1 or (not getattr(m, "way", False) and homes.is_home(m.name)):  # alpha 3.4: somebody's home, lines only (areas/homes.py)
-            people = [(fresh_line(w, tag_, "home", lines4_homes.RESIDENT[tag_]), sprite_pal[0], sprite_pal[1])]
-            if homes.has_second(m.name + str(hi_)):
-                people.append((fresh_line(w, tag_, "homekin", lines4_homes.KIN[tag_]), R.choice(people_sprites(g)), R.choice(NPC_PALS)))
-            homes.home_interior(g, f"{m.name}Home{hi_ or ''}", door, m.landmark, people)
-            continue
-        speech, after = fresh_line(w, tag_, "hermit", pool), fresh_line(w, tag_, "hermit", pool)
-        if hi_ == 0 and getattr(m, "way", False):  # alpha 3.4: a waystation, a Pokecenter in the glade (areas/waystations.py)
-            w.flag(f"EVENT_GEN_{m.const}_WAYGIFT")  # keeps the flag numbers of everything after it where they were
-            pokecenter_interior(g, f"{m.name}Pokecenter", door, m.landmark, [Text(speech)])
-            ref = list(getattr(door, "front", (door.x, door.y + 1)))  # turn.rotate moves it with the lane
-            m.cell_refs = getattr(m, "cell_refs", []) + [ref]
-            w.spawns.append((f"{tag_.upper()}_WAY{m.name[len(tag_) + 6:]}", m, ref))
-            continue
-        hut_interior(g, w, f"{m.name}Hut{hi_ or ''}", door, m.landmark, sprite_pal, speech, after, item)
-    cells = [cl for gd in getattr(m, "glades", []) for cl in gd["cells"]]
-    if not cells:
+        pokecenter_interior(g, f"{m.name}Pokecenter", door, m.landmark, [Text(fresh_line(w, tag_, "hermit", pool))])
+        ref = list(getattr(door, "front", (door.x, door.y + 1)))  # turn.rotate moves it with the lane
+        m.cell_refs = getattr(m, "cell_refs", []) + [ref]
+        w.spawns.append((f"{tag_.upper()}_WAY{m.name[len(tag_) + 6:]}", m, ref))
+    pockets = open_pockets(m)
+    if not pockets:
         return
-    taken = {(o["x"], o["y"]) for o in m.objects}
-    cells = [cl for cl in cells if cl not in taken]
-    tier = min(2, w.hidden * 3 // total_lanes) if hasattr(w, "hidden") else 0
     w.hidden = getattr(w, "hidden", 0)
-    if R.random() < 0.8:
+    tier = min(2, w.hidden * 3 // total_lanes)
+    taken = {(o["x"], o["y"]) for o in m.objects}
+    balls = {(o["x"], o["y"]) for o in m.objects if o.get("otype") == "OBJECTTYPE_ITEMBALL"}
+    for i, gd in enumerate(pockets):
+        cells = [cl for cl in gd["cells"] if cl not in taken]
+        if not balls & set(gd["cells"]):  # a pocket the lane's own ball did not fall in gets one of its own
+            assert cells and len(m.objects) + reserve + 1 <= 15, (m.name, "a pocket off the road would be left with nothing in it")
+            x, y = R.choice(cells)
+            cells.remove((x, y))
+            taken.add((x, y))
+            item = R.choice(PICKUPS[tier])
+            flag = w.flag(f"EVENT_GEN_{m.const}_POCKET{i}")
+            m.scripts.append(f"{m.name}Pocket{i}:\n\titemball {item}\n")
+            m.obj(x, y, "SPRITE_POKE_BALL", "SPRITEMOVEDATA_STILL", f"{m.name}Pocket{i}", otype="OBJECTTYPE_ITEMBALL", flag=flag)
+    cells = [cl for gd in pockets for cl in gd["cells"] if cl not in taken]
+    if cells:
         x, y = R.choice(cells)
         cells.remove((x, y))
         item = R.choice(HIDDEN[tier])
@@ -173,7 +181,7 @@ def furnish_lane(w, g, m, reserve, total_lanes=75):
         sp = R.choice(people_sprites(g))
         queue = gift_queue(w)[tag]
         lane = int(m.name[len(tag) + 6:]) if m.name.startswith(tag + "Street") else 0
-        if queue and queue[0][0] <= lane:  # a hermit with a present is due in this area: this glade's hermit is him
+        if queue and queue[0][0] <= lane:  # a hermit with a present is due in this area: this pocket's hermit is him
             _, item, speech, after = queue.pop(0)
             gift_hermit(w, m, x, y, sp, R.choice(NPC_PALS), R.choice(["LEFT", "RIGHT", "UP", "DOWN"]), f"{m.name}GiftHermit", item, speech, after)
         else:
@@ -278,6 +286,7 @@ def make_plaza(g, name, kit, rng, *, index=0, width=None, grand=None, **kw):
     """The street town of the area tilesets (town.py); the old box plaza for the vanilla tilesets (the Johto road)."""
     if kit.extra.get("scn"):
         return plaza2(g, name, kit, rng, index=index, grand=grand, **kw)
+    kw.pop("open_doors", None)
     return plaza(g, name, kit, rng, width=width or 13, **kw)
 
 
@@ -292,7 +301,7 @@ def town(w, g, tag, n, p, doors, kit, landmark, spawn_const, mart_items, texts, 
     w.marts.append((martconst, f"Mart{tag}{n}", mart_items))
     # no line is spoken twice in an area before its pool is used up (the old pools of aN_text.py plus the new people of lines3_<area>.py)
     new = L3[tag]
-    cpool, mpool, hpool = texts.get("center", []) + new.INTERIOR_CENTER, texts.get("mart", []) + new.INTERIOR_MART, texts.get("house", []) + new.INTERIOR_HOUSE
+    cpool, mpool, hpool = texts.get("center", []) + new.INTERIOR_CENTER, texts.get("mart", []) + new.INTERIOR_MART, texts.get("house", []) + new.INTERIOR_HOUSE + lines4_homes.RESIDENT[tag] + lines4_homes.KIN[tag]
     center = [Text(fresh_line(w, tag, "in_center", cpool))]
     if reminders:
         center = [Text(reminders[0])]
@@ -301,21 +310,17 @@ def town(w, g, tag, n, p, doors, kit, landmark, spawn_const, mart_items, texts, 
     if reminders:
         mart = [Text(reminders[1])]
     mart_interior(g, f"{tag}Mart{n}", doors["mart"], landmark, martconst, [t for t in mart if t])
-    for i, hd in enumerate(doors["houses"]):
-        if getattr(p, "grand", None) == "cathedral" and i < 3:  # the Parish close: a rectory, a school and an almshouse instead of three houses
-            kind = ("rectory", "school", "almshouse")[i]
-            annex_interior(g, f"{tag}{kind.capitalize()}", hd, landmark, kind, [Text(t) for t in new.PARISH[kind]])
-            continue
-        h = [Text(fresh_line(w, tag, "in_house", hpool)), Text(fresh_line(w, tag, "in_house", hpool))]
-        if boutique and i == len(doors["houses"]) - 1:  # the last house door is the shop
-            w.marts.append((f"{martconst}B", f"Mart{tag}{n}Boutique", boutique["items"]))
-            boutique_interior(g, f"{tag}Boutique{n}", hd, landmark, f"{martconst}B", boutique["greet"], [t for t in h[:1] if t])
-            continue
-        if getattr(hd, "tall", False):  # a townhouse: three people in a hall three times the size
-            h.append(Text(fresh_line(w, tag, "in_house", hpool)))
-            townhouse_interior(g, f"{tag}House{n}" if i == 0 else f"{tag}House{n}b", hd, landmark, [t for t in h if t], variant=n + i)
-            continue
-        house_interior(g, f"{tag}House{n}" if i == 0 else f"{tag}House{n}b", hd, landmark, [t for t in h if t])
+    # the only houses with a door are the ones with something behind it: the shop, and one kept for the Amphitheater (cameos.py)
+    w.__dict__.setdefault("spare_doors", {})
+    open_ = list(doors["houses"])
+    if boutique:
+        w.marts.append((f"{martconst}B", f"Mart{tag}{n}Boutique", boutique["items"]))
+        boutique_interior(g, f"{tag}Boutique{n}", open_.pop(), landmark, f"{martconst}B", boutique["greet"],
+                          [Text(fresh_line(w, tag, "in_house", hpool))])
+    for hd in open_:
+        w.spare_doors[(tag, n)] = hd
+    fronts.voices(w, p, lambda: fresh_line(w, tag, "in_house", hpool),
+                  parish=new.PARISH if getattr(p, "grand", None) == "cathedral" else None)
     crowd(w, g, p, plaza_no=n)
 
 
@@ -358,12 +363,6 @@ def turn_plan(w, act):
     return plan
 
 
-def spur_for(w, g, m, kit, tag, no):
-    """The side path behind the side exit of lane m, if it has one (areas/spur.py)."""
-    if getattr(m, "fork", None):
-        spur.build(w, g, m, tag, no, kit, lambda kind, pool: fresh_line(w, tag, kind, pool), furnish_lane)
-
-
 def turned_run(w, g, rng, act, below, lanes_no, trainers, direction):
     """A run of lanes (lanes_no: their numbers, trainers: their fighter counts) that all run east ('E') or west ('W'), with a bend map before the
     first and one after the last that join it to the vertical road.  Returns ([(lane, trainer slots)], the last bend), all connected."""
@@ -390,14 +389,13 @@ def turned_run(w, g, rng, act, below, lanes_no, trainers, direction):
         H = rows * counts.GAP + 7
         a_lane = turn.arg_for(lane_side_in, prev.exit[1], cw, W, H, k)
         m, s = trail(g, name, kit, rng, trainers=trs, landmark=act.landmark, a=a_lane, music=act.music, neck=0, gate=None, w=w,
-                     pal=act.pal, raw=True, rot=k, fork=spur.wanted(w, tag, no))
+                     pal=act.pal, raw=True, rot=k)
         m.entry, m.exit = ("S", m.a), ("N", m.a_out)
         pickup(w, m, reserve=len(s))
         furnish_lane(w, g, m, reserve=len(s))
         turn.rotate(m, s, kit, k, R)
         assert m.entry[0] == lane_side_in, (name, m.entry)
         turn.join(prev, m)
-        spur_for(w, g, m, kit, tag, no)
         out.append((m, s))
         prev = m
     # the bend after: from the last lane's far side back to the vertical road
@@ -442,10 +440,7 @@ def build_act(w, g, rng, roster, act, prev, plaza_no, lane_no, area_theme, stock
                              music=act.music, neck=2 if gate else 0, gate=gate, w=w, pal=act.pal,
                              rift=bool(act.rift) and i == act.lanes - 1,
                              vault=(tag == "Axiom" and not act.rift and i == act.lanes - 2 and not hasattr(w, "vault_door")),
-                             hollow=i in hollow,
-                             fork=spur.wanted(w, tag, lane_no, rift=bool(act.rift) and i == act.lanes - 1,
-                                              vault=(tag == "Axiom" and not act.rift and i == act.lanes - 2 and not hasattr(w, "vault_door")),
-                                              hollow=i in hollow, gate=bool(gate)))
+                             hollow=i in hollow)
             else:
                 la = rng.choice((1, 2, 3, 4))  # the road drifts sideways from lane to lane, so it winds instead of running straight north
                 m, s = lane(g, f"{tag}Street{lane_no}", kit, rng, trainers=tr, landmark=act.landmark, a=la, right=6 - la,
@@ -457,7 +452,6 @@ def build_act(w, g, rng, roster, act, prev, plaza_no, lane_no, area_theme, stock
             pickup(w, m, reserve=len(s))
             furnish_lane(w, g, m, reserve=len(s))
             turn.join(below, m)
-            spur_for(w, g, m, kit, tag, lane_no)
             lanes.append((m, s))
             below = m
             lane_no += 1
@@ -465,7 +459,8 @@ def build_act(w, g, rng, roster, act, prev, plaza_no, lane_no, area_theme, stock
         if act.split and i_last + 1 == act.split:
             nh = act.split_houses + (1 if act.boutique is not None else 0)
             pm, dm = make_plaza(g, f"{tag}Plaza{plaza_no}", kit, rng, landmark=act.landmark, music=act.music,
-                                houses=nh, width=max(act.plaza_width, 2 * (2 + nh) + 9), pal=act.pal, index=plaza_no)
+                                houses=nh, width=max(act.plaza_width, 2 * (2 + nh) + 9), pal=act.pal, index=plaza_no,
+                                open_doors=(act.boutique is not None) + ((tag, plaza_no) in SPARE_DOORS))
             turn.join(below, pm)
             town(w, g, tag, plaza_no, pm, dm, kit, act.landmark, f"{tag.upper()}_{plaza_no}", stocks.pop(0), act.texts,
                  f"{tag.upper()}_{plaza_no}", boutique=shops.spec(tag, act.boutique) if act.boutique is not None else None)

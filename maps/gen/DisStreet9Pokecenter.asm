@@ -29,11 +29,9 @@ DisStreet9PokecenterNpc0Script:
 
 
 DisStreet9PokecenterNpc0Text:
-	text "I stopped"
-	line "screaming in the"
-	para "third century. Now"
-	line "I only sigh with a"
-	para "bit of vibrato."
+	text "The river is not"
+	line "water. It's"
+	para "deadlines."
 	done
 
 DisStreet9Pokecenter_MapEvents:

@@ -36,11 +36,10 @@ LotusStreet9PokecenterNpc0Script:
 
 
 LotusStreet9PokecenterNpc0Text:
-	text "I've been lying on"
-	line "this beach for"
-	para "eleven years. The"
-	line "tide has asked me"
-	para "to move twice."
+	text "The seagulls here"
+	line "are on a retainer."
+	para "Do not feed them."
+	line "They report."
 	done
 
 LotusStreet9Pokecenter_MapEvents:

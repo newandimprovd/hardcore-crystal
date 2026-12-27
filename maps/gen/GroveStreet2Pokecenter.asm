@@ -36,10 +36,13 @@ GroveStreet2PokecenterNpc0Script:
 
 
 GroveStreet2PokecenterNpc0Text:
-	text "I was promised an"
-	line "equal share of the"
-	para "sunset. I got the"
-	line "dark part."
+	text "Nobody is in"
+	line "charge here. I"
+	para "find that worse"
+	line "than being in"
+	para "charge. At least"
+	line "you can blame"
+	para "someone."
 	done
 
 GroveStreet2Pokecenter_MapEvents:

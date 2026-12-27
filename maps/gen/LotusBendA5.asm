@@ -6,6 +6,9 @@ LotusBendA5_MapScripts:
 
 	def_callbacks
 
+LotusBendA5Pocket0:
+	itemball MAX_ETHER
+
 LotusBendA5Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A5_HIDDEN
 
@@ -34,12 +37,11 @@ LotusBendA5Hermit:
 
 
 LotusBendA5HermitText:
-	text "The cocktails here"
-	line "have names that"
-	para "sound like"
-	line "regrets. They"
-	para "taste like"
-	line "permission."
+	text "Nobody here"
+	line "fights. They hire"
+	para "someone to be"
+	line "angry for them. I"
+	para "am between jobs."
 	done
 
 LotusBendA5_MapEvents:
@@ -53,7 +55,8 @@ LotusBendA5_MapEvents:
 	bg_event  9, 14, BGEVENT_ITEM, LotusBendA5Hidden
 
 	def_object_events
-	object_event 15, 14, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
+	object_event 10, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA5Pocket0, EVENT_GEN_LOTUS_BEND_A5_POCKET0
+	object_event  4, 16, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
 
 
 LotusBendA5HermitMid:

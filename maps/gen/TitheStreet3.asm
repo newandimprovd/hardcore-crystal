@@ -10,7 +10,7 @@ TitheStreet3Pickup:
 	itemball POTION
 
 TitheStreet3Hidden:
-	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET3_HIDDEN
+	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_STREET3_HIDDEN
 
 TitheStreet3Hermit:
 	faceplayer
@@ -37,13 +37,11 @@ TitheStreet3Hermit:
 
 
 TitheStreet3HermitText:
-	text "I have a theory"
-	line "that the city is"
-	para "one large building"
-	line "with bad plumbing."
-	para "Nobody listens."
-	line "The plumbing"
-	para "agrees."
+	text "A trainer called"
+	line "me a vagrant. I"
+	para "called him a"
+	line "customer. We both"
+	para "lost money."
 	done
 
 TitheStreet3AfterText:
@@ -284,16 +282,15 @@ TitheStreet3_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  7,  7, TITHE_STREET3_HUT, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  5,  2, BGEVENT_ITEM, TitheStreet3Hidden
+	bg_event  6,  3, BGEVENT_ITEM, TitheStreet3Hidden
 
 	def_object_events
-	object_event  6,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet3Pickup, EVENT_GEN_TITHE_STREET3_PICKUP
-	object_event 11, 10, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet3Hermit, -1
+	object_event  7,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet3Pickup, EVENT_GEN_TITHE_STREET3_PICKUP
+	object_event  8,  7, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet3Hermit, -1
 	object_event  5, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer0, -1
 	object_event 11, 16, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer1, -1
 	object_event 11, 21, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet3Trainer2, -1

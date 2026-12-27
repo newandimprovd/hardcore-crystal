@@ -6,8 +6,11 @@ TitheBendB15_MapScripts:
 
 	def_callbacks
 
+TitheBendB15Pocket0:
+	itemball SUPER_POTION
+
 TitheBendB15Hidden:
-	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B15_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_B15_HIDDEN
 
 TitheBendB15Hermit:
 	faceplayer
@@ -34,12 +37,11 @@ TitheBendB15Hermit:
 
 
 TitheBendB15HermitText:
-	text "If a trainer asks,"
-	line "I was never here."
-	para "If a cop asks, I"
-	line "was never"
-	para "anywhere. It is a"
-	line "good alibi."
+	text "People on the road"
+	line "keep screaming and"
+	para "fainting. I think"
+	line "it's a wellness"
+	para "program."
 	done
 
 TitheBendB15_MapEvents:
@@ -50,10 +52,11 @@ TitheBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 23, BGEVENT_ITEM, TitheBendB15Hidden
+	bg_event 17, 25, BGEVENT_ITEM, TitheBendB15Hidden
 
 	def_object_events
-	object_event 15, 29, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
+	object_event 14, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB15Pocket0, EVENT_GEN_TITHE_BEND_B15_POCKET0
+	object_event 15, 24, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendB15Hermit, -1
 
 
 TitheBendB15HermitMid:

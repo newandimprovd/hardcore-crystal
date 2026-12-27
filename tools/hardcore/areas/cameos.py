@@ -44,17 +44,19 @@ def add_sprite(g, *names):
 
 
 def area1(w, g):
-    """The Kabbalist mafia and the Yakuza sit in two house interiors (a third person in each room): the story of the jewel beetle."""
+    """The Kabbalist mafia and the Yakuza do their business out in two squares of the city: the story of the jewel beetle."""
     flag_once(w, "EVENT_LORE_BEETLE")
-    h4 = find(g, "TitheHouse4")
-    lore_npc(w, h4, 5, 2, "SPRITE_HC_SUIT", "PAL_NPC_BROWN", "DOWN", "TitheHouse4MafiaScript", C.KAB_MAFIA, flag="EVENT_LORE_BEETLE")
-    h6 = find(g, "TitheHouse6")
-    plain_npc(h6, 5, 2, "SPRITE_HC_THUG", "PAL_NPC_RED", "DOWN", "TitheHouse6YakuzaScript", C.YAKUZA)
+    add_sprite(g, "SPRITE_HC_SUIT", "SPRITE_HC_THUG")
+    p4 = find(g, "TithePlaza4")
+    lore_npc(w, p4, *spot(p4), "SPRITE_HC_SUIT", "PAL_NPC_BROWN", "DOWN", "TithePlaza4MafiaScript", C.KAB_MAFIA, flag="EVENT_LORE_BEETLE")
+    p6 = find(g, "TithePlaza6")
+    plain_npc(p6, *spot(p6), "SPRITE_HC_THUG", "PAL_NPC_RED", "DOWN", "TithePlaza6YakuzaScript", C.YAKUZA)
 
 
 def area2(w, g, rng, roster):
-    h4 = find(g, "GroveHouse4")
-    lore_npc(w, h4, 5, 2, "SPRITE_HC_KID_M", "PAL_NPC_GREEN", "DOWN", "GroveHouse4SatoshiScript", C.SATOSHI, flag="EVENT_LORE_SATOSHI")
+    add_sprite(g, "SPRITE_HC_KID_M")
+    p4 = find(g, "GrovePlaza4")
+    lore_npc(w, p4, *spot(p4), "SPRITE_HC_KID_M", "PAL_NPC_GREEN", "DOWN", "GrovePlaza4SatoshiScript", C.SATOSHI, flag="EVENT_LORE_SATOSHI")
     amphitheater(w, g, rng, roster)
 
 
@@ -69,10 +71,8 @@ AMPH_WOMEN = [
 
 
 def amphitheater(w, g, rng, roster):
-    """Replaces the second house of the first Commune plaza by the Amphitheater: Crowley, six women and the scene."""
-    house = find(g, "GroveHouse2b")
-    outer = house.warps[0].dest  # the door in the plaza
-    g.maps.remove(house)
+    """The Amphitheater behind the one house door of the first Commune plaza: Crowley, six women and the scene."""
+    outer = w.spare_doors.pop(("Grove", 2))  # the door in the plaza (builder.SPARE_DOORS)
     kit = grove()
     add_sprite(g, "SPRITE_HC_CROWLEY", "SPRITE_HC_HIPPIE_F", "SPRITE_HC_BATHER_F", "SPRITE_HC_ELDER_F")
     m = MapDef(g.key, "GroveAmphitheater", 9, 9, kit.tileset, "TOWN", "LANDMARK_GROVE_COMMUNE", "MUSIC_HC_GROVE",

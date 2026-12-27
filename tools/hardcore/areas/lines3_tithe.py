@@ -77,7 +77,7 @@ INTERIOR_HOUSE = [
     "I make candles from the ends of other candles. A thrifty man's salvation.",
     "The bell tower has been ringing nine times at noon for a week. Nobody asked it to.",
     "I used to sing in the choir. They asked me to stop. Quietly. With a pillow.",
-    "Don't touch the radiator. It's a relic. It's also a radiator.",
+    "Don't lean on the sill. It's a relic. It's also a sill.",
     "My father was a confession booth. That's not a metaphor. He was very big.",
 ]
 
@@ -102,7 +102,7 @@ GIVER_AFTER = [
 ]
 
 
-# The Parish close (areas/layout.py ANNEX): the people of the rectory, the parish school and the almshouse beside the cathedral.
+# The Parish close (areas/fronts.py): what is heard through the windows of the rectory, the parish school and the almshouse.
 PARISH = {
     "rectory": [
         "Monsignor here. Sin is a subscription, child. You were auto-renewed at the baptism. The grace period ended at the sneeze.",
@@ -112,14 +112,11 @@ PARISH = {
     "school": [
         "Class is in session. Today's lesson is how to be quiet near authority. Tomorrow's is how to be quiet near the other authority.",
         "I got an A in catechism. Father says A is for Arrears. I don't know what that is but my mother cried.",
-        "Sister Agnes says God sees everything. Then she closes the blinds. I think that is what they mean by mercy.",
-        "My brother sings in the choir. The choir is in the basement. We hear it on Tuesdays. They sound happy in a very quiet way.",
         "When I grow up I will be a cop or a priest. Both carry something heavy and nobody ever asks them a question.",
     ],
     "almshouse": [
         "Soup is free for the faithful. Faith is checked at the door by the man with the clipboard. He had a bad year, spiritually. He's strict.",
         "I gave this parish forty years and a kidney. They gave me a bowl. It's a good bowl. I'm told it is blessed.",
-        "I come for the soup and stay for the sermon, because the sermon is warm. A poor reason to believe. It keeps.",
         "The officer outside says loitering is a sin now. He says it kindly. That is the part that frightens me.",
     ],
 }

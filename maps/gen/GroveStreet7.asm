@@ -9,6 +9,9 @@ GroveStreet7_MapScripts:
 GroveStreet7Pickup:
 	itemball TM_FIRE_PUNCH
 
+GroveStreet7Hidden:
+	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET7_HIDDEN
+
 GroveStreet7Hermit:
 	faceplayer
 	opentext
@@ -34,11 +37,10 @@ GroveStreet7Hermit:
 
 
 GroveStreet7HermitText:
-	text "I left the commune"
-	line "because it was too"
-	para "loud. Now I live"
-	line "in a tree. The"
-	para "tree is also loud."
+	text "I quit the hunt."
+	line "Now I gather. The"
+	para "salad has so far"
+	line "not fought back."
 	done
 
 GroveStreet7AfterText:
@@ -254,15 +256,15 @@ GroveStreet7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  3, 31, GROVE_STREET7_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  9, 37, BGEVENT_ITEM, GroveStreet7Hidden
 
 	def_object_events
-	object_event 11, 37, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet7Pickup, EVENT_GEN_GROVE_STREET7_PICKUP
-	object_event  9, 34, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet7Hermit, -1
+	object_event  6, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet7Pickup, EVENT_GEN_GROVE_STREET7_PICKUP
+	object_event  8, 31, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet7Hermit, -1
 	object_event 14, 38, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer0, -1
 	object_event 25, 32, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer1, -1
 	object_event 18, 26, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet7Trainer2, -1

@@ -6,6 +6,9 @@ LotusBendB13_MapScripts:
 
 	def_callbacks
 
+LotusBendB13Pocket0:
+	itemball HYPER_POTION
+
 LotusBendB13Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_BEND_B13_HIDDEN
 
@@ -34,10 +37,10 @@ LotusBendB13Hermit:
 
 
 LotusBendB13HermitText:
-	text "The tide took my"
-	line "watch. It also"
-	para "took my reasons. I"
-	line "miss the watch."
+	text "I came to the"
+	line "coast to forget. I"
+	para "forgot why. Best"
+	line "vacation ever."
 	done
 
 LotusBendB13_MapEvents:
@@ -48,10 +51,11 @@ LotusBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 29, BGEVENT_ITEM, LotusBendB13Hidden
+	bg_event 11, 27, BGEVENT_ITEM, LotusBendB13Hidden
 
 	def_object_events
-	object_event 11, 28, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
+	object_event  9, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendB13Pocket0, EVENT_GEN_LOTUS_BEND_B13_POCKET0
+	object_event 12, 26, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusBendB13Hermit, -1
 
 
 LotusBendB13HermitMid:

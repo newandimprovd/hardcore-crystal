@@ -54,20 +54,19 @@ AxiomBoutique6Npc0Script:
 
 
 AxiomBoutique6Npc0Text:
-	text "I tutor human"
-	line "children in pairs."
-	para "The pairing is"
-	line "approved. The"
-	para "tutoring is"
-	line "cursed."
+	text "This apartment was"
+	line "assigned to me. So"
+	para "was my husband. We"
+	line "get along. Mostly"
+	para "we get assigned."
 	done
 
 AxiomBoutique6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, AXIOM_PLAZA6, 4
-	warp_event  3,  7, AXIOM_PLAZA6, 4
+	warp_event  2,  7, AXIOM_PLAZA6, 3
+	warp_event  3,  7, AXIOM_PLAZA6, 3
 
 	def_coord_events
 

@@ -6,6 +6,9 @@ GroveBendA2_MapScripts:
 
 	def_callbacks
 
+GroveBendA2Pocket0:
+	itemball SUPER_POTION
+
 GroveBendA2Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_A2_HIDDEN
 
@@ -34,13 +37,12 @@ GroveBendA2Hermit:
 
 
 GroveBendA2HermitText:
-	text "Nobody is in"
-	line "charge here. I"
-	para "find that worse"
-	line "than being in"
-	para "charge. At least"
-	line "you can blame"
-	para "someone."
+	text "I walk around"
+	line "naked because the"
+	para "bears do not"
+	line "judge. The"
+	para "mosquitoes do."
+	line "They are critics."
 	done
 
 GroveBendA2_MapEvents:
@@ -54,6 +56,7 @@ GroveBendA2_MapEvents:
 	bg_event 19, 16, BGEVENT_ITEM, GroveBendA2Hidden
 
 	def_object_events
+	object_event 23, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA2Pocket0, EVENT_GEN_GROVE_BEND_A2_POCKET0
 	object_event 19, 17, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendA2Hermit, -1
 
 

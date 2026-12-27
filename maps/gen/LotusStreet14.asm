@@ -37,11 +37,12 @@ LotusStreet14Hermit:
 
 
 LotusStreet14HermitText:
-	text "The waves keep"
-	line "saying 'shh'. I"
-	para "think they're"
-	line "embarrassed for"
-	para "us."
+	text "I have forgotten"
+	line "what day it is. It"
+	para "is wonderful."
+	line "Nobody has told"
+	para "me. I hope it"
+	line "stays that way."
 	done
 
 LotusStreet14AfterText:
@@ -206,11 +207,11 @@ LotusStreet14_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 24, 12, BGEVENT_ITEM, LotusStreet14Hidden
+	bg_event 29, 34, BGEVENT_ITEM, LotusStreet14Hidden
 
 	def_object_events
-	object_event 23, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet14Pickup, EVENT_GEN_LOTUS_STREET14_PICKUP
-	object_event 18, 11, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet14Hermit, -1
+	object_event 27, 37, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet14Pickup, EVENT_GEN_LOTUS_STREET14_PICKUP
+	object_event 22, 39, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet14Hermit, -1
 	object_event 10, 38, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer0, -1
 	object_event  4, 32, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer1, -1
 	object_event  9, 32, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet14Trainer2, -1

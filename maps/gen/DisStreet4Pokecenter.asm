@@ -29,12 +29,11 @@ DisStreet4PokecenterNpc0Script:
 
 
 DisStreet4PokecenterNpc0Text:
-	text "The wind comes"
-	line "from the wings of"
-	para "something large. I"
-	line "choose not to look"
-	para "up. I have good"
-	line "habits."
+	text "A trainer told me"
+	line "this is not real."
+	para "I told him that is"
+	line "exactly what real"
+	para "says."
 	done
 
 DisStreet4Pokecenter_MapEvents:

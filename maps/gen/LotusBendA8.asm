@@ -6,6 +6,9 @@ LotusBendA8_MapScripts:
 
 	def_callbacks
 
+LotusBendA8Pocket0:
+	itemball FULL_HEAL
+
 LotusBendA8Hidden:
 	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A8_HIDDEN
 
@@ -34,12 +37,11 @@ LotusBendA8Hermit:
 
 
 LotusBendA8HermitText:
-	text "I have forgotten"
-	line "what day it is. It"
-	para "is wonderful."
-	line "Nobody has told"
-	para "me. I hope it"
-	line "stays that way."
+	text "I eat lotus seeds."
+	line "They do not make"
+	para "me forget. They"
+	line "make me not mind."
+	para "It is an upgrade."
 	done
 
 LotusBendA8_MapEvents:
@@ -50,10 +52,11 @@ LotusBendA8_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10, 18, BGEVENT_ITEM, LotusBendA8Hidden
+	bg_event  2, 17, BGEVENT_ITEM, LotusBendA8Hidden
 
 	def_object_events
-	object_event 16, 23, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA8Hermit, -1
+	object_event  6, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA8Pocket0, EVENT_GEN_LOTUS_BEND_A8_POCKET0
+	object_event  7, 22, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA8Hermit, -1
 
 
 LotusBendA8HermitMid:

@@ -9,6 +9,9 @@ GroveStreet8_MapScripts:
 GroveStreet8Pickup:
 	itemball ETHER
 
+GroveStreet8Hidden:
+	hiddenitem ELIXER, EVENT_GEN_GROVE_STREET8_HIDDEN
+
 GroveStreet8Hermit:
 	faceplayer
 	opentext
@@ -34,12 +37,12 @@ GroveStreet8Hermit:
 
 
 GroveStreet8HermitText:
-	text "There is no"
-	line "jealousy here. I"
-	para "say that through"
-	line "gritted teeth and"
-	para "a very serious"
-	line "smile."
+	text "A mushroom told me"
+	line "to leave the"
+	para "tribe. I did. It"
+	line "was the same"
+	para "mushroom that told"
+	line "me to join."
 	done
 
 GroveStreet8AfterText:
@@ -193,10 +196,11 @@ GroveStreet8_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 29, 14, BGEVENT_ITEM, GroveStreet8Hidden
 
 	def_object_events
-	object_event  4, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet8Pickup, EVENT_GEN_GROVE_STREET8_PICKUP
-	object_event 11, 27, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet8Hermit, -1
+	object_event 22,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet8Pickup, EVENT_GEN_GROVE_STREET8_PICKUP
+	object_event 24, 10, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet8Hermit, -1
 	object_event 14, 32, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer0, -1
 	object_event 14, 26, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer1, -1
 	object_event 19, 26, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, GroveStreet8Trainer2, -1

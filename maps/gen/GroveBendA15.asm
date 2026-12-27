@@ -6,6 +6,9 @@ GroveBendA15_MapScripts:
 
 	def_callbacks
 
+GroveBendA15Pocket0:
+	itemball GREAT_BALL
+
 GroveBendA15Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A15_HIDDEN
 
@@ -34,11 +37,11 @@ GroveBendA15Hermit:
 
 
 GroveBendA15HermitText:
-	text "I fell in love"
-	line "with a tree. It"
-	para "was mutual and it"
-	line "was rooted in"
-	para "commitment."
+	text "There is a"
+	line "mushroom here that"
+	para "agrees with"
+	line "everything. I call"
+	para "it my spouse."
 	done
 
 GroveBendA15_MapEvents:
@@ -49,9 +52,10 @@ GroveBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 28, 20, BGEVENT_ITEM, GroveBendA15Hidden
+	bg_event 28, 21, BGEVENT_ITEM, GroveBendA15Hidden
 
 	def_object_events
+	object_event 26, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA15Pocket0, EVENT_GEN_GROVE_BEND_A15_POCKET0
 	object_event 20, 16, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
 
 

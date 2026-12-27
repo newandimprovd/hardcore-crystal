@@ -6,6 +6,9 @@ GroveBendB13_MapScripts:
 
 	def_callbacks
 
+GroveBendB13Pocket0:
+	itemball REVIVE
+
 GroveBendB13Hidden:
 	hiddenitem ELIXER, EVENT_GEN_GROVE_BEND_B13_HIDDEN
 
@@ -34,13 +37,11 @@ GroveBendB13Hermit:
 
 
 GroveBendB13HermitText:
-	text "A trainer came to"
-	line "take my berries. I"
-	para "offered him the"
-	line "whole bush. He"
-	para "felt awkward and"
-	line "left. That is"
-	para "communism."
+	text "I am the commune's"
+	line "official loner. It"
+	para "is a rotating"
+	line "post. I have held"
+	para "it since spring."
 	done
 
 GroveBendB13_MapEvents:
@@ -54,7 +55,8 @@ GroveBendB13_MapEvents:
 	bg_event 14, 12, BGEVENT_ITEM, GroveBendB13Hidden
 
 	def_object_events
-	object_event 23,  5, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB13Hermit, -1
+	object_event 14,  2, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendB13Pocket0, EVENT_GEN_GROVE_BEND_B13_POCKET0
+	object_event 22,  4, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB13Hermit, -1
 
 
 GroveBendB13HermitMid:

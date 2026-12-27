@@ -179,14 +179,12 @@ LotusLastCabanaHermit0AfterText:
 	done
 
 LotusLastCabanaHermit0NoRoomText:
-	text "No room in your"
-	line "tote. The"
-	para "cloakroom is full"
-	line "of people who"
-	para "stayed. I'll wait."
-	line "I've nothing else"
-	para "on. Nothing else"
-	line "is on at all."
+	text "The Season is"
+	line "generous. Your bag"
+	para "less so. Come back"
+	line "after your swim."
+	para "I'm always here."
+	line "It's the Season."
 	done
 
 LotusLastCabanaHermit1:
@@ -273,14 +271,14 @@ LotusLastCabanaHermit1AfterText:
 	done
 
 LotusLastCabanaHermit1NoRoomText:
-	text "You can't take"
-	line "another thing. Not"
-	para "even the sun fits"
-	line "in that bag. Come"
-	para "back after your"
-	line "swim. I'm always"
-	para "here. It's the"
-	line "Season."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. I'll"
+	line "hold it at the"
+	para "desk. The desk"
+	line "never closes."
 	done
 
 LotusLastCabanaBALL0:

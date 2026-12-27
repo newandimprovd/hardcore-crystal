@@ -9,74 +9,6 @@ LotusStreet8_MapScripts:
 LotusStreet8Pickup:
 	itemball TM_THUNDER
 
-LotusStreet8Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET8_HIDDEN
-
-LotusStreet8GiftHermit:
-	faceplayer
-	opentext
-	checkevent EVENT_GEN_LOTUS_STREET8_HGIFT
-	iftrue .Done
-	writetext LotusStreet8GiftHermitText
-	waitbutton
-	verbosegiveitem CALCIUM
-	iffalse .NoRoom
-	setevent EVENT_GEN_LOTUS_STREET8_HGIFT
-.Done:
-	writetext LotusStreet8GiftHermitAfterText
-	waitbutton
-	callasm HC_WorldTier
-	ifequal 1, .Mid
-	ifequal 2, .Late
-	closetext
-	end
-
-.Mid:
-	writetext LotusStreet8GiftHermitAfterMid
-	waitbutton
-	closetext
-	end
-
-.Late:
-	writetext LotusStreet8GiftHermitAfterLate
-	waitbutton
-	closetext
-	end
-
-
-.NoRoom:
-	writetext LotusStreet8GiftHermitNoRoomText
-	waitbutton
-	closetext
-	end
-
-LotusStreet8GiftHermitText:
-	text "Milk of the sea."
-	line "Don't ask. It's"
-	para "CALCIUM. It builds"
-	line "bones. Mostly"
-	para "other people's,"
-	line "I'm told."
-	done
-
-LotusStreet8GiftHermitAfterText:
-	text "The sea gives. The"
-	line "sea also takes."
-	para "Today it's in a"
-	line "giving mood."
-	done
-
-LotusStreet8GiftHermitNoRoomText:
-	text "The bag is at"
-	line "capacity. Check"
-	para "something out and"
-	line "check back. Check"
-	para "something out and"
-	line "come back. Not"
-	para "like that. The"
-	line "other way."
-	done
-
 LotusStreet8AfterText:
 	text_far HC_AfterText_A4
 	text_end
@@ -244,11 +176,9 @@ LotusStreet8_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 26, 28, BGEVENT_ITEM, LotusStreet8Hidden
 
 	def_object_events
-	object_event 29, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet8Pickup, EVENT_GEN_LOTUS_STREET8_PICKUP
-	object_event 24, 26, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet8GiftHermit, -1
+	object_event  7, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet8Pickup, EVENT_GEN_LOTUS_STREET8_PICKUP
 	object_event 38,  9, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusStreet8Trainer0, -1
 	object_event 32,  8, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet8Trainer1, -1
 	object_event 26, 13, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet8Trainer2, -1
@@ -256,15 +186,4 @@ LotusStreet8_MapEvents:
 	object_event 20, 14, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusStreet8Trainer4, -1
 	object_event 14, 17, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet8Trainer5, -1
 	object_event 14, 12, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet8Trainer6, -1
-
-
-LotusStreet8GiftHermitAfterMid:
-	text_far HC_WE_Lotus_Mid_04
-	text_far HC_WR_Lotus_Mid_hermit_03
-	text_end
-
-LotusStreet8GiftHermitAfterLate:
-	text_far HC_WE_Lotus_Late_09
-	text_far HC_WR_Lotus_Late_hermit_01
-	text_end
 

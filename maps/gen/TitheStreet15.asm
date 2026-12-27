@@ -9,6 +9,9 @@ TitheStreet15_MapScripts:
 TitheStreet15Pickup:
 	itemball ETHER
 
+TitheStreet15Hidden:
+	hiddenitem AWAKENING, EVENT_GEN_TITHE_STREET15_HIDDEN
+
 TitheStreet15Hermit:
 	faceplayer
 	opentext
@@ -34,12 +37,12 @@ TitheStreet15Hermit:
 
 
 TitheStreet15HermitText:
-	text "I have been"
-	line "praying for rain."
-	para "It rained. On the"
-	line "neighbor. I have"
-	para "been praying for"
-	line "him ever since."
+	text "I keep an empty"
+	line "collection plate"
+	para "on my knees."
+	line "People still put"
+	para "in their guilt. It"
+	line "is a start."
 	done
 
 TitheStreet15AfterText:
@@ -188,15 +191,15 @@ TitheStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19,  5, TITHE_STREET15_HOME, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 13,  6, BGEVENT_ITEM, TitheStreet15Hidden
 
 	def_object_events
 	object_event 14,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet15Pickup, EVENT_GEN_TITHE_STREET15_PICKUP
-	object_event 17,  2, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet15Hermit, -1
+	object_event 16,  2, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet15Hermit, -1
 	object_event 32,  9, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer0, -1
 	object_event 26, 11, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer1, -1
 	object_event 26,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet15Trainer2, -1

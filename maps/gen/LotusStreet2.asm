@@ -10,7 +10,7 @@ LotusStreet2Pickup:
 	itemball ETHER
 
 LotusStreet2Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET2_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET2_HIDDEN
 
 LotusStreet2Hermit:
 	faceplayer
@@ -37,11 +37,12 @@ LotusStreet2Hermit:
 
 
 LotusStreet2HermitText:
-	text "Nobody here"
-	line "fights. They hire"
-	para "someone to be"
-	line "angry for them. I"
-	para "am between jobs."
+	text "The beach is"
+	line "crowded with the"
+	para "ones who gave up"
+	line "first. It is a"
+	para "very competitive"
+	line "hobby."
 	done
 
 LotusStreet2AfterText:
@@ -322,16 +323,16 @@ LotusStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 35, 23, LOTUS_STREET2_POKECENTER, 1
+	warp_event 37, 21, LOTUS_STREET2_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 38, 17, BGEVENT_ITEM, LotusStreet2Hidden
+	bg_event 25, 25, BGEVENT_ITEM, LotusStreet2Hidden
 
 	def_object_events
-	object_event 34, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet2Pickup, EVENT_GEN_LOTUS_STREET2_PICKUP
-	object_event 10,  2, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet2Hermit, -1
+	object_event 21, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet2Pickup, EVENT_GEN_LOTUS_STREET2_PICKUP
+	object_event 25, 21, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet2Hermit, -1
 	object_event 38,  9, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer0, -1
 	object_event 38,  4, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer1, -1
 	object_event 32, 13, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet2Trainer2, -1

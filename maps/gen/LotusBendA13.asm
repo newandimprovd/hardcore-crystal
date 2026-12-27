@@ -6,6 +6,9 @@ LotusBendA13_MapScripts:
 
 	def_callbacks
 
+LotusBendA13Pocket0:
+	itemball ULTRA_BALL
+
 LotusBendA13Hidden:
 	hiddenitem PP_UP, EVENT_GEN_LOTUS_BEND_A13_HIDDEN
 
@@ -34,10 +37,11 @@ LotusBendA13Hermit:
 
 
 LotusBendA13HermitText:
-	text "The sunset here is"
-	line "wonderful. It"
-	para "reminds me of the"
-	line "end of everything."
+	text "I saw a trainer"
+	line "yawn mid-attack."
+	para "It was the most"
+	line "honest violence I"
+	para "have ever seen."
 	done
 
 LotusBendA13_MapEvents:
@@ -48,9 +52,10 @@ LotusBendA13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 22, BGEVENT_ITEM, LotusBendA13Hidden
+	bg_event 20, 23, BGEVENT_ITEM, LotusBendA13Hidden
 
 	def_object_events
+	object_event 19, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA13Pocket0, EVENT_GEN_LOTUS_BEND_A13_POCKET0
 	object_event 20, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
 
 

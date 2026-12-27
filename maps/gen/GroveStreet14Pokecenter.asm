@@ -36,12 +36,12 @@ GroveStreet14PokecenterNpc0Script:
 
 
 GroveStreet14PokecenterNpc0Text:
-	text "I walk around"
-	line "naked because the"
-	para "bears do not"
-	line "judge. The"
-	para "mosquitoes do."
-	line "They are critics."
+	text "The goat in the"
+	line "commune is smarter"
+	para "than the leader. I"
+	line "am here to say it"
+	para "where the goat"
+	line "cannot hear."
 	done
 
 GroveStreet14Pokecenter_MapEvents:

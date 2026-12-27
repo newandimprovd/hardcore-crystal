@@ -6,6 +6,9 @@ TitheBendB7_MapScripts:
 
 	def_callbacks
 
+TitheBendB7Pocket0:
+	itemball POKE_BALL
+
 TitheBendB7Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B7_HIDDEN
 
@@ -34,13 +37,11 @@ TitheBendB7Hermit:
 
 
 TitheBendB7HermitText:
-	text "They say the meek"
-	line "shall inherit the"
-	para "earth. The meek"
-	line "are still on a"
-	para "waitlist. I am"
-	line "number nine"
-	para "thousand."
+	text "If you meet the"
+	line "Mayor, tell him"
+	para "the hole in my"
+	line "roof is his fault."
+	para "And the roof."
 	done
 
 TitheBendB7_MapEvents:
@@ -51,10 +52,11 @@ TitheBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7,  5, BGEVENT_ITEM, TitheBendB7Hidden
+	bg_event  5,  5, BGEVENT_ITEM, TitheBendB7Hidden
 
 	def_object_events
-	object_event  6,  7, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
+	object_event  8, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB7Pocket0, EVENT_GEN_TITHE_BEND_B7_POCKET0
+	object_event  8,  3, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB7Hermit, -1
 
 
 TitheBendB7HermitMid:

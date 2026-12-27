@@ -185,14 +185,12 @@ TitheOssuaryHermit0AfterText:
 	done
 
 TitheOssuaryHermit0NoRoomText:
-	text "You can't carry"
-	line "another thing. The"
-	para "Overlap would take"
-	line "it, but I"
-	para "wouldn't. I'll"
-	line "hold it till the"
-	para "bells change."
-	line "Either hour."
+	text "Your bag is full."
+	line "Even the Parish"
+	para "rations less. Make"
+	line "room. I'll wait in"
+	para "whatever century"
+	line "you like."
 	done
 
 TitheOssuaryHermit1:
@@ -280,13 +278,12 @@ TitheOssuaryHermit1AfterText:
 	done
 
 TitheOssuaryHermit1NoRoomText:
-	text "No room in that"
-	line "bag. The zones got"
-	para "smaller. It will"
-	line "keep. Things keep"
-	para "here. Or they"
-	line "don't. Come back"
-	para "and see."
+	text "Full again. You"
+	line "collect like a"
+	para "Cathar landlord."
+	line "Make room. I'll"
+	para "wait in whatever"
+	line "century you like."
 	done
 
 TitheOssuaryBALL0:

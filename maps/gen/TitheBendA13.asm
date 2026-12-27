@@ -6,6 +6,9 @@ TitheBendA13_MapScripts:
 
 	def_callbacks
 
+TitheBendA13Pocket0:
+	itemball ANTIDOTE
+
 TitheBendA13Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_BEND_A13_HIDDEN
 
@@ -34,11 +37,10 @@ TitheBendA13Hermit:
 
 
 TitheBendA13HermitText:
-	text "I traded my watch"
-	line "for a hole in the"
-	para "ground. It is a"
-	line "good hole. It has"
-	para "never been late."
+	text "I count my sins"
+	line "every morning. It"
+	para "is a good way to"
+	line "stay employed."
 	done
 
 TitheBendA13_MapEvents:
@@ -52,6 +54,7 @@ TitheBendA13_MapEvents:
 	bg_event  2, 19, BGEVENT_ITEM, TitheBendA13Hidden
 
 	def_object_events
+	object_event 10, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA13Pocket0, EVENT_GEN_TITHE_BEND_A13_POCKET0
 	object_event  6, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA13Hermit, -1
 
 

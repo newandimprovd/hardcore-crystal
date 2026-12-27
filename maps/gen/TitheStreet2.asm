@@ -9,39 +9,6 @@ TitheStreet2_MapScripts:
 TitheStreet2Pickup:
 	itemball TM_DOUBLE_TEAM
 
-TitheStreet2Hermit:
-	faceplayer
-	opentext
-	writetext TitheStreet2HermitText
-	waitbutton
-	callasm HC_WorldTier
-	ifequal 1, .Mid
-	ifequal 2, .Late
-	closetext
-	end
-
-.Mid:
-	writetext TitheStreet2HermitMid
-	waitbutton
-	closetext
-	end
-
-.Late:
-	writetext TitheStreet2HermitLate
-	waitbutton
-	closetext
-	end
-
-
-TitheStreet2HermitText:
-	text "I have been"
-	line "praying for rain."
-	para "It rained. On the"
-	line "neighbor. I have"
-	para "been praying for"
-	line "him ever since."
-	done
-
 TitheStreet2AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -301,30 +268,18 @@ TitheStreet2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11, 21, TITHE_STREET2_POKECENTER, 1
+	warp_event 17, 23, TITHE_STREET2_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
 
 	def_object_events
-	object_event  8, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet2Pickup, EVENT_GEN_TITHE_STREET2_PICKUP
-	object_event  7, 19, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet2Hermit, -1
+	object_event 24, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet2Pickup, EVENT_GEN_TITHE_STREET2_PICKUP
 	object_event  5,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer0, -1
 	object_event 11,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer1, -1
 	object_event 11, 11, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer2, -1
 	object_event 17, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer3, -1
 	object_event 23, 12, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer4, -1
 	object_event 23, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet2Trainer5, -1
-
-
-TitheStreet2HermitMid:
-	text_far HC_WE_Tithe_Mid_14
-	text_far HC_WR_Tithe_Mid_hermit_02
-	text_end
-
-TitheStreet2HermitLate:
-	text_far HC_WE_Tithe_Late_02
-	text_far HC_WR_Tithe_Late_hermit_00
-	text_end
 

@@ -6,6 +6,9 @@ GroveBendB3_MapScripts:
 
 	def_callbacks
 
+GroveBendB3Pocket0:
+	itemball GREAT_BALL
+
 GroveBendB3Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_B3_HIDDEN
 
@@ -34,11 +37,11 @@ GroveBendB3Hermit:
 
 
 GroveBendB3HermitText:
-	text "Have you tried not"
-	line "fighting? I've"
-	para "been not fighting"
-	line "for years. Nobody"
-	para "asked me to stop."
+	text "I fell in love"
+	line "with a tree. It"
+	para "was mutual and it"
+	line "was rooted in"
+	para "commitment."
 	done
 
 GroveBendB3_MapEvents:
@@ -52,7 +55,8 @@ GroveBendB3_MapEvents:
 	bg_event 14, 25, BGEVENT_ITEM, GroveBendB3Hidden
 
 	def_object_events
-	object_event  7, 24, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB3Hermit, -1
+	object_event  8, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendB3Pocket0, EVENT_GEN_GROVE_BEND_B3_POCKET0
+	object_event  6, 24, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveBendB3Hermit, -1
 
 
 GroveBendB3HermitMid:

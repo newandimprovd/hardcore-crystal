@@ -53,19 +53,20 @@ GroveBoutique2Npc0Script:
 
 
 GroveBoutique2Npc0Text:
-	text "We have no locks,"
-	line "so I keep my"
-	para "secrets in a hole."
-	line "The hole is also"
-	para "communal."
+	text "This is a yurt."
+	line "It's also a"
+	para "lounge, a kitchen,"
+	line "a bedroom, and a"
+	para "bit of a fire"
+	line "hazard."
 	done
 
 GroveBoutique2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, GROVE_PLAZA2, 5
-	warp_event  3,  7, GROVE_PLAZA2, 5
+	warp_event  2,  7, GROVE_PLAZA2, 4
+	warp_event  3,  7, GROVE_PLAZA2, 4
 
 	def_coord_events
 

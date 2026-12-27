@@ -6,6 +6,32 @@ DisPlaza2_MapScripts:
 
 	def_callbacks
 
+DisPlaza2Window0:
+	opentext
+	writetext DisPlaza2Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza2Window0Late
+	waitbutton
+	closetext
+	end
+
+
+DisPlaza2Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I run a bar. The"
+	line "only drink is ice"
+	para "water. Business is"
+	line "surprisingly"
+	para "strong."
+	done
+
 DisPlaza2DebateA:
 	faceplayer
 	opentext
@@ -362,40 +388,38 @@ DisPlaza2DuelNoText:
 	done
 
 DisPlaza2DuelNoRoomText:
-	text "You carry too"
-	line "much. Dis charges"
-	para "by the pound. Of"
-	line "flesh. Go lighten"
-	para "up. It's the one"
-	line "weight the dead"
-	para "can't hold."
+	text "That's all you can"
+	line "carry. In Dis it's"
+	para "all you can"
+	line "afford. Take your"
+	para "time. Nobody here"
+	line "is hurried."
 	done
 
 DisPlaza2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  5, 13, DIS_POKECENTER2, 1
-	warp_event 13, 21, DIS_MART2, 1
-	warp_event 13, 13, DIS_HOUSE2, 1
-	warp_event 14, 13, DIS_HOUSE2, 1
-	warp_event 21,  9, DIS_BOUTIQUE2, 1
+	warp_event 23, 23, DIS_POKECENTER2, 1
+	warp_event 17, 11, DIS_MART2, 1
+	warp_event  9, 15, DIS_BOUTIQUE2, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 31,  9, BGEVENT_READ, DisPlaza2Window0
 
 	def_object_events
-	object_event 13, 16, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza2DebateA, -1
-	object_event 14, 16, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza2DebateB, -1
-	object_event 17, 22, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza2Giver, -1
-	object_event  2,  7, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona1, -1
-	object_event  9,  8, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona2, -1
-	object_event 26, 24, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona4, -1
-	object_event 32, 18, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona6, -1
-	object_event 34, 19, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Townie5, -1
-	object_event 24,  8, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza2Townie6, -1
-	object_event  9, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Duel, -1
+	object_event 20,  7, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza2DebateA, -1
+	object_event 21,  7, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza2DebateB, -1
+	object_event 16, 22, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza2Giver, -1
+	object_event 39, 28, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona1, -1
+	object_event 20,  6, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona2, -1
+	object_event 11, 26, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona4, -1
+	object_event 14, 23, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza2Persona6, -1
+	object_event  4, 25, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Townie5, -1
+	object_event 14, 21, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza2Townie6, -1
+	object_event 25, 13, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza2Duel, -1
 
 
 DisPlaza2DebateALate:
@@ -451,5 +475,10 @@ DisPlaza2GiverAfterLate:
 DisPlaza2DuelAfterLate:
 	text_far HC_WE_Dis_Late_15
 	text_far HC_WR_Dis_Late_judge_02
+	text_end
+
+
+DisPlaza2Window0Late:
+	text_far HC_WS_Dis_Late_01
 	text_end
 

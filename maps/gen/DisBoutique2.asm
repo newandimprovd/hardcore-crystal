@@ -46,19 +46,19 @@ DisBoutique2Npc0Script:
 
 
 DisBoutique2Npc0Text:
-	text "I keep demons as"
-	line "pets. The little"
-	para "ones. They don't"
-	line "bite. They chew"
-	para "your sleep."
+	text "I'm a damned soul"
+	line "with a day job."
+	para "Mine is paperwork."
+	line "It's actually the"
+	para "worst punishment."
 	done
 
 DisBoutique2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, DIS_PLAZA2, 5
-	warp_event  3,  7, DIS_PLAZA2, 5
+	warp_event  2,  7, DIS_PLAZA2, 3
+	warp_event  3,  7, DIS_PLAZA2, 3
 
 	def_coord_events
 

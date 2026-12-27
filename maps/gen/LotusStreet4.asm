@@ -10,7 +10,7 @@ LotusStreet4Pickup:
 	itemball TM_SOLARBEAM
 
 LotusStreet4Hidden:
-	hiddenitem PP_UP, EVENT_GEN_LOTUS_STREET4_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET4_HIDDEN
 
 LotusStreet4GiftHermit:
 	faceplayer
@@ -278,11 +278,11 @@ LotusStreet4_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 27, 20, BGEVENT_ITEM, LotusStreet4Hidden
+	bg_event 10,  8, BGEVENT_ITEM, LotusStreet4Hidden
 
 	def_object_events
-	object_event  3, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet4Pickup, EVENT_GEN_LOTUS_STREET4_PICKUP
-	object_event  7, 38, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet4GiftHermit, -1
+	object_event  9,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet4Pickup, EVENT_GEN_LOTUS_STREET4_PICKUP
+	object_event 13, 12, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet4GiftHermit, -1
 	object_event 18, 38, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer0, -1
 	object_event 17, 32, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer1, -1
 	object_event 12, 26, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet4Trainer2, -1

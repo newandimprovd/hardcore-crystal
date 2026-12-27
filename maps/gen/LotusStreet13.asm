@@ -69,12 +69,12 @@ LotusStreet13GiftHermitAfterText:
 	done
 
 LotusStreet13GiftHermitNoRoomText:
-	text "The Season is"
-	line "generous. Your bag"
-	para "less so. I'll hold"
-	line "it at the desk."
-	para "The desk never"
-	line "closes."
+	text "That bag is jammed"
+	line "tighter than the"
+	para "ferry. I'll wait."
+	line "I've nothing else"
+	para "on. Nothing else"
+	line "is on at all."
 	done
 
 LotusStreet13AfterText:
@@ -234,17 +234,15 @@ LotusStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 13,  5, LOTUS_STREET13_POKECENTER, 1
-	warp_event 29, 27, LOTUS_STREET13_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 33, 28, BGEVENT_ITEM, LotusStreet13Hidden
+	bg_event 15,  5, BGEVENT_ITEM, LotusStreet13Hidden
 
 	def_object_events
-	object_event 15,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet13Pickup, EVENT_GEN_LOTUS_STREET13_PICKUP
-	object_event 30, 29, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet13GiftHermit, -1
+	object_event 18,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet13Pickup, EVENT_GEN_LOTUS_STREET13_PICKUP
+	object_event 17,  4, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet13GiftHermit, -1
 	object_event  5,  8, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet13Trainer0, -1
 	object_event 11, 12, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet13Trainer1, -1
 	object_event 11, 17, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet13Trainer2, -1

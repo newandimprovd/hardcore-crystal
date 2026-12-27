@@ -10,7 +10,7 @@ AxiomStreet13Pickup:
 	itemball SUPER_POTION
 
 AxiomStreet13Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET13_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_AXIOM_STREET13_HIDDEN
 
 AxiomStreet13Hermit:
 	faceplayer
@@ -37,12 +37,11 @@ AxiomStreet13Hermit:
 
 
 AxiomStreet13HermitText:
-	text "Every baby has the"
-	line "right group. That"
-	para "is what the poster"
-	line "says. The poster"
-	para "has never held"
-	line "one."
+	text "A bot asked me for"
+	line "ID. I showed it a"
+	para "leaf. It accepted."
+	line "We are now"
+	para "partners."
 	done
 
 AxiomStreet13AfterText:
@@ -190,16 +189,15 @@ AxiomStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 25, 27, AXIOM_STREET13_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 26, BGEVENT_ITEM, AxiomStreet13Hidden
+	bg_event 25, 29, BGEVENT_ITEM, AxiomStreet13Hidden
 
 	def_object_events
-	object_event 24, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet13Pickup, EVENT_GEN_AXIOM_STREET13_PICKUP
-	object_event 22, 27, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet13Hermit, -1
+	object_event 26, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet13Pickup, EVENT_GEN_AXIOM_STREET13_PICKUP
+	object_event 27, 27, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet13Hermit, -1
 	object_event  5, 14, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer0, -1
 	object_event 11, 25, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer1, -1
 	object_event 17, 18, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet13Trainer2, -1

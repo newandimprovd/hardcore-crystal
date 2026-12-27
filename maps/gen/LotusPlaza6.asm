@@ -6,6 +6,41 @@ LotusPlaza6_MapScripts:
 
 	def_callbacks
 
+LotusPlaza6Window0:
+	opentext
+	writetext LotusPlaza6Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusPlaza6Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusPlaza6Window0Late
+	waitbutton
+	closetext
+	end
+
+
+LotusPlaza6Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "Please be quiet."
+	line "My wife is"
+	para "sleeping. She's"
+	line "been sleeping"
+	para "since the Wellness"
+	line "Festival. Don't"
+	para "wake her."
+	done
+
 LotusPlaza6DebateA:
 	faceplayer
 	opentext
@@ -132,15 +167,13 @@ LotusPlaza6GiverAfterText:
 	done
 
 LotusPlaza6GiverNoRoomText:
-	text "I'd press it on"
-	line "you but you'd have"
-	para "to carry it, and"
-	line "you're dripping"
-	para "with stuff. Come"
-	line "back after your"
-	para "swim. I'm always"
-	line "here. It's the"
-	para "Season."
+	text "Your bag is full,"
+	line "sir. Even the"
+	para "resort has a"
+	line "baggage limit."
+	para "I'll hold it at"
+	line "the desk. The desk"
+	para "never closes."
 	done
 
 LotusPlaza6Persona1:
@@ -500,13 +533,14 @@ LotusPlaza6Steiner4DuelScriptNoText:
 	done
 
 LotusPlaza6Steiner4DuelScriptNoRoomText:
-	text "The Season is"
-	line "generous. Your bag"
-	para "less so. No hurry."
-	line "It's Friday"
-	para "evening. It's"
-	line "always Friday"
-	para "evening."
+	text "The bag is at"
+	line "capacity. Check"
+	para "something out and"
+	line "check back. No"
+	para "hurry. It's Friday"
+	line "evening. It's"
+	para "always Friday"
+	line "evening."
 	done
 
 LotusPlaza6Duel:
@@ -601,42 +635,41 @@ LotusPlaza6DuelNoText:
 	done
 
 LotusPlaza6DuelNoRoomText:
-	text "A full bag is a"
-	line "happy tourist."
-	para "Check one item"
-	line "out, though. Check"
-	para "something out and"
-	line "come back. Not"
-	para "like that. The"
-	line "other way."
+	text "No room in your"
+	line "tote. The"
+	para "cloakroom is full"
+	line "of people who"
+	para "stayed. Make room,"
+	line "then return. I'll"
+	para "be on the same"
+	line "lounger."
 	done
 
 LotusPlaza6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 17, 11, LOTUS_POKECENTER6, 1
-	warp_event  5, 13, LOTUS_MART6, 1
-	warp_event 27, 21, LOTUS_HOUSE6, 1
-	warp_event 28, 21, LOTUS_HOUSE6, 1
-	warp_event 17, 25, LOTUS_BOUTIQUE6, 1
+	warp_event 27, 25, LOTUS_POKECENTER6, 1
+	warp_event 31, 15, LOTUS_MART6, 1
+	warp_event  5, 17, LOTUS_BOUTIQUE6, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 17, 25, BGEVENT_READ, LotusPlaza6Window0
 
 	def_object_events
-	object_event  8,  8, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6DebateA, -1
-	object_event  9,  8, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza6DebateB, -1
-	object_event 22, 11, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Giver, -1
-	object_event 30,  6, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona1, -1
-	object_event 12, 18, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona2, -1
-	object_event 25,  7, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona3, -1
-	object_event 21,  9, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona6, -1
-	object_event 16, 14, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona7, -1
-	object_event 33, 17, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Townie6, -1
-	object_event 11, 20, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Steiner4DuelScript, -1
-	object_event  8, 10, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Duel, -1
+	object_event 16, 19, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6DebateA, -1
+	object_event 17, 19, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza6DebateB, -1
+	object_event 11,  8, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Giver, -1
+	object_event 24, 22, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona1, -1
+	object_event 31,  8, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona2, -1
+	object_event 26, 10, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona3, -1
+	object_event 18,  6, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona6, -1
+	object_event  2, 10, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Persona7, -1
+	object_event 27, 17, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Townie6, -1
+	object_event  9, 19, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Steiner4DuelScript, -1
+	object_event 11, 21, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza6Duel, -1
 
 
 LotusPlaza6DebateAMid:
@@ -747,5 +780,14 @@ LotusPlaza6DuelAfterMid:
 LotusPlaza6DuelAfterLate:
 	text_far HC_WE_Lotus_Late_09
 	text_far HC_WR_Lotus_Late_forgotten_00
+	text_end
+
+
+LotusPlaza6Window0Mid:
+	text_far HC_WS_Lotus_Mid_03
+	text_end
+
+LotusPlaza6Window0Late:
+	text_far HC_WS_Lotus_Late_00
 	text_end
 

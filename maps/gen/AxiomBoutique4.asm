@@ -56,21 +56,18 @@ AxiomBoutique4Npc0Script:
 
 
 AxiomBoutique4Npc0Text:
-	text "There are rumors"
-	line "of a place where"
-	para "people marry for"
-	line "no reason. I can't"
-	para "believe it. I"
-	line "can't stop"
-	para "thinking about it."
+	text "Stop breathing on"
+	line "the glass. The"
+	para "glass is a"
+	line "witness."
 	done
 
 AxiomBoutique4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, AXIOM_PLAZA4, 4
-	warp_event  3,  7, AXIOM_PLAZA4, 4
+	warp_event  2,  7, AXIOM_PLAZA4, 3
+	warp_event  3,  7, AXIOM_PLAZA4, 3
 
 	def_coord_events
 

@@ -6,6 +6,39 @@ AxiomPlaza5_MapScripts:
 
 	def_callbacks
 
+AxiomPlaza5Window0:
+	opentext
+	writetext AxiomPlaza5Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext AxiomPlaza5Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext AxiomPlaza5Window0Late
+	waitbutton
+	closetext
+	end
+
+
+AxiomPlaza5Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "My father sold me"
+	line "to the Farm. I'm"
+	para "very proud of him."
+	line "I'm very mad at"
+	para "him. I'm a unit."
+	done
+
 AxiomPlaza5DebateA:
 	faceplayer
 	opentext
@@ -446,24 +479,24 @@ AxiomPlaza5_MapEvents:
 	def_warp_events
 	warp_event 19, 13, AXIOM_POKECENTER5, 1
 	warp_event 37, 23, AXIOM_MART5, 1
-	warp_event 19,  7, AXIOM_HOUSE5, 1
 	warp_event 25, 27, AXIOM_ARMORY, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 19,  7, BGEVENT_READ, AxiomPlaza5Window0
 
 	def_object_events
-	object_event 14, 15, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5DebateA, -1
-	object_event 15, 15, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5DebateB, -1
-	object_event 29, 15, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Giver, -1
-	object_event  9, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona0, -1
-	object_event 19, 29, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona4, -1
-	object_event 16, 22, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona5, -1
-	object_event 29, 29, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona7, -1
-	object_event 21, 26, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Townie5, -1
-	object_event 13, 13, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Townie6, -1
-	object_event 29, 21, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Duel, -1
+	object_event  3,  8, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5DebateA, -1
+	object_event  4,  8, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5DebateB, -1
+	object_event 12, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Giver, -1
+	object_event 17, 17, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona0, -1
+	object_event 28,  8, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona4, -1
+	object_event  3, 25, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona5, -1
+	object_event 12, 12, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Persona7, -1
+	object_event  5, 21, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Townie5, -1
+	object_event 10, 29, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Townie6, -1
+	object_event 35, 10, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza5Duel, -1
 
 
 AxiomPlaza5DebateAMid:
@@ -565,5 +598,14 @@ AxiomPlaza5DuelAfterMid:
 AxiomPlaza5DuelAfterLate:
 	text_far HC_WE_Axiom_Late_07
 	text_far HC_WR_Axiom_Late_serf_02
+	text_end
+
+
+AxiomPlaza5Window0Mid:
+	text_far HC_WS_Axiom_Mid_05
+	text_end
+
+AxiomPlaza5Window0Late:
+	text_far HC_WS_Axiom_Late_01
 	text_end
 

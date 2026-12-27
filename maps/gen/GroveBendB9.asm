@@ -6,8 +6,11 @@ GroveBendB9_MapScripts:
 
 	def_callbacks
 
+GroveBendB9Pocket0:
+	itemball SUPER_POTION
+
 GroveBendB9Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_B9_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_B9_HIDDEN
 
 GroveBendB9Hermit:
 	faceplayer
@@ -34,12 +37,11 @@ GroveBendB9Hermit:
 
 
 GroveBendB9HermitText:
-	text "Everyone here is"
-	line "beautiful and"
-	para "nobody cares. I"
-	line "wish someone would"
-	para "at least pretend"
-	line "to notice."
+	text "I stopped wearing"
+	line "clothes. The cold"
+	para "has opinions. The"
+	line "bees have"
+	para "complaints."
 	done
 
 GroveBendB9_MapEvents:
@@ -50,10 +52,11 @@ GroveBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 13, 28, BGEVENT_ITEM, GroveBendB9Hidden
+	bg_event 11, 22, BGEVENT_ITEM, GroveBendB9Hidden
 
 	def_object_events
-	object_event 12, 24, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
+	object_event  7, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendB9Pocket0, EVENT_GEN_GROVE_BEND_B9_POCKET0
+	object_event  7, 23, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveBendB9Hermit, -1
 
 
 GroveBendB9HermitMid:

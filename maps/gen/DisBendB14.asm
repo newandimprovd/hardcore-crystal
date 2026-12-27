@@ -6,6 +6,12 @@ DisBendB14_MapScripts:
 
 	def_callbacks
 
+DisBendB14Pocket0:
+	itemball MAX_ETHER
+
+DisBendB14Hidden:
+	hiddenitem MAX_ETHER, EVENT_GEN_DIS_BEND_B14_HIDDEN
+
 DisBendB14Hermit:
 	faceplayer
 	opentext
@@ -24,12 +30,11 @@ DisBendB14Hermit:
 
 
 DisBendB14HermitText:
-	text "The cold teaches"
-	line "patience. I have"
-	para "been learning for"
-	line "a thousand years."
-	para "I am still"
-	line "impatient."
+	text "The ice here is"
+	line "very honest. It"
+	para "never melts for"
+	line "anyone. I find it"
+	para "refreshing."
 	done
 
 DisBendB14_MapEvents:
@@ -40,9 +45,11 @@ DisBendB14_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 21, 15, BGEVENT_ITEM, DisBendB14Hidden
 
 	def_object_events
-	object_event 21, 15, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB14Hermit, -1
+	object_event 13, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB14Pocket0, EVENT_GEN_DIS_BEND_B14_POCKET0
+	object_event 12, 15, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB14Hermit, -1
 
 
 DisBendB14HermitLate:

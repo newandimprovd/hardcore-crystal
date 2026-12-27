@@ -183,12 +183,15 @@ GroveHollowOakHermit0AfterText:
 	done
 
 GroveHollowOakHermit0NoRoomText:
-	text "A stone would"
-	line "carry less. Drop"
-	para "something and come"
-	line "back. I'll be"
-	para "here. The seasons"
-	line "are in no hurry."
+	text "You carry a lot"
+	line "for someone"
+	para "walking. Put"
+	line "something down at"
+	para "the fire. It's not"
+	line "going anywhere."
+	para "Neither am I."
+	line "We're sitters"
+	para "today."
 	done
 
 GroveHollowOakHermit1:
@@ -277,12 +280,13 @@ GroveHollowOakHermit1AfterText:
 	done
 
 GroveHollowOakHermit1NoRoomText:
-	text "That pack is"
-	line "heavy. It will"
-	para "teach you the"
-	line "Wheel the hard"
-	para "way. It'll keep. I"
-	line "keep. We're alike."
+	text "Your bag is"
+	line "stuffed like a"
+	para "sitter's larder."
+	line "It's not going"
+	para "anywhere. Neither"
+	line "am I. We're"
+	para "sitters today."
 	done
 
 GroveHollowOakBALL0:

@@ -45,6 +45,9 @@ TitheStreet6GateUseText:
 TitheStreet6Pickup:
 	itemball TM_SLEEP_TALK
 
+TitheStreet6Hidden:
+	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_STREET6_HIDDEN
+
 TitheStreet6Hermit:
 	faceplayer
 	opentext
@@ -70,11 +73,13 @@ TitheStreet6Hermit:
 
 
 TitheStreet6HermitText:
-	text "I've lived here"
-	line "nine years. Nobody"
-	para "has come to arrest"
-	line "me. I find that"
-	para "deeply insulting."
+	text "I have a theory"
+	line "that the city is"
+	para "one large building"
+	line "with bad plumbing."
+	para "Nobody listens."
+	line "The plumbing"
+	para "agrees."
 	done
 
 TitheStreet6AfterText:
@@ -333,17 +338,17 @@ TitheStreet6_MapEvents:
 
 	def_warp_events
 	warp_event  3, 27, TITHE_STREET6_POKECENTER, 1
-	warp_event 27, 15, TITHE_STREET6_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 25, 18, BGEVENT_ITEM, TitheStreet6Hidden
 
 	def_object_events
 	object_event 10, 40, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet6GateScript, EVENT_GEN_TITHE_STREET6_GATE
 	object_event 11, 40, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet6GateScript, EVENT_GEN_TITHE_STREET6_GATE
-	object_event  7, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet6Pickup, EVENT_GEN_TITHE_STREET6_PICKUP
-	object_event 11, 32, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet6Hermit, -1
+	object_event 27, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet6Pickup, EVENT_GEN_TITHE_STREET6_PICKUP
+	object_event 23, 12, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet6Hermit, -1
 	object_event  8, 38, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet6Trainer0, -1
 	object_event 14, 32, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet6Trainer1, -1
 	object_event 19, 32, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet6Trainer2, -1

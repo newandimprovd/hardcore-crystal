@@ -36,12 +36,12 @@ TitheStreet2PokecenterNpc0Script:
 
 
 TitheStreet2PokecenterNpc0Text:
-	text "The Church says"
-	line "the poor shall"
-	para "inherit the earth."
-	line "I am in line. The"
-	para "earth is behind a"
-	line "lot of paperwork."
+	text "They offered me a"
+	line "pension if I"
+	para "stopped talking. I"
+	line "am still talking."
+	para "They are still"
+	line "offering."
 	done
 
 TitheStreet2Pokecenter_MapEvents:

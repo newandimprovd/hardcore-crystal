@@ -9,6 +9,41 @@ TitheStreet9_MapScripts:
 TitheStreet9Pickup:
 	itemball TM_DEFENSE_CURL
 
+TitheStreet9Hidden:
+	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET9_HIDDEN
+
+TitheStreet9Hermit:
+	faceplayer
+	opentext
+	writetext TitheStreet9HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheStreet9HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheStreet9HermitLate
+	waitbutton
+	closetext
+	end
+
+
+TitheStreet9HermitText:
+	text "I lost a bet with"
+	line "the Mayor. The"
+	para "stake was my"
+	line "shadow. It is on a"
+	para "payroll."
+	done
+
 TitheStreet9AfterText:
 	text_far HC_AfterText_A1
 	text_end
@@ -223,17 +258,31 @@ TitheStreet9_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 13,  7, TITHE_STREET9_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 28, 23, BGEVENT_ITEM, TitheStreet9Hidden
 
 	def_object_events
-	object_event 29,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet9Pickup, EVENT_GEN_TITHE_STREET9_PICKUP
+	object_event 29, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet9Pickup, EVENT_GEN_TITHE_STREET9_PICKUP
+	object_event 31, 23, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet9Hermit, -1
 	object_event 32, 13, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer0, -1
 	object_event 26,  2, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer1, -1
 	object_event 20, 11, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer2, -1
 	object_event 20,  6, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer3, -1
 	object_event 14, 17, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer4, -1
 	object_event 14, 12, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet9Trainer5, -1
+
+
+TitheStreet9HermitMid:
+	text_far HC_WE_Tithe_Mid_04
+	text_far HC_WR_Tithe_Mid_hermit_01
+	text_end
+
+TitheStreet9HermitLate:
+	text_far HC_WE_Tithe_Late_11
+	text_far HC_WR_Tithe_Late_hermit_01
+	text_end
 

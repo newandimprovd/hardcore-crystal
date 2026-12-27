@@ -6,6 +6,9 @@ TitheBendA7_MapScripts:
 
 	def_callbacks
 
+TitheBendA7Pocket0:
+	itemball AWAKENING
+
 TitheBendA7Hidden:
 	hiddenitem AWAKENING, EVENT_GEN_TITHE_BEND_A7_HIDDEN
 
@@ -34,10 +37,10 @@ TitheBendA7Hermit:
 
 
 TitheBendA7HermitText:
-	text "I count my sins"
-	line "every morning. It"
-	para "is a good way to"
-	line "stay employed."
+	text "The pigeons here"
+	line "are unionised. The"
+	para "strikes are mostly"
+	line "about breadcrumbs."
 	done
 
 TitheBendA7_MapEvents:
@@ -48,10 +51,11 @@ TitheBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 18, BGEVENT_ITEM, TitheBendA7Hidden
+	bg_event 14, 19, BGEVENT_ITEM, TitheBendA7Hidden
 
 	def_object_events
-	object_event  9, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
+	object_event  5, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA7Pocket0, EVENT_GEN_TITHE_BEND_A7_POCKET0
+	object_event  9, 15, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendA7Hermit, -1
 
 
 TitheBendA7HermitMid:

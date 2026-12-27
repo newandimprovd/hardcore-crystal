@@ -10,7 +10,7 @@ AxiomStreet5Pickup:
 	itemball SUPER_POTION
 
 AxiomStreet5Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_STREET5_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET5_HIDDEN
 
 AxiomStreet5Hermit:
 	faceplayer
@@ -37,12 +37,11 @@ AxiomStreet5Hermit:
 
 
 AxiomStreet5HermitText:
-	text "I fell in love"
-	line "with someone of"
-	para "the wrong type. We"
-	line "meet here. The"
-	para "trees have not"
-	line "reported us."
+	text "I read a banned"
+	line "book once. It was"
+	para "about a garden. I"
+	line "am planting its"
+	para "sequel."
 	done
 
 AxiomStreet5AfterText:
@@ -249,17 +248,16 @@ AxiomStreet5_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 11, AXIOM_STREET5_POKECENTER, 1
-	warp_event 27, 33, AXIOM_STREET5_HOME1, 1
+	warp_event 27, 13, AXIOM_STREET5_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 14, BGEVENT_ITEM, AxiomStreet5Hidden
+	bg_event 27, 37, BGEVENT_ITEM, AxiomStreet5Hidden
 
 	def_object_events
-	object_event 29, 37, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet5Pickup, EVENT_GEN_AXIOM_STREET5_PICKUP
-	object_event 21, 11, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet5Hermit, -1
+	object_event 29, 34, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet5Pickup, EVENT_GEN_AXIOM_STREET5_PICKUP
+	object_event 23, 31, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet5Hermit, -1
 	object_event 16, 38, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer0, -1
 	object_event 21, 38, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer1, -1
 	object_event 10, 32, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet5Trainer2, -1

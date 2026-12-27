@@ -36,11 +36,13 @@ AxiomStreet5PokecenterNpc0Script:
 
 
 AxiomStreet5PokecenterNpc0Text:
-	text "I broke a rule."
-	line "The punishment is"
-	para "to explain it to a"
-	line "form. The form has"
-	para "no field for it."
+	text "I am a human"
+	line "hiding in a glade."
+	para "The drones assume"
+	line "I am a bush. It is"
+	para "the nicest thing"
+	line "the state has done"
+	para "for me."
 	done
 
 AxiomStreet5Pokecenter_MapEvents:

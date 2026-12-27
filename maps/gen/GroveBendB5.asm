@@ -6,6 +6,9 @@ GroveBendB5_MapScripts:
 
 	def_callbacks
 
+GroveBendB5Pocket0:
+	itemball SUPER_POTION
+
 GroveBendB5Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_B5_HIDDEN
 
@@ -34,11 +37,11 @@ GroveBendB5Hermit:
 
 
 GroveBendB5HermitText:
-	text "I stopped wearing"
-	line "clothes. The cold"
-	para "has opinions. The"
-	line "bees have"
-	para "complaints."
+	text "The mushrooms here"
+	line "talk. Mostly they"
+	para "say 'sell'. I"
+	line "don't know what."
+	para "I'm scared."
 	done
 
 GroveBendB5_MapEvents:
@@ -49,10 +52,11 @@ GroveBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 18, BGEVENT_ITEM, GroveBendB5Hidden
+	bg_event 18, 17, BGEVENT_ITEM, GroveBendB5Hidden
 
 	def_object_events
-	object_event 18, 21, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
+	object_event 13, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendB5Pocket0, EVENT_GEN_GROVE_BEND_B5_POCKET0
+	object_event 19, 21, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveBendB5Hermit, -1
 
 
 GroveBendB5HermitMid:

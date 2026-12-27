@@ -30,9 +30,13 @@ DisStreet15Hermit:
 
 
 DisStreet15HermitText:
-	text "Down here 'no"
-	line "comment' is a"
-	para "full-time job."
+	text "I am told the"
+	line "Adversary weeps"
+	para "from three faces."
+	line "I have never"
+	para "checked. Weeping"
+	line "is not my"
+	para "department."
 	done
 
 DisStreet15AfterText:
@@ -190,16 +194,15 @@ DisStreet15_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 11, DIS_STREET15_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 15, BGEVENT_ITEM, DisStreet15Hidden
+	bg_event 18, 14, BGEVENT_ITEM, DisStreet15Hidden
 
 	def_object_events
-	object_event 23, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet15Pickup, EVENT_GEN_DIS_STREET15_PICKUP
-	object_event 19, 16, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet15Hermit, -1
+	object_event 21, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet15Pickup, EVENT_GEN_DIS_STREET15_PICKUP
+	object_event 28,  9, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet15Hermit, -1
 	object_event  4, 38, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer0, -1
 	object_event  9, 38, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer1, -1
 	object_event 10, 32, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, DisStreet15Trainer2, -1

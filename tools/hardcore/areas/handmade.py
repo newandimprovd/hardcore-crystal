@@ -41,14 +41,15 @@ TOWNS = {
             "TT TT Tw [= == == == ST == == == == =] Te TT TT",
             "TT GV GV __ __ __ == == == __ __ __ __ Te TT TT",
             "TT gg gg G1 gg fl [= == =] .. Hr hR PL Te TT TT",
-            "TT gg G2 gg gg fl [= == =] .. Hf hF .. Te TT TT",
-            "TT GV gg gg G1 fl [= == =] SP == == .. Te TT TT",
+            "TT gg G2 gg gg fl [= == =] .. U1 U2 .. Te TT TT",
+            "TT GV gg gg G1 fl [= == =] SP .. .. .. Te TT TT",
             "TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT",
             "TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT",
             "TT TT TT TT TT TT TT MT TT TT TT TT TT TT TT TT",
         ],
         street=(6, 6, 7),       # bottom stem column, top stem column, row of the square
-        center=(3, 4), mart=(11, 4), house=(10, 10), gate=(7, 14),  # left blocks of the building fronts, the way in
+        center=(3, 4), mart=(11, 4), gate=(7, 14),  # left blocks of the building fronts, the way in
+        facades=[(10, 9, 2)],  # a house front with a window to read (fronts.py): left block, top row, height
         grass_cell=(6, 21, 3),
         # townsfolk, in this order: the two who argue under the statue, the gift giver, the neighbours, spares for named visitors
         people=[(14, 17), (15, 17), (10, 11), (21, 11), (7, 17), (21, 14), (9, 14), (19, 5), (24, 20), (11, 5),
@@ -81,9 +82,9 @@ ROADS = {
             "TT .. .. .. .. == == == =] TT TT TT TT TT TT TT",
             "TT GV .. .. GV TT [= == =] TT TT TT TT TT TT TT",
             "TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT",
-            "TT TT Hr hR .. TT [= == =] TT TT TT TT TT TT TT",
-            "TT TT Hf hF .. TT [= == =] TT TT TT TT TT TT TT",
-            "TT TT .. == == == == == =] TT TT TT TT TT TT TT",
+            "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
+            "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
+            "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
             "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
             "TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT",
             "TT TT TT TT TT Le [= == =] Lw TT TT TT TT TT TT",
@@ -91,11 +92,13 @@ ROADS = {
             "TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT",
         ],
         column=6,
-        center=(10, 7), home=(2, 15),           # left blocks of the two building fronts
+        center=(10, 7),                         # left block of the waystation's front
         nook=(1, 4, 10, 12),                    # blocks x0..x1, y0..y1: the item ball, the hidden item and the talker go here
         # trainers from the bottom up: (row in cells, side they stand on)
         trainers=[(39, "W"), (34, "E"), (27, "W"), (22, "E"), (17, "W"), (11, "E"), (5, "W")],
-        signs=[((8, 16), "Post", "FORECLOSED by order of the Parish. Squatters will be prayed at.")],
+        signs=[((8, 16), "Post", "FORECLOSED by order of the Parish. Squatters will be prayed at."),
+               ((3, 21), "StoneA", "TIMMY, of Cherrygrove. His mother is paying the Parish for this plot in instalments.\n\nTwo to go."),
+               ((8, 21), "StoneB", "A blank stone. The mason won't carve a name until somebody pays him.")],
     ),
 }
 
@@ -137,7 +140,7 @@ def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", **_):
     doors["center"] = door(d["center"])
     m.spawn_cell = (doors["center"].x, doors["center"].y + 1)
     doors["mart"] = door(d["mart"])
-    doors["houses"].append(door(d["house"]))
+    m.facades = list(d.get("facades", []))
     e, xo, jr = d["street"]
     m.a, m.a_out, m.cw, m.street = e, xo, 3, d["street"]
     m.grass = sum(t in ("gg", "G1", "G2") for row in rows for t in row)
@@ -170,7 +173,8 @@ def road(g, name, kit, *, trainers, landmark, music, w=None, pal="PALETTE_DAY"):
             m.set(x, y, block_id(kit, token))
     a = d["column"]
     m.a, m.a_out, m.cw, m.door = a, a, 3, None
-    m.huts = [m.warp(2 * (x + 1), 2 * y + 1) for x, y in (d["center"], d["home"])]
+    x, y = d["center"]
+    m.huts = [m.warp(2 * (x + 1), 2 * y + 1)]
     m.way = True  # the first door is a Pokecenter
     way_mark(w, name)  # it is the healing stop of this stretch of road (waystations.py)
 

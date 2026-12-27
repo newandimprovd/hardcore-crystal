@@ -6,9 +6,9 @@ LotusPlaza1_MapScripts:
 
 	def_callbacks
 
-LotusPlaza1Fountain0:
+LotusPlaza1Window0:
 	opentext
-	writetext LotusPlaza1Fountain0Text
+	writetext LotusPlaza1Window0Text
 	waitbutton
 	callasm HC_WorldTier
 	ifequal 1, .Mid
@@ -17,25 +17,25 @@ LotusPlaza1Fountain0:
 	end
 
 .Mid:
-	writetext LotusPlaza1Fountain0Mid
+	writetext LotusPlaza1Window0Mid
 	waitbutton
 	closetext
 	end
 
 .Late:
-	writetext LotusPlaza1Fountain0Late
+	writetext LotusPlaza1Window0Late
 	waitbutton
 	closetext
 	end
 
 
-LotusPlaza1Fountain0Text:
-	text "TIDEMURMUR"
-	line "FOUNTAIN. Tide"
-	para "plus murmur. It"
-	line "says 'shh'."
-	para "Everyone here"
-	line "takes the hint."
+LotusPlaza1Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I was a lawyer."
+	line "Then I was a lotus"
+	para "eater. The clients"
+	line "complain less now."
 	done
 
 LotusPlaza1DebateA:
@@ -560,14 +560,15 @@ LotusPlaza1CioranBearerScriptNoText:
 	done
 
 LotusPlaza1CioranBearerScriptNoRoomText:
-	text "The bag is at"
-	line "capacity. Check"
-	para "something out and"
-	line "check back. No"
-	para "hurry. It's Friday"
-	line "evening. It's"
-	para "always Friday"
-	line "evening."
+	text "I'd press it on"
+	line "you but you'd have"
+	para "to carry it, and"
+	line "you're dripping"
+	para "with stuff. Come"
+	line "back after your"
+	para "swim. I'm always"
+	line "here. It's the"
+	para "Season."
 	done
 
 LotusPlaza1CioranBlockScript:
@@ -685,15 +686,13 @@ LotusPlaza1DuelNoText:
 	done
 
 LotusPlaza1DuelNoRoomText:
-	text "No room in your"
-	line "tote. The"
-	para "cloakroom is full"
-	line "of people who"
-	para "stayed. No hurry."
-	line "It's Friday"
-	para "evening. It's"
-	line "always Friday"
-	para "evening."
+	text "The bag is at"
+	line "capacity. Check"
+	para "something out and"
+	line "check back. I'll"
+	para "wait. I've nothing"
+	line "else on. Nothing"
+	para "else is on at all."
 	done
 
 LotusPlaza1_MapEvents:
@@ -703,8 +702,6 @@ LotusPlaza1_MapEvents:
 	warp_event 20, 29, LOTUS_GATE, 1
 	warp_event 33, 21, LOTUS_POKECENTER1, 1
 	warp_event 17,  7, LOTUS_MART1, 1
-	warp_event  5, 15, LOTUS_HOUSE1, 1
-	warp_event  6, 15, LOTUS_HOUSE1, 1
 
 	def_coord_events
 	coord_event 10,  1, -1, LotusPlaza1CioranBlockScript
@@ -715,20 +712,20 @@ LotusPlaza1_MapEvents:
 	coord_event 15,  1, -1, LotusPlaza1CioranBlockScript
 
 	def_bg_events
-	bg_event 30,  7, BGEVENT_READ, LotusPlaza1Fountain0
+	bg_event  5, 15, BGEVENT_READ, LotusPlaza1Window0
 
 	def_object_events
-	object_event 26, 21, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1DebateA, -1
-	object_event 27, 21, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza1DebateB, -1
-	object_event 24, 24, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Giver, -1
-	object_event  7,  7, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona0, -1
-	object_event  8, 11, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona2, -1
-	object_event 17, 12, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona3, -1
-	object_event 35, 16, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona5, -1
-	object_event  3, 19, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona7, -1
-	object_event 31, 12, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Townie6, -1
-	object_event  9,  7, SPRITE_HC_CIORAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1CioranBearerScript, -1
-	object_event 27, 25, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Duel, -1
+	object_event 13, 14, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1DebateA, -1
+	object_event 14, 14, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza1DebateB, -1
+	object_event 17, 20, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Giver, -1
+	object_event  3, 20, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona0, -1
+	object_event 29, 27, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona2, -1
+	object_event 12, 19, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona3, -1
+	object_event 13, 18, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona5, -1
+	object_event 12, 27, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Persona7, -1
+	object_event  5,  6, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Townie6, -1
+	object_event 31, 23, SPRITE_HC_CIORAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza1CioranBearerScript, -1
+	object_event 13, 22, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza1Duel, -1
 
 
 LotusPlaza1DebateAMid:
@@ -842,11 +839,11 @@ LotusPlaza1DuelAfterLate:
 	text_end
 
 
-LotusPlaza1Fountain0Mid:
+LotusPlaza1Window0Mid:
 	text_far HC_WS_Lotus_Mid_05
 	text_end
 
-LotusPlaza1Fountain0Late:
+LotusPlaza1Window0Late:
 	text_far HC_WS_Lotus_Late_05
 	text_end
 

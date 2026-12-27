@@ -36,12 +36,12 @@ TitheStreet5PokecenterNpc0Script:
 
 
 TitheStreet5PokecenterNpc0Text:
-	text "My ex wife took"
-	line "the house and the"
-	para "dog. I kept the"
-	line "glade and the"
-	para "grudge. The grudge"
-	line "is growing better."
+	text "I have been"
+	line "praying for rain."
+	para "It rained. On the"
+	line "neighbor. I have"
+	para "been praying for"
+	line "him ever since."
 	done
 
 TitheStreet5Pokecenter_MapEvents:

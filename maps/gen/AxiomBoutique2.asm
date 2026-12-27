@@ -55,21 +55,19 @@ AxiomBoutique2Npc0Script:
 
 
 AxiomBoutique2Npc0Text:
-	text "A man came by"
-	line "selling"
-	para "forgiveness. I"
-	line "don't have any"
-	para "money. He said"
-	line "that's fine. He"
-	para "took the lamp."
+	text "I used to be an"
+	line "accountant. Now"
+	para "I'm a number"
+	line "someone else is"
+	para "accounting for."
 	done
 
 AxiomBoutique2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, AXIOM_PLAZA2, 4
-	warp_event  3,  7, AXIOM_PLAZA2, 4
+	warp_event  2,  7, AXIOM_PLAZA2, 3
+	warp_event  3,  7, AXIOM_PLAZA2, 3
 
 	def_coord_events
 

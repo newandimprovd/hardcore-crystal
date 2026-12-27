@@ -88,6 +88,15 @@ What the numbers say, and what a player feels from them:
 4. (partly done in 3.5: 31 side paths branch off streets, `areas/spur.py`) Street shape variety (width, ledges, a fork that rejoins the road) as in Hoenn routes, not one cw 3 corridor with glades.
 5. More buildings you can enter in the plazas that nobody lives behind (towns have 4.7 doors against 8.3).
 
+## No pointless places (27 December 2026)
+
+The order: pointless places are zero, and what stays adds to the story.
+
+* A map that leads nowhere else has to give the player something to do: a fight, a shop, a nurse, a present or a scene. `tools/hardcore/check_places.py` fails on any that does not. The bedroom where the game ends is the one room that exists to be read.
+* A road carves a pocket only when it has a job. Every open pocket holds an item ball, checked by an assert in `areas/builder.py`.
+* Side paths, roadside homes, gift huts, talk-only town houses and the three parish halls are gone. Their lines are heard through the windows of solid house fronts (`areas/fronts.py`), and the three story scenes that sat in houses now stand in their squares.
+* A house gets a door only when something is behind it.
+
 ## Open
 - Townsfolk crowds (`builder.crowd`) exist but hermits are 18 of 30 lanes.
 - Area-theme songs and the HC sprites of the map pass.

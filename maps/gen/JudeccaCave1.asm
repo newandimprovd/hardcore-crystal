@@ -16,7 +16,7 @@ JudeccaCave1_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 43,  9, DIS_PLAZA7, 5
+	warp_event 43,  9, DIS_PLAZA7, 3
 	warp_event 13, 47, JUDECCA_CAVE2, 1
 
 	def_coord_events

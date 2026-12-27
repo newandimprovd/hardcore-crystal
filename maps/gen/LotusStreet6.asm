@@ -46,6 +46,9 @@ LotusStreet6GateUseText:
 LotusStreet6Pickup:
 	itemball MAX_REPEL
 
+LotusStreet6Hidden:
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_STREET6_HIDDEN
+
 LotusStreet6Hermit:
 	faceplayer
 	opentext
@@ -71,11 +74,10 @@ LotusStreet6Hermit:
 
 
 LotusStreet6HermitText:
-	text "I saw a trainer"
-	line "yawn mid-attack."
-	para "It was the most"
-	line "honest violence I"
-	para "have ever seen."
+	text "They sell sunsets"
+	line "by the hour. I"
+	para "bought one. It was"
+	line "recycled."
 	done
 
 LotusStreet6AfterText:
@@ -238,12 +240,13 @@ LotusStreet6_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 29, 27, BGEVENT_ITEM, LotusStreet6Hidden
 
 	def_object_events
 	object_event 16, 34, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet6GateScript, EVENT_GEN_LOTUS_STREET6_GATE
 	object_event 17, 34, SPRITE_ROCK, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet6GateScript, EVENT_GEN_LOTUS_STREET6_GATE
-	object_event  8, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet6Pickup, EVENT_GEN_LOTUS_STREET6_PICKUP
-	object_event 25, 33, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet6Hermit, -1
+	object_event 23, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet6Pickup, EVENT_GEN_LOTUS_STREET6_PICKUP
+	object_event 25, 32, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet6Hermit, -1
 	object_event 14, 32, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer0, -1
 	object_event 12, 26, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer1, -1
 	object_event 17, 26, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet6Trainer2, -1

@@ -36,11 +36,11 @@ GroveStreet5PokecenterNpc0Script:
 
 
 GroveStreet5PokecenterNpc0Text:
-	text "My hut is communal"
-	line "property. My"
-	para "thoughts are not."
-	line "I have put a fence"
-	para "around them."
+	text "Have you tried not"
+	line "fighting? I've"
+	para "been not fighting"
+	line "for years. Nobody"
+	para "asked me to stop."
 	done
 
 GroveStreet5Pokecenter_MapEvents:

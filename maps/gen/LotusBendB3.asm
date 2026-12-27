@@ -6,8 +6,11 @@ LotusBendB3_MapScripts:
 
 	def_callbacks
 
+LotusBendB3Pocket0:
+	itemball REVIVE
+
 LotusBendB3Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_B3_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_LOTUS_BEND_B3_HIDDEN
 
 LotusBendB3Hermit:
 	faceplayer
@@ -34,12 +37,12 @@ LotusBendB3Hermit:
 
 
 LotusBendB3HermitText:
-	text "The lotus does not"
-	line "heal. It just"
-	para "turns the volume"
-	line "down. Sometimes"
-	para "that is all you"
-	line "can afford."
+	text "A maid in the"
+	line "mansion once"
+	para "smiled at me. I"
+	line "have been in love"
+	para "with the mansion"
+	line "ever since."
 	done
 
 LotusBendB3_MapEvents:
@@ -50,10 +53,11 @@ LotusBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 21, BGEVENT_ITEM, LotusBendB3Hidden
+	bg_event 17, 29, BGEVENT_ITEM, LotusBendB3Hidden
 
 	def_object_events
-	object_event 14, 29, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusBendB3Hermit, -1
+	object_event 13, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendB3Pocket0, EVENT_GEN_LOTUS_BEND_B3_POCKET0
+	object_event 13, 29, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendB3Hermit, -1
 
 
 LotusBendB3HermitMid:

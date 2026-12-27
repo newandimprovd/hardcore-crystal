@@ -1,7 +1,7 @@
 """Area 4: THE LOTUS COAST, a resort nation built on forgetting, ending at the rival's mansion."""
 from art.classes import area_mix
 from . import a4_text as T
-from . import counts, kits
+from . import counts, fronts, kits
 from .builder import AreaCfg, BossSpec, build_area
 from .layout import mansion_bedroom, mansion_hall
 from .text import Text
@@ -53,6 +53,7 @@ def mansion(g, w, exits):
     music = "MUSIC_HC_LOTUS"
     hall, door = mansion_hall(g, "LotusHall", exits, lm, music)
     bed = mansion_bedroom(g, "LotusBedroom", door, lm, "MUSIC_NEW_BARK_TOWN")
+    fronts.bedroom(bed)  # what the rival left behind and what you did, read off the furniture
     w.spawns.append(("LOTUS_BEDROOM", bed, 3, 3))  # the game ends here: Continue after the credits spawns in this room
     spots = [(3, 3, "SPRITE_HC_SUNBATHER", "DOWN", "PAL_NPC_PINK"), (12, 3, "SPRITE_HC_TOURIST_F", "DOWN", "PAL_NPC_RED"),
              (2, 9, "SPRITE_HC_SUNBATHER", "RIGHT", "PAL_NPC_BLUE"), (13, 9, "SPRITE_HC_TOURIST_F", "LEFT", "PAL_NPC_PINK"),

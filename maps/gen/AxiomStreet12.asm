@@ -176,6 +176,7 @@ AxiomStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event 29, 27, AXIOM_STREET12_POKECENTER, 1
 
 	def_coord_events
 

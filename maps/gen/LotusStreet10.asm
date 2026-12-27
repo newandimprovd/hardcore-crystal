@@ -37,11 +37,11 @@ LotusStreet10Hermit:
 
 
 LotusStreet10HermitText:
-	text "They say a"
-	line "crimelord owns the"
-	para "coast. I think the"
-	line "coast owns him. He"
-	para "just signs."
+	text "I sold my soul for"
+	line "a better view. The"
+	para "view is fine. The"
+	line "soul was only a"
+	para "bit worn."
 	done
 
 LotusStreet10PurgFlagScript:
@@ -211,11 +211,11 @@ LotusStreet10_MapEvents:
 	coord_event  2, 16, -1, LotusStreet10PurgFlagScript
 
 	def_bg_events
-	bg_event 22, 38, BGEVENT_ITEM, LotusStreet10Hidden
+	bg_event 25, 33, BGEVENT_ITEM, LotusStreet10Hidden
 
 	def_object_events
-	object_event 29, 38, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet10Pickup, EVENT_GEN_LOTUS_STREET10_PICKUP
-	object_event 21, 36, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet10Hermit, -1
+	object_event 21, 39, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet10Pickup, EVENT_GEN_LOTUS_STREET10_PICKUP
+	object_event 26, 38, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet10Hermit, -1
 	object_event  6, 38, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet10Trainer0, -1
 	object_event 17, 32, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet10Trainer1, -1
 	object_event 10, 26, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 5, LotusStreet10Trainer2, -1

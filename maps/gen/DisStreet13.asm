@@ -62,12 +62,13 @@ DisStreet13GiftHermitAfterText:
 	done
 
 DisStreet13GiftHermitNoRoomText:
-	text "You carry too"
-	line "much. Dis charges"
-	para "by the pound. Of"
-	line "flesh. Take your"
-	para "time. Nobody here"
-	line "is hurried."
+	text "I can't give you"
+	line "that. Your bag is"
+	para "already guilty of"
+	line "something. Go"
+	para "lighten up. It's"
+	line "the one weight the"
+	para "dead can't hold."
 	done
 
 DisStreet13AfterText:
@@ -227,11 +228,11 @@ DisStreet13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10, 14, BGEVENT_ITEM, DisStreet13Hidden
+	bg_event 13, 13, BGEVENT_ITEM, DisStreet13Hidden
 
 	def_object_events
-	object_event  8, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet13Pickup, EVENT_GEN_DIS_STREET13_PICKUP
-	object_event  8, 25, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet13GiftHermit, -1
+	object_event  7, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisStreet13Pickup, EVENT_GEN_DIS_STREET13_PICKUP
+	object_event  8, 12, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet13GiftHermit, -1
 	object_event 12, 38, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer0, -1
 	object_event 17, 38, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer1, -1
 	object_event 18, 32, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, DisStreet13Trainer2, -1

@@ -6,6 +6,12 @@ AxiomBendB3_MapScripts:
 
 	def_callbacks
 
+AxiomBendB3Pocket0:
+	itemball MAX_ETHER
+
+AxiomBendB3Hidden:
+	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_BEND_B3_HIDDEN
+
 AxiomBendB3Hermit:
 	faceplayer
 	opentext
@@ -31,10 +37,10 @@ AxiomBendB3Hermit:
 
 
 AxiomBendB3HermitText:
-	text "The state says"
-	line "nobody is alone. I"
-	para "counted. The state"
-	line "is wrong by one."
+	text "The glitch in the"
+	line "system is me."
+	para "Please don't patch"
+	line "me."
 	done
 
 AxiomBendB3_MapEvents:
@@ -45,9 +51,11 @@ AxiomBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 22,  9, BGEVENT_ITEM, AxiomBendB3Hidden
 
 	def_object_events
-	object_event 23, 10, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
+	object_event 19,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB3Pocket0, EVENT_GEN_AXIOM_BEND_B3_POCKET0
+	object_event 17,  3, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
 
 
 AxiomBendB3HermitMid:

@@ -53,18 +53,18 @@ TitheBoutique4Npc0Script:
 
 
 TitheBoutique4Npc0Text:
-	text "The roof leaks"
-	line "holy water. Nobody"
-	para "can fix it. It's"
-	line "under a blessing."
+	text "I've lived here"
+	line "eleven years."
+	para "Nobody knows. Not"
+	line "even the building."
 	done
 
 TitheBoutique4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2,  7, TITHE_PLAZA4, 5
-	warp_event  3,  7, TITHE_PLAZA4, 5
+	warp_event  2,  7, TITHE_PLAZA4, 3
+	warp_event  3,  7, TITHE_PLAZA4, 3
 
 	def_coord_events
 

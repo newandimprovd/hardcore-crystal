@@ -6,6 +6,39 @@ TithePlaza6_MapScripts:
 
 	def_callbacks
 
+TithePlaza6Window0:
+	opentext
+	writetext TithePlaza6Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza6Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza6Window0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza6Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "The bell tower has"
+	line "been ringing nine"
+	para "times at noon for"
+	line "a week. Nobody"
+	para "asked it to."
+	done
+
 TithePlaza6DebateA:
 	faceplayer
 	opentext
@@ -131,10 +164,10 @@ TithePlaza6GiverNoRoomText:
 	text "Full again. You"
 	line "collect like a"
 	para "Cathar landlord."
-	line "I'm not going"
-	para "anywhere. The"
-	line "street won't let"
-	para "me."
+	line "It will keep."
+	para "Things keep here."
+	line "Or they don't."
+	para "Come back and see."
 	done
 
 TithePlaza6Persona1:
@@ -335,6 +368,55 @@ TithePlaza6Townie6Text:
 	para "neighbourhood."
 	done
 
+TithePlaza6YakuzaScript:
+	faceplayer
+	opentext
+	writetext TithePlaza6YakuzaScriptText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza6YakuzaScriptMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza6YakuzaScriptLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza6YakuzaScriptText:
+	text "My boss gave a"
+	line "crate of beetles"
+	para "to a man with a"
+	line "beard. The crate"
+	para "leaked."
+	para "A boy followed one"
+	line "into a field and"
+	para "wrote down every"
+	line "insect he found."
+	para "Years later the"
+	line "insects had little"
+	para "faces and a"
+	line "million children"
+	para "loved them."
+	para "I am a"
+	line "professional"
+	para "criminal. I am not"
+	line "a poet. But even I"
+	para "know that beetle"
+	line "was not an insect."
+	para "It was dressed"
+	line "like one."
+	done
+
 TithePlaza6Duel:
 	faceplayer
 	opentext
@@ -426,38 +508,40 @@ TithePlaza6DuelNoText:
 	done
 
 TithePlaza6DuelNoRoomText:
-	text "Full again. You"
-	line "collect like a"
-	para "Cathar landlord."
-	line "Make room. I'll"
-	para "wait in whatever"
-	line "century you like."
+	text "Your bag is full."
+	line "Even the Parish"
+	para "rations less. I'm"
+	line "not going"
+	para "anywhere. The"
+	line "street won't let"
+	para "me."
 	done
 
 TithePlaza6_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  9,  9, TITHE_POKECENTER6, 1
-	warp_event 19, 15, TITHE_MART6, 1
-	warp_event 37, 17, TITHE_HOUSE6, 1
-	warp_event 27, 25, TITHE_BOUTIQUE6, 1
+	warp_event 25,  9, TITHE_POKECENTER6, 1
+	warp_event 13, 17, TITHE_MART6, 1
+	warp_event 35, 17, TITHE_BOUTIQUE6, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event 37,  9, BGEVENT_READ, TithePlaza6Window0
 
 	def_object_events
-	object_event 36,  9, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza6DebateA, -1
-	object_event 37,  9, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza6DebateB, -1
-	object_event 24, 25, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza6Giver, -1
-	object_event 12,  6, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona1, -1
-	object_event 13, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona2, -1
-	object_event 12, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona3, -1
-	object_event  6, 14, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona6, -1
-	object_event 11, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona7, -1
-	object_event 15, 16, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza6Townie6, -1
-	object_event 17, 21, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza6Duel, -1
+	object_event 36, 19, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza6DebateA, -1
+	object_event 37, 19, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza6DebateB, -1
+	object_event 10, 26, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza6Giver, -1
+	object_event 11, 29, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona1, -1
+	object_event 20, 15, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona2, -1
+	object_event 15, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona3, -1
+	object_event 39, 24, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona6, -1
+	object_event 34, 11, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza6Persona7, -1
+	object_event 16, 27, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza6Townie6, -1
+	object_event  3,  8, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza6YakuzaScript, -1
+	object_event 38, 19, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza6Duel, -1
 
 
 TithePlaza6DebateAMid:
@@ -538,24 +622,44 @@ TithePlaza6Townie6Late:
 	text_end
 
 
-TithePlaza6GiverAfterMid:
+TithePlaza6YakuzaScriptMid:
 	text_far HC_WE_Tithe_Mid_11
+	text_far HC_WR_Tithe_Mid_street_02
+	text_end
+
+TithePlaza6YakuzaScriptLate:
+	text_far HC_WE_Tithe_Late_03
+	text_far HC_WR_Tithe_Late_street_02
+	text_end
+
+
+TithePlaza6GiverAfterMid:
+	text_far HC_WE_Tithe_Mid_15
 	text_far HC_WR_Tithe_Mid_choir_01
 	text_end
 
 TithePlaza6GiverAfterLate:
-	text_far HC_WE_Tithe_Late_03
+	text_far HC_WE_Tithe_Late_08
 	text_far HC_WR_Tithe_Late_choir_00
 	text_end
 
 
 TithePlaza6DuelAfterMid:
-	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WE_Tithe_Mid_02
 	text_far HC_WR_Tithe_Mid_choir_02
 	text_end
 
 TithePlaza6DuelAfterLate:
-	text_far HC_WE_Tithe_Late_08
+	text_far HC_WE_Tithe_Late_02
 	text_far HC_WR_Tithe_Late_choir_03
+	text_end
+
+
+TithePlaza6Window0Mid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TithePlaza6Window0Late:
+	text_far HC_WS_Tithe_Late_03
 	text_end
 

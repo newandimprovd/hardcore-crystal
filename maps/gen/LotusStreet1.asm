@@ -10,7 +10,7 @@ LotusStreet1Pickup:
 	itemball TM_DIG
 
 LotusStreet1Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_STREET1_HIDDEN
+	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET1_HIDDEN
 
 LotusStreet1Hermit:
 	faceplayer
@@ -37,9 +37,10 @@ LotusStreet1Hermit:
 
 
 LotusStreet1HermitText:
-	text "The cocktails are"
-	line "free. Meaning is"
-	para "extra."
+	text "I came here to"
+	line "find myself. I"
+	para "found a towel. It"
+	line "is a start."
 	done
 
 LotusStreet1AfterText:
@@ -317,11 +318,11 @@ LotusStreet1_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6,  9, BGEVENT_ITEM, LotusStreet1Hidden
+	bg_event 19, 36, BGEVENT_ITEM, LotusStreet1Hidden
 
 	def_object_events
-	object_event  4, 15, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet1Pickup, EVENT_GEN_LOTUS_STREET1_PICKUP
-	object_event  7, 14, SPRITE_HC_WAITER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet1Hermit, -1
+	object_event 29, 36, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet1Pickup, EVENT_GEN_LOTUS_STREET1_PICKUP
+	object_event 23, 39, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet1Hermit, -1
 	object_event 10, 38, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer0, -1
 	object_event 15, 38, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer1, -1
 	object_event  6, 32, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet1Trainer2, -1

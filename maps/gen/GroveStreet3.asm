@@ -10,7 +10,7 @@ GroveStreet3Pickup:
 	itemball TM_THIEF
 
 GroveStreet3Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET3_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_GROVE_STREET3_HIDDEN
 
 GroveStreet3GiftHermit:
 	faceplayer
@@ -267,17 +267,15 @@ GroveStreet3_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  7, 25, GROVE_STREET3_HOME, 1
-	warp_event 31,  5, GROVE_STREET3_HOME1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 35,  3, BGEVENT_ITEM, GroveStreet3Hidden
+	bg_event 10, 25, BGEVENT_ITEM, GroveStreet3Hidden
 
 	def_object_events
-	object_event 34,  6, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet3Pickup, EVENT_GEN_GROVE_STREET3_PICKUP
-	object_event 11, 26, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet3GiftHermit, -1
+	object_event  6, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet3Pickup, EVENT_GEN_GROVE_STREET3_PICKUP
+	object_event  7, 27, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet3GiftHermit, -1
 	object_event  5,  8, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet3Trainer0, -1
 	object_event 11, 19, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, GroveStreet3Trainer1, -1
 	object_event 17, 20, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet3Trainer2, -1

@@ -9,6 +9,9 @@ TitheStreet10_MapScripts:
 TitheStreet10Pickup:
 	itemball TM_MUD_SLAP
 
+TitheStreet10Hidden:
+	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET10_HIDDEN
+
 TitheStreet10Hermit:
 	faceplayer
 	opentext
@@ -34,10 +37,11 @@ TitheStreet10Hermit:
 
 
 TitheStreet10HermitText:
-	text "The Mayor promised"
-	line "me a house. I am"
-	para "living in his"
-	line "promise. It leaks."
+	text "The bishop blessed"
+	line "this spot. Then he"
+	para "sold it. I am a"
+	line "tenant of a"
+	para "blessing."
 	done
 
 TitheStreet10PurgFlagScript:
@@ -248,22 +252,23 @@ TitheStreet10_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 28, 15, PURG_THRESHOLD, 3
+	warp_event  2, 15, PURG_THRESHOLD, 3
 
 	def_coord_events
-	coord_event 28, 16, -1, TitheStreet10PurgFlagScript
+	coord_event  2, 16, -1, TitheStreet10PurgFlagScript
 
 	def_bg_events
+	bg_event 23, 32, BGEVENT_ITEM, TitheStreet10Hidden
 
 	def_object_events
-	object_event 28, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet10Pickup, EVENT_GEN_TITHE_STREET10_PICKUP
-	object_event 25, 23, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet10Hermit, -1
-	object_event  4, 32, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer0, -1
-	object_event 10, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer1, -1
-	object_event 15, 26, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer2, -1
-	object_event 13, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer3, -1
-	object_event  8, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer4, -1
-	object_event 13, 14, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer5, -1
+	object_event 28, 29, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet10Pickup, EVENT_GEN_TITHE_STREET10_PICKUP
+	object_event 20, 32, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet10Hermit, -1
+	object_event  6, 32, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer0, -1
+	object_event 12, 26, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer1, -1
+	object_event 17, 26, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer2, -1
+	object_event 23, 20, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer3, -1
+	object_event 18, 14, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer4, -1
+	object_event 23, 14, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet10Trainer5, -1
 
 
 TitheStreet10HermitMid:

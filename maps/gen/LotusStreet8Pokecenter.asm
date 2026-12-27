@@ -36,9 +36,12 @@ LotusStreet8PokecenterNpc0Script:
 
 
 LotusStreet8PokecenterNpc0Text:
-	text "I wanted to be"
-	line "loved. I settled"
-	para "for being tanned."
+	text "I speak with the"
+	line "gulls. They only"
+	para "ever say mine,"
+	line "mine, mine. We"
+	para "have found common"
+	line "ground."
 	done
 
 LotusStreet8Pokecenter_MapEvents:

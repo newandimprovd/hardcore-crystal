@@ -159,6 +159,7 @@ DisStreet10_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
+	warp_event  7,  5, DIS_STREET10_POKECENTER, 1
 
 	def_coord_events
 

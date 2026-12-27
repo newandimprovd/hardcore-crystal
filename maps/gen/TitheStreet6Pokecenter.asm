@@ -36,12 +36,11 @@ TitheStreet6PokecenterNpc0Script:
 
 
 TitheStreet6PokecenterNpc0Text:
-	text "My landlord is the"
-	line "church and my"
-	para "church is the"
-	line "landlord. I pray"
-	para "rent and I pay"
-	line "prayers."
+	text "The Mayor's statue"
+	line "has a pigeon on"
+	para "its head. It is"
+	line "the most honest"
+	para "portrait of him."
 	done
 
 TitheStreet6Pokecenter_MapEvents:

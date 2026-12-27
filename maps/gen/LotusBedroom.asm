@@ -6,6 +6,169 @@ LotusBedroom_MapScripts:
 
 	def_callbacks
 
+LotusBedroomPC:
+	opentext
+	writetext LotusBedroomPCText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBedroomPCMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBedroomPCLate
+	waitbutton
+	closetext
+	end
+
+
+LotusBedroomPCText:
+	text "The PC is still"
+	line "logged in as him."
+	para "Forty unread"
+	line "messages asking if"
+	para "he's okay."
+	para "Not one of them"
+	line "asks about you."
+	done
+
+LotusBedroomRadio:
+	opentext
+	writetext LotusBedroomRadioText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBedroomRadioMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBedroomRadioLate
+	waitbutton
+	closetext
+	end
+
+
+LotusBedroomRadioText:
+	text "Radio says New"
+	line "Bark Town is still"
+	para "a crater. The host"
+	line "asks if anyone had"
+	para "family out there."
+	para "You switch it off."
+	done
+
+LotusBedroomTV:
+	opentext
+	writetext LotusBedroomTVText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBedroomTVMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBedroomTVLate
+	waitbutton
+	closetext
+	end
+
+
+LotusBedroomTVText:
+	text "The TV is off. In"
+	line "the black glass"
+	para "there's a kid in a"
+	line "very nice bedroom"
+	para "who hasn't slept"
+	line "in weeks."
+	done
+
+LotusBedroomShelf:
+	opentext
+	writetext LotusBedroomShelfText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBedroomShelfMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBedroomShelfLate
+	waitbutton
+	closetext
+	end
+
+
+LotusBedroomShelfText:
+	text "Photos of him"
+	line "grinning at"
+	para "whoever held the"
+	line "camera. One frame"
+	para "is empty."
+	para "You think it was"
+	line "saved for you."
+	done
+
+LotusBedroomTable:
+	opentext
+	writetext LotusBedroomTableText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusBedroomTableMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusBedroomTableLate
+	waitbutton
+	closetext
+	end
+
+
+LotusBedroomTableText:
+	text "A right glove,"
+	line "folded neatly. You"
+	para "don't remember"
+	line "packing it."
+	para "The left one is in"
+	line "a police locker in"
+	para "Tithe City."
+	done
+
 LotusBedroom_MapEvents:
 	db 0, 0 ; filler
 
@@ -15,6 +178,56 @@ LotusBedroom_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event  2,  1, BGEVENT_READ, LotusBedroomPC
+	bg_event  3,  1, BGEVENT_READ, LotusBedroomRadio
+	bg_event  4,  1, BGEVENT_READ, LotusBedroomTV
+	bg_event  5,  1, BGEVENT_READ, LotusBedroomShelf
+	bg_event  4,  4, BGEVENT_READ, LotusBedroomTable
 
 	def_object_events
+
+
+LotusBedroomPCMid:
+	text_far HC_WS_Lotus_Mid_05
+	text_end
+
+LotusBedroomPCLate:
+	text_far HC_WS_Lotus_Late_02
+	text_end
+
+
+LotusBedroomRadioMid:
+	text_far HC_WS_Lotus_Mid_03
+	text_end
+
+LotusBedroomRadioLate:
+	text_far HC_WS_Lotus_Late_01
+	text_end
+
+
+LotusBedroomTVMid:
+	text_far HC_WS_Lotus_Mid_02
+	text_end
+
+LotusBedroomTVLate:
+	text_far HC_WS_Lotus_Late_00
+	text_end
+
+
+LotusBedroomShelfMid:
+	text_far HC_WS_Lotus_Mid_01
+	text_end
+
+LotusBedroomShelfLate:
+	text_far HC_WS_Lotus_Late_05
+	text_end
+
+
+LotusBedroomTableMid:
+	text_far HC_WS_Lotus_Mid_00
+	text_end
+
+LotusBedroomTableLate:
+	text_far HC_WS_Lotus_Late_04
+	text_end
 

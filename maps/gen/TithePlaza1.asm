@@ -105,6 +105,40 @@ TithePlaza1PostText:
 	line "you cheap bastard."
 	done
 
+TithePlaza1Window0:
+	opentext
+	writetext TithePlaza1Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza1Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza1Window0Late
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza1Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "Take a biscuit. It"
+	line "is not blessed. It"
+	para "is merely stale,"
+	line "which in this"
+	para "parish is the same"
+	line "thing."
+	done
+
 TithePlaza1DebateA:
 	faceplayer
 	opentext
@@ -228,11 +262,13 @@ TithePlaza1GiverAfterText:
 	done
 
 TithePlaza1GiverNoRoomText:
-	text "The bag is full."
-	line "Mine used to be."
-	para "Then the Turn. No"
-	line "hurry. Time here"
-	para "is a rumor."
+	text "That bag is"
+	line "stuffed like a"
+	para "collection plate."
+	line "I'm not going"
+	para "anywhere. The"
+	line "street won't let"
+	para "me."
 	done
 
 TithePlaza1Persona0:
@@ -574,12 +610,15 @@ TithePlaza1SteinerBearerScriptMoreText0:
 	done
 
 TithePlaza1SteinerBearerScriptNoRoomText:
-	text "Full again. You"
-	line "collect like a"
-	para "Cathar landlord."
-	line "I'll hold it till"
-	para "the bells change."
-	line "Either hour."
+	text "You can't carry"
+	line "another thing. The"
+	para "Overlap would take"
+	line "it, but I"
+	para "wouldn't. It will"
+	line "keep. Things keep"
+	para "here. Or they"
+	line "don't. Come back"
+	para "and see."
 	done
 
 TithePlaza1SteinerBlockScript:
@@ -700,13 +739,14 @@ TithePlaza1DuelNoText:
 	done
 
 TithePlaza1DuelNoRoomText:
-	text "That bag is"
-	line "stuffed like a"
-	para "collection plate."
-	line "The gift will"
-	para "wait. It's very"
-	line "patient. It's from"
-	para "before."
+	text "You can't carry"
+	line "another thing. The"
+	para "Overlap would take"
+	line "it, but I"
+	para "wouldn't. I'm not"
+	line "going anywhere."
+	para "The street won't"
+	line "let me."
 	done
 
 TithePlaza1_MapEvents:
@@ -716,7 +756,6 @@ TithePlaza1_MapEvents:
 	warp_event 14, 29, TITHE_CHECKPOINT, 1
 	warp_event  8,  9, TITHE_POKECENTER1, 1
 	warp_event 24,  9, TITHE_MART1, 1
-	warp_event 22, 21, TITHE_HOUSE1, 1
 
 	def_coord_events
 	coord_event 12,  4, -1, TithePlaza1SteinerBearerScriptTrigger
@@ -736,6 +775,7 @@ TithePlaza1_MapEvents:
 	bg_event 15, 15, BGEVENT_READ, TithePlaza1Statue
 	bg_event  6, 18, BGEVENT_READ, TithePlaza1Grave
 	bg_event 18, 22, BGEVENT_READ, TithePlaza1Post
+	bg_event 21, 21, BGEVENT_READ, TithePlaza1Window0
 
 	def_object_events
 	object_event 14, 17, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza1DebateA, -1
@@ -886,5 +926,14 @@ TithePlaza1PostMid:
 
 TithePlaza1PostLate:
 	text_far HC_WS_Tithe_Late_05
+	text_end
+
+
+TithePlaza1Window0Mid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TithePlaza1Window0Late:
+	text_far HC_WS_Tithe_Late_01
 	text_end
 

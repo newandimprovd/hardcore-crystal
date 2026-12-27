@@ -179,12 +179,13 @@ TitheAlmsCellarHermit0AfterText:
 	done
 
 TitheAlmsCellarHermit0NoRoomText:
-	text "Full again. You"
-	line "collect like a"
-	para "Cathar landlord."
-	line "Go on, drop"
-	para "something. The"
-	line "gutter is hungry."
+	text "I'd hand it over"
+	line "but you've nowhere"
+	para "to put it. It will"
+	line "keep. Things keep"
+	para "here. Or they"
+	line "don't. Come back"
+	para "and see."
 	done
 
 TitheAlmsCellarHermit1:
@@ -269,14 +270,12 @@ TitheAlmsCellarHermit1AfterText:
 	done
 
 TitheAlmsCellarHermit1NoRoomText:
-	text "You can't carry"
-	line "another thing. The"
-	para "Overlap would take"
-	line "it, but I"
-	para "wouldn't. The gift"
-	line "will wait. It's"
-	para "very patient. It's"
-	line "from before."
+	text "The bag is full."
+	line "Mine used to be."
+	para "Then the Turn. The"
+	line "gift will wait."
+	para "It's very patient."
+	line "It's from before."
 	done
 
 TitheAlmsCellarBALL0:

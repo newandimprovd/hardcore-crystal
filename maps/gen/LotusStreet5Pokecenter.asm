@@ -36,10 +36,12 @@ LotusStreet5PokecenterNpc0Script:
 
 
 LotusStreet5PokecenterNpc0Text:
-	text "They sell sunsets"
-	line "by the hour. I"
-	para "bought one. It was"
-	line "recycled."
+	text "Do not mention the"
+	line "mansion on the"
+	para "hill. The hill is"
+	line "listening. It is"
+	para "also paying the"
+	line "bills."
 	done
 
 LotusStreet5Pokecenter_MapEvents:

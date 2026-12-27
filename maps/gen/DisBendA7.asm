@@ -6,6 +6,9 @@ DisBendA7_MapScripts:
 
 	def_callbacks
 
+DisBendA7Pocket0:
+	itemball MAX_REPEL
+
 DisBendA7Hidden:
 	hiddenitem ELIXER, EVENT_GEN_DIS_BEND_A7_HIDDEN
 
@@ -27,10 +30,10 @@ DisBendA7Hermit:
 
 
 DisBendA7HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "Hell is not other"
+	line "people. It is"
+	para "other people with"
+	line "long memories."
 	done
 
 DisBendA7_MapEvents:
@@ -44,6 +47,7 @@ DisBendA7_MapEvents:
 	bg_event 10, 20, BGEVENT_ITEM, DisBendA7Hidden
 
 	def_object_events
+	object_event 15, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA7Pocket0, EVENT_GEN_DIS_BEND_A7_POCKET0
 	object_event  8, 21, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendA7Hermit, -1
 
 

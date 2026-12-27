@@ -10,7 +10,7 @@ TitheStreet8Pickup:
 	itemball TM_REST
 
 TitheStreet8Hidden:
-	hiddenitem REVIVE, EVENT_GEN_TITHE_STREET8_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_STREET8_HIDDEN
 
 TitheStreet8GiftHermit:
 	faceplayer
@@ -68,12 +68,11 @@ TitheStreet8GiftHermitAfterText:
 	done
 
 TitheStreet8GiftHermitNoRoomText:
-	text "The bag is full."
-	line "Mine used to be."
-	para "Then the Turn. Go"
-	line "on, drop"
-	para "something. The"
-	line "gutter is hungry."
+	text "I'd hand it over"
+	line "but you've nowhere"
+	para "to put it. Come"
+	line "back lighter. I've"
+	para "nothing else on."
 	done
 
 TitheStreet8AfterText:
@@ -293,22 +292,22 @@ TitheStreet8_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 28, 13, TITHE_OSSUARY, 1
+	warp_event  2, 25, TITHE_OSSUARY, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 27, 21, BGEVENT_ITEM, TitheStreet8Hidden
+	bg_event 22, 19, BGEVENT_ITEM, TitheStreet8Hidden
 
 	def_object_events
-	object_event 23, 30, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet8Pickup, EVENT_GEN_TITHE_STREET8_PICKUP
-	object_event 26, 18, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet8GiftHermit, -1
-	object_event 14, 32, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer0, -1
-	object_event 12, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer1, -1
-	object_event 17, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer2, -1
-	object_event 14, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer3, -1
-	object_event 19, 20, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer4, -1
-	object_event 17, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer5, -1
+	object_event 27, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheStreet8Pickup, EVENT_GEN_TITHE_STREET8_PICKUP
+	object_event 23, 17, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet8GiftHermit, -1
+	object_event 24, 32, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer0, -1
+	object_event 18, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer1, -1
+	object_event 23, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer2, -1
+	object_event 12, 20, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer3, -1
+	object_event 17, 20, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer4, -1
+	object_event 15, 14, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, TitheStreet8Trainer5, -1
 
 
 TitheStreet8GiftHermitAfterMid:

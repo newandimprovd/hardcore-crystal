@@ -10,7 +10,7 @@ GroveStreet14Pickup:
 	itemball TM_SUNNY_DAY
 
 GroveStreet14Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_STREET14_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_GROVE_STREET14_HIDDEN
 
 GroveStreet14GiftHermit:
 	faceplayer
@@ -67,11 +67,12 @@ GroveStreet14GiftHermitAfterText:
 	done
 
 GroveStreet14GiftHermitNoRoomText:
-	text "I'd give it but"
-	line "the pack won't"
-	para "take it. Take your"
-	line "time. Nobody here"
-	para "is on time."
+	text "A stone would"
+	line "carry less. Drop"
+	para "something and come"
+	line "back. It'll keep."
+	para "I keep. We're"
+	line "alike."
 	done
 
 GroveStreet14AfterText:
@@ -214,16 +215,16 @@ GroveStreet14_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 19, GROVE_STREET14_POKECENTER, 1
+	warp_event 27, 17, GROVE_STREET14_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 21, BGEVENT_ITEM, GroveStreet14Hidden
+	bg_event  9, 29, BGEVENT_ITEM, GroveStreet14Hidden
 
 	def_object_events
-	object_event 26, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet14Pickup, EVENT_GEN_GROVE_STREET14_PICKUP
-	object_event 21, 24, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet14GiftHermit, -1
+	object_event  2, 33, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveStreet14Pickup, EVENT_GEN_GROVE_STREET14_PICKUP
+	object_event  6, 32, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet14GiftHermit, -1
 	object_event 18, 32, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer0, -1
 	object_event 17, 26, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer1, -1
 	object_event 10, 20, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, GroveStreet14Trainer2, -1

@@ -6,6 +6,33 @@ DisPlaza5_MapScripts:
 
 	def_callbacks
 
+DisPlaza5Window0:
+	opentext
+	writetext DisPlaza5Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza5Window0Late
+	waitbutton
+	closetext
+	end
+
+
+DisPlaza5Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "I sell mirrors."
+	line "Everyone who looks"
+	para "into them says"
+	line "it's not what they"
+	para "expected. Business"
+	line "is excellent."
+	done
+
 DisPlaza5DebateA:
 	faceplayer
 	opentext
@@ -109,13 +136,13 @@ DisPlaza5GiverAfterText:
 	done
 
 DisPlaza5GiverNoRoomText:
-	text "I can't give you"
-	line "that. Your bag is"
-	para "already guilty of"
-	line "something. Drop a"
-	para "few things, if you"
-	line "dare. They keep"
-	para "them in the Ice."
+	text "Capacity reached."
+	line "The Registry would"
+	para "call that a sin. I"
+	line "call it a bag."
+	para "Take your time."
+	line "Nobody here is"
+	para "hurried."
 	done
 
 DisPlaza5Persona0:
@@ -360,14 +387,13 @@ DisPlaza5DuelNoText:
 	done
 
 DisPlaza5DuelNoRoomText:
-	text "Capacity reached."
-	line "The Registry would"
-	para "call that a sin. I"
-	line "call it a bag."
-	para "Drop a few things,"
-	line "if you dare. They"
-	para "keep them in the"
-	line "Ice."
+	text "You carry too"
+	line "much. Dis charges"
+	para "by the pound. Of"
+	line "flesh. Go lighten"
+	para "up. It's the one"
+	line "weight the dead"
+	para "can't hold."
 	done
 
 DisPlaza5_MapEvents:
@@ -376,24 +402,24 @@ DisPlaza5_MapEvents:
 	def_warp_events
 	warp_event 19, 11, DIS_POKECENTER5, 1
 	warp_event 29, 11, DIS_MART5, 1
-	warp_event  9, 25, DIS_HOUSE5, 1
 	warp_event  5, 13, COCYTUS_ICE_HALL, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  9, 25, BGEVENT_READ, DisPlaza5Window0
 
 	def_object_events
-	object_event  6, 19, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5DebateA, -1
-	object_event  7, 19, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza5DebateB, -1
-	object_event 26,  8, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Giver, -1
-	object_event  4, 25, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona0, -1
-	object_event 15, 10, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona4, -1
-	object_event 29, 28, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona5, -1
-	object_event 33, 23, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona7, -1
-	object_event 29, 19, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Townie5, -1
-	object_event 14,  8, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza5Townie6, -1
-	object_event 33, 21, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5Duel, -1
+	object_event  9, 26, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5DebateA, -1
+	object_event 10, 26, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza5DebateB, -1
+	object_event 17, 12, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Giver, -1
+	object_event  9,  9, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona0, -1
+	object_event  4, 15, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona4, -1
+	object_event 15, 14, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona5, -1
+	object_event  9, 11, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza5Persona7, -1
+	object_event 18, 18, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza5Townie5, -1
+	object_event 34, 14, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza5Townie6, -1
+	object_event 12, 14, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza5Duel, -1
 
 
 DisPlaza5DebateALate:
@@ -449,5 +475,10 @@ DisPlaza5GiverAfterLate:
 DisPlaza5DuelAfterLate:
 	text_far HC_WE_Dis_Late_09
 	text_far HC_WR_Dis_Late_warden_02
+	text_end
+
+
+DisPlaza5Window0Late:
+	text_far HC_WS_Dis_Late_04
 	text_end
 

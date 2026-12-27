@@ -6,6 +6,12 @@ TitheBendA5_MapScripts:
 
 	def_callbacks
 
+TitheBendA5Pocket0:
+	itemball POTION
+
+TitheBendA5Hidden:
+	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_A5_HIDDEN
+
 TitheBendA5Hermit:
 	faceplayer
 	opentext
@@ -31,11 +37,12 @@ TitheBendA5Hermit:
 
 
 TitheBendA5HermitText:
-	text "If you meet the"
-	line "Mayor, tell him"
-	para "the hole in my"
-	line "roof is his fault."
-	para "And the roof."
+	text "I came out here to"
+	line "avoid the census."
+	para "Now I count the"
+	line "trees. They do not"
+	para "respond but they"
+	line "do not charge."
 	done
 
 TitheBendA5_MapEvents:
@@ -46,9 +53,11 @@ TitheBendA5_MapEvents:
 	def_coord_events
 
 	def_bg_events
+	bg_event 21, 18, BGEVENT_ITEM, TitheBendA5Hidden
 
 	def_object_events
-	object_event  3, 17, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA5Hermit, -1
+	object_event 26, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA5Pocket0, EVENT_GEN_TITHE_BEND_A5_POCKET0
+	object_event 21, 22, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheBendA5Hermit, -1
 
 
 TitheBendA5HermitMid:

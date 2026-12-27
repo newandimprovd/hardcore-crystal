@@ -36,11 +36,12 @@ GroveStreet12PokecenterNpc0Script:
 
 
 GroveStreet12PokecenterNpc0Text:
-	text "Our law is simple."
-	line "Share, sing and do"
-	para "not wake the bear."
-	line "I can do two of"
-	para "those."
+	text "I tried to join"
+	line "the commune. They"
+	para "asked for my"
+	line "savings, my shoes"
+	para "and my opinions. I"
+	line "kept the opinions."
 	done
 
 GroveStreet12Pokecenter_MapEvents:

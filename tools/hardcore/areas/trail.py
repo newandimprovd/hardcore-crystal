@@ -86,24 +86,6 @@ def find_spot(lo, hi, W, H, used, R, side_used=(), min_h=3):
     return best[1:] if best else None
 
 
-def pick_fork(R, lo, hi, W, H, used, side_used, ys, tunnel=3):
-    """A side exit for a lane (alpha 3.5, areas/spur.py): two block rows where the wall between the corridor and the map edge is at least `tunnel` blocks
-    long, clear of the glades (used), the stretches that line the road (side_used) and the trainers' rows (ys).  Returns (side E or W, first row) or None."""
-    found = []
-    for r in range(4, H - 5):
-        rows = (r, r + 1)
-        if any(q in used for q in rows) or any(q == y for q in rows for y in ys):
-            continue
-        for side in ("E", "W"):
-            sd = "R" if side == "E" else "L"
-            if any((q, sd) in side_used for q in rows):
-                continue
-            room = min(W - 1 - hi[q] for q in rows) if side == "E" else min(lo[q] for q in rows)
-            if room >= tunnel:
-                found.append((side, r))
-    return R.choice(found) if found else None
-
-
 def put(m, x, y, b):
     if 0 <= x < m.w and 0 <= y < m.h:
         m.set(x, y, b)
@@ -380,7 +362,7 @@ def landscape(m, kit, S, R, base, protect):
         made += 1
 
 
-def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=counts.STREET_W, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0, fork=False):
+def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, neck=0, w=None, pal="PALETTE_DAY", W=counts.STREET_W, north="open", rift=False, vault=False, raw=False, hollow=False, rot=0):
     S = kit.extra["scn"]
     style = kit.extra["style"]
     rows = trainers - trainers // 3
@@ -454,26 +436,16 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
     used, glades = set(), []
     side_used = set()
     want_way = not (rift or vault or hollow) and way_wanted(w, name)  # a waystation is due in this stretch (areas/waystations.py)
-    # a glade house (a waystation, a home or a hermit's room) is wanted on most lanes: the first glade is then asked to be tall enough for one
-    want_hut = not (rift or vault or hollow) and (want_way or biome in ("hamlet", "park") or random.Random("hut:" + name).random() < 0.75)
+    # A pocket off the road is carved only when it has a job.  One holds an item ball; a second one exists only for the waystation
+    # or for the hidden way (rift, vault, hollow).  No homes and no gift huts: there are no places without a purpose.
+    want_hut = want_way
     for kind, side, r0, r1 in stretches:
         for r in range(r0 - 1, r1 + 2):
             for sd in ("LR" if side == "B" else side):
                 side_used.add((r, sd))
-    fork_at = None
-    if fork:  # a side exit: a two block gap from the corridor to the map edge, planned before the glades so that they keep clear of it (own random generators)
-        fork_at = pick_fork(random.Random("fork:" + name), lo, hi, W, H, used, side_used, ys)
-        if fork_at:
-            fside, fr = fork_at
-            FR = random.Random("forkfloor:" + name)
-            for yy in (fr, fr + 1):
-                for xx in (range(hi[yy] + 1, W) if fside == "E" else range(0, lo[yy])):
-                    m.set(xx, yy, FR.choice(kit.floor))
-                    carved.add((xx, yy))
-            used.update(range(fr - 1, fr + 3))
     rift_door = None
-    for k in range(3):
-        spot = find_spot(lo, hi, W, H, used, R, side_used, min_h=4 if want_hut else 3)
+    for k in range(1 + int(bool(want_way or rift or vault or hollow))):
+        spot = find_spot(lo, hi, W, H, used, R, side_used, min_h=4 if want_hut and k == 0 else 3)
         if not spot:
             break
         side_, x0, x1, r0, r1, mr, lim = spot
@@ -491,12 +463,12 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
             m.set(px, r0 + 1, R.choice(kit.extra.get("ground", kit.floor)))
             rift_door = m.warp(*kit.door_cell(px, r0, rb))  # for a vault the same hidden portal leads to the Undercroft instead
             glades[-1]["cells"] = [cl for cl in glades[-1]["cells"] if abs(cl[0] - (2 * px + 1)) + abs(cl[1] - (2 * (r0 + 1) + 1)) > 1]
+            glades[-1]["secret"] = True
         else:
             fits = (spot[2] - spot[1] + 1) >= 3 and (spot[4] - spot[3] + 1) >= 4
             n_huts = len(getattr(m, "huts", None) or [])
-            # the first house is a waystation, a hermit's room or a home; a second glade holds one more home (a house with a person who talks, areas/homes.py)
-            hut = fits and want_hut and (n_huts == 0 or (n_huts == 1 and random.Random("home2:" + name).random() < 0.8))  # the odds were 0.4 before alpha 3.4: most of them are homes now (areas/homes.py)
-            if hut and want_way and n_huts == 0:  # the first house of the lane only: a second glade holds a home
+            hut = fits and want_hut and n_huts == 0  # the only house a road has is its waystation
+            if hut:
                 way_mark(w, name)
                 m.way = True
             glades.append(glade(m, kit, S, R, spot, force_kind="hut" if hut else None, rot=rot))
@@ -539,5 +511,4 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
         assert rift_door is not None and (rift_door.x, rift_door.y + 1) in r, (name, "the hidden portal cannot be reached")
     m.corridor = c
     m.biome = biome
-    m.fork = fork_at  # (E or W, first of the two block rows) in the frame of the lane; turn.rotate turns it
     return m, slots

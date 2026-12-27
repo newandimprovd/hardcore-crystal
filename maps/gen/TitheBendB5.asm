@@ -6,6 +6,9 @@ TitheBendB5_MapScripts:
 
 	def_callbacks
 
+TitheBendB5Pocket0:
+	itemball ANTIDOTE
+
 TitheBendB5Hidden:
 	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_B5_HIDDEN
 
@@ -34,11 +37,11 @@ TitheBendB5Hermit:
 
 
 TitheBendB5HermitText:
-	text "The bishop blessed"
-	line "this spot. Then he"
-	para "sold it. I am a"
-	line "tenant of a"
-	para "blessing."
+	text "I tried to repent."
+	line "The line was long"
+	para "and the priest"
+	line "kept checking his"
+	para "watch. I left."
 	done
 
 TitheBendB5_MapEvents:
@@ -49,10 +52,11 @@ TitheBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 26, BGEVENT_ITEM, TitheBendB5Hidden
+	bg_event 12, 22, BGEVENT_ITEM, TitheBendB5Hidden
 
 	def_object_events
-	object_event 22, 23, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
+	object_event 16, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB5Pocket0, EVENT_GEN_TITHE_BEND_B5_POCKET0
+	object_event 20, 26, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheBendB5Hermit, -1
 
 
 TitheBendB5HermitMid:

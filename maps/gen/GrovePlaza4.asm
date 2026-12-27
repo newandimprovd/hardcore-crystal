@@ -30,12 +30,43 @@ GrovePlaza4Fountain0:
 
 
 GrovePlaza4Fountain0Text:
-	text "COMMUNIPOOL."
-	line "Commune plus pool."
-	para "Everyone's water."
-	line "Do not be seen"
-	para "being thirsty"
-	line "first."
+	text "SHAREWATER. Share"
+	line "plus water. Please"
+	para "stop looking at it"
+	line "as yours. It looks"
+	para "back."
+	done
+
+GrovePlaza4Window0:
+	opentext
+	writetext GrovePlaza4Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext GrovePlaza4Window0Mid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext GrovePlaza4Window0Late
+	waitbutton
+	closetext
+	end
+
+
+GrovePlaza4Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "The bees told me"
+	line "you are not nice."
+	para "They did not say"
+	line "it unkindly."
 	done
 
 GrovePlaza4DebateA:
@@ -160,14 +191,12 @@ GrovePlaza4GiverAfterText:
 	done
 
 GrovePlaza4GiverNoRoomText:
-	text "That pack is"
-	line "heavy. It will"
-	para "teach you the"
-	line "Wheel the hard"
-	para "way. Walk off some"
-	line "weight. Walk the"
-	para "Wheel. Return"
-	line "lighter."
+	text "Your bag is"
+	line "stuffed like a"
+	para "sitter's larder."
+	line "I'll be here. The"
+	para "seasons are in no"
+	line "hurry."
 	done
 
 GrovePlaza4Persona1:
@@ -364,6 +393,99 @@ GrovePlaza4Townie6Text:
 	line "debts."
 	done
 
+GrovePlaza4SatoshiScript:
+	faceplayer
+	opentext
+	checkevent EVENT_LORE_SATOSHI
+	iftrue .Again
+	writetext GrovePlaza4SatoshiScriptText
+	waitbutton
+	setevent EVENT_LORE_SATOSHI
+	closetext
+	end
+
+.Again:
+	writetext GrovePlaza4SatoshiScriptAgainText
+	waitbutton
+	closetext
+	end
+
+GrovePlaza4SatoshiScriptText:
+	text "I like bugs. I"
+	line "found one on a"
+	para "leaf. It was a"
+	line "Japanese jewel"
+	para "beetle. Green and"
+	line "red and gold, like"
+	para "a tiny screen."
+	para "It looked at me."
+	line "Not like an"
+	para "insect. Like"
+	line "somebody who had"
+	para "already read my"
+	line "mind and was"
+	para "disappointed."
+	para "I followed it for"
+	line "an hour. When it"
+	para "flew away, I wrote"
+	line "down every insect"
+	para "I could find, so"
+	line "that nobody would"
+	para "be left behind."
+	para "One day I want to"
+	line "put a lot of small"
+	para "creatures in a lot"
+	line "of small boxes and"
+	para "let millions of"
+	line "children carry"
+	para "them. It was not"
+	line "my idea. I think"
+	para "it was the"
+	line "beetle's."
+	para "Do not tell my"
+	line "mother. She thinks"
+	para "I am going to be a"
+	line "dentist."
+	done
+
+GrovePlaza4SatoshiScriptAgainText:
+	text "I like bugs. I"
+	line "found one on a"
+	para "leaf. It was a"
+	line "Japanese jewel"
+	para "beetle. Green and"
+	line "red and gold, like"
+	para "a tiny screen."
+	para "It looked at me."
+	line "Not like an"
+	para "insect. Like"
+	line "somebody who had"
+	para "already read my"
+	line "mind and was"
+	para "disappointed."
+	para "I followed it for"
+	line "an hour. When it"
+	para "flew away, I wrote"
+	line "down every insect"
+	para "I could find, so"
+	line "that nobody would"
+	para "be left behind."
+	para "One day I want to"
+	line "put a lot of small"
+	para "creatures in a lot"
+	line "of small boxes and"
+	para "let millions of"
+	line "children carry"
+	para "them. It was not"
+	line "my idea. I think"
+	para "it was the"
+	line "beetle's."
+	para "Do not tell my"
+	line "mother. She thinks"
+	para "I am going to be a"
+	line "dentist."
+	done
+
 GrovePlaza4Steiner2BearerScript:
 	faceplayer
 	opentext
@@ -536,12 +658,11 @@ GrovePlaza4Steiner2BearerScriptNoText:
 	done
 
 GrovePlaza4Steiner2BearerScriptNoRoomText:
-	text "No room in your"
-	line "bag. The valleys"
-	para "have a rule about"
-	line "hoarding. Take"
-	para "your time. Nobody"
-	line "here is on time."
+	text "I'd give it but"
+	line "the pack won't"
+	para "take it. Take your"
+	line "time. Nobody here"
+	para "is on time."
 	done
 
 GrovePlaza4Steiner2BlockScript:
@@ -660,24 +781,21 @@ GrovePlaza4DuelNoText:
 	done
 
 GrovePlaza4DuelNoRoomText:
-	text "Your bag is"
-	line "stuffed like a"
-	para "sitter's larder."
-	line "It's not going"
-	para "anywhere. Neither"
-	line "am I. We're"
-	para "sitters today."
+	text "No room in your"
+	line "bag. The valleys"
+	para "have a rule about"
+	line "hoarding. Take"
+	para "your time. Nobody"
+	line "here is on time."
 	done
 
 GrovePlaza4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11,  9, GROVE_POKECENTER4, 1
-	warp_event 23,  7, GROVE_MART4, 1
-	warp_event 27, 17, GROVE_HOUSE4, 1
-	warp_event 28, 17, GROVE_HOUSE4, 1
-	warp_event  3, 11, GROVE_BOUTIQUE4, 1
+	warp_event  7, 13, GROVE_POKECENTER4, 1
+	warp_event 15, 25, GROVE_MART4, 1
+	warp_event 23, 17, GROVE_BOUTIQUE4, 1
 
 	def_coord_events
 	coord_event 14,  1, -1, GrovePlaza4Steiner2BlockScript
@@ -688,20 +806,22 @@ GrovePlaza4_MapEvents:
 	coord_event 19,  1, -1, GrovePlaza4Steiner2BlockScript
 
 	def_bg_events
-	bg_event 36,  9, BGEVENT_READ, GrovePlaza4Fountain0
+	bg_event 34, 15, BGEVENT_READ, GrovePlaza4Fountain0
+	bg_event 25,  9, BGEVENT_READ, GrovePlaza4Window0
 
 	def_object_events
-	object_event 16, 30, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateA, -1
-	object_event 17, 30, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateB, -1
-	object_event 31,  9, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Giver, -1
-	object_event 16, 23, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona1, -1
-	object_event 17, 24, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona2, -1
-	object_event 39,  7, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona3, -1
-	object_event 26, 29, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona5, -1
-	object_event 24, 17, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie5, -1
-	object_event 30, 26, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie6, -1
-	object_event 10, 18, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Steiner2BearerScript, -1
-	object_event 33, 24, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Duel, -1
+	object_event 11, 29, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateA, -1
+	object_event 12, 29, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateB, -1
+	object_event 13, 15, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Giver, -1
+	object_event  5, 22, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona1, -1
+	object_event 19, 30, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona2, -1
+	object_event 11, 24, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona3, -1
+	object_event 11, 16, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona5, -1
+	object_event 11, 28, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie5, -1
+	object_event 32, 17, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie6, -1
+	object_event 33,  9, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4SatoshiScript, -1
+	object_event 24, 24, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Steiner2BearerScript, -1
+	object_event  2, 26, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Duel, -1
 
 
 GrovePlaza4DebateAMid:
@@ -823,5 +943,14 @@ GrovePlaza4Fountain0Mid:
 
 GrovePlaza4Fountain0Late:
 	text_far HC_WS_Grove_Late_02
+	text_end
+
+
+GrovePlaza4Window0Mid:
+	text_far HC_WS_Grove_Mid_05
+	text_end
+
+GrovePlaza4Window0Late:
+	text_far HC_WS_Grove_Late_00
 	text_end
 

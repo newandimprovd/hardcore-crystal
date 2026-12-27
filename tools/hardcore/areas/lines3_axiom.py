@@ -72,7 +72,7 @@ INTERIOR_HOUSE = [
     "I paint portraits. The robots find them offensive. They are very accurate.",
     "My neighbor is a vacuum cleaner. It's quite sad. It collects small things and then cries.",
     "I'm a poet. The Union forbids rhyme. I only write blank checks.",
-    "Sit down. Don't touch the thermostat. The thermostat is a witness.",
+    "Stop breathing on the glass. The glass is a witness.",
     "I am a retired judge. All my verdicts were suggested by a calculator. I miss the calculator.",
     "I rent a room to a cleaning drone. He pays in rust. I accept it. I'm not proud.",
     "We were assigned this house. We were also assigned each other. The marriage is pending.",

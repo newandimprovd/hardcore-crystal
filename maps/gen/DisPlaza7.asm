@@ -23,13 +23,38 @@ DisPlaza7Fountain0:
 
 
 DisPlaza7Fountain0Text:
-	text "LETHEATRE"
-	line "FOUNTAIN. Lethe"
-	para "plus theatre."
-	line "Drink and forget"
-	para "the second act."
-	line "Nobody remembers"
-	para "the first."
+	text "WAILSPRING. Wail"
+	line "plus spring. The"
+	para "sound is not a"
+	line "recording. The"
+	para "recording quit."
+	done
+
+DisPlaza7Window0:
+	opentext
+	writetext DisPlaza7Window0Text
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 2, .Late
+	closetext
+	end
+
+.Late:
+	writetext DisPlaza7Window0Late
+	waitbutton
+	closetext
+	end
+
+
+DisPlaza7Window0Text:
+	text "A voice leaks out"
+	line "of the window."
+	para "My uncle was"
+	line "sentenced to"
+	para "eternal rowing. We"
+	line "don't see him"
+	para "much. He's very"
+	line "busy."
 	done
 
 DisPlaza7DebateA:
@@ -135,12 +160,13 @@ DisPlaza7GiverAfterText:
 	done
 
 DisPlaza7GiverNoRoomText:
-	text "That's all you can"
-	line "carry. In Dis it's"
-	para "all you can"
-	line "afford. Take your"
-	para "time. Nobody here"
-	line "is hurried."
+	text "No room in that"
+	line "pack. The Queue is"
+	para "full of such"
+	line "people. Drop a few"
+	para "things, if you"
+	line "dare. They keep"
+	para "them in the Ice."
 	done
 
 DisPlaza7Persona0:
@@ -307,25 +333,24 @@ DisPlaza7_MapEvents:
 	def_warp_events
 	warp_event 19,  9, DIS_POKECENTER7, 1
 	warp_event 11, 17, DIS_MART7, 1
-	warp_event 27, 21, DIS_HOUSE7, 1
-	warp_event 28, 21, DIS_HOUSE7, 1
 	warp_event 13, 23, JUDECCA_CAVE1, 1
 
 	def_coord_events
 
 	def_bg_events
 	bg_event 36, 19, BGEVENT_READ, DisPlaza7Fountain0
+	bg_event 27, 21, BGEVENT_READ, DisPlaza7Window0
 
 	def_object_events
-	object_event 24, 26, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza7DebateA, -1
-	object_event 25, 26, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza7DebateB, -1
-	object_event 15, 19, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Giver, -1
-	object_event 13, 26, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona0, -1
-	object_event 12, 13, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona1, -1
-	object_event 29, 10, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona4, -1
-	object_event 35, 23, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona5, -1
-	object_event 31, 23, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona6, -1
-	object_event 24, 10, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Townie6, -1
+	object_event 13, 10, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza7DebateA, -1
+	object_event 14, 10, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza7DebateB, -1
+	object_event 20, 14, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Giver, -1
+	object_event 34, 24, SPRITE_HC_FIREBREATHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona0, -1
+	object_event 25, 27, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona1, -1
+	object_event 10, 25, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona4, -1
+	object_event 30, 21, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona5, -1
+	object_event 31, 19, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Persona6, -1
+	object_event  6, 27, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza7Townie6, -1
 
 
 DisPlaza7DebateALate:
@@ -379,5 +404,10 @@ DisPlaza7GiverAfterLate:
 
 DisPlaza7Fountain0Late:
 	text_far HC_WS_Dis_Late_05
+	text_end
+
+
+DisPlaza7Window0Late:
+	text_far HC_WS_Dis_Late_01
 	text_end
 

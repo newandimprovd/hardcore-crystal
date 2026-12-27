@@ -6,6 +6,9 @@ AxiomBendA2_MapScripts:
 
 	def_callbacks
 
+AxiomBendA2Pocket0:
+	itemball MAX_REPEL
+
 AxiomBendA2Hidden:
 	hiddenitem ELIXER, EVENT_GEN_AXIOM_BEND_A2_HIDDEN
 
@@ -34,11 +37,12 @@ AxiomBendA2Hermit:
 
 
 AxiomBendA2HermitText:
-	text "I live on dust,"
-	line "water and spite."
-	para "The state cannot"
-	line "tax the spite. Not"
-	para "yet."
+	text "They tell us the"
+	line "sorting is for our"
+	para "own good. My good"
+	line "is somewhere in a"
+	para "basement,"
+	line "labelled."
 	done
 
 AxiomBendA2_MapEvents:
@@ -49,10 +53,11 @@ AxiomBendA2_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 20, BGEVENT_ITEM, AxiomBendA2Hidden
+	bg_event 18, 21, BGEVENT_ITEM, AxiomBendA2Hidden
 
 	def_object_events
-	object_event 15, 20, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
+	object_event 13, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA2Pocket0, EVENT_GEN_AXIOM_BEND_A2_POCKET0
+	object_event 15, 21, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendA2Hermit, -1
 
 
 AxiomBendA2HermitMid:

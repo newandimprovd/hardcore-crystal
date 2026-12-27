@@ -6,6 +6,9 @@ GroveBendA9_MapScripts:
 
 	def_callbacks
 
+GroveBendA9Pocket0:
+	itemball REVIVE
+
 GroveBendA9Hidden:
 	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_A9_HIDDEN
 
@@ -34,11 +37,10 @@ GroveBendA9Hermit:
 
 
 GroveBendA9HermitText:
-	text "They sent me out"
-	line "to find myself. I"
-	para "looked everywhere."
-	line "I am clearly not"
-	para "that interesting."
+	text "I gather berries,"
+	line "nuts and grudges."
+	para "Only the berries"
+	line "ferment properly."
 	done
 
 GroveBendA9_MapEvents:
@@ -49,10 +51,11 @@ GroveBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 11, 20, BGEVENT_ITEM, GroveBendA9Hidden
+	bg_event  9, 23, BGEVENT_ITEM, GroveBendA9Hidden
 
 	def_object_events
-	object_event  6, 20, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA9Hermit, -1
+	object_event  5, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA9Pocket0, EVENT_GEN_GROVE_BEND_A9_POCKET0
+	object_event  6, 21, SPRITE_HC_BATHER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA9Hermit, -1
 
 
 GroveBendA9HermitMid:

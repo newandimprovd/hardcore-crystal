@@ -6,6 +6,9 @@ DisBendA9_MapScripts:
 
 	def_callbacks
 
+DisBendA9Pocket0:
+	itemball REVIVE
+
 DisBendA9Hidden:
 	hiddenitem PP_UP, EVENT_GEN_DIS_BEND_A9_HIDDEN
 
@@ -27,12 +30,10 @@ DisBendA9Hermit:
 
 
 DisBendA9HermitText:
-	text "I am the last"
-	line "honest man down"
-	para "here. Not by"
-	line "choice. I could"
-	para "not find the other"
-	line "kind."
+	text "The only company"
+	line "here is regret. At"
+	para "least he is"
+	line "punctual."
 	done
 
 DisBendA9_MapEvents:
@@ -43,10 +44,11 @@ DisBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 28, 17, BGEVENT_ITEM, DisBendA9Hidden
+	bg_event 29, 16, BGEVENT_ITEM, DisBendA9Hidden
 
 	def_object_events
-	object_event 24, 17, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
+	object_event 20, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA9Pocket0, EVENT_GEN_DIS_BEND_A9_POCKET0
+	object_event 25, 16, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
 
 
 DisBendA9HermitLate:
