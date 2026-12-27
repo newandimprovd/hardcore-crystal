@@ -2,6 +2,8 @@
 
 Written 27 December 2026 from Grandia Parallel Trippers, the other reference games in the repo and Crystal's own engine limits.
 The samples built on these rules are the Evidence Room (art/room.py) and the Tithe City cast (art/chibi2.py).
+Every person in the game is now drawn from art/chibi2.py. The robots, Finnegan and the shade still come from art/npcs.py.
+Devils have red skin (skin=2). White hair needs dark marks inside it, because light and skin are the same colour on the map.
 Nothing is copied from another game.
 
 ## Rooms
