@@ -54,3 +54,14 @@ INCBIN "data/tilesets/dis_metatiles.bin"
 
 TilesetDisColl::
 INCLUDE "data/tilesets/dis_collision.asm"
+
+SECTION "Area Tileset Room", ROMX
+
+TilesetRoomGFX::
+INCBIN "gfx/tilesets/room.2bpp.lz"
+
+TilesetRoomMeta::
+INCBIN "data/tilesets/room_metatiles.bin"
+
+TilesetRoomColl::
+INCLUDE "data/tilesets/room_collision.asm"

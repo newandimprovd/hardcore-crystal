@@ -71,6 +71,7 @@ TilesetGroveAnim: ; HC-ART
 TilesetAxiomAnim: ; HC-ART
 TilesetLotusAnim: ; HC-ART
 TilesetDisAnim: ; HC-ART
+TilesetRoomAnim: ; HC-ART
 TilesetHouseAnim:
 TilesetPlayersHouseAnim:
 TilesetPokecenterAnim:

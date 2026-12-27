@@ -606,10 +606,19 @@ def boss_room(g, w, name, outer_warp, landmark, music, template, boss, item=None
     Returns (map, exit_warps); exit_warps is [] unless open_exit (then the two top warps, unlinked)."""
     if template == "summit":
         return summit_room(g, w, name, outer_warp, landmark, music, boss, kit, story=story)
-    path, row = BOSS_TEMPLATES[template]
-    m = MapDef(g.key, name, 5, 9, "TILESET_ELITE_FOUR_ROOM", "INDOOR", landmark, music, pal="PALETTE_DAY")
-    m.blocks = bytearray(path)
-    w1, w2 = m.warp(4, 17), m.warp(5, 17)
+    if template == "evidence":   # a room drawn as one picture (art/room.py), see handmade.py
+        from . import handmade
+        ids, bw, bh = handmade.room_blocks(template)
+        col, row = handmade.ROOM_BOSS[template]
+        m = MapDef(g.key, name, bw, bh, "TILESET_ROOM", "INDOOR", landmark, music, pal="PALETTE_DAY")
+        m.blocks = bytearray(ids)
+        w1, w2 = m.warp(4, 2 * bh - 1), m.warp(5, 2 * bh - 1)
+    else:
+        path, row = BOSS_TEMPLATES[template]
+        col = 2
+        m = MapDef(g.key, name, 5, 9, "TILESET_ELITE_FOUR_ROOM", "INDOOR", landmark, music, pal="PALETTE_DAY")
+        m.blocks = bytearray(path)
+        w1, w2 = m.warp(4, 17), m.warp(5, 17)
     outer_warp.dest = w1
     w1.dest = outer_warp
     w2.dest = outer_warp
@@ -628,7 +637,9 @@ def boss_room(g, w, name, outer_warp, landmark, music, template, boss, item=None
     m.scripts.append(boss["seen"].emit(f"{n}BossSeenText"))
     m.scripts.append(boss["beaten"].emit(f"{n}BossBeatenText"))
     m.scripts.append(boss["after"].emit(f"{n}BossAfterText"))
-    m.obj(2, row, boss["sprite"], FACE["RIGHT"], f"{n}BossScript", pal=boss["pal"], otype="OBJECTTYPE_TRAINER", sight=5)
+    m.obj(col, row, boss["sprite"], FACE["RIGHT"], f"{n}BossScript", pal=boss["pal"], otype="OBJECTTYPE_TRAINER", sight=5)
+    if template == "evidence":
+        handmade.room_signs(m, template)
     if item:
         iflag = w.flag(f"EVENT_GEN_{m.const}_ITEM")
         m.scripts.append(f"{n}ItemBall:\n\titemball {item}\n")

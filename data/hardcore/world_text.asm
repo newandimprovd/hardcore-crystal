@@ -4366,6 +4366,15 @@ HC_WS_Tithe_Late_02::
 	para "Too late."
 	done
 
+HC_WS_Tithe_Late_03::
+	text ""
+	para "A relief fund"
+	line "notice is pasted"
+	para "across it. Donate"
+	line "in cash, glass or"
+	para "horse."
+	done
+
 HC_WS_Tithe_Late_04::
 	text ""
 	para "Below, in marker:"

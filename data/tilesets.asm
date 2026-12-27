@@ -30,4 +30,5 @@ Tilesets::
 	tileset TilesetAxiom ; HC-ART
 	tileset TilesetLotus ; HC-ART
 	tileset TilesetDis ; HC-ART
+	tileset TilesetRoom ; HC-ART
 	assert_table_length NUM_TILESETS + 1

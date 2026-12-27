@@ -185,3 +185,39 @@ def road(g, name, kit, *, trainers, landmark, music, w=None, pal="PALETTE_DAY"):
     assert all(walkable(s.x, s.y) for s in slots), name
     g.add(m)
     return m, slots
+
+
+# ------------------------------------------------------------------------------------------------------------- rooms
+# A room is one picture (art/room.py) cut into blocks.  What can be read in it: (cell x, cell y), label, text.
+EVIDENCE_SIGNS = [
+    (((3, 2), (4, 2)), "BoardL", "Faces and red string. A sticky tab says WHO THE HELL. Every photo is of a grown man."),
+    (((5, 2), (6, 2)), "BoardR", "Somebody circled an empty square. It is about your height."),
+    (((1, 2), (2, 2)), "Window", "Nice light. Scratched into the sill it says SITTING HERE DIDN'T HELP."),
+    (((8, 2),), "Lockers", "You were told not to check the lockers. You don't. One of them knocks anyway."),
+    (((7, 2),), "Cabinet", "UNSOLVED. The drawer won't shut. The newest folder smells like the inside of your bag."),
+    (((1, 4), (2, 4)), "Desk", "Cold coffee and a sticky note. ASK THE KID ABOUT THE DAMN RIVER."),
+    (((1, 5), (2, 5), (3, 5)), "Glove", "Exhibit 14. One left glove. The right one never turned up. Your hands go cold."),
+    (((6, 5), (7, 5), (8, 5)), "BusPass", "Exhibit 22. A bus pass. The man is smiling. You've seen that face doing something else."),
+    (((1, 7), (2, 7), (3, 7)), "Lunch", "Exhibit 31. A lunch box. The sandwich inside is fresh. Somebody keeps replacing it."),
+    (((6, 7), (7, 7), (8, 7)), "Umbrella", "A shelf of lost umbrellas. Nobody came back for any of them. Probably just careless."),
+]
+ROOM_BOSS = {"evidence": (3, 4)}      # where the fighter stands, facing right across the way to the back wall
+
+
+def room_blocks(name):
+    """Block ids of a room, row by row, and its size in blocks."""
+    import os
+    import sys
+    art = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "art")
+    if art not in sys.path:
+        sys.path.insert(0, art)
+    import room
+    cv, _ = room.ROOMS[name]()
+    return room.build().ids[name], cv.w // 32, cv.h // 32
+
+
+def room_signs(m, name):
+    for cells, tag, text in EVIDENCE_SIGNS:
+        sign(m, *cells[0], f"{m.name}{tag}", text)
+        for x, y in cells[1:]:                          # a wide thing reads the same from any of its cells
+            m.bg(x, y, "BGEVENT_READ", f"{m.name}{tag}")

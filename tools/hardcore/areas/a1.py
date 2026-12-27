@@ -86,7 +86,7 @@ def build(w, roster, rng, open_exit=False):
     boss1 = BossSpec("TitheVestry", "DEACON", "T_DEACON", "SPRITE_HC_PRIEST", "PAL_NPC_RED", 12, 4, T.VESTRY_SEEN,
                      T.VESTRY_BEATEN, T.VESTRY_AFTER, template="karen")
     boss2 = BossSpec("TitheEvidenceRoom", "CHIEF BRAD", "T_COPCHIEF", "SPRITE_HC_COP_CHIEF", "PAL_NPC_BLUE", 17, 5,
-                     T.EVIDENCE_SEEN, T.EVIDENCE_BEATEN, T.EVIDENCE_AFTER, template="will")
+                     T.EVIDENCE_SEEN, T.EVIDENCE_BEATEN, T.EVIDENCE_AFTER, template="evidence")
     boss3 = BossSpec("TitheCathedral", "MONSIGNOR", "T_MONSIGNOR", "SPRITE_HC_MONSIGNOR", "PAL_NPC_RED", 22, 6,
                      T.CATHEDRAL_SEEN, T.CATHEDRAL_BEATEN, T.CATHEDRAL_AFTER, template="bruno", landmark=LM_PARISH,
                      music="MUSIC_ROCKET_HIDEOUT", open_exit=open_exit)

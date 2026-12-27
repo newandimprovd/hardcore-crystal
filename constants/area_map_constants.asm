@@ -61,7 +61,7 @@
 	map_const TITHE_POKECENTER5,                        5,  4 ; 58
 	map_const TITHE_MART5,                              6,  4 ; 59
 	map_const TITHE_HOUSE5,                             4,  4 ; 60
-	map_const TITHE_EVIDENCE_ROOM,                      5,  9 ; 61
+	map_const TITHE_EVIDENCE_ROOM,                      5,  5 ; 61
 	map_const TITHE_STREET11,                          16, 22 ; 62
 	map_const TITHE_STREET11_POKECENTER,                5,  4 ; 63
 	map_const TITHE_STREET11_HOME1,                     4,  4 ; 64

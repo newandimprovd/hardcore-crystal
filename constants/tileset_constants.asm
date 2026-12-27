@@ -16,6 +16,7 @@
 	const TILESET_AXIOM ; HC-ART
 	const TILESET_LOTUS ; HC-ART
 	const TILESET_DIS ; HC-ART
+	const TILESET_ROOM ; HC-ART
 DEF NUM_TILESETS EQU const_value - 1
 
 ; wTileset struct size

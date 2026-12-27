@@ -13,19 +13,17 @@ import grove  # noqa: E402
 import axiom  # noqa: E402
 import lotus  # noqa: E402
 import disart  # noqa: E402
+import room  # noqa: E402
 
 
 def build_all():
     sets = []
-    for mod in (tithe, grove, axiom, lotus, disart):
+    for mod in (tithe, grove, axiom, lotus, disart, room):
         t = mod.build().pack()
         t.write()
         print(f"{t.name}: {t.used} tiles, {len(t.blocks)} blocks")
         sets.append(t)
-    if "TILESET_AERODACTYL_WORD_ROOM" in open(os.path.join(register.ROOT, "constants/tileset_constants.asm")).read():
-        register.register(sets)
-    else:  # the baggage removal pruned the vanilla anchor: the tables are already registered, only the files above change
-        print("tilesets already registered, tables untouched")
+    register.register(sets)
     return sets
 
 

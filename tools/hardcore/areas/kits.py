@@ -16,6 +16,7 @@ STEM = {
     "TILESET_LAB": "lab", "TILESET_TOWER": "tower", "TILESET_RUINS_OF_ALPH": "ruins_of_alph",
     "TILESET_BATTLE_TOWER_OUTSIDE": "battle_tower_outside", "TILESET_RADIO_TOWER": "radio_tower",
     "TILESET_TITHE": "tithe", "TILESET_GROVE": "grove", "TILESET_AXIOM": "axiom", "TILESET_LOTUS": "lotus", "TILESET_DIS": "dis",
+    "TILESET_ROOM": "room",
 }
 
 WALKABLE = {"FLOOR", "TALL_GRASS"}

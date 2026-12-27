@@ -67,3 +67,6 @@ INCLUDE "gfx/tilesets/lotus_palette_map.asm"
 TilesetDisPalMap:
 INCLUDE "gfx/tilesets/dis_palette_map.asm"
 
+TilesetRoomPalMap:
+INCLUDE "gfx/tilesets/room_palette_map.asm"
+

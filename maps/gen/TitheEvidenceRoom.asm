@@ -46,17 +46,440 @@ TitheEvidenceRoomBossAfterText:
 	line "They moan."
 	done
 
+TitheEvidenceRoomBoardL:
+	opentext
+	writetext TitheEvidenceRoomBoardLText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomBoardLMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomBoardLLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomBoardLText:
+	text "Faces and red"
+	line "string. A sticky"
+	para "tab says WHO THE"
+	line "HELL. Every photo"
+	para "is of a grown man."
+	done
+
+TitheEvidenceRoomBoardR:
+	opentext
+	writetext TitheEvidenceRoomBoardRText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomBoardRMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomBoardRLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomBoardRText:
+	text "Somebody circled"
+	line "an empty square."
+	para "It is about your"
+	line "height."
+	done
+
+TitheEvidenceRoomWindow:
+	opentext
+	writetext TitheEvidenceRoomWindowText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomWindowMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomWindowLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomWindowText:
+	text "Nice light."
+	line "Scratched into the"
+	para "sill it says"
+	line "SITTING HERE"
+	para "DIDN'T HELP."
+	done
+
+TitheEvidenceRoomLockers:
+	opentext
+	writetext TitheEvidenceRoomLockersText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomLockersMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomLockersLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomLockersText:
+	text "You were told not"
+	line "to check the"
+	para "lockers. You"
+	line "don't. One of them"
+	para "knocks anyway."
+	done
+
+TitheEvidenceRoomCabinet:
+	opentext
+	writetext TitheEvidenceRoomCabinetText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomCabinetMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomCabinetLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomCabinetText:
+	text "UNSOLVED. The"
+	line "drawer won't shut."
+	para "The newest folder"
+	line "smells like the"
+	para "inside of your"
+	line "bag."
+	done
+
+TitheEvidenceRoomDesk:
+	opentext
+	writetext TitheEvidenceRoomDeskText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomDeskMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomDeskLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomDeskText:
+	text "Cold coffee and a"
+	line "sticky note. ASK"
+	para "THE KID ABOUT THE"
+	line "DAMN RIVER."
+	done
+
+TitheEvidenceRoomGlove:
+	opentext
+	writetext TitheEvidenceRoomGloveText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomGloveMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomGloveLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomGloveText:
+	text "Exhibit 14. One"
+	line "left glove. The"
+	para "right one never"
+	line "turned up. Your"
+	para "hands go cold."
+	done
+
+TitheEvidenceRoomBusPass:
+	opentext
+	writetext TitheEvidenceRoomBusPassText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomBusPassMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomBusPassLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomBusPassText:
+	text "Exhibit 22. A bus"
+	line "pass. The man is"
+	para "smiling. You've"
+	line "seen that face"
+	para "doing something"
+	line "else."
+	done
+
+TitheEvidenceRoomLunch:
+	opentext
+	writetext TitheEvidenceRoomLunchText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomLunchMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomLunchLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomLunchText:
+	text "Exhibit 31. A"
+	line "lunch box. The"
+	para "sandwich inside is"
+	line "fresh. Somebody"
+	para "keeps replacing"
+	line "it."
+	done
+
+TitheEvidenceRoomUmbrella:
+	opentext
+	writetext TitheEvidenceRoomUmbrellaText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TitheEvidenceRoomUmbrellaMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TitheEvidenceRoomUmbrellaLate
+	waitbutton
+	closetext
+	end
+
+
+TitheEvidenceRoomUmbrellaText:
+	text "A shelf of lost"
+	line "umbrellas. Nobody"
+	para "came back for any"
+	line "of them. Probably"
+	para "just careless."
+	done
+
 TitheEvidenceRoom_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  4, 17, TITHE_PLAZA5, 4
-	warp_event  5, 17, TITHE_PLAZA5, 4
+	warp_event  4,  9, TITHE_PLAZA5, 4
+	warp_event  5,  9, TITHE_PLAZA5, 4
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  3,  2, BGEVENT_READ, TitheEvidenceRoomBoardL
+	bg_event  4,  2, BGEVENT_READ, TitheEvidenceRoomBoardL
+	bg_event  5,  2, BGEVENT_READ, TitheEvidenceRoomBoardR
+	bg_event  6,  2, BGEVENT_READ, TitheEvidenceRoomBoardR
+	bg_event  1,  2, BGEVENT_READ, TitheEvidenceRoomWindow
+	bg_event  2,  2, BGEVENT_READ, TitheEvidenceRoomWindow
+	bg_event  8,  2, BGEVENT_READ, TitheEvidenceRoomLockers
+	bg_event  7,  2, BGEVENT_READ, TitheEvidenceRoomCabinet
+	bg_event  1,  4, BGEVENT_READ, TitheEvidenceRoomDesk
+	bg_event  2,  4, BGEVENT_READ, TitheEvidenceRoomDesk
+	bg_event  1,  5, BGEVENT_READ, TitheEvidenceRoomGlove
+	bg_event  2,  5, BGEVENT_READ, TitheEvidenceRoomGlove
+	bg_event  3,  5, BGEVENT_READ, TitheEvidenceRoomGlove
+	bg_event  6,  5, BGEVENT_READ, TitheEvidenceRoomBusPass
+	bg_event  7,  5, BGEVENT_READ, TitheEvidenceRoomBusPass
+	bg_event  8,  5, BGEVENT_READ, TitheEvidenceRoomBusPass
+	bg_event  1,  7, BGEVENT_READ, TitheEvidenceRoomLunch
+	bg_event  2,  7, BGEVENT_READ, TitheEvidenceRoomLunch
+	bg_event  3,  7, BGEVENT_READ, TitheEvidenceRoomLunch
+	bg_event  6,  7, BGEVENT_READ, TitheEvidenceRoomUmbrella
+	bg_event  7,  7, BGEVENT_READ, TitheEvidenceRoomUmbrella
+	bg_event  8,  7, BGEVENT_READ, TitheEvidenceRoomUmbrella
 
 	def_object_events
-	object_event  2,  9, SPRITE_HC_COP_CHIEF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheEvidenceRoomBossScript, -1
+	object_event  3,  4, SPRITE_HC_COP_CHIEF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, TitheEvidenceRoomBossScript, -1
+
+
+TitheEvidenceRoomBoardLMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TitheEvidenceRoomBoardLLate:
+	text_far HC_WS_Tithe_Late_02
+	text_end
+
+
+TitheEvidenceRoomBoardRMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TitheEvidenceRoomBoardRLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
+
+
+TitheEvidenceRoomWindowMid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TitheEvidenceRoomWindowLate:
+	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TitheEvidenceRoomLockersMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TitheEvidenceRoomLockersLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
+
+
+TitheEvidenceRoomCabinetMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TitheEvidenceRoomCabinetLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
+
+
+TitheEvidenceRoomDeskMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TitheEvidenceRoomDeskLate:
+	text_far HC_WS_Tithe_Late_03
+	text_end
+
+
+TitheEvidenceRoomGloveMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TitheEvidenceRoomGloveLate:
+	text_far HC_WS_Tithe_Late_03
+	text_end
+
+
+TitheEvidenceRoomBusPassMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TitheEvidenceRoomBusPassLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
+
+
+TitheEvidenceRoomLunchMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TitheEvidenceRoomLunchLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
+
+
+TitheEvidenceRoomUmbrellaMid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TitheEvidenceRoomUmbrellaLate:
+	text_far HC_WS_Tithe_Late_04
+	text_end
 
