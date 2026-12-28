@@ -611,3 +611,23 @@ PokecenterOaksPCText:
 PokecenterPCOaksClosedText:
 	text_far _PokecenterPCOaksClosedText
 	text_end
+
+ClearPCItemScreen:
+	call DisableSpriteUpdates
+	xor a
+	ldh [hBGMapMode], a
+	call ClearBGPalettes
+	call ClearSprites
+	hlcoord 0, 0
+	ld bc, SCREEN_AREA
+	ld a, ' '
+	call ByteFill
+	hlcoord 0, 0
+	lb bc, 10, 18
+	call Textbox
+	hlcoord 0, 12
+	lb bc, 4, 18
+	call Textbox
+	call WaitBGMap2
+	call SetDefaultBGPAndOBP
+	ret

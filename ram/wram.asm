@@ -277,15 +277,6 @@ wSurroundingTiles:: ds SURROUNDING_WIDTH * SURROUNDING_HEIGHT
 
 SECTION UNION "Miscellaneous", WRAM0
 
-; box save buffer
-; SaveBoxAddress uses this buffer in three steps because it
-; needs more space than the buffer can hold.
-wBoxPartialData:: ds 480
-wBoxPartialDataEnd::
-
-
-SECTION UNION "Miscellaneous", WRAM0
-
 ; battle data
 wBattle::
 wEnemyMoveStruct::  move_struct wEnemyMoveStruct
@@ -1281,11 +1272,13 @@ wDefaultSpawnpoint:: db
 
 SECTION UNION "Miscellaneous WRAM 1", WRAMX
 
-; mon buffer
+; mon buffer; the boxes read and write it (engine/pc/storage.asm)
+wBufferMon:: party_struct wBufferMon
+wBufferMonAltSpecies:: db ; species list byte, EGG for an egg
 wBufferMonNickname:: ds MON_NAME_LENGTH
 wBufferMonOT:: ds NAME_LENGTH
-wBufferMon:: party_struct wBufferMon
-	ds 8
+wBufferMonBox:: db ; 0 = party
+wBufferMonSlot:: db ; from 1, 0 = nothing loaded
 wMonOrItemNameBuffer:: ds NAME_LENGTH
 	ds NAME_LENGTH
 
@@ -2449,7 +2442,6 @@ wCurBox:: db
 
 	ds 2
 
-wBoxNames:: ds BOX_NAME_LENGTH * NUM_BOXES
 
 wCelebiEvent::
 ; bit 2: forest is restless
@@ -2656,6 +2648,17 @@ wMagikarpRecordHoldersName:: ds NAME_LENGTH
 
 wPokemonDataEnd::
 wGameDataEnd::
+
+
+SECTION "Storage Flags", WRAMX
+
+; which box database entries are in use
+wDBUsed1:: flag_array MONDB_ENTRIES
+wDBUsed2:: flag_array MONDB_ENTRIES
+wDBUsedEnd::
+; where the last caught or given Pokemon went
+wSentBox:: db
+wSentSlot:: db
 
 
 SECTION "Pic Animations", WRAMX

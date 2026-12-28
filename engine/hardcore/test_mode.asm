@@ -88,26 +88,13 @@ HC_TestSetup::
 
 if TEST_FULLDEX
 ; Alpha 3.3 (the ending ROM): every species caught, level 100, stored in the PC boxes (20 to a box, species order) and so the Pokedex is complete too:
-; SendMonIntoBox marks each species seen and caught.  The boxes are saved one by one; the last step opens box 1 again.
+; SendMonIntoBox marks each species seen and caught, and moves on to the next box when one is full.
 HC_TestFillBoxes:
-	farcall EraseBoxes
+	farcall InitializeBoxes
 	xor a
 	ld [wCurBox], a
 	ld b, 1
 .next
-	push bc
-	ld a, BANK(sBoxCount)
-	call OpenSRAM
-	ld a, [sBoxCount]
-	call CloseSRAM
-	cp MONS_PER_BOX
-	jr c, .room
-	farcall SaveBox
-	ld hl, wCurBox
-	inc [hl]
-	farcall LoadBox
-.room
-	pop bc
 	push bc
 	ld a, b
 	ld [wCurPartySpecies], a
@@ -121,10 +108,6 @@ HC_TestFillBoxes:
 	ld a, b
 	cp NUM_POKEMON + 1
 	jr c, .next
-	farcall SaveBox
-	xor a
-	ld [wCurBox], a
-	farcall LoadBox
 	ret
 endc
 endc

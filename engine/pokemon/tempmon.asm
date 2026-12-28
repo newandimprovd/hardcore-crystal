@@ -18,8 +18,11 @@ CopyMonToTempMon:
 	ld bc, PARTYMON_STRUCT_LENGTH
 	cp OTPARTYMON
 	jr z, .copywholestruct
-	ld bc, BOXMON_STRUCT_LENGTH
-	callfar CopyBoxmonToTempMon
+	; BOXMON: the boxes leave it in wBufferMon
+	ld hl, wBufferMon
+	ld de, wTempMon
+	ld bc, PARTYMON_STRUCT_LENGTH
+	call CopyBytes
 	jr .done
 
 .copywholestruct
@@ -104,12 +107,8 @@ GetMonSpecies:
 	jr .done
 
 .boxmon
-	ld a, BANK(sBoxSpecies)
-	call OpenSRAM
-	ld hl, sBoxSpecies
-	call .done
-	call CloseSRAM
-	ret
+	ld a, [wBufferMonAltSpecies]
+	jr .done2
 
 .done
 	ld d, 0

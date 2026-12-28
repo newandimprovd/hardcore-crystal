@@ -151,7 +151,6 @@ ROMX $36
 ROMX $37
 	"Tileset Data 6"
 ROMX $38
-	"bank38"
 ROMX $39
 	"Copyright"
 	"bank39"
@@ -332,6 +331,7 @@ WRAMX 1
 	"More WRAM 1"
 	"Enemy Party"
 	"Party"
+	"Storage Flags"
 WRAMX 2
 	"Pic Animations"
 WRAMX 3
@@ -360,15 +360,15 @@ SRAM $00
 	"Backup Save"
 SRAM $01
 	"Save"
-	"Active Box"
+	"Box Metadata"
 	"Link Battle Data"
 	"SRAM Hall of Fame"
 	"SRAM Crystal Data"
 	"SRAM Battle Tower"
 SRAM $02
-	"Boxes 1-7"
+	"Box Entries 1"
 SRAM $03
-	"Boxes 8-14"
+	"Box Entries 2"
 SRAM $04
 	"SRAM Mobile 1"
 SRAM $05

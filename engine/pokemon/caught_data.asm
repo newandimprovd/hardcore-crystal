@@ -34,22 +34,16 @@ SetBoxmonOrEggmonCaughtData:
 	ret
 
 SetBoxMonCaughtData:
-	ld a, BANK(sBoxMon1CaughtLevel)
-	call OpenSRAM
-	ld hl, sBoxMon1CaughtLevel
+	farcall ReloadSentMon
+	ld hl, wBufferMonCaughtLevel
 	call SetBoxmonOrEggmonCaughtData
-	call CloseSRAM
+	farcall RewriteSentMon
 	ret
 
 SetGiftBoxMonCaughtData:
-	push bc
-	ld a, BANK(sBoxMon1CaughtLevel)
-	call OpenSRAM
-	ld hl, sBoxMon1CaughtLevel
-	pop bc
-	call SetGiftMonCaughtData
-	call CloseSRAM
-	ret
+; into wBufferMon; the caller stores it
+	ld hl, wBufferMonCaughtLevel
+	jp SetGiftMonCaughtData
 
 SetGiftPartyMonCaughtData:
 	ld a, [wPartyCount]

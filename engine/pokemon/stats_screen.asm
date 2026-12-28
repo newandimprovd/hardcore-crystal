@@ -412,7 +412,7 @@ StatsScreen_InitUpperHalf:
 .NicknamePointers:
 	dw wPartyMonNicknames
 	dw wOTPartyMonNicknames
-	dw sBoxMonNicknames
+	dw wBufferMonNickname
 	dw wBufferMonNickname
 
 StatsScreen_PlaceHorizontalDivider:
@@ -730,7 +730,7 @@ LoadBluePage:
 .OTNamePointers:
 	dw wPartyMonOTs
 	dw wOTPartyMonOTs
-	dw sBoxMonOTs
+	dw wBufferMonOT
 	dw wBufferMonOT
 
 IDNoString:
@@ -818,20 +818,6 @@ StatsScreen_GetAnimationParam:
 	ret
 
 .BoxMon:
-	ld hl, sBoxMons
-	ld bc, PARTYMON_STRUCT_LENGTH
-	ld a, [wCurPartyMon]
-	call AddNTimes
-	ld b, h
-	ld c, l
-	ld a, BANK(sBoxMons)
-	call OpenSRAM
-	call .CheckEggFaintedFrzSlp
-	push af
-	call CloseSRAM
-	pop af
-	ret
-
 .Tempmon:
 	ld bc, wTempMonSpecies
 
@@ -1020,18 +1006,6 @@ StatsScreen_LoadPageIndicators:
 CopyNickname:
 	ld de, wStringBuffer1
 	ld bc, MON_NAME_LENGTH
-	ld a, [wMonType]
-	cp BOXMON
-	jr nz, .partymon
-	ld a, BANK(sBoxMonNicknames)
-	call OpenSRAM
-	push de
-	call CopyBytes
-	pop de
-	call CloseSRAM
-	ret
-
-.partymon
 	push de
 	call CopyBytes
 	pop de
@@ -1048,6 +1022,8 @@ GetNicknamePointer:
 	ld l, a
 	ld a, [wMonType]
 	cp TEMPMON
+	ret z
+	cp BOXMON
 	ret z
 	ld a, [wCurPartyMon]
 	jp SkipNames

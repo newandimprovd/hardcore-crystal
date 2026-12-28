@@ -104,15 +104,8 @@ _GetVarAction::
 	jp .loadstringbuffer2
 
 .BoxFreeSpace:
-; Remaining slots in the current box.
-	ld a, BANK(sBoxCount)
-	call OpenSRAM
-	ld hl, sBoxCount
-	ld a, MONS_PER_BOX
-	sub [hl]
-	ld b, a
-	call CloseSRAM
-	ld a, b
+; Empty slots over all the boxes.
+	farcall CountFreeBoxSlots
 	jp .loadstringbuffer2
 
 .BattleResult:

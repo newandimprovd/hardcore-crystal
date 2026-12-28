@@ -98,11 +98,28 @@ sChecksum:: dw
 sCheckValue2:: db ; loaded with SAVE_CHECK_VALUE_2, used to check save corruption
 
 
-SECTION "Active Box", SRAM
+SECTION "Box Metadata", SRAM
 
-sBox:: box sBox
+; The boxes as they are being played with, then as the save file has them.
+; See engine/pc/storage.asm.
+MACRO box_metadata
+\1Entries:: ds MONS_PER_BOX
+\1Banks::   flag_array MONS_PER_BOX
+\1Name::    ds BOX_NAME_LENGTH
+\1Theme::   db
+ENDM
 
-	ds $100
+; sBoxMeta1 - sBoxMeta14
+for n, 1, NUM_BOXES + 1
+sBoxMeta{d:n}:: box_metadata sBoxMeta{d:n}
+endr
+; sSavedBoxMeta1 - sSavedBoxMeta14
+for n, 1, NUM_BOXES + 1
+sSavedBoxMeta{d:n}:: box_metadata sSavedBoxMeta{d:n}
+endr
+
+	assert sBoxMeta2 - sBoxMeta1 == BOXMETA_LENGTH
+	assert sSavedBoxMeta1 - sBoxMeta1 == NUM_BOXES * BOXMETA_LENGTH
 
 
 SECTION "Link Battle Data", SRAM
@@ -164,29 +181,15 @@ sBTMonPrevPrevTrainer{d:n}:: db
 endr
 
 
-; The PC boxes will not fit into one SRAM bank,
-; so they use multiple SECTIONs
-DEF box_n = 0
-MACRO boxes
-	rept \1
-		DEF box_n += 1
-	sBox{d:box_n}:: box sBox{d:box_n}
-	endr
-ENDM
+; Boxed Pokemon live in two databases, one per SRAM bank.  An entry is a
+; box_struct, the species list byte (which marks eggs), the nickname and the OT.
+SECTION "Box Entries 1", SRAM
 
-SECTION "Boxes 1-7", SRAM
+sDBMons1:: ds MONDB_ENTRIES * DBMON_LENGTH
 
-; sBox1 - sBox7
-	boxes 7
+SECTION "Box Entries 2", SRAM
 
-SECTION "Boxes 8-14", SRAM
-
-; sBox8 - sBox14
-	boxes 7
-
-; All 14 boxes fit exactly within 2 SRAM banks
-	assert box_n == NUM_BOXES, \
-		"boxes: Expected {d:NUM_BOXES} total boxes, got {d:box_n}"
+sDBMons2:: ds MONDB_ENTRIES * DBMON_LENGTH
 
 
 SECTION "SRAM Mobile 1", SRAM

@@ -179,12 +179,8 @@ PokeBallEffect:
 	cp PARTY_LENGTH
 	jr nz, .room_in_party
 
-	ld a, BANK(sBoxCount)
-	call OpenSRAM
-	ld a, [sBoxCount]
-	cp MONS_PER_BOX
-	call CloseSRAM
-	jp z, Ball_BoxIsFullMessage
+	farcall NewStorageBoxPointer
+	jp c, Ball_BoxIsFullMessage
 
 .room_in_party
 	xor a
@@ -566,23 +562,14 @@ PokeBallEffect:
 
 	farcall SetBoxMonCaughtData
 
-	ld a, BANK(sBoxCount)
-	call OpenSRAM
-
-	ld a, [sBoxCount]
-	cp MONS_PER_BOX
-	jr nz, .BoxNotFullYet
-	ld hl, wBattleResult
-	set BATTLERESULT_BOX_FULL, [hl]
-.BoxNotFullYet:
 	ld a, [wCurItem]
 	cp FRIEND_BALL
 	jr nz, .SkipBoxMonFriendBall
-	; The captured mon is now first in the box
+	farcall ReloadSentMon
 	ld a, FRIEND_BALL_HAPPINESS
-	ld [sBoxMon1Happiness], a
+	ld [wBufferMonHappiness], a
+	farcall RewriteSentMon
 .SkipBoxMonFriendBall:
-	call CloseSRAM
 
 	ld hl, AskGiveNicknameText
 	call PrintText
@@ -602,30 +589,22 @@ PokeBallEffect:
 	ld b, NAME_MON
 	farcall NamingScreen
 
-	ld a, BANK(sBoxMonNicknames)
-	call OpenSRAM
-
+	farcall ReloadSentMon
 	ld hl, wMonOrItemNameBuffer
-	ld de, sBoxMonNicknames
+	ld de, wBufferMonNickname
 	ld bc, MON_NAME_LENGTH
 	call CopyBytes
-
-	ld hl, sBoxMonNicknames
+	ld hl, wBufferMonNickname
 	ld de, wStringBuffer1
 	call InitName
-
-	call CloseSRAM
+	farcall RewriteSentMon
 
 .SkipBoxMonNickname:
-	ld a, BANK(sBoxMonNicknames)
-	call OpenSRAM
-
-	ld hl, sBoxMonNicknames
+	farcall ReloadSentMon
+	ld hl, wBufferMonNickname
 	ld de, wMonOrItemNameBuffer
 	ld bc, MON_NAME_LENGTH
 	call CopyBytes
-
-	call CloseSRAM
 
 	ld hl, BallSentToPCText
 	call PrintText

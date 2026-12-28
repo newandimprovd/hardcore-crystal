@@ -147,11 +147,10 @@ GetGender:
 	dec a
 	jr z, .PartyMon
 
-; 2: sBoxMon
-	ld hl, sBoxMon1DVs
-	ld bc, BOXMON_STRUCT_LENGTH
+; 2: a mon from the boxes, held in wBufferMon
+	ld hl, wBufferMonDVs
 	dec a
-	jr z, .sBoxMon
+	jr z, .DVs
 
 ; 3: Unknown
 	ld hl, wTempMonDVs
@@ -165,16 +164,10 @@ GetGender:
 ; Get our place in the party/box.
 
 .PartyMon:
-.sBoxMon
 	ld a, [wCurPartyMon]
 	call AddNTimes
 
 .DVs:
-; sBoxMon data is read directly from SRAM.
-	ld a, [wMonType]
-	cp BOXMON
-	ld a, BANK(sBox)
-	call z, OpenSRAM
 
 ; Attack DV
 	ld a, [hli]
@@ -188,11 +181,6 @@ GetGender:
 ; Put our DVs together.
 	or b
 	ld b, a
-
-; Close SRAM if we were dealing with a sBoxMon.
-	ld a, [wMonType]
-	cp BOXMON
-	call z, CloseSRAM
 
 ; We need the gender ratio to do anything with this.
 	push bc

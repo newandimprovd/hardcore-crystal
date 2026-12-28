@@ -35,7 +35,6 @@ INCLUDE "engine/items/items.asm"
 INCLUDE "engine/overworld/player_step.asm"
 INCLUDE "engine/battle/anim_hp_bar.asm"
 INCLUDE "engine/pokemon/move_mon.asm"
-INCLUDE "engine/pokemon/bills_pc_top.asm"
 INCLUDE "engine/pokemon/breedmon_level_growth.asm"
 INCLUDE "engine/items/item_effects.asm"
 INCLUDE "engine/battle_anims/pokeball_wobble.asm"
@@ -213,7 +212,6 @@ INCLUDE "engine/pokemon/mon_stats.asm"
 INCLUDE "engine/pokemon/experience.asm"
 INCLUDE "engine/pokemon/switchpartymons.asm"
 INCLUDE "engine/gfx/load_pics.asm"
-INCLUDE "engine/pokemon/move_mon_wo_mail.asm"
 INCLUDE "data/pokemon/base_stats.asm"
 INCLUDE "data/pokemon/names.asm"
 INCLUDE "data/pokemon/unused_pic_banks.asm"
@@ -361,9 +359,10 @@ INCLUDE "gfx/pokemon/johto_frames.asm"
 INCLUDE "gfx/pokemon/hc_frames.asm"
 
 
-SECTION "bank38", ROMX
+SECTION "Box System", ROMX
 
-INCLUDE "engine/pokemon/bills_pc.asm"
+INCLUDE "engine/pc/storage.asm"
+INCLUDE "engine/pc/pc_screen.asm"
 
 
 SECTION "bank39", ROMX
