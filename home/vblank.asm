@@ -43,7 +43,7 @@ VBlankHandlers:
 	dw VBlank_CutsceneCGB
 	dw VBlank_Credits
 	dw VBlank_DMATransfer
-	dw VBlank_Normal ; unused
+	dw VBlank_ScreenCopy
 	assert_table_length NUM_VBLANK_HANDLERS
 
 VBlank_Normal::
@@ -384,4 +384,61 @@ VBlank_DMATransfer::
 
 	ldh a, [hROMBankBackup]
 	rst Bankswitch
+	ret
+
+VBlank_ScreenCopy::
+; Put the whole tile and attribute map on screen in one vblank, so the PC's
+; grid never tears.  The maps must already be padded to 32 columns in
+; wScratchTilemap and wScratchAttrmap.
+	ldh a, [rWBK]
+	push af
+	ld a, BANK(wScratchTilemap)
+	ldh [rWBK], a
+	ldh a, [rVBK]
+	push af
+
+	ld a, 1
+	ldh [rVBK], a
+	ld hl, wScratchAttrmap
+	call .GDMA
+	xor a
+	ldh [rVBK], a
+	ld hl, wScratchTilemap
+	call .GDMA
+
+	pop af
+	ldh [rVBK], a
+	pop af
+	ldh [rWBK], a
+
+	call UpdatePalsIfCGB
+	ldh a, [hOAMUpdate]
+	and a
+	call z, hTransferShadowOAM
+
+	xor a
+	ld [wVBlankOccurred], a
+
+	ldh a, [hROMBank]
+	ldh [hROMBankBackup], a
+	ld a, BANK(_UpdateSound)
+	rst Bankswitch
+	call _UpdateSound
+	ldh a, [hROMBankBackup]
+	rst Bankswitch
+	ret
+
+.GDMA:
+; 2 * SCREEN_HEIGHT blocks of 16 bytes, general purpose
+	ld a, h
+	ldh [rVDMA_SRC_HIGH], a
+	ld a, l
+	ldh [rVDMA_SRC_LOW], a
+	ldh a, [hBGMapAddress + 1]
+	and $1f
+	ldh [rVDMA_DEST_HIGH], a
+	ldh a, [hBGMapAddress]
+	ldh [rVDMA_DEST_LOW], a
+	ld a, 2 * SCREEN_HEIGHT - 1
+	ldh [rVDMA_LEN], a
 	ret

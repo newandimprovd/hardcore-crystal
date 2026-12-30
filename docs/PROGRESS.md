@@ -305,3 +305,9 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 - Judecca is a dungeon: three big cave floors (JudeccaCave1 to 3, wild stage 2 to 4 forms at 97 to 100, no trainers) between the last Dis camp and Finnegan; the act 3 streets are Ptolomea; verify steps `climb`.
 - Side paths: 31 streets branch east, west, north or south into small maps with a sign, an item ball and sometimes a house (`areas/spur.py`, `check_spurs.py`, four walks); 40 sign lines. Kills 500, battles 640 of 650, 445 maps, 82 verify steps pass.
 - Not done: the overworld sprites, doors along the streets, loops that rejoin the road, the 3.4 list of engine deviations. See `docs/ALPHA3_5_NOTES.md`.
+
+## PC storage (30 December 2026, batch 12)
+- Boxes hold 20 free slots each, 14 boxes. A box is a list of pointers into a shared entry database, so moving a Pokemon moves a pointer and resetting without saving cannot clone or lose one (`engine/pc/storage.asm`).
+- The PC opens a grid screen with portraits, box themes, renaming, item moving and a summary that steps through neighbours (`engine/pc/pc_screen.asm`). Both are adapted from Pokemon Ambrosia (andrewc101), whose screen comes from Polished Crystal (Rangi42). Both are named in the credits.
+- Mail and the Moves entry were left out. Saves from earlier builds do not load.
+- Checked in the emulator by hand scripts: withdraw, deposit, move, swap, release one, release a box, the last healthy guard, eggs, items (give, move, to and from the bag), rename, theme, save and reload, a gift and a named gift with a full party. `test_fulldex.py` and `test_credits.py` pass. The full verification has not been run.

@@ -114,6 +114,12 @@ CreditsStringsPointers:
 	dw .HcBuiltOn ; HC
 	dw .HcPokecrystal ; HC
 	dw .HcDisassembly ; HC
+	dw .HcStorageScreen ; HC
+	dw .HcAmbrosia ; HC
+	dw .HcAndrewc ; HC
+	dw .HcStorageSystem ; HC
+	dw .HcPolished ; HC
+	dw .HcRangi ; HC
 	dw .HcMemory ; HC
 	dw .HcTimmy ; HC
 	dw .HcOthers ; HC
@@ -235,6 +241,12 @@ CreditsStringsPointers:
 .HcBuiltOn:           db "  BUILT ON THE PRET@"
 .HcPokecrystal:       db "    POKECRYSTAL@"
 .HcDisassembly:       db "    DISASSEMBLY@"
+.HcStorageScreen:     db "  PC SCREEN FROM@"
+.HcAmbrosia:          db "  POKéMON AMBROSIA@"
+.HcAndrewc:           db "     ANDREWC101@"
+.HcStorageSystem:     db " BOX STORAGE AFTER@"
+.HcPolished:          db "  POLISHED CRYSTAL@"
+.HcRangi:             db "      RANGI42@"
 .HcMemory:            db "  IN LOVING MEMORY@"
 .HcTimmy:             db "       TIMMY@"
 .HcOthers:            db "   AND 499 OTHERS@"

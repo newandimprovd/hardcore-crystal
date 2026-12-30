@@ -160,6 +160,12 @@ hDebugRoomMenuPage::
 endc
 hClockResetTrigger:: db
 
-	ds 19
+; A jump the STAT interrupt takes when no scanline effect is running.
+; The PC screen uses it to swap icon palettes part way down the frame.
+hFunctionInstruction:: db ; $c3 (jp) when in use
+hFunctionTargetLo:: db
+hFunctionTargetHi:: db
+
+	ds 16
 
 ENDSECTION

@@ -45,6 +45,11 @@ DEF NUM_SPRITEANIMDICT_ENTRIES EQU 10
 	const SPRITE_ANIM_OBJ_FLY_LEAF                  ; 18
 	const SPRITE_ANIM_OBJ_HEADBUTT                  ; 1b
 	const SPRITE_ANIM_OBJ_BLUE_WALK                 ; 1e
+	const SPRITE_ANIM_OBJ_PC_CURSOR
+	const SPRITE_ANIM_OBJ_PC_QUICK
+	const SPRITE_ANIM_OBJ_PC_MODE
+	const SPRITE_ANIM_OBJ_PC_MODE2
+	const SPRITE_ANIM_OBJ_PC_PACK
 DEF NUM_SPRITE_ANIM_OBJS EQU const_value
 
 ; DoSpriteAnimFrame.Jumptable indexes (see engine/sprite_anims/functions.asm)
@@ -60,6 +65,10 @@ DEF NUM_SPRITE_ANIM_OBJS EQU const_value
 	const SPRITE_ANIM_FUNC_FLY_FROM                  ; 16
 	const SPRITE_ANIM_FUNC_FLY_LEAF                  ; 17
 	const SPRITE_ANIM_FUNC_FLY_TO                    ; 18
+	const SPRITE_ANIM_FUNC_PC_CURSOR
+	const SPRITE_ANIM_FUNC_PC_QUICK
+	const SPRITE_ANIM_FUNC_PC_MODE
+	const SPRITE_ANIM_FUNC_PC_PACK
 DEF NUM_SPRITE_ANIM_FUNCS EQU const_value
 
 ; SpriteAnimFrameData indexes (see data/sprite_anims/framesets.asm)
@@ -76,6 +85,12 @@ DEF NUM_SPRITE_ANIM_FUNCS EQU const_value
 	const SPRITE_ANIM_FRAMESET_CUT_TREE                  ; 1e
 	const SPRITE_ANIM_FRAMESET_HEADBUTT                  ; 25
 	const SPRITE_ANIM_FRAMESET_BLUE_WALK                 ; 2d
+	const SPRITE_ANIM_FRAMESET_PC_CURSOR
+	const SPRITE_ANIM_FRAMESET_PC_CURSOR_ITEM
+	const SPRITE_ANIM_FRAMESET_PC_QUICK
+	const SPRITE_ANIM_FRAMESET_PC_MODE
+	const SPRITE_ANIM_FRAMESET_PC_MODE2
+	const SPRITE_ANIM_FRAMESET_PC_PACK
 DEF NUM_SPRITE_ANIM_FRAMESETS EQU const_value
 
 ; SpriteAnimOAMData indexes (see data/sprite_anims/oam.asm)
@@ -97,6 +112,12 @@ DEF NUM_SPRITE_ANIM_FRAMESETS EQU const_value
 	const SPRITE_ANIM_OAMSET_HEADBUTT_TREE_2             ; 5b
 	const SPRITE_ANIM_OAMSET_BLUE_WALK_1                 ; 63
 	const SPRITE_ANIM_OAMSET_BLUE_WALK_2                 ; 64
+	const SPRITE_ANIM_OAMSET_PC_CURSOR
+	const SPRITE_ANIM_OAMSET_PC_CURSOR_ITEM
+	const SPRITE_ANIM_OAMSET_PC_QUICK
+	const SPRITE_ANIM_OAMSET_PC_MODE
+	const SPRITE_ANIM_OAMSET_PC_MODE2
+	const SPRITE_ANIM_OAMSET_PC_PACK
 DEF NUM_SPRITE_ANIM_OAMSETS EQU const_value
 
 assert NUM_SPRITE_ANIM_OAMSETS <= FIRST_OAM_CMD, \

@@ -25,7 +25,28 @@ GetAnimatedFrontpic:
 	ldh [rWBK], a
 	ret
 
+PrepareFrontpic::
+; Decompress the front picture of wCurPartySpecies into wDecompressScratch
+; and leave the copy to VRAM to the caller.  de = destination, returned in hl.
+	ld a, [wCurPartySpecies]
+	ld [wCurSpecies], a
+	call IsAPokemon
+	ret c
+	ldh a, [rWBK]
+	push af
+	call _PrepareFrontpic
+	pop af
+	ldh [rWBK], a
+	ret
+
 _GetFrontpic:
+	call _PrepareFrontpic
+	push hl
+	call Get2bpp
+	pop hl
+	ret
+
+_PrepareFrontpic:
 	push de
 	call GetBaseData
 	ld a, [wBasePicSize]
@@ -43,13 +64,10 @@ _GetFrontpic:
 	ld de, wDecompressEnemyFrontpic
 	call PadFrontpic
 	pop hl
-	push hl
 	ld de, wDecompressScratch
 	ld c, 7 * 7
 	ldh a, [hROMBank]
 	ld b, a
-	call Get2bpp
-	pop hl
 	ret
 
 GetFrontpicPointer:

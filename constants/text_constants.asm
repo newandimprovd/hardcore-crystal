@@ -44,3 +44,7 @@ DEF TEXTBOX_FRAME_TILES EQU 6
 DEF FIRST_REGULAR_TEXT_CHAR     EQU $60
 DEF FIRST_HIRAGANA_DAKUTEN_CHAR EQU $20
 
+; gfx/font/vwf.png, used by the PC screen for held item names
+DEF FIRST_VWF_CHAR    EQU ' ' ; first printable character
+DEF LAST_VWF_CHAR     EQU '9' ; last printable character
+DEF FAILSAFE_VWF_CHAR EQU '.'

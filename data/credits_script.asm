@@ -297,6 +297,18 @@ CreditsScript:
 
 	db CREDITS_WAIT, 12
 
+	db    HC_STORAGE_SCREEN, 1
+	db          HC_AMBROSIA, 2
+	db           HC_ANDREWC, 3
+
+	db CREDITS_WAIT, 12
+
+	db    HC_STORAGE_SYSTEM, 1
+	db          HC_POLISHED, 2
+	db             HC_RANGI, 3
+
+	db CREDITS_WAIT, 12
+
 	db            HC_MEMORY, 1
 	db             HC_TIMMY, 2
 	db            HC_OTHERS, 3

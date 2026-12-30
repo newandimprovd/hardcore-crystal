@@ -1037,8 +1037,13 @@ InitializeBoxes::
 	call _PointBoxMeta
 	ld de, BOXMETA_THEME
 	add hl, de
-	ld a, b
-	dec a
+	push hl
+	ld hl, BillsPC_DefaultBoxThemes - 1
+	ld e, b
+	ld d, 0
+	add hl, de
+	ld a, [hl]
+	pop hl
 	ld [hl], a
 
 	inc b
@@ -1213,3 +1218,11 @@ NextStorageBoxMon::
 	xor a
 	pop bc
 	ret
+
+GetBoxThemeInE::
+; For callers in other banks, which lose a on the way back.
+	call GetBoxTheme
+	ld e, a
+	ret
+
+INCLUDE "data/pc/default_box_themes.asm"

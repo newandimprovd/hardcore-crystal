@@ -314,6 +314,22 @@ HoldSwitchmonIcon:
 	jr nz, .loop
 	ret
 
+GetStorageIconPointer::
+; wCurIcon = species.  Returns its menu icon: de = graphics, b = bank,
+; c = 4 tiles (the first frame).  For the PC screen.
+	ld a, [wCurIcon]
+	call ReadMonMenuIcon
+	ld l, a
+	ld h, 0
+	add hl, hl
+	ld de, IconPointers
+	add hl, de
+	ld a, [hli]
+	ld e, a
+	ld d, [hl]
+	lb bc, BANK(Icons), 4
+	ret
+
 ReadMonMenuIcon:
 	cp EGG
 	jr z, .egg

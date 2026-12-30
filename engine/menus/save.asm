@@ -129,6 +129,12 @@ CompareLoadedAndSavedPlayerID:
 
 _SavingDontTurnOffThePower:
 	call SavingDontTurnOffThePower
+ForceGameSave::
+; Save without asking, for the PC when it needs space back.
+	call PauseGameLogic
+	call _SaveGameData
+	jp ResumeGameLogic
+
 SavedTheGame:
 	call _SaveGameData
 	; wait 32 frames

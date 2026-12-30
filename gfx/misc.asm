@@ -50,3 +50,14 @@ SECTION "Pokégear GFX", ROMX
 
 PokegearGFX::
 INCBIN "gfx/pokegear/pokegear.2bpp.lz"
+
+
+SECTION "PC Screen Graphics", ROMX
+
+; The grid storage screen, from Pokemon Ambrosia.
+BillsPC_TileGFX::
+INCBIN "gfx/pc/pc.2bpp.lz"
+BillsPC_ObjGFX::
+INCBIN "gfx/pc/obj.2bpp.lz"
+BillsPC_CursorGFX::
+INCBIN "gfx/pc/cursor.2bpp"

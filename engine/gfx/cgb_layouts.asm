@@ -272,36 +272,104 @@ PokedexCursorPalette:
 INCLUDE "gfx/pokedex/cursor.pal"
 
 _CGB_BillsPC:
+; The grid storage screen.  The box's theme colours the frame.
+	farcall GetBoxThemeInE
+BillsPC_PreviewTheme:
+; e = theme.  hl = BillsPC_ThemePals + e * 4 colors
+	ld h, 0
+	ld l, e
+	add hl, hl
+	add hl, hl
+	add hl, hl
+	ld de, BillsPC_ThemePals
+	add hl, de
 	ld de, wBGPals1
-	ld a, PREDEFPAL_POKEDEX
-	call GetPredefPal
+	push hl
+	ld c, 2 * 2
+	call LoadHLBytesIntoDE
+	pop hl
+	ld c, 2 * 2
+	call LoadHLBytesIntoDE
+	push hl
+	ld hl, wBGPals1 palette 0
+	ld c, 1 * 2
+	call LoadHLBytesIntoDE
+	pop hl
+	ld c, 2 * 2
+	call LoadHLBytesIntoDE
+	ld hl, BillsPC_WhitePalette
 	call LoadHLPaletteIntoDE
-	ld a, [wCurPartySpecies]
-	cp $ff
-	jr nz, .GetMonPalette
-	ld hl, BillsPCOrangePalette
+	ld hl, wBGPals1 palette 0
+	ld de, wBGPals1 palette 3
+	ld c, 1 * 2
+	call LoadHLBytesIntoDE
+	ld a, [wBillsPC_ApplyThemePals]
+	and a
+	jr nz, .apply_pals
+	ld de, wOBPals1 palette 1
+	ld hl, BillsPC_CursorPalette
+	push hl
 	call LoadHLPaletteIntoDE
-	jr .GotPalette
+	pop hl
+	call LoadHLPaletteIntoDE
+	ld hl, BillsPC_PackPalette
+	ld de, wOBPals1 palette 4
+	call LoadHLPaletteIntoDE
+	ld hl, BillsPC_WhitePalette
+	ld de, wOBPals1 palette 6
+	jp LoadHLPaletteIntoDE
 
-.GetMonPalette:
-	ld bc, wTempMonDVs
-	call GetPlayerOrMonPalettePointer
-	call LoadPalette_White_Col1_Col2_Black
-.GotPalette:
-	call WipeAttrmap
-	hlcoord 1, 4, wAttrmap
-	lb bc, 7, 7
-	ld a, $1 ; mon palette
-	call FillBoxCGB
-	call InitPartyMenuOBPals
-	call ApplyAttrmap
-	call ApplyPals
-	ld a, TRUE
-	ldh [hCGBPalUpdate], a
+.apply_pals
+	farcall BillsPC_SetPals
 	ret
 
-BillsPCOrangePalette:
-INCLUDE "gfx/pc/orange.pal"
+BillsPC_ThemePals:
+	table_width COLOR_SIZE * 4
+INCLUDE "gfx/pc/themes.pal"
+	assert_table_length NUM_BILLS_PC_THEMES
+
+BillsPC_CursorPalette:
+	; middle colors are set by the screen
+	RGB 31,31,31, 31,31,31, 00,00,00, 00,00,00
+BillsPC_PackPalette:
+	RGB 31,31,31, 31,31,31, 07,19,07, 00,00,00
+BillsPC_WhitePalette:
+	RGB 31,31,31, 31,31,31, 31,31,31, 31,31,31
+
+BillsPC_GetIconColors::
+; c = species, b = 1 if shiny.  Returns its two colors in bc and de.
+	ld a, c
+	dec b
+	push af
+	call _GetMonPalettePointer
+	pop af
+	jr nz, .normal
+	ld bc, 4
+	add hl, bc
+.normal
+	push hl
+	ld a, BANK(PokemonPalettes)
+	call GetFarWord
+	ld b, h
+	ld c, l
+	pop hl
+	inc hl
+	inc hl
+	ld a, BANK(PokemonPalettes)
+	call GetFarWord
+	ld d, h
+	ld e, l
+	ret
+
+BillsPC_CopyMonColors::
+; bc = DVs, de = destination.  Copies the two colors of wCurPartySpecies.
+	ld a, [wCurPartySpecies]
+	push de
+	call GetMonNormalOrShinyPalettePointer
+	pop de
+	ld bc, 4
+	ld a, BANK(PokemonPalettes)
+	jp FarCopyBytes
 
 _CGB_PokedexUnownMode:
 	ld de, wBGPals1

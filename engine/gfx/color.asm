@@ -253,11 +253,13 @@ GetPredefPal:
 	ret
 
 LoadHLPaletteIntoDE:
+	ld c, 1 palettes
+LoadHLBytesIntoDE:
+; copy c bytes of palette data from hl to de
 	ldh a, [rWBK]
 	push af
 	ld a, BANK(wOBPals1)
 	ldh [rWBK], a
-	ld c, 1 palettes
 .loop
 	ld a, [hli]
 	ld [de], a

@@ -113,6 +113,12 @@
 	const HC_BUILT_ON ; HC
 	const HC_POKECRYSTAL ; HC
 	const HC_DISASSEMBLY ; HC
+	const HC_STORAGE_SCREEN ; HC
+	const HC_AMBROSIA ; HC
+	const HC_ANDREWC ; HC
+	const HC_STORAGE_SYSTEM ; HC
+	const HC_POLISHED ; HC
+	const HC_RANGI ; HC
 	const HC_MEMORY ; HC
 	const HC_TIMMY ; HC
 	const HC_OTHERS ; HC
