@@ -32,10 +32,12 @@ TithePlaza5Window0:
 TithePlaza5Window0Text:
 	text "A voice leaks out"
 	line "of the window."
-	para "I asked the saint"
-	line "if he was real. He"
-	para "sent me an"
-	line "invoice."
+	para "I own this whole"
+	line "apartment. The"
+	para "rest of the block"
+	line "is my closet. We"
+	para "don't talk about"
+	line "the closet."
 	done
 
 TithePlaza5DebateA:

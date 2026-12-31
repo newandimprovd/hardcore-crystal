@@ -4088,6 +4088,14 @@ HC_WR_Tithe_Late_choir_03::
 	para "tell."
 	done
 
+HC_WR_Tithe_Late_clergy_00::
+	text ""
+	para "The Flood was a"
+	line "clerical error."
+	para "I'd know. Mine was"
+	line "the signature."
+	done
+
 HC_WR_Tithe_Late_clergy_01::
 	text ""
 	para "I blessed the sea."

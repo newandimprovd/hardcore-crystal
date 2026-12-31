@@ -77,12 +77,10 @@ TithePlaza4Window0:
 TithePlaza4Window0Text:
 	text "A voice leaks out"
 	line "of the window."
-	para "I own this whole"
-	line "apartment. The"
-	para "rest of the block"
-	line "is my closet. We"
-	para "don't talk about"
-	line "the closet."
+	para "I've lived here"
+	line "eleven years."
+	para "Nobody knows. Not"
+	line "even the building."
 	done
 
 TithePlaza4DebateA:

@@ -53,10 +53,11 @@ TitheBoutique4Npc0Script:
 
 
 TitheBoutique4Npc0Text:
-	text "I've lived here"
-	line "eleven years."
-	para "Nobody knows. Not"
-	line "even the building."
+	text "The Mayor says the"
+	line "road is safe now."
+	para "He says it every"
+	line "day, to a"
+	para "different widow."
 	done
 
 TitheBoutique4_MapEvents:

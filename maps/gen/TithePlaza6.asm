@@ -32,11 +32,10 @@ TithePlaza6Window0:
 TithePlaza6Window0Text:
 	text "A voice leaks out"
 	line "of the window."
-	para "The bell tower has"
-	line "been ringing nine"
-	para "times at noon for"
-	line "a week. Nobody"
-	para "asked it to."
+	para "My cat is a better"
+	line "Christian than I"
+	para "am. She hides"
+	line "every Sunday."
 	done
 
 TithePlaza6DebateA:

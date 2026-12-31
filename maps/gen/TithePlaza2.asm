@@ -9,6 +9,9 @@
 	const TITHE_PLAZA2_OBJ6
 	const TITHE_PLAZA2_OBJ7
 	const TITHE_PLAZA2_OBJ8
+	const TITHE_PLAZA2_OBJ9
+	const TITHE_PLAZA2_OBJ10
+	const TITHE_PLAZA2_OBJ11
 	const TITHE_PLAZA2_RIVAL_RIVAL1
 
 TithePlaza2_MapScripts:
@@ -16,9 +19,9 @@ TithePlaza2_MapScripts:
 
 	def_callbacks
 
-TithePlaza2Window0:
+TithePlaza2Teeth:
 	opentext
-	writetext TithePlaza2Window0Text
+	writetext TithePlaza2TeethText
 	waitbutton
 	callasm HC_WorldTier
 	ifequal 1, .Mid
@@ -27,26 +30,583 @@ TithePlaza2Window0:
 	end
 
 .Mid:
-	writetext TithePlaza2Window0Mid
+	writetext TithePlaza2TeethMid
 	waitbutton
 	closetext
 	end
 
 .Late:
-	writetext TithePlaza2Window0Late
+	writetext TithePlaza2TeethLate
 	waitbutton
 	closetext
 	end
 
 
-TithePlaza2Window0Text:
-	text "A voice leaks out"
-	line "of the window."
-	para "I used to sing in"
-	line "the choir. They"
-	para "asked me to stop."
-	line "Quietly. With a"
-	para "pillow."
+TithePlaza2TeethText:
+	text "SECONDHAND TEETH."
+	line "Gently used. Cash"
+	para "only."
+	para "No you can't try"
+	line "them in first, you"
+	para "sick freak."
+	done
+
+TithePlaza2Insurance:
+	opentext
+	writetext TithePlaza2InsuranceText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2InsuranceMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2InsuranceLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2InsuranceText:
+	text "PRAYER INSURANCE."
+	line "Covers most"
+	para "curses."
+	para "Rabies and the"
+	line "Parish are not"
+	para "covered."
+	done
+
+TithePlaza2Shoes:
+	opentext
+	writetext TithePlaza2ShoesText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2ShoesMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2ShoesLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2ShoesText:
+	text "LEFT SHOES. Only"
+	line "lefts."
+	para "The bailiffs have"
+	line "all the rights."
+	done
+
+TithePlaza2Closed:
+	opentext
+	writetext TithePlaza2ClosedText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2ClosedMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2ClosedLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2ClosedText:
+	text "CLOSED. Owner is"
+	line "working off a"
+	para "debt."
+	para "You can find him"
+	line "in the pen. Please"
+	para "don't wave."
+	done
+
+TithePlaza2Souls:
+	opentext
+	writetext TithePlaza2SoulsText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2SoulsMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2SoulsLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2SoulsText:
+	text "SOUL APPRAISALS."
+	line "Free estimate."
+	para "Most come in under"
+	line "a fiver."
+	para "Don't cry on the"
+	line "counter. It marks"
+	para "the wood."
+	done
+
+TithePlaza2Coins:
+	opentext
+	writetext TithePlaza2CoinsText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2CoinsMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2CoinsLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2CoinsText:
+	text "A woman in there"
+	line "is counting coins."
+	para "She gets to nine"
+	line "and starts over."
+	para "She keeps getting"
+	line "to nine."
+	done
+
+TithePlaza2Lost:
+	opentext
+	writetext TithePlaza2LostText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2LostMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2LostLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2LostText:
+	text "LOST AND FOUND."
+	line "One man's left"
+	para "glove, grey,"
+	line "pulled out of the"
+	para "river."
+	para "Reward if you can"
+	line "tell us whose."
+	para "Your stomach"
+	line "drops."
+	done
+
+TithePlaza2Rings:
+	opentext
+	writetext TithePlaza2RingsText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2RingsMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2RingsLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2RingsText:
+	text "GRANDMA RINGS. Not"
+	line "your grandma."
+	para "Somebody's"
+	line "grandma."
+	para "She was pissed."
+	done
+
+TithePlaza2Board:
+	opentext
+	writetext TithePlaza2BoardText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2BoardMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2BoardLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2BoardText:
+	text "THE DEBT BOARD."
+	line "Overdue this week."
+	para "Timmy's mom. Two"
+	line "payments left on"
+	para "the plot. Crying"
+	line "at the window"
+	para "costs extra."
+	para "New kid from down"
+	line "south. Owes"
+	para "nothing. Give it a"
+	line "week."
+	done
+
+TithePlaza2Payments:
+	opentext
+	writetext TithePlaza2PaymentsText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2PaymentsMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2PaymentsLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2PaymentsText:
+	text "PAYMENTS. Cash,"
+	line "card or organs."
+	para "Window opens when"
+	line "we damn well feel"
+	para "like it."
+	done
+
+TithePlaza2Stones:
+	opentext
+	writetext TithePlaza2StonesText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2StonesMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2StonesLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2StonesText:
+	text "PRE-OWNED"
+	line "HEADSTONES. Most"
+	para "of the old names"
+	line "are sanded off."
+	para "The one on the end"
+	line "still says"
+	para "<PLAYER>. Probably"
+	line "a different one."
+	done
+
+TithePlaza2Display:
+	opentext
+	writetext TithePlaza2DisplayText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2DisplayMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2DisplayLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2DisplayText:
+	text "In the window sit"
+	line "a wedding ring, a"
+	para "retainer and a"
+	line "fake leg with the"
+	para "price tied to its"
+	line "toe."
+	done
+
+TithePlaza2Buying:
+	opentext
+	writetext TithePlaza2BuyingText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2BuyingMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2BuyingLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2BuyingText:
+	text "WE BUY ANYTHING."
+	line "Last week it was a"
+	para "man's shadow."
+	para "He wants it back"
+	line "and we want forty."
+	done
+
+TithePlaza2Pen:
+	opentext
+	writetext TithePlaza2PenText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2PenMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2PenLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2PenText:
+	text "DEFAULTER ON"
+	line "DISPLAY. Do not"
+	para "feed."
+	para "Feeding will be"
+	line "added to his"
+	para "balance."
+	done
+
+TithePlaza2Lawns:
+	opentext
+	writetext TithePlaza2LawnsText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2LawnsMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2LawnsLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2LawnsText:
+	text "SEIZED LAWNS."
+	line "Property of the"
+	para "Parish."
+	para "Something is"
+	line "living in them."
+	para "That is also"
+	line "property of the"
+	para "Parish."
+	done
+
+TithePlaza2Defaulter:
+	faceplayer
+	opentext
+	writetext TithePlaza2DefaulterText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2DefaulterMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2DefaulterLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2DefaulterText:
+	text "Don't feed me. If"
+	line "I look fed they"
+	para "raise the"
+	line "payments."
+	para "I owed twelve"
+	line "bucks on a stall."
+	para "Now I owe my"
+	line "goddamn kneecaps."
+	done
+
+TithePlaza2QueueA:
+	faceplayer
+	opentext
+	writetext TithePlaza2QueueAText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2QueueAMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2QueueALate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2QueueAText:
+	text "Been in this line"
+	line "since Tuesday. I'm"
+	para "pawning my"
+	line "dignity."
+	para "It's worth like"
+	line "four bucks so I'm"
+	para "not holding my"
+	line "breath."
+	done
+
+TithePlaza2QueueB:
+	faceplayer
+	opentext
+	writetext TithePlaza2QueueBText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2QueueBMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2QueueBLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2QueueBText:
+	text "Don't even think"
+	line "about cutting."
+	para "The last kid who"
+	line "cut is a lamp in"
+	para "there now."
 	done
 
 TithePlaza2DebateA:
@@ -532,9 +1092,9 @@ TithePlaza2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 21, TITHE_POKECENTER2, 1
-	warp_event 35,  7, TITHE_MART2, 1
-	warp_event 15, 13, TITHE_BOUTIQUE2, 1
+	warp_event 10,  9, TITHE_POKECENTER2, 1
+	warp_event 16,  9, TITHE_MART2, 1
+	warp_event 32,  9, TITHE_BOUTIQUE2, 1
 
 	def_coord_events
 	coord_event 30, 26, -1, TithePlaza2Rival1RivalScript
@@ -545,129 +1105,305 @@ TithePlaza2_MapEvents:
 	coord_event 35, 26, -1, TithePlaza2Rival1RivalScript
 
 	def_bg_events
-	bg_event 19, 21, BGEVENT_READ, TithePlaza2Window0
+	bg_event  7, 21, BGEVENT_READ, TithePlaza2Teeth
+	bg_event  9, 21, BGEVENT_READ, TithePlaza2Insurance
+	bg_event 11, 21, BGEVENT_READ, TithePlaza2Shoes
+	bg_event 13, 21, BGEVENT_READ, TithePlaza2Closed
+	bg_event 17, 21, BGEVENT_READ, TithePlaza2Souls
+	bg_event 19, 21, BGEVENT_READ, TithePlaza2Coins
+	bg_event 21, 21, BGEVENT_READ, TithePlaza2Lost
+	bg_event 23, 21, BGEVENT_READ, TithePlaza2Rings
+	bg_event 27, 15, BGEVENT_READ, TithePlaza2Board
+	bg_event 29, 15, BGEVENT_READ, TithePlaza2Payments
+	bg_event 12, 14, BGEVENT_READ, TithePlaza2Stones
+	bg_event 29,  9, BGEVENT_READ, TithePlaza2Display
+	bg_event 35,  9, BGEVENT_READ, TithePlaza2Buying
+	bg_event 36, 22, BGEVENT_READ, TithePlaza2Pen
+	bg_event 28, 24, BGEVENT_READ, TithePlaza2Lawns
 
 	def_object_events
-	object_event 19, 13, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateA, -1
-	object_event 20, 13, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateB, -1
-	object_event 39,  9, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Giver, -1
-	object_event 29,  8, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona1, -1
-	object_event  7, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona2, -1
-	object_event 20, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona4, -1
-	object_event 27,  7, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona6, -1
-	object_event 22, 19, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie5, -1
-	object_event 19,  7, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie6, -1
+	object_event 38, 22, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza2Defaulter, -1
+	object_event 32, 11, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza2QueueA, -1
+	object_event 32, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza2QueueB, -1
+	object_event 18, 16, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateA, -1
+	object_event 19, 16, SPRITE_HC_THUG, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2DebateB, -1
+	object_event  6, 16, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Giver, -1
+	object_event  8, 14, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona1, -1
+	object_event 18, 10, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona2, -1
+	object_event 24, 22, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona4, -1
+	object_event  8, 23, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza2Persona6, -1
+	object_event 28, 11, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie5, -1
+	object_event  8, 26, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Townie6, -1
 	object_event 33, 22, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Rival1RivalScript, EVENT_NAMED_RIVAL1_DONE
-	object_event 21, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Duel, -1
+	object_event 26, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza2Duel, -1
 
 
-TithePlaza2DebateAMid:
+TithePlaza2DefaulterMid:
 	text_far HC_WE_Tithe_Mid_01
-	text_far HC_WR_Tithe_Mid_clergy_01
+	text_far HC_WR_Tithe_Mid_beggar_01
 	text_end
 
-TithePlaza2DebateALate:
+TithePlaza2DefaulterLate:
 	text_far HC_WE_Tithe_Late_09
-	text_far HC_WR_Tithe_Late_clergy_03
+	text_far HC_WR_Tithe_Late_beggar_03
 	text_end
 
 
-TithePlaza2DebateBMid:
+TithePlaza2QueueAMid:
 	text_far HC_WE_Tithe_Mid_14
 	text_far HC_WR_Tithe_Mid_street_03
 	text_end
 
-TithePlaza2DebateBLate:
+TithePlaza2QueueALate:
 	text_far HC_WE_Tithe_Late_01
 	text_far HC_WR_Tithe_Late_street_03
 	text_end
 
 
-TithePlaza2Persona1Mid:
+TithePlaza2QueueBMid:
 	text_far HC_WE_Tithe_Mid_07
+	text_far HC_WR_Tithe_Mid_suit_03
 	text_end
 
-TithePlaza2Persona1Late:
+TithePlaza2QueueBLate:
 	text_far HC_WE_Tithe_Late_13
+	text_far HC_WR_Tithe_Late_suit_00
 	text_end
 
 
-TithePlaza2Persona2Mid:
+TithePlaza2DebateAMid:
 	text_far HC_WE_Tithe_Mid_09
+	text_far HC_WR_Tithe_Mid_clergy_00
 	text_end
 
-TithePlaza2Persona2Late:
+TithePlaza2DebateALate:
 	text_far HC_WE_Tithe_Late_05
+	text_far HC_WR_Tithe_Late_clergy_00
 	text_end
 
 
-TithePlaza2Persona4Mid:
+TithePlaza2DebateBMid:
 	text_far HC_WE_Tithe_Mid_13
-	text_end
-
-TithePlaza2Persona4Late:
-	text_far HC_WE_Tithe_Late_04
-	text_end
-
-
-TithePlaza2Persona6Mid:
-	text_far HC_WE_Tithe_Mid_00
-	text_end
-
-TithePlaza2Persona6Late:
-	text_far HC_WE_Tithe_Late_10
-	text_end
-
-
-TithePlaza2Townie5Mid:
-	text_far HC_WE_Tithe_Mid_04
-	text_far HC_WR_Tithe_Mid_clergy_02
-	text_end
-
-TithePlaza2Townie5Late:
-	text_far HC_WE_Tithe_Late_11
-	text_far HC_WR_Tithe_Late_clergy_01
-	text_end
-
-
-TithePlaza2Townie6Mid:
-	text_far HC_WE_Tithe_Mid_12
-	text_far HC_WR_Tithe_Mid_cop_03
-	text_end
-
-TithePlaza2Townie6Late:
-	text_far HC_WE_Tithe_Late_03
-	text_far HC_WR_Tithe_Late_cop_00
-	text_end
-
-
-TithePlaza2GiverAfterMid:
-	text_far HC_WE_Tithe_Mid_08
 	text_far HC_WR_Tithe_Mid_street_00
 	text_end
 
-TithePlaza2GiverAfterLate:
-	text_far HC_WE_Tithe_Late_08
+TithePlaza2DebateBLate:
+	text_far HC_WE_Tithe_Late_04
 	text_far HC_WR_Tithe_Late_street_01
 	text_end
 
 
-TithePlaza2DuelAfterMid:
+TithePlaza2Persona1Mid:
+	text_far HC_WE_Tithe_Mid_00
+	text_end
+
+TithePlaza2Persona1Late:
+	text_far HC_WE_Tithe_Late_10
+	text_end
+
+
+TithePlaza2Persona2Mid:
+	text_far HC_WE_Tithe_Mid_04
+	text_end
+
+TithePlaza2Persona2Late:
+	text_far HC_WE_Tithe_Late_11
+	text_end
+
+
+TithePlaza2Persona4Mid:
+	text_far HC_WE_Tithe_Mid_12
+	text_end
+
+TithePlaza2Persona4Late:
+	text_far HC_WE_Tithe_Late_03
+	text_end
+
+
+TithePlaza2Persona6Mid:
+	text_far HC_WE_Tithe_Mid_08
+	text_end
+
+TithePlaza2Persona6Late:
+	text_far HC_WE_Tithe_Late_08
+	text_end
+
+
+TithePlaza2Townie5Mid:
 	text_far HC_WE_Tithe_Mid_15
-	text_far HC_WR_Tithe_Mid_cop_01
+	text_far HC_WR_Tithe_Mid_clergy_02
+	text_end
+
+TithePlaza2Townie5Late:
+	text_far HC_WE_Tithe_Late_02
+	text_far HC_WR_Tithe_Late_clergy_02
+	text_end
+
+
+TithePlaza2Townie6Mid:
+	text_far HC_WE_Tithe_Mid_03
+	text_far HC_WR_Tithe_Mid_cop_02
+	text_end
+
+TithePlaza2Townie6Late:
+	text_far HC_WE_Tithe_Late_00
+	text_far HC_WR_Tithe_Late_cop_03
+	text_end
+
+
+TithePlaza2GiverAfterMid:
+	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WR_Tithe_Mid_street_01
+	text_end
+
+TithePlaza2GiverAfterLate:
+	text_far HC_WE_Tithe_Late_06
+	text_far HC_WR_Tithe_Late_street_00
+	text_end
+
+
+TithePlaza2DuelAfterMid:
+	text_far HC_WE_Tithe_Mid_05
+	text_far HC_WR_Tithe_Mid_cop_03
 	text_end
 
 TithePlaza2DuelAfterLate:
-	text_far HC_WE_Tithe_Late_02
-	text_far HC_WR_Tithe_Late_cop_02
+	text_far HC_WE_Tithe_Late_15
+	text_far HC_WR_Tithe_Late_cop_01
 	text_end
 
 
-TithePlaza2Window0Mid:
+TithePlaza2TeethMid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TithePlaza2TeethLate:
+	text_far HC_WS_Tithe_Late_03
+	text_end
+
+
+TithePlaza2InsuranceMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TithePlaza2InsuranceLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
+
+
+TithePlaza2ShoesMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TithePlaza2ShoesLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
+
+
+TithePlaza2ClosedMid:
 	text_far HC_WS_Tithe_Mid_00
 	text_end
 
-TithePlaza2Window0Late:
+TithePlaza2ClosedLate:
 	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TithePlaza2SoulsMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TithePlaza2SoulsLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
+
+
+TithePlaza2CoinsMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TithePlaza2CoinsLate:
+	text_far HC_WS_Tithe_Late_02
+	text_end
+
+
+TithePlaza2LostMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TithePlaza2LostLate:
+	text_far HC_WS_Tithe_Late_00
+	text_end
+
+
+TithePlaza2RingsMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TithePlaza2RingsLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
+
+
+TithePlaza2BoardMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TithePlaza2BoardLate:
+	text_far HC_WS_Tithe_Late_03
+	text_end
+
+
+TithePlaza2PaymentsMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TithePlaza2PaymentsLate:
+	text_far HC_WS_Tithe_Late_01
+	text_end
+
+
+TithePlaza2StonesMid:
+	text_far HC_WS_Tithe_Mid_01
+	text_end
+
+TithePlaza2StonesLate:
+	text_far HC_WS_Tithe_Late_04
+	text_end
+
+
+TithePlaza2DisplayMid:
+	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TithePlaza2DisplayLate:
+	text_far HC_WS_Tithe_Late_02
+	text_end
+
+
+TithePlaza2BuyingMid:
+	text_far HC_WS_Tithe_Mid_00
+	text_end
+
+TithePlaza2BuyingLate:
+	text_far HC_WS_Tithe_Late_02
+	text_end
+
+
+TithePlaza2PenMid:
+	text_far HC_WS_Tithe_Mid_02
+	text_end
+
+TithePlaza2PenLate:
+	text_far HC_WS_Tithe_Late_05
+	text_end
+
+
+TithePlaza2LawnsMid:
+	text_far HC_WS_Tithe_Mid_04
+	text_end
+
+TithePlaza2LawnsLate:
+	text_far HC_WS_Tithe_Late_03
 	text_end
 

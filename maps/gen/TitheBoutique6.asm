@@ -53,10 +53,10 @@ TitheBoutique6Npc0Script:
 
 
 TitheBoutique6Npc0Text:
-	text "My cat is a better"
-	line "Christian than I"
-	para "am. She hides"
-	line "every Sunday."
+	text "I asked the saint"
+	line "if he was real. He"
+	para "sent me an"
+	line "invoice."
 	done
 
 TitheBoutique6_MapEvents:

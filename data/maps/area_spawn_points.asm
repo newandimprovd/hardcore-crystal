@@ -3,7 +3,7 @@
 	spawn TITHE_PLAZA1,  8, 10
 	spawn TITHE_STREET1, 22, 16
 	spawn TITHE_STREET2, 17, 24
-	spawn TITHE_PLAZA2, 27, 22
+	spawn TITHE_PLAZA2, 10, 10
 	spawn TITHE_STREET5, 13, 28
 	spawn TITHE_PLAZA3,  3, 12
 	spawn TITHE_STREET6,  3, 28

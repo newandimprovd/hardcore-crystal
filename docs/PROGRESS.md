@@ -311,3 +311,8 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 - The PC opens a grid screen with portraits, box themes, renaming, item moving and a summary that steps through neighbours (`engine/pc/pc_screen.asm`). Both are adapted from Pokemon Ambrosia (andrewc101), whose screen comes from Polished Crystal (Rangi42). Both are named in the credits.
 - Mail and the Moves entry were left out. Saves from earlier builds do not load.
 - Checked in the emulator by hand scripts: withdraw, deposit, move, swap, release one, release a box, the last healthy guard, eggs, items (give, move, to and from the bag), rename, theme, save and reload, a gift and a named gift with a full party. `test_fulldex.py` and `test_credits.py` pass. The full verification has not been run.
+
+## Tithe City's debtors' market (31 December 2026, batch 13)
+- The second Tithe City square is laid by hand in `areas/handmade.py`: the south road passes a debtor's pen and a queue to the pawn shop, a debt board and second-hand headstones stand in the square, eight stalls face the lower aisle, the seized lawns (tall grass) lie behind them.
+- `handmade.build` now takes a shop door (the boutique), people who never move, and a square with a road in from the south. It refuses a layout where someone stands in a doorway, a sign cannot be read or a place cannot be walked to.
+- Checked in the emulator: rival fight, pawn shop, Pokecenter and Mart doors, both roads out and back, the defaulter, signs. `check_text`, `check_variety`, `check_outdoor_people`, `check_waystations`, `check_places` and `check_continuity` pass. The full verification has not been run.

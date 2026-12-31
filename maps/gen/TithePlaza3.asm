@@ -32,11 +32,11 @@ TithePlaza3Window0:
 TithePlaza3Window0Text:
 	text "A voice leaks out"
 	line "of the window."
-	para "The Mayor says the"
-	line "road is safe now."
-	para "He says it every"
-	line "day, to a"
-	para "different widow."
+	para "I used to sing in"
+	line "the choir. They"
+	para "asked me to stop."
+	line "Quietly. With a"
+	para "pillow."
 	done
 
 TithePlaza3DebateA:
