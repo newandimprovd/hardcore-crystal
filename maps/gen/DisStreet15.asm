@@ -30,13 +30,11 @@ DisStreet15Hermit:
 
 
 DisStreet15HermitText:
-	text "I am told the"
-	line "Adversary weeps"
-	para "from three faces."
-	line "I have never"
-	para "checked. Weeping"
-	line "is not my"
-	para "department."
+	text "I stopped"
+	line "screaming in the"
+	para "third century. Now"
+	line "I only sigh with a"
+	para "bit of vibrato."
 	done
 
 DisStreet15AfterText:

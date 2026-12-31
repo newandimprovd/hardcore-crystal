@@ -52,11 +52,11 @@ LotusBendA13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20, 23, BGEVENT_ITEM, LotusBendA13Hidden
+	bg_event  4, 20, BGEVENT_ITEM, LotusBendA13Hidden
 
 	def_object_events
-	object_event 19, 22, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA13Pocket0, EVENT_GEN_LOTUS_BEND_A13_POCKET0
-	object_event 20, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
+	object_event  5, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA13Pocket0, EVENT_GEN_LOTUS_BEND_A13_POCKET0
+	object_event  6, 20, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA13Hermit, -1
 
 
 LotusBendA13HermitMid:

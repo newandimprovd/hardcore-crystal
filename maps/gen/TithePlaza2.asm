@@ -378,6 +378,40 @@ TithePlaza2StonesText:
 	line "a different one."
 	done
 
+TithePlaza2Counting:
+	opentext
+	writetext TithePlaza2CountingText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext TithePlaza2CountingMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext TithePlaza2CountingLate
+	waitbutton
+	closetext
+	end
+
+
+TithePlaza2CountingText:
+	text "PARISH COUNTING"
+	line "HOUSE. Closed for"
+	para "counting."
+	para "It has been closed"
+	line "since spring."
+	para "Something in there"
+	line "is very good at"
+	para "it."
+	done
+
 TithePlaza2Display:
 	opentext
 	writetext TithePlaza2DisplayText
@@ -1116,6 +1150,7 @@ TithePlaza2_MapEvents:
 	bg_event 27, 15, BGEVENT_READ, TithePlaza2Board
 	bg_event 29, 15, BGEVENT_READ, TithePlaza2Payments
 	bg_event 12, 14, BGEVENT_READ, TithePlaza2Stones
+	bg_event 23,  9, BGEVENT_READ, TithePlaza2Counting
 	bg_event 29,  9, BGEVENT_READ, TithePlaza2Display
 	bg_event 35,  9, BGEVENT_READ, TithePlaza2Buying
 	bg_event 36, 22, BGEVENT_READ, TithePlaza2Pen
@@ -1372,8 +1407,17 @@ TithePlaza2StonesLate:
 	text_end
 
 
-TithePlaza2DisplayMid:
+TithePlaza2CountingMid:
 	text_far HC_WS_Tithe_Mid_05
+	text_end
+
+TithePlaza2CountingLate:
+	text_far HC_WS_Tithe_Late_02
+	text_end
+
+
+TithePlaza2DisplayMid:
+	text_far HC_WS_Tithe_Mid_00
 	text_end
 
 TithePlaza2DisplayLate:
@@ -1382,28 +1426,28 @@ TithePlaza2DisplayLate:
 
 
 TithePlaza2BuyingMid:
-	text_far HC_WS_Tithe_Mid_00
-	text_end
-
-TithePlaza2BuyingLate:
-	text_far HC_WS_Tithe_Late_02
-	text_end
-
-
-TithePlaza2PenMid:
 	text_far HC_WS_Tithe_Mid_02
 	text_end
 
-TithePlaza2PenLate:
+TithePlaza2BuyingLate:
 	text_far HC_WS_Tithe_Late_05
 	text_end
 
 
-TithePlaza2LawnsMid:
+TithePlaza2PenMid:
 	text_far HC_WS_Tithe_Mid_04
 	text_end
 
-TithePlaza2LawnsLate:
+TithePlaza2PenLate:
 	text_far HC_WS_Tithe_Late_03
+	text_end
+
+
+TithePlaza2LawnsMid:
+	text_far HC_WS_Tithe_Mid_03
+	text_end
+
+TithePlaza2LawnsLate:
+	text_far HC_WS_Tithe_Late_04
 	text_end
 

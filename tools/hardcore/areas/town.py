@@ -15,7 +15,7 @@ m.spawn_cell (the cell below the Pokecenter door) and m.npc_cells (free floor ce
 named characters of cameos.py).  Layout choices come from a random source seeded by the map name."""
 import random
 
-from . import handmade
+from . import handmade, turn
 from .layout import autotile, reach
 from .people import sign
 from .wayfolk import FOUNTAIN
@@ -33,8 +33,8 @@ def plaza2(g, name, kit, rng, **kw):
         if m.bad:
             continue
         e, xo, jr = m.street
-        r = reach(m, kit, (2 * e + 1, 2 * (m.h - 2) + 1))
-        ok = all(((wp.x, wp.y - 1) if wp.y == 2 * m.h - 1 else (wp.x, wp.y + 1)) in r for wp in m.warps) and ((2 * xo + 1, 0) in r or kw.get("grand"))  # a mat is read from above (the Parish close has no way out to the north)
+        r = reach(m, kit, turn.cell_of(*m.entry, m.cw, m.w, m.h))
+        ok = all(((wp.x, wp.y - 1) if wp.y == 2 * m.h - 1 else (wp.x, wp.y + 1)) in r for wp in m.warps) and (turn.cell_of(*m.exit, m.cw, m.w, m.h) in r or kw.get("grand"))  # a mat is read from above (the Parish close has no way out to the north)
         ok = ok and all((2 * bx + 1, 2 * (by + h)) in r for bx, by, h in m.facades)  # every window can be read
         ok = ok and all((2 * fx + dx, 2 * fy + 4) in r for fx, fy in getattr(m, "fountains", []) for dx in (1, 2))  # the plaque can be read
         if kit.extra.get("grass"):  # every town has tall grass (wild.py gives each plaza a table), and it can be walked to
@@ -114,7 +114,7 @@ def free_rects(free, minw=3, minh=3):
 
 
 def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra=0, south="open", pal="PALETTE_DAY",
-                index=0, cw=3, width=None, grand=None, open_doors=0):
+                index=0, cw=3, width=None, grand=None, open_doors=0, ports=("S", "N")):
     """A town of buildings that stand apart (alpha 3.2, "like the maps of Sinnoh and Unova"): every building is a free standing block of two by two
     on open ground with at least one block of grass between it and the next, its own yard, a doormat of paving in front of the door and a path from
     there to the street.  Layout is in blocks (a block is two by two cells)."""
@@ -163,16 +163,30 @@ def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra
         xo = e + 5 if e + 5 <= W - cw - 2 else e - 5
         xo = max(2, min(W - cw - 2, xo))
     jr = R.randint(9, max(9, H - 8)) if grand == "cathedral" else R.randint(5, H - 8)
+    # ports: the sides the road comes in by and leaves by (turn.HEADINGS).  A square on a bend has a road out to the east or west
     street = set()
-    for y in range(jr + 2, H - 1):
-        for x in range(e, e + cw):
-            street.add((x, y))
+    if "S" in ports:
+        for y in range(jr + 2, H - 1):
+            for x in range(e, e + cw):
+                street.add((x, y))
+    if "N" not in ports and grand != "cathedral":
+        xo = e  # no road at the top: the square band needs no second end
+    if "S" not in ports:
+        e = xo
     for y in range(jr, jr + 2):
         for x in range(min(e, xo), max(e, xo) + cw):
             street.add((x, y))
-    for y in range(gy + 4 if grand == "cathedral" else 0, jr):
-        for x in range(xo, xo + cw):
-            street.add((x, y))
+    if "N" in ports or grand == "cathedral":
+        for y in range(gy + 4 if grand == "cathedral" else 0, jr):
+            for x in range(xo, xo + cw):
+                street.add((x, y))
+    for y in range(jr, jr + cw):
+        if "W" in ports:
+            for x in range(0, min(e, xo) + cw):
+                street.add((x, y))
+        if "E" in ports:
+            for x in range(max(e, xo), W):
+                street.add((x, y))
     if grand == "cathedral":  # the apron in front of the doors, four blocks wide and two deep
         for y in (gy + 4, gy + 5):
             for x in range(gx + 1, gx + 5):
@@ -182,13 +196,15 @@ def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra
     reserved = set()  # blocks no building may stand on (the avenue of honour at the gate)
     # a tree on each side of the bottom stem at the entry row: the trigger row of the scenes at the foot of a plaza (the Crowley flight) spans the stem
     # and has to be unavoidable
-    for x in (e - 1, e + cw):
-        if 1 <= x <= W - 2:
-            m.set(x, H - 2, S["tree"])
-            reserved.add((x, H - 2))
+    pins = [(e - 1, H - 2), (e + cw, H - 2)] if ports[0] == "S" else [(xo - 1, 1), (xo + cw, 1)] if ports[0] == "N" else \
+        [(1 if ports[0] == "W" else W - 2, y) for y in (jr - 1, jr + cw)]
+    for x, y in pins:
+        if 1 <= x <= W - 2 and (x, y) not in street:
+            m.set(x, y, S["tree"])
+            reserved.add((x, y))
     # the south edge: open at the bottom stem, or closed
     doors = {"houses": [], "extra": []}
-    if south == "open":
+    if south == "open" and "S" in ports:
         for x in range(e, e + cw):
             m.set(x, H - 1, R.choice(kit.floor))
     elif south == "gate":  # the way in from the gate hall: a doormat at the foot of the bottom stem, walls either side (builder.start_plaza)
@@ -415,7 +431,14 @@ def build_plaza(g, name, kit, R, *, landmark, music, rift=False, houses=1, extra
     m.npc_cells = cells
     m.a, m.a_out, m.cw = e, xo, cw
     m.street = (e, xo, jr)
+    set_ports(m, ports, {"S": e, "N": xo, "W": jr, "E": jr})
     return m, doors
+
+
+def set_ports(m, ports, at):
+    """ports: (the side the road comes in by, the side it leaves by); at: where along each side the road's three blocks start."""
+    m.ports = {side: at[side] for side in ports}
+    m.entry, m.exit = (ports[0], at[ports[0]]), (ports[1], at[ports[1]])
 
 
 def split_zones(zones):

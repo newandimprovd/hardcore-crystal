@@ -9,41 +9,6 @@ AxiomStreet10_MapScripts:
 AxiomStreet10Pickup:
 	itemball TM_TOXIC
 
-AxiomStreet10Hidden:
-	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_STREET10_HIDDEN
-
-AxiomStreet10Hermit:
-	faceplayer
-	opentext
-	writetext AxiomStreet10HermitText
-	waitbutton
-	callasm HC_WorldTier
-	ifequal 1, .Mid
-	ifequal 2, .Late
-	closetext
-	end
-
-.Mid:
-	writetext AxiomStreet10HermitMid
-	waitbutton
-	closetext
-	end
-
-.Late:
-	writetext AxiomStreet10HermitLate
-	waitbutton
-	closetext
-	end
-
-
-AxiomStreet10HermitText:
-	text "The machines here"
-	line "are polite. They"
-	para "kill you with a"
-	line "smile and a"
-	para "receipt."
-	done
-
 AxiomStreet10PurgFlagScript:
 	setevent EVENT_PURG_OPEN_A3
 	end
@@ -191,32 +156,19 @@ AxiomStreet10_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  2, 19, PURG_THRESHOLD, 5
+	warp_event 20,  2, PURG_THRESHOLD, 5
 
 	def_coord_events
-	coord_event  2, 20, -1, AxiomStreet10PurgFlagScript
+	coord_event 20,  3, -1, AxiomStreet10PurgFlagScript
 
 	def_bg_events
-	bg_event 24, 11, BGEVENT_ITEM, AxiomStreet10Hidden
 
 	def_object_events
-	object_event 29, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet10Pickup, EVENT_GEN_AXIOM_STREET10_PICKUP
-	object_event 26, 13, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet10Hermit, -1
-	object_event  8, 32, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer0, -1
-	object_event 13, 32, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer1, -1
-	object_event 14, 26, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer2, -1
-	object_event 19, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer3, -1
-	object_event 20, 20, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer4, -1
-	object_event 19, 14, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer5, -1
-
-
-AxiomStreet10HermitMid:
-	text_far HC_WE_Axiom_Mid_02
-	text_far HC_WR_Axiom_Mid_hermit_03
-	text_end
-
-AxiomStreet10HermitLate:
-	text_far HC_WE_Axiom_Late_04
-	text_far HC_WR_Axiom_Late_hermit_01
-	text_end
+	object_event 15, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet10Pickup, EVENT_GEN_AXIOM_STREET10_PICKUP
+	object_event  5,  6, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer0, -1
+	object_event  5, 11, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer1, -1
+	object_event 11, 12, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer2, -1
+	object_event 11, 17, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer3, -1
+	object_event 17, 18, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer4, -1
+	object_event 23, 17, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, AxiomStreet10Trainer5, -1
 

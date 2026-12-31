@@ -30,14 +30,12 @@ GrovePlaza1Fountain0:
 
 
 GrovePlaza1Fountain0Text:
-	text "SOAKIALISM"
-	line "FOUNTAIN. Soak"
-	para "plus socialism."
-	line "From each"
-	para "according to"
-	line "ability, to each"
-	para "according to"
-	line "splash."
+	text "COMMUNIPOOL."
+	line "Commune plus pool."
+	para "Everyone's water."
+	line "Do not be seen"
+	para "being thirsty"
+	line "first."
 	done
 
 GrovePlaza1Window0:
@@ -509,26 +507,26 @@ GrovePlaza1_MapEvents:
 
 	def_warp_events
 	warp_event 26, 33, GROVE_GATE, 1
-	warp_event  7, 19, GROVE_POKECENTER1, 1
-	warp_event  3,  7, GROVE_MART1, 1
+	warp_event 21, 15, GROVE_POKECENTER1, 1
+	warp_event 21,  9, GROVE_MART1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 29, BGEVENT_READ, GrovePlaza1Fountain0
-	bg_event 19, 17, BGEVENT_READ, GrovePlaza1Window0
+	bg_event  6, 19, BGEVENT_READ, GrovePlaza1Fountain0
+	bg_event 11, 11, BGEVENT_READ, GrovePlaza1Window0
 
 	def_object_events
-	object_event 14, 22, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1DebateA, -1
-	object_event 15, 22, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1DebateB, -1
-	object_event 16, 21, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Giver, -1
-	object_event  6, 23, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona0, -1
-	object_event 17, 18, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona2, -1
-	object_event 26,  6, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona3, -1
-	object_event 22, 20, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona5, -1
-	object_event 12, 25, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona7, -1
-	object_event  5, 12, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Townie6, -1
-	object_event 31, 14, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Duel, -1
+	object_event  8,  9, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1DebateA, -1
+	object_event  9,  9, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1DebateB, -1
+	object_event 26, 17, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Giver, -1
+	object_event  9, 28, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona0, -1
+	object_event 31, 14, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona2, -1
+	object_event 19, 11, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona3, -1
+	object_event 10, 22, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona5, -1
+	object_event 31, 13, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Persona7, -1
+	object_event 18, 22, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Townie6, -1
+	object_event 26, 13, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza1Duel, -1
 
 
 GrovePlaza1DebateAMid:

@@ -37,12 +37,11 @@ AxiomBendB9Hermit:
 
 
 AxiomBendB9HermitText:
-	text "Form 27-B:"
-	line "'Request to leave"
-	para "Form 27-A'. I"
-	line "filed it. Nobody"
-	para "replied. This is"
-	line "freedom."
+	text "The machines here"
+	line "are polite. They"
+	para "kill you with a"
+	line "smile and a"
+	para "receipt."
 	done
 
 AxiomBendB9_MapEvents:
@@ -56,8 +55,8 @@ AxiomBendB9_MapEvents:
 	bg_event 19, 14, BGEVENT_ITEM, AxiomBendB9Hidden
 
 	def_object_events
-	object_event 20, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB9Pocket0, EVENT_GEN_AXIOM_BEND_B9_POCKET0
-	object_event 19,  8, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
+	object_event 22, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB9Pocket0, EVENT_GEN_AXIOM_BEND_B9_POCKET0
+	object_event 25, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
 
 
 AxiomBendB9HermitMid:

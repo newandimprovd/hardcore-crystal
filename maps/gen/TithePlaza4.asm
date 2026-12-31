@@ -44,11 +44,12 @@ TithePlaza4Fountain0:
 
 
 TithePlaza4Fountain0Text:
-	text "AQUANCE FOUNTAIN."
-	line "Aqua plus finance."
-	para "Liquid assets, as"
-	line "promised in the"
-	para "brochure."
+	text "PENNYWISE"
+	line "FOUNTAIN. Penny"
+	para "plus wise. A coin"
+	line "buys one wish. The"
+	para "wish is taxed at"
+	line "source."
 	done
 
 TithePlaza4Window0:
@@ -806,7 +807,7 @@ TithePlaza4CrowleyBlockScript:
 	end
 
 TithePlaza4CrowleyBlockScriptStep:
-	step_down
+	step_right
 	step_end
 
 TithePlaza4CrowleyBlockScriptText:
@@ -927,44 +928,44 @@ TithePlaza4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 25, TITHE_POKECENTER4, 1
-	warp_event 37, 15, TITHE_MART4, 1
-	warp_event  9, 17, TITHE_BOUTIQUE4, 1
+	warp_event 31, 13, TITHE_POKECENTER4, 1
+	warp_event 13,  7, TITHE_MART4, 1
+	warp_event 15, 25, TITHE_BOUTIQUE4, 1
 
 	def_coord_events
-	coord_event  8, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event  9, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 10, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 11, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 12, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 13, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
-	coord_event 24,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 25,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 26,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 27,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 28,  1, -1, TithePlaza4CrowleyBlockScript
-	coord_event 29,  1, -1, TithePlaza4CrowleyBlockScript
+	coord_event 18, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 19, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 20, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 21, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 22, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event 23, 30, -1, TithePlaza4CrowleyBearerScriptTrigger
+	coord_event  1, 12, -1, TithePlaza4CrowleyBlockScript
+	coord_event  1, 13, -1, TithePlaza4CrowleyBlockScript
+	coord_event  1, 14, -1, TithePlaza4CrowleyBlockScript
+	coord_event  1, 15, -1, TithePlaza4CrowleyBlockScript
+	coord_event  1, 16, -1, TithePlaza4CrowleyBlockScript
+	coord_event  1, 17, -1, TithePlaza4CrowleyBlockScript
 
 	def_bg_events
-	bg_event 18,  9, BGEVENT_READ, TithePlaza4Fountain0
-	bg_event  5, 23, BGEVENT_READ, TithePlaza4Window0
+	bg_event  6, 23, BGEVENT_READ, TithePlaza4Fountain0
+	bg_event 25, 21, BGEVENT_READ, TithePlaza4Window0
 
 	def_object_events
-	object_event 20, 15, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateA, -1
-	object_event 21, 15, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateB, -1
-	object_event 36, 22, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Giver, -1
-	object_event 19, 24, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona1, -1
-	object_event 36, 17, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona2, -1
-	object_event 12, 10, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona3, -1
-	object_event 22, 23, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona5, -1
-	object_event  2, 22, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie5, -1
-	object_event 36, 23, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie6, -1
-	object_event 13, 21, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4MafiaScript, -1
-	object_event 11, 27, SPRITE_HC_CROWLEY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScript, EVENT_NAMED_CROWLEY_PAID
-	object_event 11, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob0, EVENT_NAMED_CROWLEY_PAID
-	object_event 11, 25, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob1, EVENT_NAMED_CROWLEY_PAID
-	object_event 12, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob2, EVENT_NAMED_CROWLEY_PAID
-	object_event  8, 23, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza4Duel, -1
+	object_event 17, 28, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateA, -1
+	object_event 18, 28, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4DebateB, -1
+	object_event  7,  6, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Giver, -1
+	object_event  4, 30, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona1, -1
+	object_event 25, 15, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona2, -1
+	object_event 10, 28, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona3, -1
+	object_event 28, 25, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Persona5, -1
+	object_event 12, 15, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie5, -1
+	object_event 32, 23, SPRITE_HC_PUNK, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4Townie6, -1
+	object_event  8, 17, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4MafiaScript, -1
+	object_event 21, 27, SPRITE_HC_CROWLEY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScript, EVENT_NAMED_CROWLEY_PAID
+	object_event 21, 26, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob0, EVENT_NAMED_CROWLEY_PAID
+	object_event 21, 25, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob1, EVENT_NAMED_CROWLEY_PAID
+	object_event 22, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza4CrowleyBearerScriptMob2, EVENT_NAMED_CROWLEY_PAID
+	object_event 34, 31, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza4Duel, -1
 
 
 TithePlaza4DebateAMid:

@@ -30,10 +30,12 @@ DisBendA7Hermit:
 
 
 DisBendA7HermitText:
-	text "Hell is not other"
-	line "people. It is"
-	para "other people with"
-	line "long memories."
+	text "The walls whisper"
+	line "my name in the"
+	para "voice of everyone"
+	line "I let down. It is"
+	para "a chorus. They"
+	line "harmonise."
 	done
 
 DisBendA7_MapEvents:
@@ -44,11 +46,11 @@ DisBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10, 20, BGEVENT_ITEM, DisBendA7Hidden
+	bg_event 21, 10, BGEVENT_ITEM, DisBendA7Hidden
 
 	def_object_events
-	object_event 15, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA7Pocket0, EVENT_GEN_DIS_BEND_A7_POCKET0
-	object_event  8, 21, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendA7Hermit, -1
+	object_event 20,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA7Pocket0, EVENT_GEN_DIS_BEND_A7_POCKET0
+	object_event 20, 11, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendA7Hermit, -1
 
 
 DisBendA7HermitLate:

@@ -36,12 +36,10 @@ AxiomStreet6PokecenterNpc0Script:
 
 
 AxiomStreet6PokecenterNpc0Text:
-	text "I keep a plant. It"
-	line "has not been"
-	para "assigned a group."
-	line "It is the freest"
-	para "thing in the"
-	line "country."
+	text "The state says"
+	line "nobody is alone. I"
+	para "counted. The state"
+	line "is wrong by one."
 	done
 
 AxiomStreet6Pokecenter_MapEvents:

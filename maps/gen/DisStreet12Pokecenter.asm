@@ -29,11 +29,12 @@ DisStreet12PokecenterNpc0Script:
 
 
 DisStreet12PokecenterNpc0Text:
-	text "My tears freeze on"
-	line "my face. They make"
-	para "a very elegant"
-	line "mask. Some days I"
-	para "wear it to dinner."
+	text "I came to Judecca"
+	line "for the view."
+	para "There is no view."
+	line "Only a very still"
+	para "lake and a man who"
+	line "snores."
 	done
 
 DisStreet12Pokecenter_MapEvents:

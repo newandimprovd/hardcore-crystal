@@ -30,11 +30,10 @@ DisBendB10Hermit:
 
 
 DisBendB10HermitText:
-	text "Everyone here"
-	line "betrayed someone."
-	para "We keep a polite"
-	line "silence. It is the"
-	para "only kind left."
+	text "I have a theory"
+	line "that the fire is"
+	para "only paperwork. It"
+	line "burns the same."
 	done
 
 DisBendB10_MapEvents:
@@ -45,11 +44,11 @@ DisBendB10_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 19, BGEVENT_ITEM, DisBendB10Hidden
+	bg_event 22, 12, BGEVENT_ITEM, DisBendB10Hidden
 
 	def_object_events
-	object_event 12, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB10Pocket0, EVENT_GEN_DIS_BEND_B10_POCKET0
-	object_event  4, 18, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
+	object_event 15, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB10Pocket0, EVENT_GEN_DIS_BEND_B10_POCKET0
+	object_event 23, 13, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisBendB10Hermit, -1
 
 
 DisBendB10HermitLate:

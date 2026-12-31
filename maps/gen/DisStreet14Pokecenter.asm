@@ -29,12 +29,13 @@ DisStreet14PokecenterNpc0Script:
 
 
 DisStreet14PokecenterNpc0Text:
-	text "I came to Judecca"
-	line "for the view."
-	para "There is no view."
-	line "Only a very still"
-	para "lake and a man who"
-	line "snores."
+	text "I am told the"
+	line "Adversary weeps"
+	para "from three faces."
+	line "I have never"
+	para "checked. Weeping"
+	line "is not my"
+	para "department."
 	done
 
 DisStreet14Pokecenter_MapEvents:

@@ -8,6 +8,7 @@ Rules for a layout
   * the edge is trees, a building has a paved way to its door, and nothing is scattered for decoration alone"""
 import random
 
+from . import turn
 from .layout import Slot
 from .model import MapDef
 from .people import plain_npc, sign
@@ -63,18 +64,19 @@ TOWNS = {
         ],
     ),
     # TITHE CITY, the debtors' market.  Up the south road past the queue and the pen, PAWNDORA straight ahead, then left past the
-    # debt board.  The stalls face the lower aisle, the Parish's seized lawns (tall grass) lie behind them, the road goes on north.
+    # debt board: the road turns here and runs out EAST.  The stalls face the lower aisle, the Parish's seized lawns (tall grass)
+    # lie behind them, the counting house closes the north side.
     "TithePlaza2": dict(
         rows=[
-            "TT TT TT TT TT TT TT TT TT TT [= == =] TT TT TT TT TT TT TT TT",
-            "TT TT TT TT TT TT TT TT TT Tw [= == =] Te TT TT TT TT TT TT TT",
-            "TT TT TT TT TT TT TT TT Tw Le [= == =] Lw Te TT TT TT TT TT TT",
-            "TT TT Tw .. Cr cR .. Mr mR .. [= == =] .. hN Hr hR hN .. Te TT",
-            "TT TT Tw .. Cf cF PL Mf mF .. [= == =] .. S0 Hf hF S1 PL Te TT",
-            "TT TT Tw .. == == .. == == .. [= == =] .. .. == == .. .. Te TT",
-            "TT TT Tw ^^ == == ^^ == == ^^ == == == hN hN == == ^^ ^^ Te TT",
-            "TT TT Tw [= == == GV GV == == == == S1 S2 == == == == =] Te TT",
-            "TT TT Tw __ __ __ __ == __ __ __ __ == __ __ == == == __ Te TT",
+            "TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT",
+            "TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT",
+            "TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT",
+            "TT TT Tw .. Cr cR .. Mr mR .. Hr hN hR .. hN Hr hR hN .. Te TT",
+            "TT TT Tw .. Cf cF PL Mf mF .. S1 U0 S2 .. S0 Hf hF S1 PL Te TT",
+            "TT TT Tw .. == == .. == == .. .. == .. .. .. == == .. .. Te TT",
+            "TT TT Tw ^^ == == ^^ == == ^^ ^^ == ^^ hN hN == == ^^ ^^ ^^ ^^",
+            "TT TT Tw [= == == GV GV == == == == == S1 S2 == == == == == ==",
+            "TT TT Tw __ __ __ __ == __ __ __ __ == __ __ == == == __ __ __",
             "TT TT Tw Hr hN Hr hR == Hr hN Hr hR == .. .. [= == =] .. Te TT",
             "TT TT Tw S0 S1 S2 S0 == S2 U1 S0 S1 == .. .. [= == =] fh fh Te",
             "TT TT Tw .. == == == == == == == == == == == [= == =] fl .. Te",
@@ -82,6 +84,7 @@ TOWNS = {
             "TT TT Tw gg gg gg gg gg gg gg gg gg gg fl .. [= == =] TT TT TT",
             "TT TT TT TT TT TT TT TT TT TT TT TT TT TT TT [= == =] TT TT TT",
         ],
+        ports=("S", "E"), road={"S": 15, "E": 6},
         street=(15, 10, 7),
         center=(4, 4), mart=(7, 4), shop=(15, 4),
         grass_cell=(12, 25, 3),
@@ -105,6 +108,7 @@ TOWNS = {
             ((27, 15), "Board", "THE DEBT BOARD. Overdue this week.\n\nTimmy's mom. Two payments left on the plot. Crying at the window costs extra.\n\nNew kid from down south. Owes nothing. Give it a week."),
             ((29, 15), "Payments", "PAYMENTS. Cash, card or organs.\n\nWindow opens when we damn well feel like it."),
             ((12, 14), "Stones", "PRE-OWNED HEADSTONES. Most of the old names are sanded off.\n\nThe one on the end still says <PLAYER>. Probably a different one."),
+            ((23, 9), "Counting", "PARISH COUNTING HOUSE. Closed for counting.\n\nIt has been closed since spring. Something in there is very good at it."),
             ((29, 9), "Display", "In the window sit a wedding ring, a retainer and a fake leg with the price tied to its toe."),
             ((35, 9), "Buying", "WE BUY ANYTHING. Last week it was a man's shadow.\n\nHe wants it back and we want forty."),
             ((36, 22), "Pen", "DEFAULTER ON DISPLAY. Do not feed.\n\nFeeding will be added to his balance."),
@@ -171,7 +175,7 @@ def block_id(kit, token):
     return kit.extra["scn"]["flowers"][key]
 
 
-def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", **_):
+def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", ports=("S", "N"), **_):
     d = TOWNS[name]
     rows = [r.split() for r in d["rows"]]
     W, H = len(rows[0]), len(rows)
@@ -197,6 +201,10 @@ def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", **_):
     m.facades = list(d.get("facades", []))
     e, xo, jr = d["street"]
     m.a, m.a_out, m.cw, m.street = e, xo, 3, d["street"]
+    road = d.get("road", {"S": e, "N": xo})  # where each way in or out has its three blocks
+    assert tuple(ports) == tuple(d.get("ports", ("S", "N"))), f"{name}: laid out for {d.get('ports', ('S', 'N'))}, the road wants {ports}"
+    m.ports = {side: road[side] for side in ports}
+    m.entry, m.exit = (ports[0], road[ports[0]]), (ports[1], road[ports[1]])
     m.grass = sum(t in ("gg", "G1", "G2") for row in rows for t in row)
     m.grass_cell = d["grass_cell"]
     m.fountains, m.districts = [], []
@@ -215,7 +223,7 @@ def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", **_):
     assert not [c for c in stand if c in steps], f"{name}: someone stands in a doorway at {[c for c in stand if c in steps]}"
     # everything has to be reachable on foot from the road out at the top, going round the people who never move
     fixed = {c for c, *_ in npcs}
-    seen = {(2 * d["street"][1] + 2, 0)}
+    seen = {turn.cell_of(*m.exit, 3, W, H)}
     todo = list(seen)
     while todo:
         x, y = todo.pop()
@@ -225,7 +233,7 @@ def build(g, name, kit, *, landmark, music, pal="PALETTE_DAY", **_):
                 todo.append(c)
     need = [(wp.x, wp.y + 1) for k, wp in doors.items() if k in ("center", "mart")] + [(wp.x, wp.y + 1) for wp in doors["houses"]]
     need += list(d["people"]) + [d["grass_cell"][:2]]
-    need += [(2 * d["street"][0] + 2, 2 * H - 1)] if "gate" not in d else []
+    need += [turn.cell_of(*m.entry, 3, W, H)] if "gate" not in d else []
     assert not [c for c in need if c not in seen], f"{name}: cannot walk to {[c for c in need if c not in seen]}"
     mute = [(tag, c) for c, tag, _ in d["signs"] if not ({(c[0], c[1] + 1), (c[0] - 1, c[1]), (c[0] + 1, c[1])} & seen)]
     assert not mute, f"{name}: signs nobody can read {mute}"

@@ -30,10 +30,11 @@ DisBendA14Hermit:
 
 
 DisBendA14HermitText:
-	text "I have a theory"
-	line "that the fire is"
-	para "only paperwork. It"
-	line "burns the same."
+	text "The ice here is"
+	line "very honest. It"
+	para "never melts for"
+	line "anyone. I find it"
+	para "refreshing."
 	done
 
 DisBendA14_MapEvents:

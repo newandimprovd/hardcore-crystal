@@ -52,11 +52,11 @@ GroveBendA12_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 10, 16, BGEVENT_ITEM, GroveBendA12Hidden
+	bg_event 16, 21, BGEVENT_ITEM, GroveBendA12Hidden
 
 	def_object_events
-	object_event 13, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA12Pocket0, EVENT_GEN_GROVE_BEND_A12_POCKET0
-	object_event 12, 15, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA12Hermit, -1
+	object_event 14, 18, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA12Pocket0, EVENT_GEN_GROVE_BEND_A12_POCKET0
+	object_event 15, 19, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA12Hermit, -1
 
 
 GroveBendA12HermitMid:

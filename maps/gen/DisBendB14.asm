@@ -30,11 +30,12 @@ DisBendB14Hermit:
 
 
 DisBendB14HermitText:
-	text "The ice here is"
-	line "very honest. It"
-	para "never melts for"
-	line "anyone. I find it"
-	para "refreshing."
+	text "I am the last"
+	line "honest man down"
+	para "here. Not by"
+	line "choice. I could"
+	para "not find the other"
+	line "kind."
 	done
 
 DisBendB14_MapEvents:

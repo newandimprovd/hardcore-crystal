@@ -37,11 +37,12 @@ AxiomBendA7Hermit:
 
 
 AxiomBendA7HermitText:
-	text "I broke a rule."
-	line "The punishment is"
-	para "to explain it to a"
-	line "form. The form has"
-	para "no field for it."
+	text "The patrol bots"
+	line "like dull people."
+	para "I became dull. It"
+	line "saved my life and"
+	para "ruined my"
+	line "personality."
 	done
 
 AxiomBendA7_MapEvents:
@@ -52,11 +53,11 @@ AxiomBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 15, 23, BGEVENT_ITEM, AxiomBendA7Hidden
+	bg_event  4, 13, BGEVENT_ITEM, AxiomBendA7Hidden
 
 	def_object_events
-	object_event 11, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA7Pocket0, EVENT_GEN_AXIOM_BEND_A7_POCKET0
-	object_event 13, 14, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
+	object_event 13,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA7Pocket0, EVENT_GEN_AXIOM_BEND_A7_POCKET0
+	object_event 13, 11, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
 
 
 AxiomBendA7HermitMid:

@@ -6,31 +6,6 @@ DisPlaza4_MapScripts:
 
 	def_callbacks
 
-DisPlaza4Fountain0:
-	opentext
-	writetext DisPlaza4Fountain0Text
-	waitbutton
-	callasm HC_WorldTier
-	ifequal 2, .Late
-	closetext
-	end
-
-.Late:
-	writetext DisPlaza4Fountain0Late
-	waitbutton
-	closetext
-	end
-
-
-DisPlaza4Fountain0Text:
-	text "BRIMSTONY BROOK."
-	line "Brimstone plus"
-	para "stony brook. It"
-	line "does not babble."
-	para "It screams"
-	line "politely."
-	done
-
 DisPlaza4Window0:
 	opentext
 	writetext DisPlaza4Window0Text
@@ -414,27 +389,26 @@ DisPlaza4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  9,  7, DIS_POKECENTER4, 1
-	warp_event 19,  9, DIS_MART4, 1
-	warp_event 25, 13, DIS_BOUTIQUE4, 1
+	warp_event 27,  7, DIS_POKECENTER4, 1
+	warp_event  5,  9, DIS_MART4, 1
+	warp_event 13, 23, DIS_BOUTIQUE4, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 32, 21, BGEVENT_READ, DisPlaza4Fountain0
-	bg_event 13, 21, BGEVENT_READ, DisPlaza4Window0
+	bg_event 29, 25, BGEVENT_READ, DisPlaza4Window0
 
 	def_object_events
-	object_event 29, 25, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza4DebateA, -1
-	object_event 30, 25, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4DebateB, -1
-	object_event 23, 27, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza4Giver, -1
-	object_event 13, 12, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona1, -1
-	object_event 24, 20, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona2, -1
-	object_event 28, 15, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona3, -1
-	object_event 33, 15, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona5, -1
-	object_event  8, 11, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Townie5, -1
-	object_event 11, 11, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza4Townie6, -1
-	object_event 31,  6, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza4Duel, -1
+	object_event 24, 28, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza4DebateA, -1
+	object_event 25, 28, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4DebateB, -1
+	object_event 16,  9, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza4Giver, -1
+	object_event  8, 10, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona1, -1
+	object_event 20, 10, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona2, -1
+	object_event 34, 28, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona3, -1
+	object_event  2,  8, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Persona5, -1
+	object_event 27, 12, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPlaza4Townie5, -1
+	object_event 30, 19, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPlaza4Townie6, -1
+	object_event 35, 26, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPlaza4Duel, -1
 
 
 DisPlaza4DebateALate:
@@ -493,12 +467,7 @@ DisPlaza4DuelAfterLate:
 	text_end
 
 
-DisPlaza4Fountain0Late:
-	text_far HC_WS_Dis_Late_01
-	text_end
-
-
 DisPlaza4Window0Late:
-	text_far HC_WS_Dis_Late_00
+	text_far HC_WS_Dis_Late_01
 	text_end
 

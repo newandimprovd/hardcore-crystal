@@ -36,13 +36,10 @@ AxiomStreet9PokecenterNpc0Script:
 
 
 AxiomStreet9PokecenterNpc0Text:
-	text "A drone asked me"
-	line "for my purpose. I"
-	para "said bush. It"
-	line "logged me as"
-	para "flora. I am a"
-	line "protected species"
-	para "now."
+	text "Love is a clerical"
+	line "error. Mine has"
+	para "been pending for"
+	line "fifteen years."
 	done
 
 AxiomStreet9Pokecenter_MapEvents:

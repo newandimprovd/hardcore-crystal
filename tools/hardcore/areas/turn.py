@@ -207,3 +207,58 @@ def join(lower, upper):
     off = pl - pu
     lower.connect(CONN[sl], upper, off)
     upper.connect(CONN[su], lower, -off)
+
+
+# ------------------------------------------------------------------------------------------------------------- headings
+# The way the road runs between one square and the next, six stretches to an area (31 December 2026: "all the screens still go
+# South to North.  The map is not bending between areas").  A stretch is drawn heading north and then swung round as one piece, so
+# its jogs stay across it, and the squares at its two ends get their roads on the sides that face it.  Two neighbours must never be
+# opposite, or a square would be entered and left by the same side.  Tithe starts north: its first square and street are hand laid.
+HEADINGS = {"Tithe": "NENWWN", "Grove": "EENWWN", "Axiom": "WNEENW", "Lotus": "NEESEN", "Dis": "NWWSWN"}
+QUARTERS = {"N": 0, "E": 1, "S": 2, "W": 3}
+INWARD = {"S": "UP", "N": "DOWN", "W": "RIGHT", "E": "LEFT"}  # facing into a map from that side
+OPP_FACE = {"UP": "DOWN", "DOWN": "UP", "LEFT": "RIGHT", "RIGHT": "LEFT"}
+
+
+def heading(tag, i):
+    h = HEADINGS.get(tag, "NNNNNN")
+    assert all(OPP[a] != b for a, b in zip(h, h[1:])), (tag, "a stretch doubles back")
+    return h[i] if i < len(h) else "N"
+
+
+class Start:
+    """Stands in for the square a stretch leaves from while the stretch is still drawn heading north."""
+    name = "start"
+
+    def __init__(self, a):
+        self.a = self.a_out = a
+
+    def connect(self, *args):
+        pass
+
+
+def swing(chain, kit, way):
+    """chain: [(map, trainer slots)] of one stretch, drawn heading north and already joined.  Turns every map so that the stretch
+    heads `way` and joins them again."""
+    k = QUARTERS[way]
+    for m, slots in chain:
+        m.connections.clear()
+        if not hasattr(m, "entry"):
+            m.entry, m.exit = ("S", m.a), ("N", m.a_out)
+        if k:
+            rotate(m, slots, kit, k, random.Random("swing:" + m.name))
+    for (a, _), (b, _) in zip(chain, chain[1:]):
+        join(a, b)
+
+
+def port_cells(m, side, depth):
+    """The cells across the road of a square that leaves it on `side`, `depth` cells in from that edge."""
+    pos = m.ports[side]
+    across = range(2 * pos, 2 * (pos + m.cw))
+    if side == "S":
+        return [(x, 2 * m.h - 1 - depth) for x in across]
+    if side == "N":
+        return [(x, depth) for x in across]
+    if side == "W":
+        return [(depth, y) for y in across]
+    return [(2 * m.w - 1 - depth, y) for y in across]

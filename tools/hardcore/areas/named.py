@@ -15,7 +15,7 @@ from . import named_text as N
 from .flags import flag_once
 from .layout import FACE
 from .party import make_party
-from . import utility_lines
+from . import turn, utility_lines
 from .text import Text
 
 AREA_OF = {"Tithe": "AREA1", "Grove": "AREA2", "Axiom": "AREA3", "Lotus": "AREA4", "Dis": "AREA5"}
@@ -134,7 +134,7 @@ def duel_script(w, m, key, label, cls, tid, item, texts, *, wait=None, gate=None
     return paid
 
 
-def forced_duel_script(w, m, key, label, cls, tid, item, texts, const, *, who=""):
+def forced_duel_script(w, m, key, label, cls, tid, item, texts, const, *, who="", face="DOWN", aside="RIGHT"):
     """A bearer who stands in the street and does not let the player pass: stepping on one of the trigger cells starts the talk at once,
     there is no question and no way to refuse.  The talk script (the same flow, after faceplayer) serves for later visits.  After the
     prize he steps out of the lane."""
@@ -142,7 +142,7 @@ def forced_duel_script(w, m, key, label, cls, tid, item, texts, const, *, who=""
     paid = w.flag(f"EVENT_NAMED_{key}_PAID")
     lf = flag_once(w, f"EVENT_LORE_{key}")
     flow = f"{label}Flow"
-    s = [f"{label}Trigger:", f"\tcheckevent {done}", "\tiftrue .Done", f"\tturnobject {const}, DOWN",
+    s = [f"{label}Trigger:", f"\tcheckevent {done}", "\tiftrue .Done", f"\tturnobject {const}, {face}",
          f"\tshowemote EMOTE_SHOCK, {const}, 15", f"\tsjump {flow}", ".Done:", "\tend", "",
          f"{label}:", "\tfaceplayer", f"{flow}:", "\topentext", f"\tcheckevent {done}", "\tiftrue .Beaten", f"\tsetevent {lf}",
          f"\twritetext {label}SeenText", "\twaitbutton", "\tclosetext", f"\twinlosstext {label}BeatenText, 0",
@@ -154,7 +154,7 @@ def forced_duel_script(w, m, key, label, cls, tid, item, texts, const, *, who=""
          ".NoRoom:", f"\twritetext {label}NoRoomText", "\twaitbutton", "\tclosetext", "\tend", ""]
     later, more_texts = later_block(w, key, label, texts)
     s += later  # the local labels of the flow must all come before the next global label
-    s += [f"{label}Aside:", "\tstep RIGHT", "\tstep RIGHT", "\tstep RIGHT", "\tstep_end"]
+    s += [f"{label}Aside:"] + [f"\tstep {aside}"] * 3 + ["\tstep_end"]
     m.scripts.append("\n".join(s) + "\n")
     t = texts
     m.scripts.append(Text(t["seen"]).emit(f"{label}SeenText"))
@@ -167,31 +167,30 @@ def forced_duel_script(w, m, key, label, cls, tid, item, texts, const, *, who=""
 
 
 def block_exit(m, key, paid, hint):
-    """A trigger across the exit of the plaza (the top end of the street): until the prize is in the bag the player is sent back one step."""
-    e, xo, jr = m.street
+    """A trigger across the road out of the square: until the prize is in the bag the player is sent back one step."""
+    side = m.exit[0]
+    back = turn.INWARD[side].lower()
     label = f"{m.name}{key.title()}BlockScript"
     m.scripts.append(
         f"{label}:\n\tcheckevent {paid}\n\tiftrue .Pass\n\topentext\n\twritetext {label}Text\n\twaitbutton\n\tclosetext\n"
-        f"\tapplymovement PLAYER, {label}Step\n.Pass:\n\tend\n\n{label}Step:\n\tstep_down\n\tstep_end\n")
+        f"\tapplymovement PLAYER, {label}Step\n.Pass:\n\tend\n\n{label}Step:\n\tstep_{back}\n\tstep_end\n")
     m.scripts.append(Text(hint).emit(f"{label}Text"))
-    for x in range(2 * xo, 2 * (xo + m.cw)):
-        m.coords.append((x, 1, -1, label))
+    for x, y in turn.port_cells(m, side, 1):
+        m.coords.append((x, y, -1, label))
 
 
 def flight_lane(m):
-    """The start cell of a man who runs down the street towards the player (Crowley fleeing the playground at the head of the plaza).
+    """The start cell of a man who runs down the road towards the player (Crowley fleeing the playground at the far end of the square).
     The engine only keeps the objects that are inside the screen and one cell around it (an object outside is neither loaded nor moved by
-    a script), so the flight has to start inside that window: the trigger row is the entry row of the plaza (2 * (h - 2)), the player
-    stands on it when the scene starts, and the window reaches five rows up.  The man starts three rows above the trigger row, the
-    followers right behind him (two in his column, one beside the last), and he runs two steps down.  The lane is a column of the street
-    stem that no object stands on."""
-    e, xo, jr = m.street
-    y0 = 2 * (m.h - 4)
+    a script), so the flight has to start inside that window: the trigger row is three cells in from the side the player arrives by, the
+    player stands on it when the scene starts, and the man starts three cells further on, the followers right behind him (two in his
+    column, one beside the last).  He runs two steps at the player.  The lane is a line of the road that no object stands on."""
+    side = m.entry[0]
     taken = {(o["x"], o["y"]) for o in m.objects}
-    for dx in (0, 1, -1, 2, -2):
-        x = 2 * e + m.cw + dx
-        if all((x, y) not in taken for y in range(y0 - 1, y0 + 4)) and (x + 1, y0 - 1) not in taken:
-            return x, y0 + 1
+    rows = {d: turn.port_cells(m, side, d) for d in range(4, 9)}
+    for i in (m.cw, m.cw + 1, m.cw - 1, m.cw + 2, m.cw - 2):
+        if all(rows[d][i] not in taken for d in rows) and rows[8][i + 1] not in taken:
+            return rows[6][i]
     raise AssertionError(f"{m.name}: no free lane for the flight")
 
 
@@ -207,18 +206,23 @@ def flight_duel(w, g, m, d, label, tid, x, y):
     ran = w.flag(f"EVENT_NAMED_{key}_RAN")
     lf = flag_once(w, f"EVENT_LORE_{key}")
     const = name_object(m, len(m.objects) + 1, f"RUNNER_{key}")
-    m.obj(x, y, f"SPRITE_HC_{d['sprite']}", FACE["DOWN"], label, pal=f"PAL_NPC_{d['pal']}", flag=paid)
+    side = m.entry[0]
+    toward = turn.OPP_FACE[turn.INWARD[side]]  # he runs at the player, who has just come in
+    m.obj(x, y, f"SPRITE_HC_{d['sprite']}", FACE[toward], label, pal=f"PAL_NPC_{d['pal']}", flag=paid)
     mob = [("SPRITE_HC_SUIT", "PAL_NPC_BROWN"), ("SPRITE_HC_HOODIE", "PAL_NPC_GREEN"), ("SPRITE_HC_COP", "PAL_NPC_BLUE")]
     cs = []
     for i, (sp, pal) in enumerate(mob):
         cs.append(name_object(m, len(m.objects) + 1, f"MOB_{key}_{i}"))
-        m.obj(x + (i == 2), y - 1 - min(i, 1), sp, FACE["DOWN"], f"{label}Mob{i}", pal=pal, flag=paid)
+        back = 1 + min(i, 1)  # further from the player than the man, and the third one beside the second
+        across = (i == 2)
+        dx, dy = {"UP": (across, back), "DOWN": (across, -back), "LEFT": (back, across), "RIGHT": (-back, across)}[toward]
+        m.obj(x + dx, y + dy, sp, FACE[toward], f"{label}Mob{i}", pal=pal, flag=paid)
         m.scripts.append(f"{label}Mob{i}:\n\tjumptextfaceplayer {label}Mob{i}Text\n")
         m.scripts.append(Text(N.CROWLEY_FLIGHT[i]).emit(f"{label}Mob{i}Text"))
     flow = f"{label}Flow"
-    down3 = ["\tstep DOWN"] * 2
+    down3 = [f"\tstep {toward}"] * 2
     s = [f"{label}Trigger:", f"\tcheckevent {ran}", "\tiftrue .Done", f"\tsetevent {ran}",
-         f"\tapplymovement {const}, {label}Run", f"\tturnobject {const}, DOWN", f"\tshowemote EMOTE_SHOCK, {const}, 15"]
+         f"\tapplymovement {const}, {label}Run", f"\tturnobject {const}, {toward}", f"\tshowemote EMOTE_SHOCK, {const}, 15"]
     s += [f"\tapplymovement {c}, {label}Chase" for c in cs]
     s += ["\topentext", f"\twritetext {label}MobText", "\twaitbutton", "\tclosetext", f"\tsjump {flow}", ".Done:", "\tend", "",
           f"{label}:", "\tfaceplayer", f"{flow}:", "\topentext", f"\tcheckevent {done}", "\tiftrue .Beaten", f"\tsetevent {lf}",
@@ -230,7 +234,7 @@ def flight_duel(w, g, m, d, label, tid, x, y):
     s += [f"\tdisappear {c}" for c in cs]
     s += ["\twaitsfx", "\tend", "", ".After:", f"\twritetext {label}AfterText", "\twaitbutton", "\tclosetext", "\tend", "",
           ".NoRoom:", f"\twritetext {label}NoRoomText", "\twaitbutton", "\tclosetext", "\tend", "",
-          f"{label}Run:"] + ["\tbig_step DOWN"] * 2 + ["\tstep_end", "", f"{label}Chase:"] + down3 + ["\tstep_end"]
+          f"{label}Run:"] + [f"\tbig_step {toward}"] * 2 + ["\tstep_end", "", f"{label}Chase:"] + down3 + ["\tstep_end"]
     m.scripts.append("\n".join(s) + "\n")
     t = d["text"]
     m.scripts.append(Text(t["seen"]).emit(f"{label}SeenText"))
@@ -239,9 +243,8 @@ def flight_duel(w, g, m, d, label, tid, x, y):
     m.scripts.append(Text(t["after"]).emit(f"{label}AfterText"))
     m.scripts.append(Text(utility_lines.line(m, "room")).emit(f"{label}NoRoomText"))
     m.scripts.append(Text("\n\n".join(N.CROWLEY_FLIGHT)).emit(f"{label}MobText"))
-    e, xo, jr = m.street
-    for tx in range(2 * e, 2 * (e + m.cw)):
-        m.coords.append((tx, 2 * (m.h - 2), -1, f"{label}Trigger"))
+    for tx, ty in turn.port_cells(m, side, 3):
+        m.coords.append((tx, ty, -1, f"{label}Trigger"))
     return paid
 
 
@@ -274,14 +277,16 @@ def add_duel(w, g, d, roster, m=None):
         # the bearer stands in the lane of the street at the top of the plaza.  The street is entered from the two-cell corridor that runs along
         # the foot of the buildings: the trigger row is the corridor cell right below the street mouth (one cell below the bearer), and the
         # row can not be walked around because the street is only reachable through it
-        e, xo, jr = m.street
-        x, y = 2 * xo + 2, 3
+        out = m.exit[0]
+        x, y = turn.port_cells(m, out, 3)[2]
         assert (x, y) not in {(o["x"], o["y"]) for o in m.objects}, f"{m.name}: {d['key']} spot taken"
         const = name_object(m, len(m.objects) + 1, f"BEARER_{d['key']}")
-        paid = forced_duel_script(w, m, d["key"], label, d["cls"], tid, d["item"], d["text"], const, who=d["name"])
-        m.obj(x, y, f"SPRITE_HC_{d['sprite']}", FACE["DOWN"], label, pal=f"PAL_NPC_{d['pal']}")
-        for tx in range(2 * xo, 2 * (xo + m.cw)):
-            m.coords.append((tx, 4, -1, f"{label}Trigger"))
+        face = turn.INWARD[out]  # he faces back into the square
+        paid = forced_duel_script(w, m, d["key"], label, d["cls"], tid, d["item"], d["text"], const, who=d["name"],
+                                  face=face, aside="RIGHT" if out in "NS" else "DOWN")
+        m.obj(x, y, f"SPRITE_HC_{d['sprite']}", FACE[face], label, pal=f"PAL_NPC_{d['pal']}")
+        for tx, ty in turn.port_cells(m, out, 4):
+            m.coords.append((tx, ty, -1, f"{label}Trigger"))
     elif d.get("flight"):
         paid = flight_duel(w, g, m, d, label, tid, x, y)
     else:
@@ -347,19 +352,13 @@ def rival_duel(w, m, key, cls, level, size, rng, roster, texts, spot, trigger, *
 
 
 def plaza_rival(w, g, plaza_name, key, cls, level, size, rng, roster, texts, find, add_sprite):
-    """The rival in the bottom stem of the plaza, a row of triggers four cells below him across the whole street."""
+    """The rival on the road the player comes in by, a row of triggers four cells in front of him across the whole road."""
     m = find(g, plaza_name)
-    e, xo, jr = m.street
-    H = m.h
-    x0 = 2 * e + m.cw
+    side = m.entry[0]
     taken = {(o["x"], o["y"]) for o in m.objects}
-    y0 = 2 * (H - 4)
-    for dx in (0, 1, -1, 2):
-        if (x0 + dx, y0) not in taken:
-            x0 += dx
-            break
-    else:
-        raise AssertionError(f"{m.name}: no free cell for the rival")
-    trig = [(x, 2 * (H - 2)) for x in range(2 * e, 2 * (e + m.cw))]
+    row = turn.port_cells(m, side, 7)
+    spot = next((row[i] for i in (m.cw, m.cw + 1, m.cw - 1, m.cw + 2) if row[i] not in taken), None)
+    assert spot, f"{m.name}: no free cell for the rival"
     add_sprite(g, "SPRITE_RIVAL")
-    return rival_duel(w, m, key, cls, level, size, rng, roster, texts, (x0, y0), trig)
+    return rival_duel(w, m, key, cls, level, size, rng, roster, texts, spot, turn.port_cells(m, side, 3),
+                      face=turn.OPP_FACE[turn.INWARD[side]])

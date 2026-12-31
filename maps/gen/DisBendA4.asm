@@ -46,11 +46,11 @@ DisBendA4_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 13, BGEVENT_ITEM, DisBendA4Hidden
+	bg_event 15,  8, BGEVENT_ITEM, DisBendA4Hidden
 
 	def_object_events
-	object_event 18, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA4Pocket0, EVENT_GEN_DIS_BEND_A4_POCKET0
-	object_event 18, 13, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisBendA4Hermit, -1
+	object_event 19,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA4Pocket0, EVENT_GEN_DIS_BEND_A4_POCKET0
+	object_event 15,  9, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisBendA4Hermit, -1
 
 
 DisBendA4HermitLate:

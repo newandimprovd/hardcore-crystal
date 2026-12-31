@@ -7,7 +7,7 @@ GroveBendA5_MapScripts:
 	def_callbacks
 
 GroveBendA5Pocket0:
-	itemball ICE_HEAL
+	itemball BURN_HEAL
 
 GroveBendA5Hidden:
 	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A5_HIDDEN
@@ -53,11 +53,11 @@ GroveBendA5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  6, 18, BGEVENT_ITEM, GroveBendA5Hidden
+	bg_event  9,  8, BGEVENT_ITEM, GroveBendA5Hidden
 
 	def_object_events
-	object_event  4, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA5Pocket0, EVENT_GEN_GROVE_BEND_A5_POCKET0
-	object_event  7, 22, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveBendA5Hermit, -1
+	object_event  4,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA5Pocket0, EVENT_GEN_GROVE_BEND_A5_POCKET0
+	object_event  5,  2, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveBendA5Hermit, -1
 
 
 GroveBendA5HermitMid:

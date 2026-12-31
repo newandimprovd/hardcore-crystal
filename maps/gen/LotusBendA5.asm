@@ -10,7 +10,7 @@ LotusBendA5Pocket0:
 	itemball MAX_ETHER
 
 LotusBendA5Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_LOTUS_BEND_A5_HIDDEN
+	hiddenitem MAX_ETHER, EVENT_GEN_LOTUS_BEND_A5_HIDDEN
 
 LotusBendA5Hermit:
 	faceplayer
@@ -52,11 +52,11 @@ LotusBendA5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 14, BGEVENT_ITEM, LotusBendA5Hidden
+	bg_event  5, 26, BGEVENT_ITEM, LotusBendA5Hidden
 
 	def_object_events
-	object_event 10, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA5Pocket0, EVENT_GEN_LOTUS_BEND_A5_POCKET0
-	object_event  4, 16, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
+	object_event 11, 26, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA5Pocket0, EVENT_GEN_LOTUS_BEND_A5_POCKET0
+	object_event  4, 22, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusBendA5Hermit, -1
 
 
 LotusBendA5HermitMid:

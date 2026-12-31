@@ -52,11 +52,11 @@ TitheBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 22,  8, BGEVENT_ITEM, TitheBendB9Hidden
+	bg_event  8,  5, BGEVENT_ITEM, TitheBendB9Hidden
 
 	def_object_events
-	object_event 18, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB9Pocket0, EVENT_GEN_TITHE_BEND_B9_POCKET0
-	object_event 17, 10, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
+	object_event 10,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendB9Pocket0, EVENT_GEN_TITHE_BEND_B9_POCKET0
+	object_event 10, 10, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheBendB9Hermit, -1
 
 
 TitheBendB9HermitMid:

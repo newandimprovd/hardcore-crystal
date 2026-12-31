@@ -30,11 +30,11 @@ GrovePlaza4Fountain0:
 
 
 GrovePlaza4Fountain0Text:
-	text "SHAREWATER. Share"
-	line "plus water. Please"
-	para "stop looking at it"
-	line "as yours. It looks"
-	para "back."
+	text "WELLFAIR FOUNTAIN."
+	line "Well plus welfare."
+	para "The water is free."
+	line "Wishing costs your"
+	para "whole weekend."
 	done
 
 GrovePlaza4Window0:
@@ -677,7 +677,7 @@ GrovePlaza4Steiner2BlockScript:
 	end
 
 GrovePlaza4Steiner2BlockScriptStep:
-	step_down
+	step_right
 	step_end
 
 GrovePlaza4Steiner2BlockScriptText:
@@ -793,35 +793,35 @@ GrovePlaza4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  7, 13, GROVE_POKECENTER4, 1
-	warp_event 15, 25, GROVE_MART4, 1
-	warp_event 23, 17, GROVE_BOUTIQUE4, 1
+	warp_event 15, 17, GROVE_POKECENTER4, 1
+	warp_event  5, 11, GROVE_MART4, 1
+	warp_event 23, 15, GROVE_BOUTIQUE4, 1
 
 	def_coord_events
-	coord_event 14,  1, -1, GrovePlaza4Steiner2BlockScript
-	coord_event 15,  1, -1, GrovePlaza4Steiner2BlockScript
-	coord_event 16,  1, -1, GrovePlaza4Steiner2BlockScript
-	coord_event 17,  1, -1, GrovePlaza4Steiner2BlockScript
-	coord_event 18,  1, -1, GrovePlaza4Steiner2BlockScript
-	coord_event 19,  1, -1, GrovePlaza4Steiner2BlockScript
+	coord_event  1, 16, -1, GrovePlaza4Steiner2BlockScript
+	coord_event  1, 17, -1, GrovePlaza4Steiner2BlockScript
+	coord_event  1, 18, -1, GrovePlaza4Steiner2BlockScript
+	coord_event  1, 19, -1, GrovePlaza4Steiner2BlockScript
+	coord_event  1, 20, -1, GrovePlaza4Steiner2BlockScript
+	coord_event  1, 21, -1, GrovePlaza4Steiner2BlockScript
 
 	def_bg_events
 	bg_event 34, 15, BGEVENT_READ, GrovePlaza4Fountain0
-	bg_event 25,  9, BGEVENT_READ, GrovePlaza4Window0
+	bg_event 11, 23, BGEVENT_READ, GrovePlaza4Window0
 
 	def_object_events
-	object_event 11, 29, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateA, -1
-	object_event 12, 29, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateB, -1
-	object_event 13, 15, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Giver, -1
-	object_event  5, 22, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona1, -1
-	object_event 19, 30, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona2, -1
-	object_event 11, 24, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona3, -1
-	object_event 11, 16, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona5, -1
-	object_event 11, 28, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie5, -1
-	object_event 32, 17, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie6, -1
-	object_event 33,  9, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4SatoshiScript, -1
-	object_event 24, 24, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Steiner2BearerScript, -1
-	object_event  2, 26, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Duel, -1
+	object_event 16, 11, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateA, -1
+	object_event 17, 11, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4DebateB, -1
+	object_event  6, 17, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Giver, -1
+	object_event  5, 15, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona1, -1
+	object_event 13, 26, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona2, -1
+	object_event 17, 29, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona3, -1
+	object_event 28, 19, SPRITE_HC_BATHER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Persona5, -1
+	object_event 11, 17, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie5, -1
+	object_event 35, 19, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Townie6, -1
+	object_event 29, 19, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4SatoshiScript, -1
+	object_event 32,  6, SPRITE_HC_STEINER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Steiner2BearerScript, -1
+	object_event 10, 15, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePlaza4Duel, -1
 
 
 GrovePlaza4DebateAMid:
