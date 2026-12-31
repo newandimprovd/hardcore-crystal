@@ -36,11 +36,13 @@ AxiomStreet5PokecenterNpc0Script:
 
 
 AxiomStreet5PokecenterNpc0Text:
-	text "I read a banned"
-	line "book once. It was"
-	para "about a garden. I"
-	line "am planting its"
-	para "sequel."
+	text "I am a human"
+	line "hiding in a glade."
+	para "The drones assume"
+	line "I am a bush. It is"
+	para "the nicest thing"
+	line "the state has done"
+	para "for me."
 	done
 
 AxiomStreet5Pokecenter_MapEvents:

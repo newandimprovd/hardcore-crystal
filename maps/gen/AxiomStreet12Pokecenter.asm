@@ -36,11 +36,12 @@ AxiomStreet12PokecenterNpc0Script:
 
 
 AxiomStreet12PokecenterNpc0Text:
-	text "This glade is not"
-	line "on the map. I am"
-	para "not on the map. We"
-	line "are a perfect"
-	para "couple."
+	text "Do not tell them"
+	line "where I am. They"
+	para "will say they"
+	line "already know. It"
+	para "is a bluff."
+	line "Probably."
 	done
 
 AxiomStreet12Pokecenter_MapEvents:

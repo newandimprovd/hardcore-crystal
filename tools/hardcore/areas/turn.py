@@ -214,7 +214,7 @@ def join(lower, upper):
 # South to North.  The map is not bending between areas").  A stretch is drawn heading north and then swung round as one piece, so
 # its jogs stay across it, and the squares at its two ends get their roads on the sides that face it.  Two neighbours must never be
 # opposite, or a square would be entered and left by the same side.  Tithe starts north: its first square and street are hand laid.
-HEADINGS = {"Tithe": "NENWWN", "Grove": "EENWWN", "Axiom": "WNEENW", "Lotus": "NEESEN", "Dis": "NWWSWN"}
+HEADINGS = {"Tithe": "NENESW", "Grove": "ESSWNW", "Axiom": "NWSWSE", "Lotus": "ENWWSW", "Dis": "NESSWN"}
 QUARTERS = {"N": 0, "E": 1, "S": 2, "W": 3}
 INWARD = {"S": "UP", "N": "DOWN", "W": "RIGHT", "E": "LEFT"}  # facing into a map from that side
 OPP_FACE = {"UP": "DOWN", "DOWN": "UP", "LEFT": "RIGHT", "RIGHT": "LEFT"}

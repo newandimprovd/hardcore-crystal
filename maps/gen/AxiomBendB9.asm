@@ -37,11 +37,10 @@ AxiomBendB9Hermit:
 
 
 AxiomBendB9HermitText:
-	text "The machines here"
-	line "are polite. They"
-	para "kill you with a"
-	line "smile and a"
-	para "receipt."
+	text "Love is a clerical"
+	line "error. Mine has"
+	para "been pending for"
+	line "fifteen years."
 	done
 
 AxiomBendB9_MapEvents:
@@ -52,11 +51,11 @@ AxiomBendB9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 19, 14, BGEVENT_ITEM, AxiomBendB9Hidden
+	bg_event 14,  8, BGEVENT_ITEM, AxiomBendB9Hidden
 
 	def_object_events
-	object_event 22, 17, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB9Pocket0, EVENT_GEN_AXIOM_BEND_B9_POCKET0
-	object_event 25, 14, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
+	object_event 13,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB9Pocket0, EVENT_GEN_AXIOM_BEND_B9_POCKET0
+	object_event  8,  8, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB9Hermit, -1
 
 
 AxiomBendB9HermitMid:

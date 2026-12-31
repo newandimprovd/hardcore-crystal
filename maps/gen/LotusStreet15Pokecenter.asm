@@ -36,12 +36,11 @@ LotusStreet15PokecenterNpc0Script:
 
 
 LotusStreet15PokecenterNpc0Text:
-	text "Every crime here"
-	line "is paid in"
-	para "advance. It makes"
-	line "the weather"
-	para "pleasant and the"
-	line "murders polite."
+	text "I've been lying on"
+	line "this beach for"
+	para "eleven years. The"
+	line "tide has asked me"
+	para "to move twice."
 	done
 
 LotusStreet15Pokecenter_MapEvents:

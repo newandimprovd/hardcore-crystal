@@ -557,33 +557,33 @@ AxiomPlaza2_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 19, 23, AXIOM_POKECENTER2, 1
-	warp_event  7, 23, AXIOM_MART2, 1
-	warp_event  3, 13, AXIOM_BOUTIQUE2, 1
+	warp_event 31,  7, AXIOM_POKECENTER2, 1
+	warp_event 33, 25, AXIOM_MART2, 1
+	warp_event  9,  7, AXIOM_BOUTIQUE2, 1
 
 	def_coord_events
-	coord_event 38, 10, -1, AxiomPlaza2Rival3RivalScript
-	coord_event 38, 11, -1, AxiomPlaza2Rival3RivalScript
-	coord_event 38, 12, -1, AxiomPlaza2Rival3RivalScript
-	coord_event 38, 13, -1, AxiomPlaza2Rival3RivalScript
-	coord_event 38, 14, -1, AxiomPlaza2Rival3RivalScript
-	coord_event 38, 15, -1, AxiomPlaza2Rival3RivalScript
+	coord_event 24, 28, -1, AxiomPlaza2Rival3RivalScript
+	coord_event 25, 28, -1, AxiomPlaza2Rival3RivalScript
+	coord_event 26, 28, -1, AxiomPlaza2Rival3RivalScript
+	coord_event 27, 28, -1, AxiomPlaza2Rival3RivalScript
+	coord_event 28, 28, -1, AxiomPlaza2Rival3RivalScript
+	coord_event 29, 28, -1, AxiomPlaza2Rival3RivalScript
 
 	def_bg_events
-	bg_event 19,  9, BGEVENT_READ, AxiomPlaza2Window0
+	bg_event 19, 19, BGEVENT_READ, AxiomPlaza2Window0
 
 	def_object_events
-	object_event 33, 12, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateA, -1
-	object_event 34, 12, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateB, -1
-	object_event  9, 26, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Giver, -1
-	object_event 32, 14, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona1, -1
-	object_event 39, 11, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona2, -1
-	object_event 29, 24, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona4, -1
-	object_event  5, 17, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona6, -1
-	object_event 35, 10, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie5, -1
-	object_event 19, 29, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie6, -1
-	object_event 34, 13, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Rival3RivalScript, EVENT_NAMED_RIVAL3_DONE
-	object_event 26, 13, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Duel, -1
+	object_event 21, 14, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateA, -1
+	object_event 22, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2DebateB, -1
+	object_event 17, 11, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Giver, -1
+	object_event 18,  8, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona1, -1
+	object_event 34, 28, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona2, -1
+	object_event 30, 23, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona4, -1
+	object_event  9, 11, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Persona6, -1
+	object_event 26, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie5, -1
+	object_event 18, 13, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Townie6, -1
+	object_event 27, 24, SPRITE_RIVAL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Rival3RivalScript, EVENT_NAMED_RIVAL3_DONE
+	object_event 13, 12, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza2Duel, -1
 
 
 AxiomPlaza2DebateAMid:

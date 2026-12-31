@@ -7,10 +7,10 @@ TitheBendA9_MapScripts:
 	def_callbacks
 
 TitheBendA9Pocket0:
-	itemball AWAKENING
+	itemball ETHER
 
 TitheBendA9Hidden:
-	hiddenitem ANTIDOTE, EVENT_GEN_TITHE_BEND_A9_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_TITHE_BEND_A9_HIDDEN
 
 TitheBendA9Hermit:
 	faceplayer
@@ -53,11 +53,11 @@ TitheBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 23, 12, BGEVENT_ITEM, TitheBendA9Hidden
+	bg_event  9, 26, BGEVENT_ITEM, TitheBendA9Hidden
 
 	def_object_events
-	object_event 22,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA9Pocket0, EVENT_GEN_TITHE_BEND_A9_POCKET0
-	object_event 19,  8, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
+	object_event  5, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, TitheBendA9Pocket0, EVENT_GEN_TITHE_BEND_A9_POCKET0
+	object_event  6, 23, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheBendA9Hermit, -1
 
 
 TitheBendA9HermitMid:

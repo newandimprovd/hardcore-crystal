@@ -459,10 +459,19 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
             else:
                 px = x1
             rb = kit.extra["rift"]
-            m.set(px, r0, rb)
-            m.set(px, r0 + 1, R.choice(kit.extra.get("ground", kit.floor)))
-            rift_door = m.warp(*kit.door_cell(px, r0, rb))  # for a vault the same hidden portal leads to the Undercroft instead
-            glades[-1]["cells"] = [cl for cl in glades[-1]["cells"] if abs(cl[0] - (2 * px + 1)) + abs(cl[1] - (2 * (r0 + 1) + 1)) > 1]
+            # The open block has to end up BELOW the portal once the lane is turned: you read and leave a door from below, and the game
+            # steps you down out of it.  So the open block goes on whichever side of the portal will face south after `rot` quarter turns.
+            dx, dy = {0: (0, 1), 1: (1, 0), 2: (0, -1), 3: (-1, 0)}[rot % 4]
+            px = max(x0 - min(dx, 0), min(px, x1 - max(dx, 0)))
+            py = r0 - min(dy, 0)
+            m.set(px, py, rb)
+            fx, fy = px + dx, py + dy
+            m.set(fx, fy, R.choice(kit.extra.get("ground", kit.floor)))
+            qx, qy = kit.door_quadrant(rb)
+            for _ in range((4 - rot) % 4):  # the door quadrant, turned back into the frame the lane is drawn in (the art itself stays upright)
+                qx, qy = 1 - qy, qx
+            rift_door = m.warp(2 * px + qx, 2 * py + qy)  # for a vault the same hidden portal leads to the Undercroft instead
+            glades[-1]["cells"] = [cl for cl in glades[-1]["cells"] if abs(cl[0] - (2 * fx + 1)) + abs(cl[1] - (2 * fy + 1)) > 1]
             glades[-1]["secret"] = True
         else:
             fits = (spot[2] - spot[1] + 1) >= 3 and (spot[4] - spot[3] + 1) >= 4
@@ -508,7 +517,8 @@ def trail(g, name, kit, rng, *, trainers, a, landmark, music, cw=3, gate=None, n
     m.vault_door = rift_door if vault and not rift else None
     m.hollow_door = rift_door if hollow and not rift and not vault else None  # a hidden hollow (areas/hollows.py)
     if rift or vault or hollow:
-        assert rift_door is not None and (rift_door.x, rift_door.y + 1) in r, (name, "the hidden portal cannot be reached")
+        ddx, ddy = {0: (0, 1), 1: (1, 0), 2: (0, -1), 3: (-1, 0)}[rot % 4]
+        assert rift_door is not None and (rift_door.x + ddx, rift_door.y + ddy) in r, (name, "the hidden portal cannot be reached")
     m.corridor = c
     m.biome = biome
     return m, slots

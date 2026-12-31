@@ -69,8 +69,8 @@
 	const SPAWN_DIS_3
 	const SPAWN_DIS_WAY6
 	const SPAWN_DIS_4
-	const SPAWN_DIS_WAY8
 	const SPAWN_DIS_WAY9
+	const SPAWN_DIS_WAY10
 	const SPAWN_DIS_5
 	const SPAWN_DIS_WAY12
 	const SPAWN_DIS_6

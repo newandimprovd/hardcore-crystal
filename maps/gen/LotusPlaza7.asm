@@ -30,11 +30,11 @@ LotusPlaza7Fountain0:
 
 
 LotusPlaza7Fountain0Text:
-	text "SPLASHBLASE."
-	line "Splash plus blase."
-	para "The water has seen"
-	line "it all. It carries"
-	para "on anyway."
+	text "LULLAGOON. Lull"
+	line "plus lagoon."
+	para "Listen long enough"
+	line "and it lets you"
+	para "off the hook."
 	done
 
 LotusPlaza7Window0:
@@ -405,26 +405,26 @@ LotusPlaza7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 31, 25, LOTUS_POKECENTER7, 1
-	warp_event 33, 15, LOTUS_MART7, 1
-	warp_event 17, 13, LOTUS_MANSION, 1
+	warp_event 17, 17, LOTUS_POKECENTER7, 1
+	warp_event  5, 19, LOTUS_MART7, 1
+	warp_event 27, 13, LOTUS_MANSION, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event  8, 21, BGEVENT_READ, LotusPlaza7Fountain0
-	bg_event 23, 25, BGEVENT_READ, LotusPlaza7Window0
+	bg_event  6,  9, BGEVENT_READ, LotusPlaza7Fountain0
+	bg_event 11, 25, BGEVENT_READ, LotusPlaza7Window0
 
 	def_object_events
-	object_event 10, 19, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7DebateA, -1
-	object_event 11, 19, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7DebateB, -1
-	object_event 15, 29, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Giver, -1
-	object_event 22, 28, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona0, -1
-	object_event 33, 11, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona1, -1
-	object_event 27, 23, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona4, -1
-	object_event 30, 19, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona5, -1
-	object_event 14, 24, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona6, -1
-	object_event  5, 21, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Townie6, -1
+	object_event 26, 21, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7DebateA, -1
+	object_event 27, 21, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7DebateB, -1
+	object_event 15, 24, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Giver, -1
+	object_event  8, 24, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona0, -1
+	object_event 24, 22, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona1, -1
+	object_event 12, 18, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona4, -1
+	object_event  9,  6, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona5, -1
+	object_event 32,  9, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Persona6, -1
+	object_event 29,  9, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPlaza7Townie6, -1
 
 
 LotusPlaza7DebateAMid:

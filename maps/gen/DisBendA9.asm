@@ -30,11 +30,9 @@ DisBendA9Hermit:
 
 
 DisBendA9HermitText:
-	text "Come back in a"
-	line "century. I will be"
-	para "less angry. Or the"
-	line "same. The numbers"
-	para "are close."
+	text "The river is not"
+	line "water. It's"
+	para "deadlines."
 	done
 
 DisBendA9_MapEvents:
@@ -45,11 +43,11 @@ DisBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 20,  9, BGEVENT_ITEM, DisBendA9Hidden
+	bg_event  2, 11, BGEVENT_ITEM, DisBendA9Hidden
 
 	def_object_events
-	object_event 29,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA9Pocket0, EVENT_GEN_DIS_BEND_A9_POCKET0
-	object_event 24,  9, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
+	object_event 11, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendA9Pocket0, EVENT_GEN_DIS_BEND_A9_POCKET0
+	object_event  6, 11, SPRITE_HC_BRUTE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisBendA9Hermit, -1
 
 
 DisBendA9HermitLate:

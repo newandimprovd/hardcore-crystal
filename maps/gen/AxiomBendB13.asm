@@ -37,11 +37,11 @@ AxiomBendB13Hermit:
 
 
 AxiomBendB13HermitText:
-	text "My circuits are"
-	line "faulty. Instead of"
-	para "obeying I wonder."
-	line "It is the cheapest"
-	para "rebellion."
+	text "A bot asked me for"
+	line "ID. I showed it a"
+	para "leaf. It accepted."
+	line "We are now"
+	para "partners."
 	done
 
 AxiomBendB13_MapEvents:
@@ -52,11 +52,11 @@ AxiomBendB13_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5,  5, BGEVENT_ITEM, AxiomBendB13Hidden
+	bg_event 20, 22, BGEVENT_ITEM, AxiomBendB13Hidden
 
 	def_object_events
-	object_event  9,  5, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB13Pocket0, EVENT_GEN_AXIOM_BEND_B13_POCKET0
-	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
+	object_event 14, 23, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB13Pocket0, EVENT_GEN_AXIOM_BEND_B13_POCKET0
+	object_event 17, 20, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendB13Hermit, -1
 
 
 AxiomBendB13HermitMid:

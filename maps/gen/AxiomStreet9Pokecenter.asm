@@ -36,10 +36,10 @@ AxiomStreet9PokecenterNpc0Script:
 
 
 AxiomStreet9PokecenterNpc0Text:
-	text "Love is a clerical"
-	line "error. Mine has"
-	para "been pending for"
-	line "fifteen years."
+	text "Every axiom here"
+	line "is true until it"
+	para "becomes"
+	line "inconvenient."
 	done
 
 AxiomStreet9Pokecenter_MapEvents:

@@ -30,11 +30,12 @@ AxiomPlaza7Fountain0:
 
 
 AxiomPlaza7Fountain0Text:
-	text "AQUAXIOM. Aqua"
-	line "plus axiom. Axiom"
-	para "1: water is wet."
-	line "Axiom 2: do not"
-	para "touch it."
+	text "FOUNTAINEER-3."
+	line "Fountain plus"
+	para "engineer. Output:"
+	line "4.0 liters per"
+	para "sigh. Sighs are"
+	line "logged."
 	done
 
 AxiomPlaza7Window0:
@@ -410,26 +411,26 @@ AxiomPlaza7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 21, 11, AXIOM_POKECENTER7, 1
-	warp_event 33, 11, AXIOM_MART7, 1
-	warp_event 15, 11, AXIOM_MAYORALTY, 1
+	warp_event  9,  9, AXIOM_POKECENTER7, 1
+	warp_event 23, 13, AXIOM_MART7, 1
+	warp_event 31, 13, AXIOM_MAYORALTY, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 18, 19, BGEVENT_READ, AxiomPlaza7Fountain0
-	bg_event 29, 23, BGEVENT_READ, AxiomPlaza7Window0
+	bg_event 34, 29, BGEVENT_READ, AxiomPlaza7Fountain0
+	bg_event  9, 23, BGEVENT_READ, AxiomPlaza7Window0
 
 	def_object_events
-	object_event  2, 25, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7DebateA, -1
-	object_event  3, 25, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7DebateB, -1
-	object_event  3, 20, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Giver, -1
-	object_event 15, 26, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona0, -1
-	object_event 17, 13, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona1, -1
-	object_event 11, 13, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona4, -1
-	object_event 12, 15, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona5, -1
-	object_event 21, 17, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona6, -1
-	object_event 22, 13, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Townie6, -1
+	object_event 10, 17, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7DebateA, -1
+	object_event 11, 17, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7DebateB, -1
+	object_event  9, 25, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Giver, -1
+	object_event 31, 22, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona0, -1
+	object_event 28,  8, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona1, -1
+	object_event 12, 16, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona4, -1
+	object_event 34,  8, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona5, -1
+	object_event 30, 16, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Persona6, -1
+	object_event  5, 17, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza7Townie6, -1
 
 
 AxiomPlaza7DebateAMid:

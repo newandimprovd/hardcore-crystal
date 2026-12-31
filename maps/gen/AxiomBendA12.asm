@@ -7,7 +7,7 @@ AxiomBendA12_MapScripts:
 	def_callbacks
 
 AxiomBendA12Pocket0:
-	itemball MAX_REPEL
+	itemball REVIVE
 
 AxiomBendA12Hidden:
 	hiddenitem MAX_ETHER, EVENT_GEN_AXIOM_BEND_A12_HIDDEN
@@ -37,12 +37,12 @@ AxiomBendA12Hermit:
 
 
 AxiomBendA12HermitText:
-	text "Do not tell them"
-	line "where I am. They"
-	para "will say they"
-	line "already know. It"
-	para "is a bluff."
-	line "Probably."
+	text "We call the"
+	line "executions a clean"
+	para "exit. I wish"
+	line "someone would"
+	para "clean up after"
+	line "them."
 	done
 
 AxiomBendA12_MapEvents:
@@ -53,11 +53,11 @@ AxiomBendA12_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 23, 21, BGEVENT_ITEM, AxiomBendA12Hidden
+	bg_event  9, 15, BGEVENT_ITEM, AxiomBendA12Hidden
 
 	def_object_events
-	object_event 21, 20, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA12Pocket0, EVENT_GEN_AXIOM_BEND_A12_POCKET0
-	object_event 22, 19, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBendA12Hermit, -1
+	object_event  5, 14, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA12Pocket0, EVENT_GEN_AXIOM_BEND_A12_POCKET0
+	object_event  6,  6, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendA12Hermit, -1
 
 
 AxiomBendA12HermitMid:

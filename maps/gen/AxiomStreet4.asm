@@ -9,78 +9,6 @@ AxiomStreet4_MapScripts:
 AxiomStreet4Pickup:
 	itemball TM_STEEL_WING
 
-AxiomStreet4Hidden:
-	hiddenitem PP_UP, EVENT_GEN_AXIOM_STREET4_HIDDEN
-
-AxiomStreet4GiftHermit:
-	faceplayer
-	opentext
-	checkevent EVENT_GEN_AXIOM_STREET4_HGIFT
-	iftrue .Done
-	writetext AxiomStreet4GiftHermitText
-	waitbutton
-	verbosegiveitem PURSE_CHARM
-	iffalse .NoRoom
-	setevent EVENT_GEN_AXIOM_STREET4_HGIFT
-.Done:
-	writetext AxiomStreet4GiftHermitAfterText
-	waitbutton
-	callasm HC_WorldTier
-	ifequal 1, .Mid
-	ifequal 2, .Late
-	closetext
-	end
-
-.Mid:
-	writetext AxiomStreet4GiftHermitAfterMid
-	waitbutton
-	closetext
-	end
-
-.Late:
-	writetext AxiomStreet4GiftHermitAfterLate
-	waitbutton
-	closetext
-	end
-
-
-.NoRoom:
-	writetext AxiomStreet4GiftHermitNoRoomText
-	waitbutton
-	closetext
-	end
-
-AxiomStreet4GiftHermitText:
-	text "I audited a corpse"
-	line "last week. The"
-	para "pockets were"
-	line "light. Take this"
-	para "PURSE CHARM. The"
-	line "dead will carry"
-	para "half again as"
-	line "much."
-	para "Retroactively."
-	line "It's fraud, but"
-	para "fraud for you."
-	done
-
-AxiomStreet4GiftHermitAfterText:
-	text "File no report. I"
-	line "was never here."
-	para "I'm a letter."
-	done
-
-AxiomStreet4GiftHermitNoRoomText:
-	text "Citizen, your"
-	line "inventory is at"
-	para "capacity. Please"
-	line "dispose of"
-	para "something. Please"
-	line "make room and come"
-	para "back. Time is on"
-	line "the Union's side."
-	done
-
 AxiomStreet4AfterText:
 	text_far HC_AfterText_A3
 	text_end
@@ -272,31 +200,18 @@ AxiomStreet4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event  4, 15, AXIOM_VAULT1, 1
+	warp_event 16, 27, AXIOM_VAULT1, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 21, 28, BGEVENT_ITEM, AxiomStreet4Hidden
 
 	def_object_events
-	object_event 22, 32, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet4Pickup, EVENT_GEN_AXIOM_STREET4_PICKUP
-	object_event 29, 30, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet4GiftHermit, -1
-	object_event  8, 32, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer0, -1
-	object_event 19, 26, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer1, -1
-	object_event 20, 20, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer2, -1
-	object_event 25, 20, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer3, -1
-	object_event 18, 14, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer4, -1
-	object_event 23, 14, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer5, -1
-
-
-AxiomStreet4GiftHermitAfterMid:
-	text_far HC_WE_Axiom_Mid_15
-	text_far HC_WR_Axiom_Mid_hermit_00
-	text_end
-
-AxiomStreet4GiftHermitAfterLate:
-	text_far HC_WE_Axiom_Late_12
-	text_far HC_WR_Axiom_Late_hermit_02
-	text_end
+	object_event 20, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomStreet4Pickup, EVENT_GEN_AXIOM_STREET4_PICKUP
+	object_event 32,  7, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer0, -1
+	object_event 26,  8, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer1, -1
+	object_event 20, 11, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer2, -1
+	object_event 20,  6, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer3, -1
+	object_event 14, 13, SPRITE_HC_BOT_DRONE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer4, -1
+	object_event 14,  8, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 5, AxiomStreet4Trainer5, -1
 

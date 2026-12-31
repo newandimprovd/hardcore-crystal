@@ -30,13 +30,12 @@ TithePlaza7Fountain0:
 
 
 TithePlaza7Fountain0Text:
-	text "SPOUTIFF FOUNTAIN."
-	line "Spout plus"
-	para "pontiff. It"
-	line "blesses the square"
-	para "twice a day."
-	line "Mostly the"
-	para "pigeons."
+	text "PENNYWISE"
+	line "FOUNTAIN. Penny"
+	para "plus wise. A coin"
+	line "buys one wish. The"
+	para "wish is taxed at"
+	line "source."
 	done
 
 TithePlaza7Window0:
@@ -546,29 +545,29 @@ TithePlaza7_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 31, 13, TITHE_CATHEDRAL, 1
-	warp_event 32, 13, TITHE_CATHEDRAL, 1
-	warp_event 13, 29, TITHE_POKECENTER7, 1
-	warp_event 45, 15, TITHE_MART7, 1
+	warp_event 15, 13, TITHE_CATHEDRAL, 1
+	warp_event 16, 13, TITHE_CATHEDRAL, 1
+	warp_event  5, 23, TITHE_POKECENTER7, 1
+	warp_event 29, 15, TITHE_MART7, 1
 
 	def_coord_events
 
 	def_bg_events
-	bg_event 42, 31, BGEVENT_READ, TithePlaza7Fountain0
-	bg_event 23, 29, BGEVENT_READ, TithePlaza7Window0
-	bg_event 13, 19, BGEVENT_READ, TithePlaza7Window1
-	bg_event 19,  9, BGEVENT_READ, TithePlaza7Window2
+	bg_event 40, 29, BGEVENT_READ, TithePlaza7Fountain0
+	bg_event 53, 15, BGEVENT_READ, TithePlaza7Window0
+	bg_event 39, 13, BGEVENT_READ, TithePlaza7Window1
+	bg_event  5, 15, BGEVENT_READ, TithePlaza7Window2
 
 	def_object_events
-	object_event  2, 24, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateA, -1
-	object_event  3, 24, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateB, -1
-	object_event  7,  6, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza7Giver, -1
-	object_event 30, 25, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona0, -1
-	object_event 23, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona1, -1
-	object_event 27, 33, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona4, -1
-	object_event 40, 18, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona5, -1
-	object_event 53, 21, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona6, -1
-	object_event 42,  6, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Townie6, -1
+	object_event  4,  8, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateA, -1
+	object_event  5,  8, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7DebateB, -1
+	object_event  7,  7, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePlaza7Giver, -1
+	object_event 37, 13, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona0, -1
+	object_event 10, 24, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona1, -1
+	object_event 11, 22, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona4, -1
+	object_event 27, 21, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona5, -1
+	object_event 37, 11, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Persona6, -1
+	object_event  2, 12, SPRITE_HC_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePlaza7Townie6, -1
 
 
 TithePlaza7DebateAMid:

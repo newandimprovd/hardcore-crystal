@@ -53,11 +53,11 @@ GroveBendA5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  8, BGEVENT_ITEM, GroveBendA5Hidden
+	bg_event 23,  9, BGEVENT_ITEM, GroveBendA5Hidden
 
 	def_object_events
-	object_event  4,  3, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA5Pocket0, EVENT_GEN_GROVE_BEND_A5_POCKET0
-	object_event  5,  2, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveBendA5Hermit, -1
+	object_event 28,  4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA5Pocket0, EVENT_GEN_GROVE_BEND_A5_POCKET0
+	object_event 29,  5, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveBendA5Hermit, -1
 
 
 GroveBendA5HermitMid:

@@ -46,11 +46,11 @@ DisBendB5_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9, 22, BGEVENT_ITEM, DisBendB5Hidden
+	bg_event 22,  5, BGEVENT_ITEM, DisBendB5Hidden
 
 	def_object_events
-	object_event  3, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB5Pocket0, EVENT_GEN_DIS_BEND_B5_POCKET0
-	object_event  7, 18, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
+	object_event 28, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, DisBendB5Pocket0, EVENT_GEN_DIS_BEND_B5_POCKET0
+	object_event 24,  9, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisBendB5Hermit, -1
 
 
 DisBendB5HermitLate:

@@ -36,12 +36,11 @@ AxiomStreet11PokecenterNpc0Script:
 
 
 AxiomStreet11PokecenterNpc0Text:
-	text "We call the"
-	line "executions a clean"
-	para "exit. I wish"
-	line "someone would"
-	para "clean up after"
-	line "them."
+	text "The machines here"
+	line "are polite. They"
+	para "kill you with a"
+	line "smile and a"
+	para "receipt."
 	done
 
 AxiomStreet11Pokecenter_MapEvents:

@@ -9,6 +9,41 @@ LotusStreet12_MapScripts:
 LotusStreet12Pickup:
 	itemball TM_EARTHQUAKE
 
+LotusStreet12Hidden:
+	hiddenitem ELIXER, EVENT_GEN_LOTUS_STREET12_HIDDEN
+
+LotusStreet12Hermit:
+	faceplayer
+	opentext
+	writetext LotusStreet12HermitText
+	waitbutton
+	callasm HC_WorldTier
+	ifequal 1, .Mid
+	ifequal 2, .Late
+	closetext
+	end
+
+.Mid:
+	writetext LotusStreet12HermitMid
+	waitbutton
+	closetext
+	end
+
+.Late:
+	writetext LotusStreet12HermitLate
+	waitbutton
+	closetext
+	end
+
+
+LotusStreet12HermitText:
+	text "I saw a trainer"
+	line "yawn mid-attack."
+	para "It was the most"
+	line "honest violence I"
+	para "have ever seen."
+	done
+
 LotusStreet12AfterText:
 	text_far HC_AfterText_A4
 	text_end
@@ -143,18 +178,31 @@ LotusStreet12_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 27, 23, LOTUS_STREET12_POKECENTER, 1
+	warp_event  9, 15, LOTUS_STREET12_POKECENTER, 1
 
 	def_coord_events
 
 	def_bg_events
+	bg_event  2, 23, BGEVENT_ITEM, LotusStreet12Hidden
 
 	def_object_events
-	object_event 33,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet12Pickup, EVENT_GEN_LOTUS_STREET12_PICKUP
-	object_event  5, 12, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer0, -1
-	object_event  5, 17, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer1, -1
-	object_event 11, 18, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer2, -1
-	object_event 11, 23, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer3, -1
-	object_event 17, 16, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer4, -1
-	object_event 23, 15, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer5, -1
+	object_event  7, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusStreet12Pickup, EVENT_GEN_LOTUS_STREET12_PICKUP
+	object_event  7, 24, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet12Hermit, -1
+	object_event 17,  5, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer0, -1
+	object_event 12,  5, SPRITE_HC_SWIMMER_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer1, -1
+	object_event 23, 11, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer2, -1
+	object_event 18, 11, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer3, -1
+	object_event 21, 17, SPRITE_HC_SUNBATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer4, -1
+	object_event 10, 23, SPRITE_HC_SWIMMER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_TRAINER, 5, LotusStreet12Trainer5, -1
+
+
+LotusStreet12HermitMid:
+	text_far HC_WE_Lotus_Mid_15
+	text_far HC_WR_Lotus_Mid_hermit_03
+	text_end
+
+LotusStreet12HermitLate:
+	text_far HC_WE_Lotus_Late_03
+	text_far HC_WR_Lotus_Late_hermit_01
+	text_end
 

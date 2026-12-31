@@ -30,12 +30,13 @@ DisBendB14Hermit:
 
 
 DisBendB14HermitText:
-	text "I am the last"
-	line "honest man down"
-	para "here. Not by"
-	line "choice. I could"
-	para "not find the other"
-	line "kind."
+	text "I am told the"
+	line "Adversary weeps"
+	para "from three faces."
+	line "I have never"
+	para "checked. Weeping"
+	line "is not my"
+	para "department."
 	done
 
 DisBendB14_MapEvents:

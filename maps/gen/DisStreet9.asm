@@ -30,11 +30,10 @@ DisStreet9Hermit:
 
 
 DisStreet9HermitText:
-	text "Everyone here"
-	line "betrayed someone."
-	para "We keep a polite"
-	line "silence. It is the"
-	para "only kind left."
+	text "I used to be a"
+	line "lawyer. Now I'm a"
+	para "rock. The pay is"
+	line "similar."
 	done
 
 DisStreet9AfterText:

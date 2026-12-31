@@ -37,13 +37,10 @@ AxiomBendB3Hermit:
 
 
 AxiomBendB3HermitText:
-	text "I am a human"
-	line "hiding in a glade."
-	para "The drones assume"
-	line "I am a bush. It is"
-	para "the nicest thing"
-	line "the state has done"
-	para "for me."
+	text "The glitch in the"
+	line "system is me."
+	para "Please don't patch"
+	line "me."
 	done
 
 AxiomBendB3_MapEvents:
@@ -54,11 +51,11 @@ AxiomBendB3_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  9,  5, BGEVENT_ITEM, AxiomBendB3Hidden
+	bg_event 22,  9, BGEVENT_ITEM, AxiomBendB3Hidden
 
 	def_object_events
-	object_event  9,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB3Pocket0, EVENT_GEN_AXIOM_BEND_B3_POCKET0
-	object_event  3, 10, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
+	object_event 19,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB3Pocket0, EVENT_GEN_AXIOM_BEND_B3_POCKET0
+	object_event 17,  3, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB3Hermit, -1
 
 
 AxiomBendB3HermitMid:

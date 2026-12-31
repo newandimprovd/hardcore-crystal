@@ -2,14 +2,14 @@
  "AxiomPlaza1": {
   "const": "AXIOM_PLAZA1",
   "grass": [
-   27,
-   7,
+   22,
+   29,
    3
   ],
   "h": 17,
   "spawn": [
-   17,
-   10
+   13,
+   12
   ],
   "street": [
    9,
@@ -20,17 +20,17 @@
  "AxiomPlaza2": {
   "const": "AXIOM_PLAZA2",
   "grass": [
-   28,
-   21,
+   36,
+   15,
    3
   ],
   "h": 16,
   "spawn": [
-   19,
-   24
+   31,
+   8
   ],
   "street": [
-   9,
+   25,
    11
   ],
   "w": 21
@@ -38,53 +38,53 @@
  "AxiomPlaza3": {
   "const": "AXIOM_PLAZA3",
   "grass": [
-   24,
-   9,
+   14,
+   7,
    3
   ],
   "h": 15,
   "spawn": [
-   9,
-   10
+   35,
+   8
   ],
   "street": [
-   23,
-   15
+   9,
+   13
   ],
-  "w": 19
+  "w": 21
  },
  "AxiomPlaza4": {
   "const": "AXIOM_PLAZA4",
   "grass": [
-   18,
-   25,
+   7,
+   9,
    3
   ],
-  "h": 15,
+  "h": 17,
   "spawn": [
    21,
-   12
+   16
   ],
   "street": [
-   7,
-   13
+   15,
+   19
   ],
   "w": 19
  },
  "AxiomPlaza5": {
   "const": "AXIOM_PLAZA5",
   "grass": [
-   6,
-   29,
+   19,
+   21,
    3
   ],
   "h": 17,
   "spawn": [
-   5,
-   12
+   27,
+   22
   ],
   "street": [
-   23,
+   31,
    13
   ],
   "w": 21
@@ -92,17 +92,17 @@
  "AxiomPlaza6": {
   "const": "AXIOM_PLAZA6",
   "grass": [
-   35,
-   23,
+   8,
+   29,
    3
   ],
   "h": 17,
   "spawn": [
-   7,
-   14
+   11,
+   10
   ],
   "street": [
-   13,
+   23,
    15
   ],
   "w": 21
@@ -110,18 +110,18 @@
  "AxiomPlaza7": {
   "const": "AXIOM_PLAZA7",
   "grass": [
-   7,
-   7,
+   8,
+   29,
    3
   ],
-  "h": 15,
+  "h": 17,
   "spawn": [
-   21,
-   12
+   9,
+   10
   ],
   "street": [
-   27,
-   15
+   13,
+   11
   ],
   "w": 21
  },
@@ -146,49 +146,49 @@
  "DisPlaza2": {
   "const": "DIS_PLAZA2",
   "grass": [
-   28,
-   21,
+   7,
+   7,
    3
   ],
-  "h": 16,
+  "h": 15,
   "spawn": [
-   15,
-   24
+   25,
+   8
   ],
   "street": [
    7,
-   17
+   15
   ],
-  "w": 21
+  "w": 19
  },
  "DisPlaza3": {
   "const": "DIS_PLAZA3",
   "grass": [
-   24,
+   35,
+   7,
+   3
+  ],
+  "h": 15,
+  "spawn": [
+   11,
+   10
+  ],
+  "street": [
+   3,
+   15
+  ],
+  "w": 21
+ },
+ "DisPlaza4": {
+  "const": "DIS_PLAZA4",
+  "grass": [
+   14,
    27,
    3
   ],
   "h": 16,
   "spawn": [
    9,
-   10
-  ],
-  "street": [
-   5,
-   17
-  ],
-  "w": 19
- },
- "DisPlaza4": {
-  "const": "DIS_PLAZA4",
-  "grass": [
-   22,
-   21,
-   3
-  ],
-  "h": 16,
-  "spawn": [
-   27,
    8
   ],
   "street": [
@@ -272,13 +272,13 @@
  "GrovePlaza2": {
   "const": "GROVE_PLAZA2",
   "grass": [
-   24,
+   35,
    23,
    3
   ],
   "h": 17,
   "spawn": [
-   31,
+   13,
    12
   ],
   "street": [
@@ -290,17 +290,17 @@
  "GrovePlaza3": {
   "const": "GROVE_PLAZA3",
   "grass": [
-   31,
-   23,
+   6,
+   9,
    3
   ],
-  "h": 15,
+  "h": 17,
   "spawn": [
-   9,
+   13,
    14
   ],
   "street": [
-   19,
+   15,
    15
   ],
   "w": 19
@@ -308,17 +308,17 @@
  "GrovePlaza4": {
   "const": "GROVE_PLAZA4",
   "grass": [
-   34,
+   35,
    23,
    3
   ],
   "h": 17,
   "spawn": [
-   15,
-   18
+   21,
+   24
   ],
   "street": [
-   5,
+   15,
    17
   ],
   "w": 21
@@ -326,17 +326,17 @@
  "GrovePlaza5": {
   "const": "GROVE_PLAZA5",
   "grass": [
-   30,
-   25,
+   8,
+   19,
    3
   ],
   "h": 16,
   "spawn": [
-   31,
-   14
+   29,
+   8
   ],
   "street": [
-   27,
+   17,
    15
   ],
   "w": 19
@@ -344,17 +344,17 @@
  "GrovePlaza6": {
   "const": "GROVE_PLAZA6",
   "grass": [
-   8,
+   24,
    21,
    3
   ],
   "h": 16,
   "spawn": [
-   17,
-   24
+   15,
+   16
   ],
   "street": [
-   19,
+   9,
    13
   ],
   "w": 19
@@ -362,59 +362,23 @@
  "GrovePlaza7": {
   "const": "GROVE_PLAZA7",
   "grass": [
-   19,
-   9,
+   20,
+   23,
    3
   ],
   "h": 17,
   "spawn": [
    3,
-   16
+   14
   ],
   "street": [
    7,
-   15
-  ],
-  "w": 21
- },
- "LotusPlaza1": {
-  "const": "LOTUS_PLAZA1",
-  "grass": [
-   30,
-   7,
-   3
-  ],
-  "h": 15,
-  "spawn": [
-   33,
-   22
-  ],
-  "street": [
-   11,
    11
   ],
   "w": 19
  },
- "LotusPlaza2": {
-  "const": "LOTUS_PLAZA2",
-  "grass": [
-   8,
-   15,
-   3
-  ],
-  "h": 16,
-  "spawn": [
-   9,
-   24
-  ],
-  "street": [
-   29,
-   15
-  ],
-  "w": 21
- },
- "LotusPlaza3": {
-  "const": "LOTUS_PLAZA3",
+ "LotusPlaza1": {
+  "const": "LOTUS_PLAZA1",
   "grass": [
    24,
    27,
@@ -422,26 +386,62 @@
   ],
   "h": 17,
   "spawn": [
-   5,
-   8
+   33,
+   12
   ],
   "street": [
-   25,
-   11
+   11,
+   17
   ],
   "w": 19
+ },
+ "LotusPlaza2": {
+  "const": "LOTUS_PLAZA2",
+  "grass": [
+   26,
+   25,
+   3
+  ],
+  "h": 16,
+  "spawn": [
+   7,
+   12
+  ],
+  "street": [
+   19,
+   15
+  ],
+  "w": 21
+ },
+ "LotusPlaza3": {
+  "const": "LOTUS_PLAZA3",
+  "grass": [
+   35,
+   7,
+   3
+  ],
+  "h": 17,
+  "spawn": [
+   37,
+   20
+  ],
+  "street": [
+   29,
+   15
+  ],
+  "w": 21
  },
  "LotusPlaza4": {
   "const": "LOTUS_PLAZA4",
   "grass": [
-   19,
+   18,
    25,
    3
   ],
   "h": 15,
   "spawn": [
-   31,
-   8
+   29,
+   12
   ],
   "street": [
    27,
@@ -452,32 +452,32 @@
  "LotusPlaza5": {
   "const": "LOTUS_PLAZA5",
   "grass": [
-   14,
-   29,
+   6,
+   7,
+   3
+  ],
+  "h": 15,
+  "spawn": [
+   33,
+   8
+  ],
+  "street": [
+   23,
+   11
+  ],
+  "w": 19
+ },
+ "LotusPlaza6": {
+  "const": "LOTUS_PLAZA6",
+  "grass": [
+   30,
+   23,
    3
   ],
   "h": 17,
   "spawn": [
    3,
-   10
-  ],
-  "street": [
-   11,
-   15
-  ],
-  "w": 21
- },
- "LotusPlaza6": {
-  "const": "LOTUS_PLAZA6",
-  "grass": [
-   32,
-   21,
-   3
-  ],
-  "h": 17,
-  "spawn": [
-   13,
-   18
+   16
   ],
   "street": [
    7,
@@ -488,14 +488,14 @@
  "LotusPlaza7": {
   "const": "LOTUS_PLAZA7",
   "grass": [
-   34,
-   7,
+   22,
+   27,
    3
   ],
   "h": 16,
   "spawn": [
-   31,
-   26
+   17,
+   18
   ],
   "street": [
    21,
@@ -560,32 +560,32 @@
  "TithePlaza4": {
   "const": "TITHE_PLAZA4",
   "grass": [
-   23,
-   7,
+   16,
+   17,
    3
   ],
   "h": 17,
   "spawn": [
-   31,
-   14
+   25,
+   24
   ],
   "street": [
-   19,
-   13
+   29,
+   17
   ],
   "w": 19
  },
  "TithePlaza5": {
   "const": "TITHE_PLAZA5",
   "grass": [
-   30,
+   18,
    29,
    3
   ],
   "h": 17,
   "spawn": [
-   19,
-   26
+   17,
+   16
   ],
   "street": [
    5,
@@ -596,14 +596,14 @@
  "TithePlaza6": {
   "const": "TITHE_PLAZA6",
   "grass": [
-   8,
-   21,
+   22,
+   27,
    3
   ],
   "h": 16,
   "spawn": [
-   35,
-   26
+   3,
+   12
   ],
   "street": [
    29,
@@ -614,19 +614,19 @@
  "TithePlaza7": {
   "const": "TITHE_PLAZA7",
   "grass": [
-   55,
-   9,
+   30,
+   7,
    3
   ],
-  "h": 18,
+  "h": 17,
   "spawn": [
-   13,
-   30
+   5,
+   24
   ],
   "street": [
-   17,
-   21
+   13,
+   19
   ],
-  "w": 31
+  "w": 29
  }
 }

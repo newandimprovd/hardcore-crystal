@@ -36,10 +36,11 @@ AxiomStreet14PokecenterNpc0Script:
 
 
 AxiomStreet14PokecenterNpc0Text:
-	text "I'm a robot. I'm"
-	line "not allowed to say"
-	para "that. Beep. I"
-	line "mean, 'tree'."
+	text "My circuits are"
+	line "faulty. Instead of"
+	para "obeying I wonder."
+	line "It is the cheapest"
+	para "rebellion."
 	done
 
 AxiomStreet14Pokecenter_MapEvents:

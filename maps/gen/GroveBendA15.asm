@@ -7,10 +7,10 @@ GroveBendA15_MapScripts:
 	def_callbacks
 
 GroveBendA15Pocket0:
-	itemball GREAT_BALL
+	itemball REPEL
 
 GroveBendA15Hidden:
-	hiddenitem REVIVE, EVENT_GEN_GROVE_BEND_A15_HIDDEN
+	hiddenitem ETHER, EVENT_GEN_GROVE_BEND_A15_HIDDEN
 
 GroveBendA15Hermit:
 	faceplayer
@@ -52,11 +52,11 @@ GroveBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 28, 21, BGEVENT_ITEM, GroveBendA15Hidden
+	bg_event 19, 20, BGEVENT_ITEM, GroveBendA15Hidden
 
 	def_object_events
-	object_event 26, 21, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA15Pocket0, EVENT_GEN_GROVE_BEND_A15_POCKET0
-	object_event 20, 16, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
+	object_event 19, 24, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, GroveBendA15Pocket0, EVENT_GEN_GROVE_BEND_A15_POCKET0
+	object_event 20, 21, SPRITE_HC_BIRDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveBendA15Hermit, -1
 
 
 GroveBendA15HermitMid:

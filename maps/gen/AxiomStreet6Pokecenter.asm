@@ -36,10 +36,11 @@ AxiomStreet6PokecenterNpc0Script:
 
 
 AxiomStreet6PokecenterNpc0Text:
-	text "The state says"
-	line "nobody is alone. I"
-	para "counted. The state"
-	line "is wrong by one."
+	text "I read a banned"
+	line "book once. It was"
+	para "about a garden. I"
+	line "am planting its"
+	para "sequel."
 	done
 
 AxiomStreet6Pokecenter_MapEvents:

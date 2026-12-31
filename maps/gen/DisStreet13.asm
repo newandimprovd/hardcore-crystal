@@ -223,7 +223,7 @@ DisStreet13_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 21, 27, DIS_FURNACE_ROOM, 1
+	warp_event 20, 25, DIS_FURNACE_ROOM, 1
 
 	def_coord_events
 

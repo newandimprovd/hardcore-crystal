@@ -36,11 +36,12 @@ AxiomStreet2PokecenterNpc0Script:
 
 
 AxiomStreet2PokecenterNpc0Text:
-	text "I live on dust,"
-	line "water and spite."
-	para "The state cannot"
-	line "tax the spite. Not"
-	para "yet."
+	text "I have not spoken"
+	line "to a robot in a"
+	para "month. I miss the"
+	line "arguments. They"
+	para "are always correct"
+	line "and never kind."
 	done
 
 AxiomStreet2Pokecenter_MapEvents:

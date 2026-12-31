@@ -615,7 +615,7 @@ AxiomPlaza4Sabbah2BlockScript:
 	end
 
 AxiomPlaza4Sabbah2BlockScriptStep:
-	step_left
+	step_right
 	step_end
 
 AxiomPlaza4Sabbah2BlockScriptText:
@@ -733,34 +733,34 @@ AxiomPlaza4_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 21, 11, AXIOM_POKECENTER4, 1
-	warp_event 31,  9, AXIOM_MART4, 1
-	warp_event 13,  9, AXIOM_BOUTIQUE4, 1
+	warp_event 21, 15, AXIOM_POKECENTER4, 1
+	warp_event 23,  7, AXIOM_MART4, 1
+	warp_event 19, 27, AXIOM_BOUTIQUE4, 1
 
 	def_coord_events
-	coord_event 36, 12, -1, AxiomPlaza4Sabbah2BlockScript
-	coord_event 36, 13, -1, AxiomPlaza4Sabbah2BlockScript
-	coord_event 36, 14, -1, AxiomPlaza4Sabbah2BlockScript
-	coord_event 36, 15, -1, AxiomPlaza4Sabbah2BlockScript
-	coord_event 36, 16, -1, AxiomPlaza4Sabbah2BlockScript
-	coord_event 36, 17, -1, AxiomPlaza4Sabbah2BlockScript
+	coord_event  1, 18, -1, AxiomPlaza4Sabbah2BlockScript
+	coord_event  1, 19, -1, AxiomPlaza4Sabbah2BlockScript
+	coord_event  1, 20, -1, AxiomPlaza4Sabbah2BlockScript
+	coord_event  1, 21, -1, AxiomPlaza4Sabbah2BlockScript
+	coord_event  1, 22, -1, AxiomPlaza4Sabbah2BlockScript
+	coord_event  1, 23, -1, AxiomPlaza4Sabbah2BlockScript
 
 	def_bg_events
-	bg_event 30, 25, BGEVENT_READ, AxiomPlaza4Fountain0
-	bg_event  7, 23, BGEVENT_READ, AxiomPlaza4Window0
+	bg_event  6, 29, BGEVENT_READ, AxiomPlaza4Fountain0
+	bg_event  7, 17, BGEVENT_READ, AxiomPlaza4Window0
 
 	def_object_events
-	object_event 12, 14, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4DebateA, -1
-	object_event 13, 14, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4DebateB, -1
-	object_event 33, 17, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Giver, -1
-	object_event 22,  7, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona1, -1
-	object_event 10,  8, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona2, -1
-	object_event 24, 19, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona3, -1
-	object_event 29, 11, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona5, -1
-	object_event  3,  6, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Townie5, -1
-	object_event 19,  7, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Townie6, -1
-	object_event 10, 22, SPRITE_HC_SABBAH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Sabbah2BearerScript, -1
-	object_event  8,  8, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Duel, -1
+	object_event 10, 18, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4DebateA, -1
+	object_event 11, 18, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4DebateB, -1
+	object_event 26, 18, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Giver, -1
+	object_event 33, 23, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona1, -1
+	object_event  2, 19, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona2, -1
+	object_event 24, 16, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona3, -1
+	object_event  8, 20, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Persona5, -1
+	object_event  5, 24, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Townie5, -1
+	object_event 13, 26, SPRITE_HC_BOT_COP, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Townie6, -1
+	object_event 11, 25, SPRITE_HC_SABBAH, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Sabbah2BearerScript, -1
+	object_event 14,  8, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPlaza4Duel, -1
 
 
 AxiomPlaza4DebateAMid:

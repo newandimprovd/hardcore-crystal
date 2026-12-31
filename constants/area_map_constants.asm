@@ -45,23 +45,23 @@
 	map_const TITHE_POKECENTER5,                        5,  4 ; 42
 	map_const TITHE_MART5,                              6,  4 ; 43
 	map_const TITHE_EVIDENCE_ROOM,                      5,  5 ; 44
-	map_const TITHE_STREET11,                          22, 16 ; 45
+	map_const TITHE_STREET11,                          16, 22 ; 45
 	map_const TITHE_STREET11_POKECENTER,                5,  4 ; 46
-	map_const TITHE_STREET12,                          19, 16 ; 47
+	map_const TITHE_STREET12,                          16, 19 ; 47
 	map_const TITHE_STREET12_POKECENTER,                5,  4 ; 48
-	map_const TITHE_BEND_A13,                          14, 16 ; 49
-	map_const TITHE_STREET13,                          16, 19 ; 50
-	map_const TITHE_BEND_B13,                          16, 14 ; 51
+	map_const TITHE_BEND_A13,                          16, 14 ; 49
+	map_const TITHE_STREET13,                          19, 16 ; 50
+	map_const TITHE_BEND_B13,                          14, 16 ; 51
 	map_const TITHE_PLAZA6,                            21, 16 ; 52
 	map_const TITHE_POKECENTER6,                        5,  4 ; 53
 	map_const TITHE_MART6,                              6,  4 ; 54
 	map_const TITHE_BOUTIQUE6,                          4,  4 ; 55
-	map_const TITHE_STREET14,                          16, 19 ; 56
+	map_const TITHE_STREET14,                          19, 16 ; 56
 	map_const TITHE_STREET14_POKECENTER,                5,  4 ; 57
-	map_const TITHE_BEND_A15,                          16, 14 ; 58
-	map_const TITHE_STREET15,                          19, 16 ; 59
-	map_const TITHE_BEND_B15,                          14, 16 ; 60
-	map_const TITHE_PLAZA7,                            31, 18 ; 61
+	map_const TITHE_BEND_A15,                          14, 16 ; 58
+	map_const TITHE_STREET15,                          16, 19 ; 59
+	map_const TITHE_BEND_B15,                          16, 14 ; 60
+	map_const TITHE_PLAZA7,                            29, 17 ; 61
 	map_const TITHE_POKECENTER7,                        5,  4 ; 62
 	map_const TITHE_MART7,                              6,  4 ; 63
 	map_const TITHE_CATHEDRAL,                          5,  9 ; 64
@@ -83,12 +83,12 @@
 	map_const GROVE_POKECENTER2,                        5,  4 ; 13
 	map_const GROVE_MART2,                              6,  4 ; 14
 	map_const GROVE_BOUTIQUE2,                          4,  4 ; 15
-	map_const GROVE_STREET4,                           22, 16 ; 16
-	map_const GROVE_BEND_A5,                           14, 16 ; 17
-	map_const GROVE_STREET5,                           16, 19 ; 18
+	map_const GROVE_STREET4,                           16, 22 ; 16
+	map_const GROVE_BEND_A5,                           16, 14 ; 17
+	map_const GROVE_STREET5,                           19, 16 ; 18
 	map_const GROVE_STREET5_POKECENTER,                 5,  4 ; 19
-	map_const GROVE_BEND_B5,                           16, 14 ; 20
-	map_const GROVE_PLAZA3,                            19, 15 ; 21
+	map_const GROVE_BEND_B5,                           14, 16 ; 20
+	map_const GROVE_PLAZA3,                            19, 17 ; 21
 	map_const GROVE_POKECENTER3,                        5,  4 ; 22
 	map_const GROVE_MART3,                              6,  4 ; 23
 	map_const GROVE_BOATHOUSE,                          5,  9 ; 24
@@ -109,23 +109,23 @@
 	map_const GROVE_POKECENTER5,                        5,  4 ; 39
 	map_const GROVE_MART5,                              6,  4 ; 40
 	map_const GROVE_SMOKEHOUSE,                         5,  9 ; 41
-	map_const GROVE_STREET11,                          19, 16 ; 42
+	map_const GROVE_STREET11,                          16, 19 ; 42
 	map_const GROVE_STREET11_POKECENTER,                5,  4 ; 43
-	map_const GROVE_BEND_A12,                          14, 16 ; 44
-	map_const GROVE_STREET12,                          16, 22 ; 45
+	map_const GROVE_BEND_A12,                          16, 14 ; 44
+	map_const GROVE_STREET12,                          22, 16 ; 45
 	map_const GROVE_STREET12_POKECENTER,                5,  4 ; 46
-	map_const GROVE_STREET13,                          16, 22 ; 47
-	map_const GROVE_BEND_B13,                          16, 14 ; 48
+	map_const GROVE_STREET13,                          22, 16 ; 47
+	map_const GROVE_BEND_B13,                          14, 16 ; 48
 	map_const GROVE_PLAZA6,                            19, 16 ; 49
 	map_const GROVE_POKECENTER6,                        5,  4 ; 50
 	map_const GROVE_MART6,                              6,  4 ; 51
 	map_const GROVE_BOUTIQUE6,                          4,  4 ; 52
-	map_const GROVE_STREET14,                          16, 19 ; 53
+	map_const GROVE_STREET14,                          19, 16 ; 53
 	map_const GROVE_STREET14_POKECENTER,                5,  4 ; 54
-	map_const GROVE_BEND_A15,                          16, 14 ; 55
-	map_const GROVE_STREET15,                          22, 16 ; 56
-	map_const GROVE_BEND_B15,                          14, 16 ; 57
-	map_const GROVE_PLAZA7,                            21, 17 ; 58
+	map_const GROVE_BEND_A15,                          14, 16 ; 55
+	map_const GROVE_STREET15,                          16, 22 ; 56
+	map_const GROVE_BEND_B15,                          16, 14 ; 57
+	map_const GROVE_PLAZA7,                            19, 17 ; 58
 	map_const GROVE_POKECENTER7,                        5,  4 ; 59
 	map_const GROVE_MART7,                              6,  4 ; 60
 	map_const GROVE_COUNCIL,                            5,  9 ; 61
@@ -137,30 +137,30 @@
 	map_const AXIOM_GATE,                               5,  4 ;  2
 	map_const AXIOM_POKECENTER1,                        5,  4 ;  3
 	map_const AXIOM_MART1,                              6,  4 ;  4
-	map_const AXIOM_STREET1,                           19, 16 ;  5
+	map_const AXIOM_STREET1,                           16, 19 ;  5
 	map_const AXIOM_STREET1_POKECENTER,                 5,  4 ;  6
-	map_const AXIOM_BEND_A2,                           14, 16 ;  7
-	map_const AXIOM_STREET2,                           16, 22 ;  8
+	map_const AXIOM_BEND_A2,                           16, 14 ;  7
+	map_const AXIOM_STREET2,                           22, 16 ;  8
 	map_const AXIOM_STREET2_POKECENTER,                 5,  4 ;  9
-	map_const AXIOM_STREET3,                           16, 22 ; 10
-	map_const AXIOM_BEND_B3,                           16, 14 ; 11
+	map_const AXIOM_STREET3,                           22, 16 ; 10
+	map_const AXIOM_BEND_B3,                           14, 16 ; 11
 	map_const AXIOM_PLAZA2,                            21, 16 ; 12
 	map_const AXIOM_POKECENTER2,                        5,  4 ; 13
 	map_const AXIOM_MART2,                              6,  4 ; 14
 	map_const AXIOM_BOUTIQUE2,                          4,  4 ; 15
-	map_const AXIOM_STREET4,                           16, 19 ; 16
-	map_const AXIOM_STREET5,                           16, 22 ; 17
+	map_const AXIOM_STREET4,                           19, 16 ; 16
+	map_const AXIOM_STREET5,                           22, 16 ; 17
 	map_const AXIOM_STREET5_POKECENTER,                 5,  4 ; 18
-	map_const AXIOM_PLAZA3,                            19, 15 ; 19
+	map_const AXIOM_PLAZA3,                            21, 15 ; 19
 	map_const AXIOM_POKECENTER3,                        5,  4 ; 20
 	map_const AXIOM_MART3,                              6,  4 ; 21
 	map_const AXIOM_REGISTRY,                           5,  9 ; 22
-	map_const AXIOM_STREET6,                           22, 16 ; 23
+	map_const AXIOM_STREET6,                           16, 22 ; 23
 	map_const AXIOM_STREET6_POKECENTER,                 5,  4 ; 24
-	map_const AXIOM_BEND_A7,                           14, 16 ; 25
-	map_const AXIOM_STREET7,                           16, 19 ; 26
-	map_const AXIOM_BEND_B7,                           16, 14 ; 27
-	map_const AXIOM_PLAZA4,                            19, 15 ; 28
+	map_const AXIOM_BEND_A7,                           16, 14 ; 25
+	map_const AXIOM_STREET7,                           19, 16 ; 26
+	map_const AXIOM_BEND_B7,                           14, 16 ; 27
+	map_const AXIOM_PLAZA4,                            19, 17 ; 28
 	map_const AXIOM_POKECENTER4,                        5,  4 ; 29
 	map_const AXIOM_MART4,                              6,  4 ; 30
 	map_const AXIOM_BOUTIQUE4,                          4,  4 ; 31
@@ -188,34 +188,34 @@
 	map_const AXIOM_STREET14,                          22, 16 ; 53
 	map_const AXIOM_STREET14_POKECENTER,                5,  4 ; 54
 	map_const AXIOM_STREET15,                          22, 16 ; 55
-	map_const AXIOM_PLAZA7,                            21, 15 ; 56
+	map_const AXIOM_PLAZA7,                            21, 17 ; 56
 	map_const AXIOM_POKECENTER7,                        5,  4 ; 57
 	map_const AXIOM_MART7,                              6,  4 ; 58
 	map_const AXIOM_MAYORALTY,                          5,  9 ; 59
 	endgroup
 
 	newgroup AREA4                ; 30
-	map_const LOTUS_PLAZA1,                            19, 15 ;  1
+	map_const LOTUS_PLAZA1,                            19, 17 ;  1
 	map_const LOTUS_GATE,                               5,  4 ;  2
 	map_const LOTUS_POKECENTER1,                        5,  4 ;  3
 	map_const LOTUS_MART1,                              6,  4 ;  4
-	map_const LOTUS_STREET1,                           16, 22 ;  5
+	map_const LOTUS_STREET1,                           22, 16 ;  5
 	map_const LOTUS_STREET1_POKECENTER,                 5,  4 ;  6
-	map_const LOTUS_BEND_A2,                           16, 14 ;  7
-	map_const LOTUS_STREET2,                           22, 16 ;  8
+	map_const LOTUS_BEND_A2,                           14, 16 ;  7
+	map_const LOTUS_STREET2,                           16, 22 ;  8
 	map_const LOTUS_STREET2_POKECENTER,                 5,  4 ;  9
-	map_const LOTUS_STREET3,                           19, 16 ; 10
-	map_const LOTUS_BEND_B3,                           14, 16 ; 11
+	map_const LOTUS_STREET3,                           16, 19 ; 10
+	map_const LOTUS_BEND_B3,                           16, 14 ; 11
 	map_const LOTUS_PLAZA2,                            21, 16 ; 12
 	map_const LOTUS_POKECENTER2,                        5,  4 ; 13
 	map_const LOTUS_MART2,                              6,  4 ; 14
 	map_const LOTUS_BOUTIQUE2,                          4,  4 ; 15
-	map_const LOTUS_STREET4,                           22, 16 ; 16
-	map_const LOTUS_BEND_A5,                           14, 16 ; 17
-	map_const LOTUS_STREET5,                           16, 22 ; 18
+	map_const LOTUS_STREET4,                           16, 22 ; 16
+	map_const LOTUS_BEND_A5,                           16, 14 ; 17
+	map_const LOTUS_STREET5,                           22, 16 ; 18
 	map_const LOTUS_STREET5_POKECENTER,                 5,  4 ; 19
-	map_const LOTUS_BEND_B5,                           16, 14 ; 20
-	map_const LOTUS_PLAZA3,                            19, 17 ; 21
+	map_const LOTUS_BEND_B5,                           14, 16 ; 20
+	map_const LOTUS_PLAZA3,                            21, 17 ; 21
 	map_const LOTUS_POKECENTER3,                        5,  4 ; 22
 	map_const LOTUS_MART3,                              6,  4 ; 23
 	map_const LOTUS_CLINIC,                             5,  9 ; 24
@@ -226,33 +226,33 @@
 	map_const LOTUS_POKECENTER4,                        5,  4 ; 29
 	map_const LOTUS_MART4,                              6,  4 ; 30
 	map_const LOTUS_BOUTIQUE4,                          4,  4 ; 31
-	map_const LOTUS_BEND_A8,                           16, 14 ; 32
-	map_const LOTUS_STREET8,                           22, 16 ; 33
+	map_const LOTUS_BEND_A8,                           14, 16 ; 32
+	map_const LOTUS_STREET8,                           16, 22 ; 33
 	map_const LOTUS_STREET8_POKECENTER,                 5,  4 ; 34
-	map_const LOTUS_STREET9,                           19, 16 ; 35
+	map_const LOTUS_STREET9,                           16, 19 ; 35
 	map_const LOTUS_STREET9_POKECENTER,                 5,  4 ; 36
-	map_const LOTUS_BEND_B9,                           14, 16 ; 37
-	map_const LOTUS_STREET10,                          16, 22 ; 38
-	map_const LOTUS_PLAZA5,                            21, 17 ; 39
+	map_const LOTUS_BEND_B9,                           16, 14 ; 37
+	map_const LOTUS_STREET10,                          22, 16 ; 38
+	map_const LOTUS_PLAZA5,                            19, 15 ; 39
 	map_const LOTUS_POKECENTER5,                        5,  4 ; 40
 	map_const LOTUS_MART5,                              6,  4 ; 41
 	map_const LOTUS_CABANA,                             5,  9 ; 42
-	map_const LOTUS_STREET11,                          22, 16 ; 43
+	map_const LOTUS_STREET11,                          16, 22 ; 43
 	map_const LOTUS_STREET11_POKECENTER,                5,  4 ; 44
-	map_const LOTUS_STREET12,                          19, 16 ; 45
+	map_const LOTUS_STREET12,                          16, 19 ; 45
 	map_const LOTUS_STREET12_POKECENTER,                5,  4 ; 46
-	map_const LOTUS_BEND_A13,                          14, 16 ; 47
-	map_const LOTUS_STREET13,                          16, 22 ; 48
-	map_const LOTUS_BEND_B13,                          16, 14 ; 49
+	map_const LOTUS_BEND_A13,                          16, 14 ; 47
+	map_const LOTUS_STREET13,                          22, 16 ; 48
+	map_const LOTUS_BEND_B13,                          14, 16 ; 49
 	map_const LOTUS_PLAZA6,                            19, 17 ; 50
 	map_const LOTUS_POKECENTER6,                        5,  4 ; 51
 	map_const LOTUS_MART6,                              6,  4 ; 52
 	map_const LOTUS_BOUTIQUE6,                          4,  4 ; 53
-	map_const LOTUS_STREET14,                          16, 22 ; 54
-	map_const LOTUS_BEND_A15,                          16, 14 ; 55
-	map_const LOTUS_STREET15,                          19, 16 ; 56
+	map_const LOTUS_STREET14,                          22, 16 ; 54
+	map_const LOTUS_BEND_A15,                          14, 16 ; 55
+	map_const LOTUS_STREET15,                          16, 19 ; 56
 	map_const LOTUS_STREET15_POKECENTER,                5,  4 ; 57
-	map_const LOTUS_BEND_B15,                          14, 16 ; 58
+	map_const LOTUS_BEND_B15,                          16, 14 ; 58
 	map_const LOTUS_PLAZA7,                            21, 16 ; 59
 	map_const LOTUS_POKECENTER7,                        5,  4 ; 60
 	map_const LOTUS_MART7,                              6,  4 ; 61
@@ -270,7 +270,7 @@
 	map_const DIS_STREET1_POKECENTER,                   5,  4 ;  6
 	map_const DIS_STREET2,                             16, 19 ;  7
 	map_const DIS_STREET3,                             16, 22 ;  8
-	map_const DIS_PLAZA2,                              21, 16 ;  9
+	map_const DIS_PLAZA2,                              19, 15 ;  9
 	map_const DIS_POKECENTER2,                          5,  4 ; 10
 	map_const DIS_MART2,                                6,  4 ; 11
 	map_const DIS_BOUTIQUE2,                            4,  4 ; 12
@@ -279,25 +279,25 @@
 	map_const DIS_STREET4_POKECENTER,                   5,  4 ; 15
 	map_const DIS_STREET5,                             16, 19 ; 16
 	map_const DIS_BEND_B5,                             16, 14 ; 17
-	map_const DIS_PLAZA3,                              19, 16 ; 18
+	map_const DIS_PLAZA3,                              21, 15 ; 18
 	map_const DIS_POKECENTER3,                          5,  4 ; 19
 	map_const DIS_MART3,                                6,  4 ; 20
 	map_const DIS_GATEHOUSE,                            5,  9 ; 21
-	map_const DIS_STREET6,                             22, 16 ; 22
+	map_const DIS_STREET6,                             16, 22 ; 22
 	map_const DIS_STREET6_POKECENTER,                   5,  4 ; 23
-	map_const DIS_BEND_A7,                             14, 16 ; 24
-	map_const DIS_STREET7,                             16, 22 ; 25
-	map_const DIS_BEND_B7,                             16, 14 ; 26
+	map_const DIS_BEND_A7,                             16, 14 ; 24
+	map_const DIS_STREET7,                             22, 16 ; 25
+	map_const DIS_BEND_B7,                             14, 16 ; 26
 	map_const DIS_PLAZA4,                              19, 16 ; 27
 	map_const DIS_POKECENTER4,                          5,  4 ; 28
 	map_const DIS_MART4,                                6,  4 ; 29
 	map_const DIS_BOUTIQUE4,                            4,  4 ; 30
 	map_const DIS_STREET8,                             16, 19 ; 31
-	map_const DIS_STREET8_POKECENTER,                   5,  4 ; 32
-	map_const DIS_BEND_A9,                             16, 14 ; 33
-	map_const DIS_STREET9,                             22, 16 ; 34
-	map_const DIS_STREET9_POKECENTER,                   5,  4 ; 35
-	map_const DIS_STREET10,                            22, 16 ; 36
+	map_const DIS_BEND_A9,                             16, 14 ; 32
+	map_const DIS_STREET9,                             22, 16 ; 33
+	map_const DIS_STREET9_POKECENTER,                   5,  4 ; 34
+	map_const DIS_STREET10,                            22, 16 ; 35
+	map_const DIS_STREET10_POKECENTER,                  5,  4 ; 36
 	map_const DIS_BEND_B10,                            14, 16 ; 37
 	map_const DIS_PLAZA5,                              21, 17 ; 38
 	map_const DIS_POKECENTER5,                          5,  4 ; 39

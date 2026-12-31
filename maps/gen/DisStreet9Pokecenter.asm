@@ -29,10 +29,11 @@ DisStreet9PokecenterNpc0Script:
 
 
 DisStreet9PokecenterNpc0Text:
-	text "I used to be a"
-	line "lawyer. Now I'm a"
-	para "rock. The pay is"
-	line "similar."
+	text "Come back in a"
+	line "century. I will be"
+	para "less angry. Or the"
+	line "same. The numbers"
+	para "are close."
 	done
 
 DisStreet9Pokecenter_MapEvents:

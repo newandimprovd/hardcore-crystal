@@ -7,10 +7,10 @@ AxiomBendA9_MapScripts:
 	def_callbacks
 
 AxiomBendA9Pocket0:
-	itemball ULTRA_BALL
+	itemball ELIXER
 
 AxiomBendA9Hidden:
-	hiddenitem MAX_REVIVE, EVENT_GEN_AXIOM_BEND_A9_HIDDEN
+	hiddenitem PP_UP, EVENT_GEN_AXIOM_BEND_A9_HIDDEN
 
 AxiomBendA9Hermit:
 	faceplayer
@@ -37,13 +37,12 @@ AxiomBendA9Hermit:
 
 
 AxiomBendA9HermitText:
-	text "A drone asked me"
-	line "for my purpose. I"
-	para "said bush. It"
-	line "logged me as"
-	para "flora. I am a"
-	line "protected species"
-	para "now."
+	text "I used to be a"
+	line "gene auditor. I"
+	para "audited myself"
+	line "once. I have been"
+	para "in this glade ever"
+	line "since."
 	done
 
 AxiomBendA9_MapEvents:
@@ -54,11 +53,11 @@ AxiomBendA9_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5, 14, BGEVENT_ITEM, AxiomBendA9Hidden
+	bg_event 21, 12, BGEVENT_ITEM, AxiomBendA9Hidden
 
 	def_object_events
-	object_event  5, 16, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA9Pocket0, EVENT_GEN_AXIOM_BEND_A9_POCKET0
-	object_event  4, 20, SPRITE_HC_DOC_MAD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomBendA9Hermit, -1
+	object_event 19, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA9Pocket0, EVENT_GEN_AXIOM_BEND_A9_POCKET0
+	object_event 18, 16, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA9Hermit, -1
 
 
 AxiomBendA9HermitMid:

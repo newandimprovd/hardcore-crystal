@@ -30,11 +30,12 @@ DisStreet15Hermit:
 
 
 DisStreet15HermitText:
-	text "I stopped"
-	line "screaming in the"
-	para "third century. Now"
-	line "I only sigh with a"
-	para "bit of vibrato."
+	text "I am the last"
+	line "honest man down"
+	para "here. Not by"
+	line "choice. I could"
+	para "not find the other"
+	line "kind."
 	done
 
 DisStreet15AfterText:

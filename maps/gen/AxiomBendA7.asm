@@ -37,12 +37,10 @@ AxiomBendA7Hermit:
 
 
 AxiomBendA7HermitText:
-	text "The patrol bots"
-	line "like dull people."
-	para "I became dull. It"
-	line "saved my life and"
-	para "ruined my"
-	line "personality."
+	text "The state says"
+	line "nobody is alone. I"
+	para "counted. The state"
+	line "is wrong by one."
 	done
 
 AxiomBendA7_MapEvents:
@@ -53,11 +51,11 @@ AxiomBendA7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  4, 13, BGEVENT_ITEM, AxiomBendA7Hidden
+	bg_event 24, 13, BGEVENT_ITEM, AxiomBendA7Hidden
 
 	def_object_events
-	object_event 13,  9, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA7Pocket0, EVENT_GEN_AXIOM_BEND_A7_POCKET0
-	object_event 13, 11, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
+	object_event 26, 13, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendA7Pocket0, EVENT_GEN_AXIOM_BEND_A7_POCKET0
+	object_event 28,  8, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomBendA7Hermit, -1
 
 
 AxiomBendA7HermitMid:

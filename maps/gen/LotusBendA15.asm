@@ -37,9 +37,12 @@ LotusBendA15Hermit:
 
 
 LotusBendA15HermitText:
-	text "I wanted to be"
-	line "loved. I settled"
-	para "for being tanned."
+	text "Every crime here"
+	line "is paid in"
+	para "advance. It makes"
+	line "the weather"
+	para "pleasant and the"
+	line "murders polite."
 	done
 
 LotusBendA15_MapEvents:
@@ -50,11 +53,11 @@ LotusBendA15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 22, 20, BGEVENT_ITEM, LotusBendA15Hidden
+	bg_event 20,  9, BGEVENT_ITEM, LotusBendA15Hidden
 
 	def_object_events
-	object_event 23, 19, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA15Pocket0, EVENT_GEN_LOTUS_BEND_A15_POCKET0
-	object_event 18, 22, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
+	object_event 19,  8, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendA15Pocket0, EVENT_GEN_LOTUS_BEND_A15_POCKET0
+	object_event 22, 13, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendA15Hermit, -1
 
 
 LotusBendA15HermitMid:

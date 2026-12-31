@@ -37,13 +37,11 @@ LotusBendB15Hermit:
 
 
 LotusBendB15HermitText:
-	text "I buried a"
-	line "treasure here. I"
-	para "have since dug it"
-	line "up and buried it"
-	para "elsewhere. I am"
-	line "hiding it from"
-	para "myself."
+	text "I lie so still the"
+	line "seagulls file me"
+	para "as furniture. I"
+	line "have been rated"
+	para "very comfortable."
 	done
 
 LotusBendB15_MapEvents:
@@ -54,11 +52,11 @@ LotusBendB15_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 14, 27, BGEVENT_ITEM, LotusBendB15Hidden
+	bg_event 27, 13, BGEVENT_ITEM, LotusBendB15Hidden
 
 	def_object_events
-	object_event 15, 25, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendB15Pocket0, EVENT_GEN_LOTUS_BEND_B15_POCKET0
-	object_event 19, 24, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
+	object_event 25, 12, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, LotusBendB15Pocket0, EVENT_GEN_LOTUS_BEND_B15_POCKET0
+	object_event 24,  8, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusBendB15Hermit, -1
 
 
 LotusBendB15HermitMid:

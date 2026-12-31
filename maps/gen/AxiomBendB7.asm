@@ -37,12 +37,12 @@ AxiomBendB7Hermit:
 
 
 AxiomBendB7HermitText:
-	text "I used to be a"
-	line "gene auditor. I"
-	para "audited myself"
-	line "once. I have been"
-	para "in this glade ever"
-	line "since."
+	text "The patrol bots"
+	line "like dull people."
+	para "I became dull. It"
+	line "saved my life and"
+	para "ruined my"
+	line "personality."
 	done
 
 AxiomBendB7_MapEvents:
@@ -53,11 +53,11 @@ AxiomBendB7_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event 17,  4, BGEVENT_ITEM, AxiomBendB7Hidden
+	bg_event 23, 17, BGEVENT_ITEM, AxiomBendB7Hidden
 
 	def_object_events
-	object_event 27, 11, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB7Pocket0, EVENT_GEN_AXIOM_BEND_B7_POCKET0
-	object_event 17, 12, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
+	object_event 16, 27, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, AxiomBendB7Pocket0, EVENT_GEN_AXIOM_BEND_B7_POCKET0
+	object_event 15, 17, SPRITE_HC_BOT_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomBendB7Hermit, -1
 
 
 AxiomBendB7HermitMid:

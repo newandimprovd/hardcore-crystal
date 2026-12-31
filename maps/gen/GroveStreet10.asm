@@ -206,10 +206,10 @@ GroveStreet10_MapEvents:
 	db 0, 0 ; filler
 
 	def_warp_events
-	warp_event 11, 29, PURG_THRESHOLD, 4
+	warp_event 10, 27, PURG_THRESHOLD, 4
 
 	def_coord_events
-	coord_event 11, 30, -1, GroveStreet10PurgFlagScript
+	coord_event 10, 28, -1, GroveStreet10PurgFlagScript
 
 	def_bg_events
 	bg_event 29, 24, BGEVENT_ITEM, GroveStreet10Hidden

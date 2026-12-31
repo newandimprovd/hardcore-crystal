@@ -29,13 +29,11 @@ DisStreet14PokecenterNpc0Script:
 
 
 DisStreet14PokecenterNpc0Text:
-	text "I am told the"
-	line "Adversary weeps"
-	para "from three faces."
-	line "I have never"
-	para "checked. Weeping"
-	line "is not my"
-	para "department."
+	text "The ice here is"
+	line "very honest. It"
+	para "never melts for"
+	line "anyone. I find it"
+	para "refreshing."
 	done
 
 DisStreet14Pokecenter_MapEvents:
