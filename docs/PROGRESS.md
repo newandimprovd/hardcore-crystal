@@ -316,3 +316,8 @@ Notes for the author: `docs/ALPHA3_2_NOTES.md` (every point, what was built, wha
 - The second Tithe City square is laid by hand in `areas/handmade.py`: the south road passes a debtor's pen and a queue to the pawn shop, a debt board and second-hand headstones stand in the square, eight stalls face the lower aisle, the seized lawns (tall grass) lie behind them.
 - `handmade.build` now takes a shop door (the boutique), people who never move, and a square with a road in from the south. It refuses a layout where someone stands in a doorway, a sign cannot be read or a place cannot be walked to.
 - Checked in the emulator: rival fight, pawn shop, Pokecenter and Mart doors, both roads out and back, the defaulter, signs. `check_text`, `check_variety`, `check_outdoor_people`, `check_waystations`, `check_places` and `check_continuity` pass. The full verification has not been run.
+
+## The roads bend (31 December 2026 and 1 January 2027, batch 13)
+- The author said every screen still ran south to north. Measured from the connection data, each city was a strip 3 to 5 times taller than wide.
+- `areas/turn.py` gives each stretch a heading. Squares take `ports=(entry, exit)`, road scenes and the rival use the square's real entry and exit, and hidden portals turn with their road.
+- Checked: continuity, text width, variety, outdoor people, waystations and dead ends pass. Every road can be walked through on paper. The 15 hidden doorways were entered and left in the emulator. The debtors' market was walked again with its east exit.

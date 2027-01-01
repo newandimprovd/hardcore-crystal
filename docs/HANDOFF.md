@@ -1,13 +1,24 @@
-# Where things stand (31 December 2026, read this before the rest)
+# Where things stand (1 January 2027, read this before the rest)
 
 Newest work is on `batch/13-tithe-maps` (stacked on 07 to 12). Commit and push after every small step: the user is on the free plan and asked that work be saved before the usage limit cuts it off.
 
 The user's words, 31 December: "Again all the screens still go South to North. The map is not bending between areas. Purgatorio is like the oldwalls in Tyranny."
 
-* Checked from the connection data: every area (Tithe, Grove, Axiom, Lotus, Dis) is a strip 3 to 5 times taller than wide, going north with short east or west jogs. Every square is entered at the bottom and left at the top.
-* Doing now: give squares side exits and give each area headings that change, so the road turns and the areas take different shapes. The routes can already be turned (`areas/turn.py`).
-* After that: Purgatorio as one old walled network under all the areas, spires that fly the player to any area exit already found (the user's stand-in for Fly), then Ambrosia style invaders.
-* Done today: the second Tithe City square is a hand laid debtors' market (`areas/handmade.py`).
+## Done: the roads bend
+
+* Every stretch between two squares now has a heading (`HEADINGS` in `areas/turn.py`). It is drawn going north and turned as one piece, and the squares open on the matching sides.
+* Each city went from a strip 3 to 5 times taller than wide to a shape about as wide as tall or wider. `/home/claude/scratch/world/layout.py` draws this from the connection data (scratch folder, rewrite it if gone).
+* Tithe City's second square (the debtors' market) now leaves east.
+* Cities still join each other through boss room doors, not by road.
+* `test_walk.py` follows roads that turn south and opens a gate from whichever side the road arrives.
+* Boxes overlap a little on paper in Tithe, Axiom and Lotus. It cannot be seen in play because each road only loads its neighbour. Change `HEADINGS` and walk again if it ever matters.
+* Not exercised on a turned road: losing to a road scene and coming back. The full verification has not been run, and its older tests may assume travel goes north.
+
+## Next, in this order
+
+1. Redraw the other Tithe City squares and roads (`areas/handmade.py` is the model).
+2. Purgatorio as one old walled network under all the areas, like the Oldwalls in Tyranny. Its spires fly the player to any area exit already found, which stands in for Fly.
+3. Ambrosia style invaders.
 
 # Handoff: Hardcore Crystal after Beta 1 (21 December 2026)
 
