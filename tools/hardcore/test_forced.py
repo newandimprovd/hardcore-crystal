@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Model check of the forced bearers (areas/named.py forced=True): in every plaza that has a forced bearer the top street, the only way
-out, can not be reached from the south end of the plaza without stepping on one of the trigger cells, and it can be reached once the
-trigger cells are walkable (so the check itself is not vacuous).
+"""Model check of the forced bearers (areas/named.py forced=True): in every plaza that has a forced bearer, neither road out of the plaza
+can be reached from the other without stepping on one of the trigger cells, and it can be reached once the trigger cells are walkable
+(so the check itself is not vacuous). Roads leave a plaza on whichever sides its map connections say.
 
 usage: test_forced.py            (reads the generated maps, needs no ROM)  Prints PASS or FAIL."""
 import os
@@ -54,12 +54,22 @@ def main():
         if not trig:
             continue
         found += 1
-        bottom = [(x, 2 * mp.h - 1) for x in range(2 * mp.w) if w.walkable(mp, x, 2 * mp.h - 1)]
-        top = lambda cells: [c for c in cells if c[1] == 0]  # noqa: E731
-        blocked = reach(w, mp, bottom, trig)
-        free = reach(w, mp, bottom, set())
-        ok = not top(blocked) and bool(top(free))
-        print(("ok   " if ok else "FAIL ") + f"{name}: triggers {sorted(trig)[:3]}.. top reachable around them: {bool(top(blocked))}, with them: {bool(top(free))}")
+        width, height = 2 * mp.w, 2 * mp.h
+        edge = {"north": [(x, 0) for x in range(width)], "south": [(x, height - 1) for x in range(width)],
+                "west": [(0, y) for y in range(height)], "east": [(width - 1, y) for y in range(height)]}
+        sides = [d for d in mp.conns if any(w.walkable(mp, *c) for c in edge[d])]
+        if len(sides) == 1 and "south" not in sides and any(w.walkable(mp, *c) for c in edge["south"]):
+            sides = ["south"] + sides  # a city's first square is entered from its gate on the south, which is a door and not a connection
+        if len(sides) != 2:
+            print(f"FAIL {name}: expected a road in and a road out, found {sides}")
+            bad.append(name)
+            continue
+        start = [c for c in edge[sides[0]] if w.walkable(mp, *c)]
+        goal = set(edge[sides[1]])
+        around = bool(goal & reach(w, mp, start, trig))
+        through = bool(goal & reach(w, mp, start, set()))
+        ok = through and not around
+        print(("ok   " if ok else "FAIL ") + f"{name} ({sides[0]} to {sides[1]}): triggers {sorted(trig)[:3]}.. can be walked around: {around}, through: {through}")
         if not ok:
             bad.append(name)
     if not found:
