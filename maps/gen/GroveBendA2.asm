@@ -37,9 +37,9 @@ GroveBendA2Hermit:
 
 
 GroveBendA2HermitText:
-	text "I walk around"
-	line "naked because the"
-	para "bears do not"
+	text "I talk to myself"
+	line "out here because"
+	para "the bears do not"
 	line "judge. The"
 	para "mosquitoes do."
 	line "They are critics."

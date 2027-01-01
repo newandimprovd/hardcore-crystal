@@ -111,7 +111,7 @@ HOUSE = [
     "I run a bar. The only drink is ice water. Business is surprisingly strong.",
     "A man came in last week who said he was a monk. I said, is that a good thing? He said, ask the ice.",
 ]
-GATE = ["Abandon all hope, ye who enter here. Also all weapons. Also all pants. We kid. Not about the hope."]
+GATE = ["Abandon all hope, ye who enter here. Also all weapons. Also all snacks. We kid. Not about the hope."]
 
 # bosses
 WARDEN_SEEN = ("I am the Gatekeeper of Dis. I've kept the wall for nine hundred years. In all that time nobody has "

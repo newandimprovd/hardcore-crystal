@@ -552,12 +552,11 @@ CorkNote_CROWLEY:
 	text "CROWLEY: A poet"
 	line "who prayed to the"
 	para "Beast to be sent"
-	line "where his sex"
-	para "magick is"
-	line "celebrated. The"
-	para "Beast said yes and"
-	line "kept the clause"
-	para "for later."
+	line "where his magick"
+	para "is celebrated. The"
+	line "Beast said yes and"
+	para "kept the clause"
+	line "for later."
 	done
 
 CorkNote_AMPH:

@@ -174,7 +174,7 @@ HERMITS = [
      "Take this. His majesty left it behind. In the rush. In the shame.",
      "I still wear the armor. It's rusty. It's also loud. I like being heard."),
     # 34 woman: an undertaker who flirts
-    ("Hello, handsome. Hello, anyone. You look very alive. I'd like to measure you. Fight me.",
+    ("Hello, stranger. Hello, anyone. You look very alive. I'd like to measure you. Fight me.",
      "Oh my. A lovely thrashing. I'll hold off on measuring. For now.",
      "A little something to remember me by. It's practical. It's also shiny. Don't make it weird.",
      "Come back when you're a little less alive. I'm sure we'll get along."),

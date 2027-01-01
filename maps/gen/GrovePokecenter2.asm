@@ -37,10 +37,10 @@ GrovePokecenter2Npc0Script:
 
 GrovePokecenter2Npc0Text:
 	text "Don't use the left"
-	line "bed. Something"
-	para "happened in it."
-	line "Not to me. To the"
-	para "mattress."
+	line "bed. A guy died in"
+	para "it. The nurse says"
+	line "he's fine about"
+	para "it."
 	done
 
 GrovePokecenter2_MapEvents:

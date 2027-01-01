@@ -38,7 +38,7 @@ GroveBendB9Hermit:
 
 GroveBendB9HermitText:
 	text "I stopped wearing"
-	line "clothes. The cold"
+	line "shoes. The cold"
 	para "has opinions. The"
 	line "bees have"
 	para "complaints."

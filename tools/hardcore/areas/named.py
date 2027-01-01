@@ -180,7 +180,7 @@ def block_exit(m, key, paid, hint):
 
 
 def flight_lane(m):
-    """The start cell of a man who runs down the road towards the player (Crowley fleeing the playground at the far end of the square).
+    """The start cell of a man who runs down the road towards the player (Crowley fleeing the mob at the far end of the square).
     The engine only keeps the objects that are inside the screen and one cell around it (an object outside is neither loaded nor moved by
     a script), so the flight has to start inside that window: the trigger row is three cells in from the side the player arrives by, the
     player stands on it when the scene starts, and the man starts three cells further on, the followers right behind him (two in his

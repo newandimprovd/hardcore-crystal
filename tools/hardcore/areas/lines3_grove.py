@@ -8,7 +8,7 @@ BEATEN_NEW = [
     "No hard feelings. Hard bruises, though. Lots of those.",
     "Fine, fine, take my berries. Take my goat. Don't take my goat.",
     "That was very aggressive for someone who's supposedly at peace.",
-    "I'll be in the hot spring crying. Join me, or don't. Both are valid.",
+    "I'm going to cry about this at the fire. Loudly. You can't stop me.",
     "We have no leaders here. That's why nobody told me you'd be this strong.",
     "I traded my shoes for this training. It was a poor trade.",
     "Please don't tell the elders. They'll make me share the loss.",

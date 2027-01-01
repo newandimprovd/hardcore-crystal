@@ -68,10 +68,9 @@ GroveStreet1Trainer0SeenText:
 
 GroveStreet1Trainer0BeatenText:
 	text "Peace. Seriously."
-	line "I mean it. Also my"
-	para "pockets are not"
-	line "empty, check my"
-	para "left one."
+	line "I mean it. Also I"
+	para "sat on my"
+	line "sandwich."
 	done
 
 GroveStreet1Trainer0AfterText:

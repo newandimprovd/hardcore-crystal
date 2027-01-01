@@ -79,14 +79,14 @@ Walk it. But first, one more lesson, at the usual price.""",
 
 # ------------------------------------------------------------------------------------------------------------------------ Crowley
 CROWLEY1 = dict(
-    seen="""Not now. Do you know how hard it is to draw a hexagram in wet sand with a mob behind you?
+    seen="""Not now. Do you know how hard it is to draw a hexagram in a flowerbed with a mob behind you?
 
-I wrote a hymn for an hour like this one. It is in WHITE STAINS. It begins:
+I wrote a hymn for an hour like this one. It begins:
 
-""" + q("CROWLEY_WHITE_STAINS", """Come, kneel in the lamplight, thou pale and thou proud,
-for the flesh is a chalice and shame is a shroud.""") + """
+""" + q("CROWLEY_HYMN", """Come, kneel by the lantern and bring me your rent,
+for the moon wants it paid and the money is spent.""") + """
 
-I knelt in the dust once and prayed to the Beast. Send me where my sex magick is celebrated, I said, and I will be your most diligent servant.
+I knelt in the dust once and prayed to the Beast. Send me where my magick is celebrated, I said, and I will be your most diligent servant.
 
 He said yes. He always says yes. The clause comes later.
 
@@ -96,12 +96,12 @@ Fight me, poet to poet. You carry a knife and I carry a crowbar. We are practica
     after="""A crowbar is an honest tool. It says exactly what it intends. Unlike the people here.
 
 The Commune has a theater. Come and find me there. I will say the rest when the circle is full.""",
-    note="CROWLEY: A poet who prayed to the Beast to be sent where his sex magick is celebrated. The Beast said yes and kept the clause for later.")
+    note="CROWLEY: A poet who prayed to the Beast to be sent where his magick is celebrated. The Beast said yes and kept the clause for later.")
 
-# the crowd of the playground chase (Area 1)
+# the crowd of the flowerbed chase (Area 1)
 CROWLEY_FLIGHT = [
-    "GET OUT OF THE PLAYGROUND! That is a sandbox, not a temple!",
-    "He drew a star in the sand and told the toddlers it was a ledger!",
+    "GET OUT OF THE FLOWERBED! People planted that!",
+    "He drew a star in it and told the gardener it was a ledger!",
     "Call the cops! Wait. We are the cops. Okay. After him!",
 ]
 
@@ -345,7 +345,7 @@ Okay. You can. Come on.""",
 # ------------------------------------------------------------------------------------------------------------------------ short lines
 BLOCK = {
     "STEINER1": "A voice behind you: Not yet. Come here first. I have something for the road.",
-    "CROWLEY1": "Somewhere up the street a mob is shouting about a sandbox. Go and see.",
+    "CROWLEY1": "Somewhere up the street a mob is shouting about a flowerbed. Go and see.",
     "CROWLEY2": "Somewhere a drum begins. It is coming from the Amphitheater, probably.",
     "STEINER2": "A voice behind you: One moment. A lecture is in progress on this square.",
     "SABBAH1": "A voice behind you: The road is dark. Take the lamp first. It is on this square.",

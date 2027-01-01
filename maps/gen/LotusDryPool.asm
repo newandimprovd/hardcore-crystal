@@ -151,7 +151,7 @@ LotusDryPoolHermit0:
 	end
 
 LotusDryPoolHermit0SeenText:
-	text "Hello, handsome."
+	text "Hello, stranger."
 	line "Hello, anyone. You"
 	para "look very alive."
 	line "I'd like to"

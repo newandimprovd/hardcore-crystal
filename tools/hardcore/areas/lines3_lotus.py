@@ -27,7 +27,7 @@ BEATEN_NEW = [
     "I forgot to be afraid. Now I remember. It's lovely.",
     "Excuse me, I need to lie down in the sand and be forgotten.",
     "Don't take it personally. I treat everyone this way. Mostly I forget them after.",
-    "You have such lovely eyes. I wish I could remember the last time I saw them.",
+    "You have such a familiar face. I wish I could remember if you're the one off the news.",
     "I'll never forgive you. I'll forget you in a minute. Equal effect.",
     "That left a mark. Ha. A mark. How very yesterday.",
     "My wife left me for the tide. That's why I fight. Also, I was bored.",
@@ -52,7 +52,7 @@ INTERIOR_CENTER = [
     "The nurse erased my fever by erasing my memory of having it. Works every time. I forget why I'm here.",
     "Pain is outlawed. They sell it back to you at the pharmacy. My bill is mostly my own old toothache.",
     "I've been waiting an hour. Or a week. Or the hour is a week. They stopped the clocks to keep us calm.",
-    "Do you remember me? Neither do I. We should split a room and see.",
+    "Do you remember me? Neither do I. We should compare wristbands and see.",
 ]
 
 INTERIOR_MART = [

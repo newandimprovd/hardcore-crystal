@@ -38,8 +38,9 @@ LotusPokecenter3Npc0Script:
 LotusPokecenter3Npc0Text:
 	text "Do you remember"
 	line "me? Neither do I."
-	para "We should split a"
-	line "room and see."
+	para "We should compare"
+	line "wristbands and"
+	para "see."
 	done
 
 LotusPokecenter3_MapEvents:

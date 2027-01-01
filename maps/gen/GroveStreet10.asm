@@ -122,20 +122,22 @@ GroveStreet10Trainer2:
 
 GroveStreet10Trainer3SeenText:
 	text "People from before"
-	line "stare. People from"
-	para "after don't look"
-	line "up from their"
+	line "complain. People"
+	para "from after don't"
+	line "look up from their"
 	para "talking stones. I"
 	line "prefer the"
-	para "staring. It's an"
-	line "honest hobby."
+	para "complaining. At"
+	line "least they're"
+	para "here."
 	done
 
 GroveStreet10Trainer3BeatenText:
 	text "Fine. I lost. I'll"
 	line "keep my dignity."
 	para "It's the only"
-	line "thing I'm wearing."
+	line "thing I didn't"
+	para "trade for soup."
 	done
 
 GroveStreet10Trainer3:

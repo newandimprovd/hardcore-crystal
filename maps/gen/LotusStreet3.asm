@@ -84,8 +84,8 @@ LotusStreet3Trainer2SeenText:
 	para "Don't ruin it."
 	line "Move a little"
 	para "left, you're"
-	line "blocking my cabana"
-	para "boy from 1924."
+	line "blocking my drink"
+	para "from 1924."
 	done
 
 LotusStreet3Trainer2BeatenText:

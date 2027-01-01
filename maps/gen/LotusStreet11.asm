@@ -228,8 +228,8 @@ LotusStreet11Trainer6SeenText:
 	done
 
 LotusStreet11Trainer6BeatenText:
-	text "Rub some oil on my"
-	line "back. It's the"
+	text "Move my chair into"
+	line "the sun. It's the"
 	para "last thing I'll"
 	line "ever ask."
 	done

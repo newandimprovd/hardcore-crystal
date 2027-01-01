@@ -144,32 +144,32 @@ VOICES = {
     ),
     "G_NATURISTF": dict(
         seen=[
-            "Clothes are a costume from the tithe folk. We wear weather. Today it's a light drizzle and a decent breeze.",
+            "Shoes are a costume from the tithe folk. We wear weather. Today it's a light drizzle and a decent breeze.",
             "I'm not shy. I was shy once, in 1952. It went away with the ration cards.",
-            "People from before stare. People from after don't look up from their talking stones. I prefer the staring. It's an honest hobby.",
-            "My body is a place I live in, like the Commune. Some rooms are bigger. Some are drafty. All are open to visitors.",
+            "People from before complain. People from after don't look up from their talking stones. I prefer the complaining. At least they're here.",
+            "My head is a place I live in, like the Commune. Some rooms are bigger. Some are drafty. One is full of bees.",
         ],
         beaten=[
-            "Well, you've seen everything I own. That seems fair, now I've seen your shoes.",
+            "Well, that's everything I own on the ground. Help yourself. It's mostly leaves.",
             "Cover me with the cloak. Not for shame. It's cold where I'm going.",
         ],
         after=[
-            "In the Commune nobody owns a body, even their own. It's a tenancy. It ends when the lease does.",
+            "In the Commune nobody owns a life, even their own. It's a tenancy. It ends when the lease does.",
         ],
     ),
     "G_NATURISTM": dict(
         seen=[
             "I came from a city where a man could be arrested for a sunburn. Out here they just ask if I'd like some aloe.",
-            "Nobody in the Commune owns a pair of trousers. A man from before tried to sell some for a flint. We gave him a berry.",
+            "Nobody in the Commune owns a pair of shoes. A man from before tried to sell some for a flint. We gave him a berry.",
             "The weather is the only thing I fear. A fierce wind is a very honest critic.",
-            "I haven't worn a stitch since the Turn. The sun tells me I look wonderful. The sun is a liar.",
+            "I haven't been indoors since the Turn. The sun tells me I look wonderful. The sun is a liar.",
         ],
         beaten=[
             "Ah. A fight in the open. How refreshing. Nothing to hide and nothing to win.",
-            "Cover my face. The rest of me doesn't mind.",
+            "Put my hat over my face. The sun's had enough of it.",
         ],
         after=[
-            "Shame is a thing the cities invented to sell clothes. The Commune has a cheaper cure. It's called not caring.",
+            "Worry is a thing the cities invented to sell locks. The Commune has a cheaper cure. It's called not caring.",
         ],
     ),
     "G_ANGLER": dict(
@@ -192,7 +192,7 @@ VOICES = {
             "Peace, man. I walked in from the Flower Years in 1968 and the Commune said I could stay. They say the Flower Years are still going. Just not here.",
             "Love is the only law. That and the thing about the berries. Don't eat the berries.",
             "We hold hands with the first fire people at dusk. They think it's a hunting ritual. We let them.",
-            "Free love isn't a slogan here. It's a roster. Somebody keeps it on a stone.",
+            "Peace isn't a slogan here. It's a chore. Somebody keeps the rota on a stone.",
         ],
         beaten=[
             "That's okay. I'm not mad. The universe is mad. I'm just tired.",
