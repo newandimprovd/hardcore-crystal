@@ -12,7 +12,9 @@ The user's words, 31 December: "Again all the screens still go South to North. T
 * Cities still join each other through boss room doors, not by road.
 * `test_walk.py` follows roads that turn south and opens a gate from whichever side the road arrives.
 * Boxes overlap a little on paper in Tithe, Axiom and Lotus. It cannot be seen in play because each road only loads its neighbour. Change `HEADINGS` and walk again if it ever matters.
-* Not exercised on a turned road: losing to a road scene and coming back. The full verification has not been run, and its older tests may assume travel goes north.
+* All five cities were walked from first square to last in the emulator on 1 January (Tithe from its second square, the first stretch is unchanged), and all 15 hidden doorways entered and left.
+* `test_retry.py` loses four story duels on turned squares and goes back. It found that Crowley's chase never replayed after a loss (beta review point 8). Fixed in `flight_duel`.
+* The full verification has not been run. Some older tests in it start at fixed spawn points or may assume travel goes north, so expect to repair a few at the next compile.
 
 ## Next, in this order
 

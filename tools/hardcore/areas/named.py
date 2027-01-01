@@ -221,7 +221,8 @@ def flight_duel(w, g, m, d, label, tid, x, y):
         m.scripts.append(Text(N.CROWLEY_FLIGHT[i]).emit(f"{label}Mob{i}Text"))
     flow = f"{label}Flow"
     down3 = [f"\tstep {toward}"] * 2
-    s = [f"{label}Trigger:", f"\tcheckevent {ran}", "\tiftrue .Done", f"\tsetevent {ran}",
+    # the scene is switched off by the duel being won, not by its having started: a lost fight puts the man back at his start and the chase plays again
+    s = [f"{label}Trigger:", f"\tcheckevent {done}", "\tiftrue .Done", f"\tsetevent {ran}",
          f"\tapplymovement {const}, {label}Run", f"\tturnobject {const}, {toward}", f"\tshowemote EMOTE_SHOCK, {const}, 15"]
     s += [f"\tapplymovement {c}, {label}Chase" for c in cs]
     s += ["\topentext", f"\twritetext {label}MobText", "\twaitbutton", "\tclosetext", f"\tsjump {flow}", ".Done:", "\tend", "",

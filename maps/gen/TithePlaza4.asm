@@ -609,7 +609,7 @@ TithePlaza4CrowleyBearerScriptMob2Text:
 	done
 
 TithePlaza4CrowleyBearerScriptTrigger:
-	checkevent EVENT_NAMED_CROWLEY_RAN
+	checkevent EVENT_NAMED_CROWLEY_DONE
 	iftrue .Done
 	setevent EVENT_NAMED_CROWLEY_RAN
 	applymovement TITHE_PLAZA4_RUNNER_CROWLEY, TithePlaza4CrowleyBearerScriptRun

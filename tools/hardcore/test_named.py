@@ -7,7 +7,7 @@ usage: test_named.py ROM block|rival|crowley|amph
          handed over, he steps aside and the exit opens.  Scripted duels are not kills.
   rival  ROM built at the Tithe junction (testbuild.sh gt1 TEST_MAP=TITHE_JUNCTION TEST_X=19 TEST_Y=20 ... TEST_ITEMS=0).  Walking north on the
          stem starts the first rival fight, the flag is set and the rival is gone, the kill count did not move.
-  crowley  ROM built at the entry of TithePlaza4 (TEST_MAP=TITHE_PLAZA4 TEST_X=17 TEST_Y=24).  The first step onto the trigger row sends Crowley
+  crowley  ROM built at the entry of TithePlaza4 (TEST_MAP=TITHE_PLAZA4 TEST_X=29 TEST_Y=32).  The first step onto the trigger row sends Crowley
          down the street with the mob behind him, the talk starts by itself, the fight has six mons, the CROWBAR is paid and he and the mob are gone.
   amph   ROM built at the door of the Amphitheater (TEST_MAP=GROVE_AMPHITHEATER TEST_X=8 TEST_Y=17).  The first step in starts the scene (pan,
          black, the full amphitheater, pan back, the interlude walk), then the duel has six mons and pays the JET SKI.  Storyboard in SHOTS.
