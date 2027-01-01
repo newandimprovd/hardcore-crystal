@@ -370,9 +370,14 @@ def open_gate(wk, name):
     i0, o0 = min(gates, key=lambda g: g[1]["x"])
     print(f"gate {o0['script']} at {o0['x']},{o0['y']}")
     gx, gy = o0["x"], o0["y"]
-    if not wk.go_state(lambda s: s == (name, gx, gy + 1), f"{name} below the gate"):
+    # roads turn since 31 Dec: stand on whichever side of the gate the road arrives from (the far side is shut off by the gate itself)
+    cur = wk.state()
+    sides = [(0, 1, "up"), (0, -1, "down"), (-1, 0, "right"), (1, 0, "left")]
+    side = next((s for s in sides if w.route(cur, lambda st, c=(name, gx + s[0], gy + s[1]): st == c) is not None), sides[0])
+    dx, dy, key = side
+    if not wk.go_state(lambda s: s == (name, gx + dx, gy + dy), f"{name} in front of the gate"):
         return False
-    wk.t.pb.button("up", 9)  # face the object
+    wk.t.pb.button(key, 9)  # face the object
     wk.t.tick(24)
     wk.t.pb.button("a", 4)
     wk.t.tick(20)
@@ -382,14 +387,14 @@ def open_gate(wk, name):
             w.removed.add((name, i))
         wk.t.tick(30)
         return True
-    # boulder: the first A asks to use the CROWBAR; push it up twice to clear the neck
+    # boulder: the first A asks to use the CROWBAR; push it twice down the road to clear the neck
     for _ in range(2):
-        wk.press_dir("up")
+        wk.press_dir(key)
     st = wk.state()
-    if st != (name, gx, gy - 1):
-        wk.note(f"{name}: boulder push left the player at {st}, expected {(name, gx, gy - 1)}")
+    if st != (name, gx - dx, gy - dy):
+        wk.note(f"{name}: boulder push left the player at {st}, expected {(name, gx - dx, gy - dy)}")
         return False
-    w.moved[(name, i0)] = (gx, gy - 2)
+    w.moved[(name, i0)] = (gx - 2 * dx, gy - 2 * dy)
     return True
 
 
@@ -531,8 +536,8 @@ def auto_plan(world, first, prefix=None):
                 for gg in bearer_goals(world, n):
                     add(gg)
                 add(cur)
-        nxt = next((mp.conns[d] for d in ("north", "east", "west") if d in mp.conns and mp.conns[d][0] in maps
-                    and mp.conns[d][0] not in seen), None)  # the road turns east and west since alpha 3.2: follow whichever way is new
+        nxt = next((mp.conns[d] for d in ("north", "east", "west", "south") if d in mp.conns and mp.conns[d][0] in maps
+                    and mp.conns[d][0] not in seen), None)  # roads turn every way (south too since 31 Dec): follow whichever way is new
         cur = nxt[0] if nxt else gate_next
     return goals
 
