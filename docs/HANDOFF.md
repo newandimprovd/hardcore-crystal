@@ -16,7 +16,11 @@ The user's words, 31 December: "Again all the screens still go South to North. T
 * `test_retry.py` loses four story duels on turned squares and goes back. It found that Crowley's chase never replayed after a loss (beta review point 8). Fixed in `flight_duel`.
 * The full verification has not been run. Some older tests in it start at fixed spawn points or may assume travel goes north, so expect to repair a few at the next compile.
 
-## Next, in this order
+## The compile gate
+
+Compile only once all 19 points in `docs/BETA1_REVIEWS.md` are done (author, 1 January 2027). Each point has a status line there. Batches 05 and 06 are already merged into batch 13.
+
+## Next, in this order (the 19 points first, point 13 now)
 
 1. Redraw the other Tithe City squares and roads (`areas/handmade.py` is the model).
 2. Purgatorio as one old walled network under all the areas, like the Oldwalls in Tyranny. Its spires fly the player to any area exit already found, which stands in for Fly.
