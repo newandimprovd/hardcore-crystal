@@ -20,14 +20,17 @@ The user's words, 31 December: "Again all the screens still go South to North. T
 
 Compile only once all 19 points in `docs/BETA1_REVIEWS.md` are done (author, 1 January 2027). Each point has a status line there. Batches 05 and 06 are already merged into batch 13.
 
-## Next, in this order (the 19 points first, point 5 now)
+## Next, in this order (the 19 points first, point 17 now)
 
-1. Point 5, the corkboard as a Fame Checker.
-2. Point 17, screen tearing and objects vanishing on a screen change.
-3. Points 11, 14, 15, guilt, clashes between people, upset people who move.
-4. Points 10, 3, 18, the dialogue rewrite and the pacing.
-5. Points 2, 9, 16, maps, events and discovery. This includes redrawing the other Tithe City squares and roads (`areas/handmade.py` is the model).
-6. Points 4, 7, 19, a check of every overworld sprite.
+1. Point 17, screen tearing and objects vanishing on a screen change.
+2. Points 11, 14, 15, guilt, clashes between people, upset people who move.
+3. Points 10, 3, 18, the dialogue rewrite and the pacing.
+4. Points 2, 9, 16, maps, events and discovery. This includes redrawing the other Tithe City squares and roads (`areas/handmade.py` is the model).
+5. Points 4, 7, 19, a check of every overworld sprite.
+
+Done: points 1, 5, 6, 8, 12, 13.
+
+The corkboard (point 5) is `areas/cork.py` (people, pins and the hooks into talkers), `engine/hardcore/corkboard.asm` (the screen) and `test_cork.py`. Moving the cursor redraws the whole list and its portrait, so a second press made during the redraw can be lost.
 
 Asked for on 31 December and not among the 19: Purgatorio as one old walled network under all the areas, like the Oldwalls in Tyranny (its spires fly the player to any area exit already found, which stands in for Fly), and Ambrosia style invaders.
 

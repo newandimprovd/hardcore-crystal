@@ -13,7 +13,8 @@ The author's word on 1 January 2027: compile only once all 19 are done. Keep the
 4. [visuals] Overworld animations still glitch. Overworld sprites look too alike, above all their backs with long black hair.
    Status: partly. People redrawn (08, 10) and two drawing glitches fixed (08). Not rechecked as a whole.
 5. [wish] The corkboard should work like the Fame Checker in Gen 3.
-   Status: not started.
+   Status: done (13). Twelve people with portraits, unknown ones hidden, six pins each drawn as the sprite of whoever said it,
+   A reads the quote. Hearing the right talker pins his line and says so once. Checked by test_cork.py. Recheck at compile.
 6. [wish] The bag is better, but the computer storage system is still the old one.
    Status: done (12), grid PC screen.
 7. [visuals] Overworld sprite backs are undrawn (a straight black line down the back) and hair does not match the battle portraits, front or back.
