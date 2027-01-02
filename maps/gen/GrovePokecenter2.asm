@@ -47,7 +47,18 @@ GrovePokecenter2Npc0Text:
 	done
 
 GrovePokecenter2Patient1Script:
-	jumptextfaceplayer GrovePokecenter2Patient1Text
+	faceplayer
+	opentext
+	writetext GrovePokecenter2Patient1Text
+	waitbutton
+	checkevent EVENT_CORK_10
+	iftrue .pinned
+	setevent EVENT_CORK_10
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 GrovePokecenter2Patient1Text:
 	text "CIORAN lives up"

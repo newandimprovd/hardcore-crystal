@@ -61,7 +61,18 @@ TitheStreet5PokecenterPatient1Text:
 	done
 
 TitheStreet5PokecenterPatient2Script:
-	jumptextfaceplayer TitheStreet5PokecenterPatient2Text
+	faceplayer
+	opentext
+	writetext TitheStreet5PokecenterPatient2Text
+	waitbutton
+	checkevent EVENT_CORK_1
+	iftrue .pinned
+	setevent EVENT_CORK_1
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 TitheStreet5PokecenterPatient2Text:
 	text "My mom says Mr."

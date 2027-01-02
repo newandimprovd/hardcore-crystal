@@ -22,6 +22,7 @@ StdScripts::
 	add_stdscript ReceiveItemScript
 	add_stdscript PCScript
 	add_stdscript MoveReminderScript
+	add_stdscript CorkPinScript
 
 PokecenterNurseScript:
 ; EVENT_WELCOMED_TO_POKECOM_CENTER is never set
@@ -255,3 +256,19 @@ MoveReminderScript:
 	waitbutton
 	closetext
 	end
+
+CorkPinScript:
+; something an ordinary person said went up on the CORKBOARD; say so to a player who has one
+	checkitem CORKBOARD
+	iffalse .close
+	playsound SFX_TRANSACTION
+	farwritetext _CorkPinnedText
+	waitbutton
+.close
+	closetext
+	end
+
+_CorkPinnedText::
+	text "Pinned to the"
+	line "CORKBOARD."
+	done

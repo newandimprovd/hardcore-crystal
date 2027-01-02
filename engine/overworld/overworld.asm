@@ -154,6 +154,11 @@ SafeGetSprite:
 	pop hl
 	ret
 
+HC_GetSpriteByE::
+; for a far call, which loses a: e = the sprite
+	ld a, e
+	jp GetSprite
+
 GetSprite:
 	call GetMonSprite
 	ret c

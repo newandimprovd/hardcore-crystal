@@ -372,24 +372,14 @@ TithePlaza6YakuzaScript:
 	opentext
 	writetext TithePlaza6YakuzaScriptText
 	waitbutton
-	callasm HC_WorldTier
-	ifequal 1, .Mid
-	ifequal 2, .Late
+	checkevent EVENT_CORK_14
+	iftrue .pinned
+	setevent EVENT_CORK_14
+	jumpstd CorkPinScript
+
+.pinned:
 	closetext
 	end
-
-.Mid:
-	writetext TithePlaza6YakuzaScriptMid
-	waitbutton
-	closetext
-	end
-
-.Late:
-	writetext TithePlaza6YakuzaScriptLate
-	waitbutton
-	closetext
-	end
-
 
 TithePlaza6YakuzaScriptText:
 	text "My boss gave a"
@@ -621,35 +611,24 @@ TithePlaza6Townie6Late:
 	text_end
 
 
-TithePlaza6YakuzaScriptMid:
-	text_far HC_WE_Tithe_Mid_11
-	text_far HC_WR_Tithe_Mid_street_02
-	text_end
-
-TithePlaza6YakuzaScriptLate:
-	text_far HC_WE_Tithe_Late_03
-	text_far HC_WR_Tithe_Late_street_02
-	text_end
-
-
 TithePlaza6GiverAfterMid:
-	text_far HC_WE_Tithe_Mid_15
+	text_far HC_WE_Tithe_Mid_11
 	text_far HC_WR_Tithe_Mid_choir_01
 	text_end
 
 TithePlaza6GiverAfterLate:
-	text_far HC_WE_Tithe_Late_08
+	text_far HC_WE_Tithe_Late_03
 	text_far HC_WR_Tithe_Late_choir_00
 	text_end
 
 
 TithePlaza6DuelAfterMid:
-	text_far HC_WE_Tithe_Mid_02
+	text_far HC_WE_Tithe_Mid_15
 	text_far HC_WR_Tithe_Mid_choir_02
 	text_end
 
 TithePlaza6DuelAfterLate:
-	text_far HC_WE_Tithe_Late_02
+	text_far HC_WE_Tithe_Late_08
 	text_far HC_WR_Tithe_Late_choir_03
 	text_end
 

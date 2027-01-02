@@ -48,7 +48,18 @@ LotusStreet1PokecenterNpc0Text:
 	done
 
 LotusStreet1PokecenterPatient1Script:
-	jumptextfaceplayer LotusStreet1PokecenterPatient1Text
+	faceplayer
+	opentext
+	writetext LotusStreet1PokecenterPatient1Text
+	waitbutton
+	checkevent EVENT_CORK_13
+	iftrue .pinned
+	setevent EVENT_CORK_13
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 LotusStreet1PokecenterPatient1Text:
 	text "<RIVAL> owns the"

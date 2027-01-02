@@ -53,7 +53,18 @@ DisPokecenter6Patient1Text:
 	done
 
 DisPokecenter6Patient2Script:
-	jumptextfaceplayer DisPokecenter6Patient2Text
+	faceplayer
+	opentext
+	writetext DisPokecenter6Patient2Text
+	waitbutton
+	checkevent EVENT_CORK_4
+	iftrue .pinned
+	setevent EVENT_CORK_4
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 DisPokecenter6Patient2Text:
 	text "Joyce showed up,"

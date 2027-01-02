@@ -47,7 +47,18 @@ LotusPokecenter3Npc0Text:
 	done
 
 LotusPokecenter3Patient1Script:
-	jumptextfaceplayer LotusPokecenter3Patient1Text
+	faceplayer
+	opentext
+	writetext LotusPokecenter3Patient1Text
+	waitbutton
+	checkevent EVENT_CORK_6
+	iftrue .pinned
+	setevent EVENT_CORK_6
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 LotusPokecenter3Patient1Text:
 	text "Crowley came by"

@@ -49,7 +49,18 @@ GrovePokecenter3Npc0Text:
 	done
 
 GrovePokecenter3Patient1Script:
-	jumptextfaceplayer GrovePokecenter3Patient1Text
+	faceplayer
+	opentext
+	writetext GrovePokecenter3Patient1Text
+	waitbutton
+	checkevent EVENT_CORK_7
+	iftrue .pinned
+	setevent EVENT_CORK_7
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 GrovePokecenter3Patient1Text:
 	text "Crowley asked for"

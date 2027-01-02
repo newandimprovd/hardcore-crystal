@@ -59,7 +59,18 @@ TitheStreet6PokecenterPatient1Text:
 	done
 
 TitheStreet6PokecenterPatient2Script:
-	jumptextfaceplayer TitheStreet6PokecenterPatient2Text
+	faceplayer
+	opentext
+	writetext TitheStreet6PokecenterPatient2Text
+	waitbutton
+	checkevent EVENT_CORK_2
+	iftrue .pinned
+	setevent EVENT_CORK_2
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 TitheStreet6PokecenterPatient2Text:
 	text "JOYCE talks for an"

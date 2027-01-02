@@ -56,7 +56,18 @@ AxiomPokecenter6Patient1Text:
 	done
 
 AxiomPokecenter6Patient2Script:
-	jumptextfaceplayer AxiomPokecenter6Patient2Text
+	faceplayer
+	opentext
+	writetext AxiomPokecenter6Patient2Text
+	waitbutton
+	checkevent EVENT_CORK_3
+	iftrue .pinned
+	setevent EVENT_CORK_3
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 AxiomPokecenter6Patient2Text:
 	text "Joyce got arrested"

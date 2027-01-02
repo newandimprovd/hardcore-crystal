@@ -56,7 +56,18 @@ LotusStreet9PokecenterPatient1Text:
 	done
 
 LotusStreet9PokecenterPatient2Script:
-	jumptextfaceplayer LotusStreet9PokecenterPatient2Text
+	faceplayer
+	opentext
+	writetext LotusStreet9PokecenterPatient2Text
+	waitbutton
+	checkevent EVENT_CORK_0
+	iftrue .pinned
+	setevent EVENT_CORK_0
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 LotusStreet9PokecenterPatient2Text:
 	text "Mr. POKéMON runs"

@@ -295,7 +295,7 @@ INCLUDE "data/hardcore/world_text.asm"
 SECTION "Hardcore Story", ROMX
 
 INCLUDE "engine/hardcore/story.asm"
-INCLUDE "data/hardcore/corkboard.asm"
+INCLUDE "data/hardcore/endings.asm"
 INCLUDE "engine/hardcore/warning.asm"
 INCLUDE "engine/hardcore/nurse.asm"
 INCLUDE "engine/hardcore/stubs.asm"
@@ -490,6 +490,13 @@ SECTION "Mobile News Data", ROMX
 
 SECTION "Crystal Events", ROMX
 
+
+
+SECTION "HC Corkboard", ROMX
+
+INCLUDE "data/hardcore/corkboard.asm"
+INCLUDE "engine/hardcore/corkboard.asm"
+INCLUDE "data/hardcore/corkboard_text.asm"
 
 
 SECTION "HC Move Reminder", ROMX

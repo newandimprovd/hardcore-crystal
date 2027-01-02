@@ -45,7 +45,18 @@ LotusStreet11PokecenterNpc0Text:
 	done
 
 LotusStreet11PokecenterPatient1Script:
-	jumptextfaceplayer LotusStreet11PokecenterPatient1Text
+	faceplayer
+	opentext
+	writetext LotusStreet11PokecenterPatient1Text
+	waitbutton
+	checkevent EVENT_CORK_5
+	iftrue .pinned
+	setevent EVENT_CORK_5
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 LotusStreet11PokecenterPatient1Text:
 	text "Steiner got thrown"

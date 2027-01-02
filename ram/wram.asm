@@ -2946,3 +2946,14 @@ SECTION "HC Move Reminder WRAM", WRAM0
 
 wMoveReminderCount:: db ; engine/events/move_reminder.asm
 wMoveReminderList:: ds 19 ; up to 18 moves and the -1 that ends the list
+
+SECTION "HC Corkboard WRAM", WRAM0
+wCorkPerson:: db
+wCorkTop:: db
+wCorkSlot:: db
+wCorkMask:: db
+wCorkCount:: db
+wCorkTotal:: db
+wCorkBit:: db
+wCorkAttr:: db
+wCorkPal:: ds 8

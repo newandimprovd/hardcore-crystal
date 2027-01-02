@@ -41,7 +41,18 @@ DisPokecenter7Npc0Text:
 	done
 
 DisPokecenter7Patient1Script:
-	jumptextfaceplayer DisPokecenter7Patient1Text
+	faceplayer
+	opentext
+	writetext DisPokecenter7Patient1Text
+	waitbutton
+	checkevent EVENT_CORK_11
+	iftrue .pinned
+	setevent EVENT_CORK_11
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 DisPokecenter7Patient1Text:
 	text "Bruno says burning"

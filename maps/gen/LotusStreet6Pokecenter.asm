@@ -48,7 +48,18 @@ LotusStreet6PokecenterNpc0Text:
 	done
 
 LotusStreet6PokecenterPatient1Script:
-	jumptextfaceplayer LotusStreet6PokecenterPatient1Text
+	faceplayer
+	opentext
+	writetext LotusStreet6PokecenterPatient1Text
+	waitbutton
+	checkevent EVENT_CORK_9
+	iftrue .pinned
+	setevent EVENT_CORK_9
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 LotusStreet6PokecenterPatient1Text:
 	text "CIORAN stayed one"

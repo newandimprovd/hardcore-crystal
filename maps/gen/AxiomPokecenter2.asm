@@ -47,7 +47,18 @@ AxiomPokecenter2Npc0Text:
 	done
 
 AxiomPokecenter2Patient1Script:
-	jumptextfaceplayer AxiomPokecenter2Patient1Text
+	faceplayer
+	opentext
+	writetext AxiomPokecenter2Patient1Text
+	waitbutton
+	checkevent EVENT_CORK_8
+	iftrue .pinned
+	setevent EVENT_CORK_8
+	jumpstd CorkPinScript
+
+.pinned:
+	closetext
+	end
 
 AxiomPokecenter2Patient1Text:
 	text "HASSAN-I SABBAH"

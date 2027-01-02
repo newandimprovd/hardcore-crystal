@@ -205,6 +205,7 @@ PurgLandingShadeScript:
 	opentext
 	writetext PurgLandingShadeScriptText
 	waitbutton
+	setevent EVENT_CORK_12
 	closetext
 	end
 
