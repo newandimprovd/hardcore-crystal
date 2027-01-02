@@ -20,11 +20,16 @@ The user's words, 31 December: "Again all the screens still go South to North. T
 
 Compile only once all 19 points in `docs/BETA1_REVIEWS.md` are done (author, 1 January 2027). Each point has a status line there. Batches 05 and 06 are already merged into batch 13.
 
-## Next, in this order (the 19 points first, point 13 now)
+## Next, in this order (the 19 points first, point 5 now)
 
-1. Redraw the other Tithe City squares and roads (`areas/handmade.py` is the model).
-2. Purgatorio as one old walled network under all the areas, like the Oldwalls in Tyranny. Its spires fly the player to any area exit already found, which stands in for Fly.
-3. Ambrosia style invaders.
+1. Point 5, the corkboard as a Fame Checker.
+2. Point 17, screen tearing and objects vanishing on a screen change.
+3. Points 11, 14, 15, guilt, clashes between people, upset people who move.
+4. Points 10, 3, 18, the dialogue rewrite and the pacing.
+5. Points 2, 9, 16, maps, events and discovery. This includes redrawing the other Tithe City squares and roads (`areas/handmade.py` is the model).
+6. Points 4, 7, 19, a check of every overworld sprite.
+
+Asked for on 31 December and not among the 19: Purgatorio as one old walled network under all the areas, like the Oldwalls in Tyranny (its spires fly the player to any area exit already found, which stands in for Fly), and Ambrosia style invaders.
 
 # Handoff: Hardcore Crystal after Beta 1 (21 December 2026)
 

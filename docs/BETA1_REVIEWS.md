@@ -29,7 +29,7 @@ The author's word on 1 January 2027: compile only once all 19 are done. Keep the
 12. [wish] The PC storage is outdated. Try a Gen 3 style storage system.
    Status: done (12), same work as 6.
 13. [wish] A move relearner in every healing centre, with more patients and more varied experiences and references there.
-   Status: in progress.
+   Status: done (13). A tutor in all 75 centres teaches back any level-up move already passed. Three patients to a centre, no generated line heard twice. Checked by test_reminder.py. Recheck at compile.
 14. [content or dialogue] People should talk about the other characters, and there should be clashes between them.
    Status: not started.
 15. [content or dialogue] Characters are too calm. Nobody is frustrated, angry or visibly moving on the map.
