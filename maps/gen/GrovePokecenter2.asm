@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_POKECENTER2_NURSE
 	const GROVE_POKECENTER2_NPC0
+	const GROVE_POKECENTER2_PATIENT1
+	const GROVE_POKECENTER2_PATIENT2
+	const GROVE_POKECENTER2_TUTOR
 
 GrovePokecenter2_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,44 @@ GrovePokecenter2Npc0Text:
 	para "it."
 	done
 
+GrovePokecenter2Patient1Script:
+	jumptextfaceplayer GrovePokecenter2Patient1Text
+
+GrovePokecenter2Patient1Text:
+	text "CIORAN lives up"
+	line "past the ridge."
+	para "Ask him anything."
+	line "He'll tell you it"
+	para "was a mistake to"
+	line "ask."
+	done
+
+GrovePokecenter2Patient2Script:
+	jumptextfaceplayer GrovePokecenter2Patient2Text
+
+GrovePokecenter2Patient2Text:
+	text "I slept twelve"
+	line "hours, ate a whole"
+	para "fish and fought"
+	line "with my sister."
+	para "Perfect day."
+	done
+
+GrovePokecenter2TutorScript:
+	faceplayer
+	opentext
+	writetext GrovePokecenter2TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GrovePokecenter2TutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GrovePokecenter2_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +98,9 @@ GrovePokecenter2_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter2NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter2Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter2Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter2Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter2TutorScript, -1
 
 
 GrovePokecenter2Npc0ScriptMid:

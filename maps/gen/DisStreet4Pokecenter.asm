@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_STREET4_POKECENTER_NURSE
 	const DIS_STREET4_POKECENTER_NPC0
+	const DIS_STREET4_POKECENTER_PATIENT1
+	const DIS_STREET4_POKECENTER_PATIENT2
+	const DIS_STREET4_POKECENTER_TUTOR
 
 DisStreet4Pokecenter_MapScripts:
 	def_scene_scripts
@@ -36,6 +39,45 @@ DisStreet4PokecenterNpc0Text:
 	para "says."
 	done
 
+DisStreet4PokecenterPatient1Script:
+	jumptextfaceplayer DisStreet4PokecenterPatient1Text
+
+DisStreet4PokecenterPatient1Text:
+	text "I met Mr. POKéMON"
+	line "on the stairs."
+	para "Same grin. No"
+	line "eyes. Said he made"
+	para "my childhood. Fuck"
+	line "him."
+	done
+
+DisStreet4PokecenterPatient2Script:
+	jumptextfaceplayer DisStreet4PokecenterPatient2Text
+
+DisStreet4PokecenterPatient2Text:
+	text "You killed me on a"
+	line "road near a"
+	para "gatehouse. No hard"
+	line "feelings. Okay,"
+	para "some. Lots,"
+	line "actually."
+	done
+
+DisStreet4PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext DisStreet4PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisStreet4PokecenterTutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisStreet4Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -50,6 +92,9 @@ DisStreet4Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet4PokecenterTutorScript, -1
 
 
 DisStreet4PokecenterNpc0ScriptLate:

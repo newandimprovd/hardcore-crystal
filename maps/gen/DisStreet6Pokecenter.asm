@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_STREET6_POKECENTER_NURSE
 	const DIS_STREET6_POKECENTER_NPC0
+	const DIS_STREET6_POKECENTER_PATIENT1
+	const DIS_STREET6_POKECENTER_PATIENT2
+	const DIS_STREET6_POKECENTER_TUTOR
 
 DisStreet6Pokecenter_MapScripts:
 	def_scene_scripts
@@ -37,6 +40,44 @@ DisStreet6PokecenterNpc0Text:
 	line "grim."
 	done
 
+DisStreet6PokecenterPatient1Script:
+	jumptextfaceplayer DisStreet6PokecenterPatient1Text
+
+DisStreet6PokecenterPatient1Text:
+	text "Crowley thinks"
+	line "this is an"
+	para "initiation."
+	line "Somebody tell that"
+	para "dipshit it's just"
+	line "cold."
+	done
+
+DisStreet6PokecenterPatient2Script:
+	jumptextfaceplayer DisStreet6PokecenterPatient2Text
+
+DisStreet6PokecenterPatient2Text:
+	text "SABBAH calls it a"
+	line "door. The warden"
+	para "calls it a drain."
+	line "I call it the bit"
+	para "I fall in."
+	done
+
+DisStreet6PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext DisStreet6PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisStreet6PokecenterTutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisStreet6Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -51,6 +92,9 @@ DisStreet6Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet6PokecenterTutorScript, -1
 
 
 DisStreet6PokecenterNpc0ScriptLate:

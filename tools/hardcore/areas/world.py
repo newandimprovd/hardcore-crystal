@@ -156,7 +156,8 @@ def remark(mapdef, asm):
         return "\n".join(o) + "\n"
 
     # talkers before signs so the dealing order is the object order
-    asm = SIMPLE_NPC.sub(lambda mo: build(mo.group(1), mo.group(2), False), asm)
+    # centre patients (areas/patients.py) keep their one line: tacking the shared event sentences on 150 more people would only repeat them
+    asm = SIMPLE_NPC.sub(lambda mo: mo.group(0) if "Patient" in mo.group(1) else build(mo.group(1), mo.group(2), False), asm)
     asm = AFTER.sub(after, asm)
     asm = SIMPLE_SIGN.sub(lambda mo: build(mo.group(1), mo.group(2), True), asm)
     if not extra:

@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_POKECENTER4_NURSE
 	const LOTUS_POKECENTER4_NPC0
+	const LOTUS_POKECENTER4_PATIENT1
+	const LOTUS_POKECENTER4_PATIENT2
+	const LOTUS_POKECENTER4_TUTOR
 
 LotusPokecenter4_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,43 @@ LotusPokecenter4Npc0Text:
 	para "It's very quiet."
 	done
 
+LotusPokecenter4Patient1Script:
+	jumptextfaceplayer LotusPokecenter4Patient1Text
+
+LotusPokecenter4Patient1Text:
+	text "My friend took a"
+	line "job at the"
+	para "mansion. She says"
+	line "the pay is fine"
+	para "and the screaming"
+	line "is mostly"
+	para "peacocks."
+	done
+
+LotusPokecenter4Patient2Script:
+	jumptextfaceplayer LotusPokecenter4Patient2Text
+
+LotusPokecenter4Patient2Text:
+	text "I bet ¥500 you'd"
+	line "lose to the boss."
+	para "Nothing personal."
+	line "Please lose."
+	done
+
+LotusPokecenter4TutorScript:
+	faceplayer
+	opentext
+	writetext LotusPokecenter4TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusPokecenter4TutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusPokecenter4_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +97,9 @@ LotusPokecenter4_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter4NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter4Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusPokecenter4Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPokecenter4Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter4TutorScript, -1
 
 
 LotusPokecenter4Npc0ScriptMid:

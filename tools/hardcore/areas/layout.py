@@ -1,9 +1,11 @@
 """Builders for lanes (forced-fight corridors), plazas and interiors."""
 import os
 import random
+import re
 
 from .model import ROOT, MapDef, link
-from .text import emit_text
+from . import patients
+from .text import Text, emit_text
 
 FACE = {"UP": "SPRITEMOVEDATA_STANDING_UP", "DOWN": "SPRITEMOVEDATA_STANDING_DOWN",
         "LEFT": "SPRITEMOVEDATA_STANDING_LEFT", "RIGHT": "SPRITEMOVEDATA_STANDING_RIGHT"}
@@ -283,6 +285,9 @@ def hub(g, key, i, default_sprite, default_pal="0"):
     return e
 
 
+_patients_dealt = {}  # city -> lines handed out so far (areas/patients.py: none is used twice)
+
+
 def pokecenter_interior(g, name, outer_warp, landmark, texts):
     m = MapDef(g.key, name, 5, 4, "TILESET_POKECENTER", "INDOOR", landmark, "MUSIC_POKEMON_CENTER", pal="PALETTE_DAY")
     m.blocks = bytearray(blk("maps/Pokecenter1F.blk"))
@@ -290,6 +295,7 @@ def pokecenter_interior(g, name, outer_warp, landmark, texts):
     outer_warp.dest = w1
     w1.dest = outer_warp
     w2.dest = outer_warp
+    city = re.match(r"[A-Z][a-z]+", name)[0]
     m.object_consts = ["NURSE"] + [f"NPC{i}" for i in range(len(texts))]
     m.scripts.append(f"{name}NurseScript:\n\tjumpstd PokecenterNurseScript\n")
     ns, npal = hub(g, "nurse", 0, "SPRITE_NURSE")
@@ -301,6 +307,24 @@ def pokecenter_interior(g, name, outer_warp, landmark, texts):
         m.scripts.append(f"{name}Npc{i}Script:\n\tjumptextfaceplayer {name}Npc{i}Text\n")
         m.scripts.append(t.emit(f"{name}Npc{i}Text"))
         m.obj(x, y, sp, FACE[f], f"{name}Npc{i}Script", pal=pal)
+    if city in patients.TUTORS:
+        # fill the waiting room to three patients, and stand the move tutor by the machine
+        for k in range(len(texts), len(spots)):
+            x, y, _, f = spots[k]
+            n = _patients_dealt.get(city, 0)
+            _patients_dealt[city] = n + 1
+            sprites = patients.SPRITES[city]
+            m.object_consts.append(f"PATIENT{k}")
+            m.scripts.append(f"{name}Patient{k}Script:\n\tjumptextfaceplayer {name}Patient{k}Text\n")
+            m.scripts.append(Text(patients.PATIENTS[city][n]).emit(f"{name}Patient{k}Text"))
+            m.obj(x, y, f"SPRITE_HC_{sprites[n % len(sprites)]}", FACE[f], f"{name}Patient{k}Script",
+                  pal=patients.PALS[n % len(patients.PALS)])
+        sp, pal, greeting = patients.TUTORS[city]
+        m.object_consts.append("TUTOR")
+        m.scripts.append(f"{name}TutorScript:\n\tfaceplayer\n\topentext\n\twritetext {name}TutorText\n\twaitbutton\n"
+                         f"\tjumpstd MoveReminderScript\n")
+        m.scripts.append(Text(greeting).emit(f"{name}TutorText"))
+        m.obj(7, 2, sp, FACE["DOWN"], f"{name}TutorScript", pal=pal)
     g.add(m)
     return m
 

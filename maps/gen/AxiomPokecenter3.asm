@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER3_NURSE
 	const AXIOM_POKECENTER3_NPC0
+	const AXIOM_POKECENTER3_PATIENT1
+	const AXIOM_POKECENTER3_PATIENT2
+	const AXIOM_POKECENTER3_TUTOR
 
 AxiomPokecenter3_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,46 @@ AxiomPokecenter3Npc0Text:
 	line "that."
 	done
 
+AxiomPokecenter3Patient1Script:
+	jumptextfaceplayer AxiomPokecenter3Patient1Text
+
+AxiomPokecenter3Patient1Text:
+	text "Citizen, you"
+	line "appear sad. That's"
+	para "a category three"
+	line "mood. I'm required"
+	para "to tell you to"
+	line "stop."
+	done
+
+AxiomPokecenter3Patient2Script:
+	jumptextfaceplayer AxiomPokecenter3Patient2Text
+
+AxiomPokecenter3Patient2Text:
+	text "They swapped my"
+	line "foreman for a bot."
+	para "Honestly the bot's"
+	line "nicer. That's the"
+	para "part that makes me"
+	line "want to break it."
+	done
+
+AxiomPokecenter3TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter3TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter3TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter3_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +101,9 @@ AxiomPokecenter3_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter3TutorScript, -1
 
 
 AxiomPokecenter3Npc0ScriptMid:

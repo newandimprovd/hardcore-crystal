@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_STREET12_POKECENTER_NURSE
 	const AXIOM_STREET12_POKECENTER_NPC0
+	const AXIOM_STREET12_POKECENTER_PATIENT1
+	const AXIOM_STREET12_POKECENTER_PATIENT2
+	const AXIOM_STREET12_POKECENTER_TUTOR
 
 AxiomStreet12Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ AxiomStreet12PokecenterNpc0Text:
 	line "Probably."
 	done
 
+AxiomStreet12PokecenterPatient1Script:
+	jumptextfaceplayer AxiomStreet12PokecenterPatient1Text
+
+AxiomStreet12PokecenterPatient1Text:
+	text "I used to paint."
+	line "Now I approve"
+	para "colours. There are"
+	line "two colours."
+	done
+
+AxiomStreet12PokecenterPatient2Script:
+	jumptextfaceplayer AxiomStreet12PokecenterPatient2Text
+
+AxiomStreet12PokecenterPatient2Text:
+	text "Everyone's scared"
+	line "of you. It's kind"
+	para "of refreshing to"
+	line "be scared of"
+	para "something with a"
+	line "face."
+	done
+
+AxiomStreet12PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext AxiomStreet12PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomStreet12PokecenterTutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomStreet12Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ AxiomStreet12Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet12PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet12PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet12PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet12PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet12PokecenterTutorScript, -1
 
 
 AxiomStreet12PokecenterNpc0ScriptMid:

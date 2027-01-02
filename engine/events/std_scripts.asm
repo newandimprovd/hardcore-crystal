@@ -21,6 +21,7 @@ StdScripts::
 	add_stdscript InitializeEventsScript
 	add_stdscript ReceiveItemScript
 	add_stdscript PCScript
+	add_stdscript MoveReminderScript
 
 PokecenterNurseScript:
 ; EVENT_WELCOMED_TO_POKECOM_CENTER is never set
@@ -228,3 +229,29 @@ ReceiveItemScript:
 	waitsfx
 	end
 
+
+; Hardcore Crystal: the move tutor of the healing centres (engine/events/move_reminder.asm); the caller has greeted and opened the text box
+MoveReminderScript:
+	farwritetext _MoveReminderAskText
+	yesorno
+	iffalse .No
+	special MoveReminder
+	ifequal 1, .Done
+	ifequal 2, .Nothing
+.No:
+	farwritetext _MoveReminderNoText
+	waitbutton
+	closetext
+	end
+
+.Done:
+	farwritetext _MoveReminderDoneText
+	waitbutton
+	closetext
+	end
+
+.Nothing:
+	farwritetext _MoveReminderNothingText
+	waitbutton
+	closetext
+	end

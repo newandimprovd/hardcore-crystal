@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_POKECENTER5_NURSE
 	const DIS_POKECENTER5_NPC0
+	const DIS_POKECENTER5_PATIENT1
+	const DIS_POKECENTER5_PATIENT2
+	const DIS_POKECENTER5_TUTOR
 
 DisPokecenter5_MapScripts:
 	def_scene_scripts
@@ -36,6 +39,41 @@ DisPokecenter5Npc0Text:
 	para "ninety-nine."
 	done
 
+DisPokecenter5Patient1Script:
+	jumptextfaceplayer DisPokecenter5Patient1Text
+
+DisPokecenter5Patient1Text:
+	text "Did anybody up"
+	line "there say my name?"
+	para "Anybody? You'd"
+	line "tell me, right?"
+	done
+
+DisPokecenter5Patient2Script:
+	jumptextfaceplayer DisPokecenter5Patient2Text
+
+DisPokecenter5Patient2Text:
+	text "I used to think"
+	line "hell was other"
+	para "trainers. Turns"
+	line "out it's one."
+	done
+
+DisPokecenter5TutorScript:
+	faceplayer
+	opentext
+	writetext DisPokecenter5TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisPokecenter5TutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisPokecenter5_MapEvents:
 	db 0, 0 ; filler
 
@@ -50,6 +88,9 @@ DisPokecenter5_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter5NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter5Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter5Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter5Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter5TutorScript, -1
 
 
 DisPokecenter5Npc0ScriptLate:

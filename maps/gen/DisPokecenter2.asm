@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_POKECENTER2_NURSE
 	const DIS_POKECENTER2_NPC0
+	const DIS_POKECENTER2_PATIENT1
+	const DIS_POKECENTER2_PATIENT2
+	const DIS_POKECENTER2_TUTOR
 
 DisPokecenter2_MapScripts:
 	def_scene_scripts
@@ -36,6 +39,43 @@ DisPokecenter2Npc0Text:
 	para "fine."
 	done
 
+DisPokecenter2Patient1Script:
+	jumptextfaceplayer DisPokecenter2Patient1Text
+
+DisPokecenter2Patient1Text:
+	text "Somebody under the"
+	line "lake keeps talking"
+	para "in his sleep. When"
+	line "he rolls over, it"
+	para "snows in Johto."
+	done
+
+DisPokecenter2Patient2Script:
+	jumptextfaceplayer DisPokecenter2Patient2Text
+
+DisPokecenter2Patient2Text:
+	text "Finnegan overdosed"
+	line "and dreamed all"
+	para "this. Worst"
+	line "roommate in"
+	para "history."
+	done
+
+DisPokecenter2TutorScript:
+	faceplayer
+	opentext
+	writetext DisPokecenter2TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisPokecenter2TutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisPokecenter2_MapEvents:
 	db 0, 0 ; filler
 
@@ -50,6 +90,9 @@ DisPokecenter2_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter2NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter2Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_JUDGE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter2Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_WARDEN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPokecenter2Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter2TutorScript, -1
 
 
 DisPokecenter2Npc0ScriptLate:

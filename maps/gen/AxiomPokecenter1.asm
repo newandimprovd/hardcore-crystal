@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER1_NURSE
 	const AXIOM_POKECENTER1_NPC0
+	const AXIOM_POKECENTER1_PATIENT1
+	const AXIOM_POKECENTER1_PATIENT2
+	const AXIOM_POKECENTER1_TUTOR
 
 AxiomPokecenter1_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,45 @@ AxiomPokecenter1Npc0Text:
 	para "also warm."
 	done
 
+AxiomPokecenter1Patient1Script:
+	jumptextfaceplayer AxiomPokecenter1Patient1Text
+
+AxiomPokecenter1Patient1Text:
+	text "MAYOR-7 thanks me"
+	line "for my patience. I"
+	para "have not been"
+	line "patient. I've been"
+	para "locked in a queue."
+	done
+
+AxiomPokecenter1Patient2Script:
+	jumptextfaceplayer AxiomPokecenter1Patient2Text
+
+AxiomPokecenter1Patient2Text:
+	text "My gene card says"
+	line "B minus. My"
+	para "girlfriend's says"
+	line "C. We're just two"
+	para "people standing"
+	line "real far apart."
+	done
+
+AxiomPokecenter1TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter1TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter1TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter1_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +99,9 @@ AxiomPokecenter1_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter1TutorScript, -1
 
 
 AxiomPokecenter1Npc0ScriptMid:

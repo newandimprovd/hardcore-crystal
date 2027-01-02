@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_STREET9_POKECENTER_NURSE
 	const GROVE_STREET9_POKECENTER_NPC0
+	const GROVE_STREET9_POKECENTER_PATIENT1
+	const GROVE_STREET9_POKECENTER_PATIENT2
+	const GROVE_STREET9_POKECENTER_TUTOR
 
 GroveStreet9Pokecenter_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,45 @@ GroveStreet9PokecenterNpc0Text:
 	line "opinions."
 	done
 
+GroveStreet9PokecenterPatient1Script:
+	jumptextfaceplayer GroveStreet9PokecenterPatient1Text
+
+GroveStreet9PokecenterPatient1Text:
+	text "You can't be a"
+	line "stranger here more"
+	para "than a day. You're"
+	line "on day one and"
+	para "you're really"
+	line "testing it."
+	done
+
+GroveStreet9PokecenterPatient2Script:
+	jumptextfaceplayer GroveStreet9PokecenterPatient2Text
+
+GroveStreet9PokecenterPatient2Text:
+	text "Grandpa says the"
+	line "forest used to"
+	para "end. Now you walk"
+	line "north and find a"
+	para "fucking parking"
+	line "meter."
+	done
+
+GroveStreet9PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext GroveStreet9PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GroveStreet9PokecenterTutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GroveStreet9Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +98,9 @@ GroveStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet9PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet9PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_FORAGER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet9PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet9PokecenterTutorScript, -1
 
 
 GroveStreet9PokecenterNpc0ScriptMid:

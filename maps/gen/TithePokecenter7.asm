@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_POKECENTER7_NURSE
 	const TITHE_POKECENTER7_NPC0
+	const TITHE_POKECENTER7_PATIENT1
+	const TITHE_POKECENTER7_PATIENT2
+	const TITHE_POKECENTER7_TUTOR
 
 TithePokecenter7_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,44 @@ TithePokecenter7Npc0Text:
 	line "count the sermons."
 	done
 
+TithePokecenter7Patient1Script:
+	jumptextfaceplayer TithePokecenter7Patient1Text
+
+TithePokecenter7Patient1Text:
+	text "The cops started"
+	line "an investigation."
+	para "It's a sandwich"
+	line "break with tape"
+	para "around it."
+	done
+
+TithePokecenter7Patient2Script:
+	jumptextfaceplayer TithePokecenter7Patient2Text
+
+TithePokecenter7Patient2Text:
+	text "If a man in"
+	line "spectacles asks"
+	para "how Mr. POKéMON"
+	line "got here, say by"
+	para "bus. Anything else"
+	line "and he sits down"
+	para "and cries."
+	done
+
+TithePokecenter7TutorScript:
+	faceplayer
+	opentext
+	writetext TithePokecenter7TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TithePokecenter7TutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TithePokecenter7_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +97,9 @@ TithePokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter7Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter7Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePokecenter7Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter7TutorScript, -1
 
 
 TithePokecenter7Npc0ScriptMid:

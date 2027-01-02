@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_POKECENTER3_NURSE
 	const LOTUS_POKECENTER3_NPC0
+	const LOTUS_POKECENTER3_PATIENT1
+	const LOTUS_POKECENTER3_PATIENT2
+	const LOTUS_POKECENTER3_TUTOR
 
 LotusPokecenter3_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,44 @@ LotusPokecenter3Npc0Text:
 	para "see."
 	done
 
+LotusPokecenter3Patient1Script:
+	jumptextfaceplayer LotusPokecenter3Patient1Text
+
+LotusPokecenter3Patient1Text:
+	text "Crowley came by"
+	line "selling a course"
+	para "on manifesting. My"
+	line "wallet manifested"
+	para "right out of my"
+	line "pocket."
+	done
+
+LotusPokecenter3Patient2Script:
+	jumptextfaceplayer LotusPokecenter3Patient2Text
+
+LotusPokecenter3Patient2Text:
+	text "You're the kid,"
+	line "right? The one the"
+	para "boss won't shut up"
+	line "about. He"
+	para "practises insults"
+	line "in the lift."
+	done
+
+LotusPokecenter3TutorScript:
+	faceplayer
+	opentext
+	writetext LotusPokecenter3TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusPokecenter3TutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusPokecenter3_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +98,9 @@ LotusPokecenter3_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter3TutorScript, -1
 
 
 LotusPokecenter3Npc0ScriptMid:

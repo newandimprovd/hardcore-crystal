@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_STREET5_POKECENTER_NURSE
 	const AXIOM_STREET5_POKECENTER_NPC0
+	const AXIOM_STREET5_POKECENTER_PATIENT1
+	const AXIOM_STREET5_POKECENTER_PATIENT2
+	const AXIOM_STREET5_POKECENTER_TUTOR
 
 AxiomStreet5Pokecenter_MapScripts:
 	def_scene_scripts
@@ -45,6 +48,47 @@ AxiomStreet5PokecenterNpc0Text:
 	para "for me."
 	done
 
+AxiomStreet5PokecenterPatient1Script:
+	jumptextfaceplayer AxiomStreet5PokecenterPatient1Text
+
+AxiomStreet5PokecenterPatient1Text:
+	text "My matchmaker"
+	line "found me a perfect"
+	para "genetic partner."
+	line "She's a filing"
+	para "cabinet with hair."
+	done
+
+AxiomStreet5PokecenterPatient2Script:
+	jumptextfaceplayer AxiomStreet5PokecenterPatient2Text
+
+AxiomStreet5PokecenterPatient2Text:
+	text "I had a CUBONE. It"
+	line "didn't meet"
+	para "specification."
+	line "That's all I'm"
+	para "going to say, and"
+	line "I'm going to say"
+	para "it loudly. Fuck"
+	line "this."
+	done
+
+AxiomStreet5PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext AxiomStreet5PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomStreet5PokecenterTutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomStreet5Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -59,6 +103,9 @@ AxiomStreet5Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet5PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet5PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomStreet5PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet5PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet5PokecenterTutorScript, -1
 
 
 AxiomStreet5PokecenterNpc0ScriptMid:

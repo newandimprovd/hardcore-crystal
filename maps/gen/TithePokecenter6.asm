@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_POKECENTER6_NURSE
 	const TITHE_POKECENTER6_NPC0
+	const TITHE_POKECENTER6_PATIENT1
+	const TITHE_POKECENTER6_PATIENT2
+	const TITHE_POKECENTER6_TUTOR
 
 TithePokecenter6_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,41 @@ TithePokecenter6Npc0Text:
 	line "ask."
 	done
 
+TithePokecenter6Patient1Script:
+	jumptextfaceplayer TithePokecenter6Patient1Text
+
+TithePokecenter6Patient1Text:
+	text "I prayed for my"
+	line "GROWLITHE. It got"
+	para "better. Then I got"
+	line "a bill."
+	done
+
+TithePokecenter6Patient2Script:
+	jumptextfaceplayer TithePokecenter6Patient2Text
+
+TithePokecenter6Patient2Text:
+	text "Nobody sleeps in"
+	line "Tithe. The bells"
+	para "go all night. The"
+	line "bell guy is on"
+	para "commission."
+	done
+
+TithePokecenter6TutorScript:
+	faceplayer
+	opentext
+	writetext TithePokecenter6TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TithePokecenter6TutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TithePokecenter6_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +94,9 @@ TithePokecenter6_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter6NurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter6Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePokecenter6Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePokecenter6Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter6TutorScript, -1
 
 
 TithePokecenter6Npc0ScriptMid:

@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER5_NURSE
 	const AXIOM_POKECENTER5_NPC0
+	const AXIOM_POKECENTER5_PATIENT1
+	const AXIOM_POKECENTER5_PATIENT2
+	const AXIOM_POKECENTER5_TUTOR
 
 AxiomPokecenter5_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ AxiomPokecenter5Npc0Text:
 	line "mine in my wallet."
 	done
 
+AxiomPokecenter5Patient1Script:
+	jumptextfaceplayer AxiomPokecenter5Patient1Text
+
+AxiomPokecenter5Patient1Text:
+	text "Mr. POKéMON is on"
+	line "the screens every"
+	para "night telling us"
+	line "he's proud of us."
+	para "Who asked you,"
+	line "dude?"
+	done
+
+AxiomPokecenter5Patient2Script:
+	jumptextfaceplayer AxiomPokecenter5Patient2Text
+
+AxiomPokecenter5Patient2Text:
+	text "I'm organising."
+	line "It's me and a"
+	para "PIDGEY. The PIDGEY"
+	line "is flaky."
+	done
+
+AxiomPokecenter5TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter5TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter5TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter5_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ AxiomPokecenter5_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter5NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter5Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_BOT_EXEC, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter5Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_GUARD, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter5Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter5TutorScript, -1
 
 
 AxiomPokecenter5Npc0ScriptMid:

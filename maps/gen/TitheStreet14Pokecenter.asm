@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_STREET14_POKECENTER_NURSE
 	const TITHE_STREET14_POKECENTER_NPC0
+	const TITHE_STREET14_POKECENTER_PATIENT1
+	const TITHE_STREET14_POKECENTER_PATIENT2
+	const TITHE_STREET14_POKECENTER_TUTOR
 
 TitheStreet14Pokecenter_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,42 @@ TitheStreet14PokecenterNpc0Text:
 	para "to be unlisted."
 	done
 
+TitheStreet14PokecenterPatient1Script:
+	jumptextfaceplayer TitheStreet14PokecenterPatient1Text
+
+TitheStreet14PokecenterPatient1Text:
+	text "My friend swears"
+	line "the cathedral has"
+	para "more floors inside"
+	line "than outside. My"
+	para "friend also eats"
+	line "paint."
+	done
+
+TitheStreet14PokecenterPatient2Script:
+	jumptextfaceplayer TitheStreet14PokecenterPatient2Text
+
+TitheStreet14PokecenterPatient2Text:
+	text "You've got kind"
+	line "eyes. Somebody"
+	para "told me that about"
+	line "the other one too."
+	done
+
+TitheStreet14PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext TitheStreet14PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TitheStreet14PokecenterTutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TitheStreet14Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +96,9 @@ TitheStreet14Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet14PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet14PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_COP2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet14PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet14PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet14PokecenterTutorScript, -1
 
 
 TitheStreet14PokecenterNpc0ScriptMid:

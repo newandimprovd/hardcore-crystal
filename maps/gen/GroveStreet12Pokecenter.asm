@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_STREET12_POKECENTER_NURSE
 	const GROVE_STREET12_POKECENTER_NPC0
+	const GROVE_STREET12_POKECENTER_PATIENT1
+	const GROVE_STREET12_POKECENTER_PATIENT2
+	const GROVE_STREET12_POKECENTER_TUTOR
 
 GroveStreet12Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ GroveStreet12PokecenterNpc0Text:
 	line "kept the opinions."
 	done
 
+GroveStreet12PokecenterPatient1Script:
+	jumptextfaceplayer GroveStreet12PokecenterPatient1Text
+
+GroveStreet12PokecenterPatient1Text:
+	text "The hermit up"
+	line "north says the"
+	para "Beast is just"
+	line "lonely. The hermit"
+	para "is also lonely."
+	line "Suspicious."
+	done
+
+GroveStreet12PokecenterPatient2Script:
+	jumptextfaceplayer GroveStreet12PokecenterPatient2Text
+
+GroveStreet12PokecenterPatient2Text:
+	text "My knee clicks."
+	line "The shaman says"
+	para "it's ancestors."
+	line "The nurse says"
+	para "it's my knee."
+	done
+
+GroveStreet12PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext GroveStreet12PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GroveStreet12PokecenterTutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GroveStreet12Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ GroveStreet12Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet12PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet12PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet12PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet12PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet12PokecenterTutorScript, -1
 
 
 GroveStreet12PokecenterNpc0ScriptMid:

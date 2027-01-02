@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_STREET11_POKECENTER_NURSE
 	const AXIOM_STREET11_POKECENTER_NPC0
+	const AXIOM_STREET11_POKECENTER_PATIENT1
+	const AXIOM_STREET11_POKECENTER_PATIENT2
+	const AXIOM_STREET11_POKECENTER_TUTOR
 
 AxiomStreet11Pokecenter_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,44 @@ AxiomStreet11PokecenterNpc0Text:
 	para "receipt."
 	done
 
+AxiomStreet11PokecenterPatient1Script:
+	jumptextfaceplayer AxiomStreet11PokecenterPatient1Text
+
+AxiomStreet11PokecenterPatient1Text:
+	text "If you hear three"
+	line "beeps, get down."
+	para "If you hear four,"
+	line "it's just the"
+	para "microwave."
+	done
+
+AxiomStreet11PokecenterPatient2Script:
+	jumptextfaceplayer AxiomStreet11PokecenterPatient2Text
+
+AxiomStreet11PokecenterPatient2Text:
+	text "The robot nurse"
+	line "asked me to rate"
+	para "my pain. I said"
+	line "the government. It"
+	para "wrote down seven."
+	done
+
+AxiomStreet11PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext AxiomStreet11PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomStreet11PokecenterTutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomStreet11Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +98,9 @@ AxiomStreet11Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet11PokecenterTutorScript, -1
 
 
 AxiomStreet11PokecenterNpc0ScriptMid:

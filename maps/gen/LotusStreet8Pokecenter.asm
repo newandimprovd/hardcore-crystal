@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_STREET8_POKECENTER_NURSE
 	const LOTUS_STREET8_POKECENTER_NPC0
+	const LOTUS_STREET8_POKECENTER_PATIENT1
+	const LOTUS_STREET8_POKECENTER_PATIENT2
+	const LOTUS_STREET8_POKECENTER_TUTOR
 
 LotusStreet8Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,43 @@ LotusStreet8PokecenterNpc0Text:
 	line "ground."
 	done
 
+LotusStreet8PokecenterPatient1Script:
+	jumptextfaceplayer LotusStreet8PokecenterPatient1Text
+
+LotusStreet8PokecenterPatient1Text:
+	text "I bet ¥500 the"
+	line "other way. That"
+	para "asshole by the"
+	line "window better pay"
+	para "up."
+	done
+
+LotusStreet8PokecenterPatient2Script:
+	jumptextfaceplayer LotusStreet8PokecenterPatient2Text
+
+LotusStreet8PokecenterPatient2Text:
+	text "Those two have"
+	line "been arguing about"
+	para "you since"
+	line "breakfast. One of"
+	para "them threw a"
+	line "melon."
+	done
+
+LotusStreet8PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext LotusStreet8PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusStreet8PokecenterTutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusStreet8Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +98,9 @@ LotusStreet8Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet8PokecenterTutorScript, -1
 
 
 LotusStreet8PokecenterNpc0ScriptMid:

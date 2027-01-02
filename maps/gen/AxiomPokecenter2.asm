@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER2_NURSE
 	const AXIOM_POKECENTER2_NPC0
+	const AXIOM_POKECENTER2_PATIENT1
+	const AXIOM_POKECENTER2_PATIENT2
+	const AXIOM_POKECENTER2_TUTOR
 
 AxiomPokecenter2_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,46 @@ AxiomPokecenter2Npc0Text:
 	para "you stare at it."
 	done
 
+AxiomPokecenter2Patient1Script:
+	jumptextfaceplayer AxiomPokecenter2Patient1Text
+
+AxiomPokecenter2Patient1Text:
+	text "HASSAN-I SABBAH"
+	line "bought me a tea"
+	para "and told me the"
+	line "world behind this"
+	para "one is coming. I"
+	line "said cool, can it"
+	para "pay my rent."
+	done
+
+AxiomPokecenter2Patient2Script:
+	jumptextfaceplayer AxiomPokecenter2Patient2Text
+
+AxiomPokecenter2Patient2Text:
+	text "Don't smile in"
+	line "here. The camera"
+	para "logs it and then"
+	line "somebody asks"
+	para "what's so funny."
+	done
+
+AxiomPokecenter2TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter2TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter2TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter2_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +100,9 @@ AxiomPokecenter2_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter2NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter2Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter2Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter2Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter2TutorScript, -1
 
 
 AxiomPokecenter2Npc0ScriptMid:

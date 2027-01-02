@@ -2941,3 +2941,8 @@ wHCShareBase:: db ; universal exp share: base exp used for the party member bein
 wHCShareOther:: db ; universal exp share: 1 while paying a party member that did not fight
 wHCOtherCount:: db ; universal exp share: living party members that did not fight
 wHCOrigBaseExp:: db ; universal exp share: base exp of the defeated mon before any division
+
+SECTION "HC Move Reminder WRAM", WRAM0
+
+wMoveReminderCount:: db ; engine/events/move_reminder.asm
+wMoveReminderList:: ds 19 ; up to 18 moves and the -1 that ends the list

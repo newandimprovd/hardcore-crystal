@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_POKECENTER3_NURSE
 	const TITHE_POKECENTER3_NPC0
+	const TITHE_POKECENTER3_PATIENT1
+	const TITHE_POKECENTER3_PATIENT2
+	const TITHE_POKECENTER3_TUTOR
 
 TithePokecenter3_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,41 @@ TithePokecenter3Npc0Text:
 	line "sandwich."
 	done
 
+TithePokecenter3Patient1Script:
+	jumptextfaceplayer TithePokecenter3Patient1Text
+
+TithePokecenter3Patient1Text:
+	text "We had a whole"
+	line "youth league. Now"
+	para "it's me and a"
+	line "bench."
+	done
+
+TithePokecenter3Patient2Script:
+	jumptextfaceplayer TithePokecenter3Patient2Text
+
+TithePokecenter3Patient2Text:
+	text "I'm not scared of"
+	line "you. I'm just"
+	para "sitting very still"
+	line "for a normal"
+	para "reason."
+	done
+
+TithePokecenter3TutorScript:
+	faceplayer
+	opentext
+	writetext TithePokecenter3TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TithePokecenter3TutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TithePokecenter3_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +96,9 @@ TithePokecenter3_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter3NurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter3Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePokecenter3Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_CHOIR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter3Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter3TutorScript, -1
 
 
 TithePokecenter3Npc0ScriptMid:

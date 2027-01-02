@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER6_NURSE
 	const AXIOM_POKECENTER6_NPC0
+	const AXIOM_POKECENTER6_PATIENT1
+	const AXIOM_POKECENTER6_PATIENT2
+	const AXIOM_POKECENTER6_TUTOR
 
 AxiomPokecenter6_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,45 @@ AxiomPokecenter6Npc0Text:
 	line "diagnosis."
 	done
 
+AxiomPokecenter6Patient1Script:
+	jumptextfaceplayer AxiomPokecenter6Patient1Text
+
+AxiomPokecenter6Patient1Text:
+	text "My file says I"
+	line "once laughed at"
+	para "the mayor. One"
+	line "time. In my sleep."
+	done
+
+AxiomPokecenter6Patient2Script:
+	jumptextfaceplayer AxiomPokecenter6Patient2Text
+
+AxiomPokecenter6Patient2Text:
+	text "Joyce got arrested"
+	line "for unlicensed"
+	para "sentences. They"
+	line "let him go. Nobody"
+	para "could finish"
+	line "reading the"
+	para "charge."
+	done
+
+AxiomPokecenter6TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter6TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter6TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter6_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +98,9 @@ AxiomPokecenter6_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter6NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter6Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter6Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter6Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter6TutorScript, -1
 
 
 AxiomPokecenter6Npc0ScriptMid:

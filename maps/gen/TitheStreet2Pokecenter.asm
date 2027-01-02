@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_STREET2_POKECENTER_NURSE
 	const TITHE_STREET2_POKECENTER_NPC0
+	const TITHE_STREET2_POKECENTER_PATIENT1
+	const TITHE_STREET2_POKECENTER_PATIENT2
+	const TITHE_STREET2_POKECENTER_TUTOR
 
 TitheStreet2Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ TitheStreet2PokecenterNpc0Text:
 	line "offering."
 	done
 
+TitheStreet2PokecenterPatient1Script:
+	jumptextfaceplayer TitheStreet2PokecenterPatient1Text
+
+TitheStreet2PokecenterPatient1Text:
+	text "I owe the parish"
+	line "for my own"
+	para "christening. With"
+	line "interest. I was a"
+	para "baby, man."
+	done
+
+TitheStreet2PokecenterPatient2Script:
+	jumptextfaceplayer TitheStreet2PokecenterPatient2Text
+
+TitheStreet2PokecenterPatient2Text:
+	text "STEINER stood at"
+	line "the edge of"
+	para "Lowtown all"
+	line "morning. Wouldn't"
+	para "move. Said a devil"
+	line "runs the bus"
+	para "timetable."
+	done
+
+TitheStreet2PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext TitheStreet2PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TitheStreet2PokecenterTutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TitheStreet2Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ TitheStreet2Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TitheStreet2PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TitheStreet2PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_PRIEST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TitheStreet2PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TitheStreet2PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TitheStreet2PokecenterTutorScript, -1
 
 
 TitheStreet2PokecenterNpc0ScriptMid:

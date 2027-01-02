@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_POKECENTER4_NURSE
 	const GROVE_POKECENTER4_NPC0
+	const GROVE_POKECENTER4_PATIENT1
+	const GROVE_POKECENTER4_PATIENT2
+	const GROVE_POKECENTER4_TUTOR
 
 GrovePokecenter4_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,45 @@ GrovePokecenter4Npc0Text:
 	para "sort of hum along."
 	done
 
+GrovePokecenter4Patient1Script:
+	jumptextfaceplayer GrovePokecenter4Patient1Text
+
+GrovePokecenter4Patient1Text:
+	text "I saw Mr. POKéMON"
+	line "in the smoke. He"
+	para "waved. I do not"
+	line "wave back at"
+	para "smoke."
+	done
+
+GrovePokecenter4Patient2Script:
+	jumptextfaceplayer GrovePokecenter4Patient2Text
+
+GrovePokecenter4Patient2Text:
+	text "Steiner came"
+	line "through lecturing"
+	para "about beings of"
+	line "light. We gave him"
+	para "soup. He shut up"
+	line "for almost a"
+	para "minute."
+	done
+
+GrovePokecenter4TutorScript:
+	faceplayer
+	opentext
+	writetext GrovePokecenter4TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GrovePokecenter4TutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GrovePokecenter4_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +99,9 @@ GrovePokecenter4_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter4TutorScript, -1
 
 
 GrovePokecenter4Npc0ScriptMid:

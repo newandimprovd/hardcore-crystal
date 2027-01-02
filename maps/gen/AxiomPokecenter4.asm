@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER4_NURSE
 	const AXIOM_POKECENTER4_NPC0
+	const AXIOM_POKECENTER4_PATIENT1
+	const AXIOM_POKECENTER4_PATIENT2
+	const AXIOM_POKECENTER4_TUTOR
 
 AxiomPokecenter4_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,45 @@ AxiomPokecenter4Npc0Text:
 	para "what it found."
 	done
 
+AxiomPokecenter4Patient1Script:
+	jumptextfaceplayer AxiomPokecenter4Patient1Text
+
+AxiomPokecenter4Patient1Text:
+	text "My brother was a"
+	line "guard on the east"
+	para "road. Was. A kid"
+	line "came through. The"
+	para "report says"
+	line "weather."
+	done
+
+AxiomPokecenter4Patient2Script:
+	jumptextfaceplayer AxiomPokecenter4Patient2Text
+
+AxiomPokecenter4Patient2Text:
+	text "Love is permitted"
+	line "on the third"
+	para "Saturday with a"
+	line "form. I lost the"
+	para "form."
+	done
+
+AxiomPokecenter4TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter4TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter4TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter4_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +99,9 @@ AxiomPokecenter4_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_DOC2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_KID_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter4TutorScript, -1
 
 
 AxiomPokecenter4Npc0ScriptMid:

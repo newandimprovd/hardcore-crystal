@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_STREET9_POKECENTER_NURSE
 	const LOTUS_STREET9_POKECENTER_NPC0
+	const LOTUS_STREET9_POKECENTER_PATIENT1
+	const LOTUS_STREET9_POKECENTER_PATIENT2
+	const LOTUS_STREET9_POKECENTER_TUTOR
 
 LotusStreet9Pokecenter_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,41 @@ LotusStreet9PokecenterNpc0Text:
 	line "They report."
 	done
 
+LotusStreet9PokecenterPatient1Script:
+	jumptextfaceplayer LotusStreet9PokecenterPatient1Text
+
+LotusStreet9PokecenterPatient1Text:
+	text "The palm trees are"
+	line "bolted on. I"
+	para "checked. I wish I"
+	line "hadn't checked."
+	done
+
+LotusStreet9PokecenterPatient2Script:
+	jumptextfaceplayer LotusStreet9PokecenterPatient2Text
+
+LotusStreet9PokecenterPatient2Text:
+	text "Mr. POKéMON runs"
+	line "the lottery now."
+	para "Everybody wins a"
+	line "little. Nobody"
+	para "leaves."
+	done
+
+LotusStreet9PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext LotusStreet9PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusStreet9PokecenterTutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusStreet9Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +94,9 @@ LotusStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet9PokecenterTutorScript, -1
 
 
 LotusStreet9PokecenterNpc0ScriptMid:

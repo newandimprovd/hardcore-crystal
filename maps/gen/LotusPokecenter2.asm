@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_POKECENTER2_NURSE
 	const LOTUS_POKECENTER2_NPC0
+	const LOTUS_POKECENTER2_PATIENT1
+	const LOTUS_POKECENTER2_PATIENT2
+	const LOTUS_POKECENTER2_TUTOR
 
 LotusPokecenter2_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,43 @@ LotusPokecenter2Npc0Text:
 	line "to keep us calm."
 	done
 
+LotusPokecenter2Patient1Script:
+	jumptextfaceplayer LotusPokecenter2Patient1Text
+
+LotusPokecenter2Patient1Text:
+	text "Somebody washed up"
+	line "with a CORKBOARD"
+	para "pin in his hat."
+	line "That's the guys"
+	para "who ask too many"
+	line "questions."
+	done
+
+LotusPokecenter2Patient2Script:
+	jumptextfaceplayer LotusPokecenter2Patient2Text
+
+LotusPokecenter2Patient2Text:
+	text "I came here to"
+	line "forget. The drinks"
+	para "are watered down."
+	line "I remember"
+	para "everything."
+	done
+
+LotusPokecenter2TutorScript:
+	faceplayer
+	opentext
+	writetext LotusPokecenter2TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusPokecenter2TutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusPokecenter2_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +98,9 @@ LotusPokecenter2_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter2NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter2Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter2Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter2Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter2TutorScript, -1
 
 
 LotusPokecenter2Npc0ScriptMid:

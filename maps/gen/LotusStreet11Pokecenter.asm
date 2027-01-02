@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_STREET11_POKECENTER_NURSE
 	const LOTUS_STREET11_POKECENTER_NPC0
+	const LOTUS_STREET11_POKECENTER_PATIENT1
+	const LOTUS_STREET11_POKECENTER_PATIENT2
+	const LOTUS_STREET11_POKECENTER_TUTOR
 
 LotusStreet11Pokecenter_MapScripts:
 	def_scene_scripts
@@ -41,6 +44,44 @@ LotusStreet11PokecenterNpc0Text:
 	para "ambition."
 	done
 
+LotusStreet11PokecenterPatient1Script:
+	jumptextfaceplayer LotusStreet11PokecenterPatient1Text
+
+LotusStreet11PokecenterPatient1Text:
+	text "Steiner got thrown"
+	line "out of the casino"
+	para "for telling people"
+	line "the slot machine"
+	para "was possessed. It"
+	line "was paying out,"
+	para "too."
+	done
+
+LotusStreet11PokecenterPatient2Script:
+	jumptextfaceplayer LotusStreet11PokecenterPatient2Text
+
+LotusStreet11PokecenterPatient2Text:
+	text "My doctor says"
+	line "stress. I say my"
+	para "landlord is eleven"
+	line "years old with a"
+	para "gang."
+	done
+
+LotusStreet11PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext LotusStreet11PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusStreet11PokecenterTutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusStreet11Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -55,6 +96,9 @@ LotusStreet11Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet11PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet11PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet11PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet11PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet11PokecenterTutorScript, -1
 
 
 LotusStreet11PokecenterNpc0ScriptMid:

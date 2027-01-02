@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_STREET6_POKECENTER_NURSE
 	const GROVE_STREET6_POKECENTER_NPC0
+	const GROVE_STREET6_POKECENTER_PATIENT1
+	const GROVE_STREET6_POKECENTER_PATIENT2
+	const GROVE_STREET6_POKECENTER_TUTOR
 
 GroveStreet6Pokecenter_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,41 @@ GroveStreet6PokecenterNpc0Text:
 	para "around them."
 	done
 
+GroveStreet6PokecenterPatient1Script:
+	jumptextfaceplayer GroveStreet6PokecenterPatient1Text
+
+GroveStreet6PokecenterPatient1Text:
+	text "You look like you"
+	line "haven't had a"
+	para "vegetable since"
+	line "the tidal wave"
+	para "thing."
+	done
+
+GroveStreet6PokecenterPatient2Script:
+	jumptextfaceplayer GroveStreet6PokecenterPatient2Text
+
+GroveStreet6PokecenterPatient2Text:
+	text "My ODDISH grew on"
+	line "my roof. I live in"
+	para "the ODDISH now."
+	done
+
+GroveStreet6PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext GroveStreet6PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GroveStreet6PokecenterTutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GroveStreet6Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +95,9 @@ GroveStreet6Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GroveStreet6PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet6PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GroveStreet6PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_KID_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GroveStreet6PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GroveStreet6PokecenterTutorScript, -1
 
 
 GroveStreet6PokecenterNpc0ScriptMid:

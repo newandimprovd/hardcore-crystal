@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_STREET2_POKECENTER_NURSE
 	const LOTUS_STREET2_POKECENTER_NPC0
+	const LOTUS_STREET2_POKECENTER_PATIENT1
+	const LOTUS_STREET2_POKECENTER_PATIENT2
+	const LOTUS_STREET2_POKECENTER_TUTOR
 
 LotusStreet2Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,41 @@ LotusStreet2PokecenterNpc0Text:
 	line "before: 'Same.'"
 	done
 
+LotusStreet2PokecenterPatient1Script:
+	jumptextfaceplayer LotusStreet2PokecenterPatient1Text
+
+LotusStreet2PokecenterPatient1Text:
+	text "Sunburn. Bad"
+	line "sunburn. Don't"
+	para "high five me."
+	done
+
+LotusStreet2PokecenterPatient2Script:
+	jumptextfaceplayer LotusStreet2PokecenterPatient2Text
+
+LotusStreet2PokecenterPatient2Text:
+	text "The sailors say"
+	line "the sea has a"
+	para "second bottom."
+	line "Sailors say a lot"
+	para "of stuff after"
+	line "lunch."
+	done
+
+LotusStreet2PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext LotusStreet2PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusStreet2PokecenterTutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusStreet2Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +96,9 @@ LotusStreet2Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet2PokecenterTutorScript, -1
 
 
 LotusStreet2PokecenterNpc0ScriptMid:

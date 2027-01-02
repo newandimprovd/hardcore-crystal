@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_POKECENTER5_NURSE
 	const GROVE_POKECENTER5_NPC0
+	const GROVE_POKECENTER5_PATIENT1
+	const GROVE_POKECENTER5_PATIENT2
+	const GROVE_POKECENTER5_TUTOR
 
 GrovePokecenter5_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,42 @@ GrovePokecenter5Npc0Text:
 	line "deciding."
 	done
 
+GrovePokecenter5Patient1Script:
+	jumptextfaceplayer GrovePokecenter5Patient1Text
+
+GrovePokecenter5Patient1Text:
+	text "I'm not angry. I'm"
+	line "just sharpening"
+	para "this stick because"
+	line "I feel like it."
+	done
+
+GrovePokecenter5Patient2Script:
+	jumptextfaceplayer GrovePokecenter5Patient2Text
+
+GrovePokecenter5Patient2Text:
+	text "We had a trial for"
+	line "the guy who ate"
+	para "the winter honey."
+	line "He was found"
+	para "guilty and sticky."
+	done
+
+GrovePokecenter5TutorScript:
+	faceplayer
+	opentext
+	writetext GrovePokecenter5TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GrovePokecenter5TutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GrovePokecenter5_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +97,9 @@ GrovePokecenter5_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter5NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter5Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter5Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePokecenter5Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter5TutorScript, -1
 
 
 GrovePokecenter5Npc0ScriptMid:

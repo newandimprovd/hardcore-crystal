@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_POKECENTER6_NURSE
 	const GROVE_POKECENTER6_NPC0
+	const GROVE_POKECENTER6_PATIENT1
+	const GROVE_POKECENTER6_PATIENT2
+	const GROVE_POKECENTER6_TUTOR
 
 GrovePokecenter6_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,43 @@ GrovePokecenter6Npc0Text:
 	line "a root."
 	done
 
+GrovePokecenter6Patient1Script:
+	jumptextfaceplayer GrovePokecenter6Patient1Text
+
+GrovePokecenter6Patient1Text:
+	text "I traded a spear"
+	line "for a radio. It"
+	para "only picks up one"
+	line "song. It's from a"
+	para "lavender town."
+	done
+
+GrovePokecenter6Patient2Script:
+	jumptextfaceplayer GrovePokecenter6Patient2Text
+
+GrovePokecenter6Patient2Text:
+	text "Don't let the"
+	line "matriarch hear you"
+	para "say city. She"
+	line "spits. She has"
+	para "range."
+	done
+
+GrovePokecenter6TutorScript:
+	faceplayer
+	opentext
+	writetext GrovePokecenter6TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GrovePokecenter6TutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GrovePokecenter6_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +98,9 @@ GrovePokecenter6_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter6NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter6Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_HIPPIE_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePokecenter6Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_ELDER_M2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter6Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter6TutorScript, -1
 
 
 GrovePokecenter6Npc0ScriptMid:

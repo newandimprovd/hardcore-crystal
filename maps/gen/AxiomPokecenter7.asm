@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_POKECENTER7_NURSE
 	const AXIOM_POKECENTER7_NPC0
+	const AXIOM_POKECENTER7_PATIENT1
+	const AXIOM_POKECENTER7_PATIENT2
+	const AXIOM_POKECENTER7_TUTOR
 
 AxiomPokecenter7_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ AxiomPokecenter7Npc0Text:
 	line "slow ones."
 	done
 
+AxiomPokecenter7Patient1Script:
+	jumptextfaceplayer AxiomPokecenter7Patient1Text
+
+AxiomPokecenter7Patient1Text:
+	text "Hey. Blink twice"
+	line "if you're the"
+	para "resistance. No?"
+	line "Shit. Forget it."
+	done
+
+AxiomPokecenter7Patient2Script:
+	jumptextfaceplayer AxiomPokecenter7Patient2Text
+
+AxiomPokecenter7Patient2Text:
+	text "Somebody's"
+	line "switching off the"
+	para "cameras on"
+	line "Tuesdays. Wasn't"
+	para "me. Wish it was"
+	line "me."
+	done
+
+AxiomPokecenter7TutorScript:
+	faceplayer
+	opentext
+	writetext AxiomPokecenter7TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomPokecenter7TutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomPokecenter7_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ AxiomPokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter7Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SERF2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter7Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_MATCHMAKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter7Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomPokecenter7TutorScript, -1
 
 
 AxiomPokecenter7Npc0ScriptMid:

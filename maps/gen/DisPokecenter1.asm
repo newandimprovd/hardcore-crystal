@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_POKECENTER1_NURSE
 	const DIS_POKECENTER1_NPC0
+	const DIS_POKECENTER1_PATIENT1
+	const DIS_POKECENTER1_PATIENT2
+	const DIS_POKECENTER1_TUTOR
 
 DisPokecenter1_MapScripts:
 	def_scene_scripts
@@ -36,6 +39,44 @@ DisPokecenter1Npc0Text:
 	para "Pray."
 	done
 
+DisPokecenter1Patient1Script:
+	jumptextfaceplayer DisPokecenter1Patient1Text
+
+DisPokecenter1Patient1Text:
+	text "I sold out my best"
+	line "friend for a"
+	para "parking space. So"
+	line "yeah, the ice is"
+	para "fair."
+	done
+
+DisPokecenter1Patient2Script:
+	jumptextfaceplayer DisPokecenter1Patient2Text
+
+DisPokecenter1Patient2Text:
+	text "First thousand"
+	line "years you"
+	para "complain. After"
+	line "that you just find"
+	para "a good crack to"
+	line "sit in."
+	done
+
+DisPokecenter1TutorScript:
+	faceplayer
+	opentext
+	writetext DisPokecenter1TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisPokecenter1TutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisPokecenter1_MapEvents:
 	db 0, 0 ; filler
 
@@ -49,7 +90,10 @@ DisPokecenter1_MapEvents:
 
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter1NurseScript, -1
-	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter1Npc0Script, -1
+	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter1Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisPokecenter1Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPokecenter1Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter1TutorScript, -1
 
 
 DisPokecenter1Npc0ScriptLate:

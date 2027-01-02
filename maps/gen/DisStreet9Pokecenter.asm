@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_STREET9_POKECENTER_NURSE
 	const DIS_STREET9_POKECENTER_NPC0
+	const DIS_STREET9_POKECENTER_PATIENT1
+	const DIS_STREET9_POKECENTER_PATIENT2
+	const DIS_STREET9_POKECENTER_TUTOR
 
 DisStreet9Pokecenter_MapScripts:
 	def_scene_scripts
@@ -36,6 +39,43 @@ DisStreet9PokecenterNpc0Text:
 	para "are close."
 	done
 
+DisStreet9PokecenterPatient1Script:
+	jumptextfaceplayer DisStreet9PokecenterPatient1Text
+
+DisStreet9PokecenterPatient1Text:
+	text "The imps"
+	line "unionised. Now the"
+	para "torment stops for"
+	line "lunch."
+	done
+
+DisStreet9PokecenterPatient2Script:
+	jumptextfaceplayer DisStreet9PokecenterPatient2Text
+
+DisStreet9PokecenterPatient2Text:
+	text "My mom always said"
+	line "I'd end up"
+	para "somewhere. She"
+	line "didn't say frozen"
+	para "to the neck next"
+	line "to a tax lawyer."
+	done
+
+DisStreet9PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext DisStreet9PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisStreet9PokecenterTutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisStreet9Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -50,6 +90,9 @@ DisStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_JESTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_IMP, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet9PokecenterTutorScript, -1
 
 
 DisStreet9PokecenterNpc0ScriptLate:

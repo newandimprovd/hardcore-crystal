@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_POKECENTER7_NURSE
 	const DIS_POKECENTER7_NPC0
+	const DIS_POKECENTER7_PATIENT1
+	const DIS_POKECENTER7_PATIENT2
+	const DIS_POKECENTER7_TUTOR
 
 DisPokecenter7_MapScripts:
 	def_scene_scripts
@@ -37,6 +40,43 @@ DisPokecenter7Npc0Text:
 	line "punishment."
 	done
 
+DisPokecenter7Patient1Script:
+	jumptextfaceplayer DisPokecenter7Patient1Text
+
+DisPokecenter7Patient1Text:
+	text "Bruno says burning"
+	line "was warmer. He's"
+	para "not wrong. He's"
+	line "annoying, but he's"
+	para "not wrong."
+	done
+
+DisPokecenter7Patient2Script:
+	jumptextfaceplayer DisPokecenter7Patient2Text
+
+DisPokecenter7Patient2Text:
+	text "Dajjal, Ahriman,"
+	line "Finnegan. Call him"
+	para "what you like. He"
+	line "still doesn't do"
+	para "refunds."
+	done
+
+DisPokecenter7TutorScript:
+	faceplayer
+	opentext
+	writetext DisPokecenter7TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisPokecenter7TutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisPokecenter7_MapEvents:
 	db 0, 0 ; filler
 
@@ -51,6 +91,9 @@ DisPokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter7Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, DisPokecenter7Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisPokecenter7Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter7TutorScript, -1
 
 
 DisPokecenter7Npc0ScriptLate:

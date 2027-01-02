@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_POKECENTER3_NURSE
 	const DIS_POKECENTER3_NPC0
+	const DIS_POKECENTER3_PATIENT1
+	const DIS_POKECENTER3_PATIENT2
+	const DIS_POKECENTER3_TUTOR
 
 DisPokecenter3_MapScripts:
 	def_scene_scripts
@@ -37,6 +40,44 @@ DisPokecenter3Npc0Text:
 	line "worst part."
 	done
 
+DisPokecenter3Patient1Script:
+	jumptextfaceplayer DisPokecenter3Patient1Text
+
+DisPokecenter3Patient1Text:
+	text "I had a RATICATE."
+	line "She waited by the"
+	para "door for a week."
+	line "Thought you should"
+	para "know."
+	done
+
+DisPokecenter3Patient2Script:
+	jumptextfaceplayer DisPokecenter3Patient2Text
+
+DisPokecenter3Patient2Text:
+	text "STEINER and CIORAN"
+	line "are on the same"
+	para "ledge. Neither one"
+	line "will move. It's"
+	para "been a century of"
+	line "sighing."
+	done
+
+DisPokecenter3TutorScript:
+	faceplayer
+	opentext
+	writetext DisPokecenter3TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisPokecenter3TutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisPokecenter3_MapEvents:
 	db 0, 0 ; filler
 
@@ -51,6 +92,9 @@ DisPokecenter3_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter3NurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter3Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_DAMNED, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisPokecenter3Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_IMP2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter3Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisPokecenter3TutorScript, -1
 
 
 DisPokecenter3Npc0ScriptLate:

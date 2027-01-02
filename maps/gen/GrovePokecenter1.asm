@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_POKECENTER1_NURSE
 	const GROVE_POKECENTER1_NPC0
+	const GROVE_POKECENTER1_PATIENT1
+	const GROVE_POKECENTER1_PATIENT2
+	const GROVE_POKECENTER1_TUTOR
 
 GrovePokecenter1_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,45 @@ GrovePokecenter1Npc0Text:
 	line "pace of consensus."
 	done
 
+GrovePokecenter1Patient1Script:
+	jumptextfaceplayer GrovePokecenter1Patient1Text
+
+GrovePokecenter1Patient1Text:
+	text "I came in with a"
+	line "thorn in my foot"
+	para "and four people"
+	line "offered to chew it"
+	para "out. I love this"
+	line "place. I hate this"
+	para "place."
+	done
+
+GrovePokecenter1Patient2Script:
+	jumptextfaceplayer GrovePokecenter1Patient2Text
+
+GrovePokecenter1Patient2Text:
+	text "We share"
+	line "everything here."
+	para "Somebody shared my"
+	line "boots. I want my"
+	para "fucking boots."
+	done
+
+GrovePokecenter1TutorScript:
+	faceplayer
+	opentext
+	writetext GrovePokecenter1TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GrovePokecenter1TutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GrovePokecenter1_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +98,9 @@ GrovePokecenter1_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter1NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter1Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_ELDER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter1Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter1Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter1TutorScript, -1
 
 
 GrovePokecenter1Npc0ScriptMid:

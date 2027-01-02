@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_STREET5_POKECENTER_NURSE
 	const LOTUS_STREET5_POKECENTER_NPC0
+	const LOTUS_STREET5_POKECENTER_PATIENT1
+	const LOTUS_STREET5_POKECENTER_PATIENT2
+	const LOTUS_STREET5_POKECENTER_TUTOR
 
 LotusStreet5Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ LotusStreet5PokecenterNpc0Text:
 	line "bills."
 	done
 
+LotusStreet5PokecenterPatient1Script:
+	jumptextfaceplayer LotusStreet5PokecenterPatient1Text
+
+LotusStreet5PokecenterPatient1Text:
+	text "My wife says"
+	line "relax. The man at"
+	para "the next table has"
+	line "a knife and a"
+	para "HOUNDOUR. You"
+	line "relax."
+	done
+
+LotusStreet5PokecenterPatient2Script:
+	jumptextfaceplayer LotusStreet5PokecenterPatient2Text
+
+LotusStreet5PokecenterPatient2Text:
+	text "The boss's"
+	line "henchmen get"
+	para "dental. I've"
+	line "thought about it"
+	para "more than I"
+	line "should."
+	done
+
+LotusStreet5PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext LotusStreet5PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusStreet5PokecenterTutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusStreet5Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ LotusStreet5Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet5PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet5PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet5PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet5PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet5PokecenterTutorScript, -1
 
 
 LotusStreet5PokecenterNpc0ScriptMid:

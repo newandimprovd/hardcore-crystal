@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_POKECENTER1_NURSE
 	const TITHE_POKECENTER1_NPC0
+	const TITHE_POKECENTER1_PATIENT1
+	const TITHE_POKECENTER1_PATIENT2
+	const TITHE_POKECENTER1_TUTOR
 
 TithePokecenter1_MapScripts:
 	def_scene_scripts
@@ -59,6 +62,43 @@ TithePokecenter1Npc0Text:
 	para "SPECIAL now."
 	done
 
+TithePokecenter1Patient1Script:
+	jumptextfaceplayer TithePokecenter1Patient1Text
+
+TithePokecenter1Patient1Text:
+	text "Father Doyle"
+	line "charges for"
+	para "confession now. I"
+	line "sinned on a"
+	para "payment plan."
+	done
+
+TithePokecenter1Patient2Script:
+	jumptextfaceplayer TithePokecenter1Patient2Text
+
+TithePokecenter1Patient2Text:
+	text "A cop took my"
+	line "wallet for"
+	para "safekeeping. It's"
+	line "very safe. I'll"
+	para "never see that"
+	line "shit again."
+	done
+
+TithePokecenter1TutorScript:
+	faceplayer
+	opentext
+	writetext TithePokecenter1TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TithePokecenter1TutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TithePokecenter1_MapEvents:
 	db 0, 0 ; filler
 
@@ -72,7 +112,10 @@ TithePokecenter1_MapEvents:
 
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter1NurseScript, -1
-	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter1Npc0Script, -1
+	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter1Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, TithePokecenter1Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter1Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter1TutorScript, -1
 
 
 TithePokecenter1Npc0ScriptMid:

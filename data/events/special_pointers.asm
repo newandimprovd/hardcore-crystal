@@ -36,3 +36,4 @@ SpecialsPointers::
 
 	add_special InitialSetDSTFlag
 	add_special InitialClearDSTFlag
+	add_special MoveReminder

@@ -2,6 +2,9 @@
 	object_const_def
 	const GROVE_POKECENTER7_NURSE
 	const GROVE_POKECENTER7_NPC0
+	const GROVE_POKECENTER7_PATIENT1
+	const GROVE_POKECENTER7_PATIENT2
+	const GROVE_POKECENTER7_TUTOR
 
 GrovePokecenter7_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,43 @@ GrovePokecenter7Npc0Text:
 	para "for the herbs."
 	done
 
+GrovePokecenter7Patient1Script:
+	jumptextfaceplayer GrovePokecenter7Patient1Text
+
+GrovePokecenter7Patient1Text:
+	text "If you're hungry"
+	line "there's stew. If"
+	para "you're here to"
+	line "fight, there's"
+	para "still stew. Eat"
+	line "first."
+	done
+
+GrovePokecenter7Patient2Script:
+	jumptextfaceplayer GrovePokecenter7Patient2Text
+
+GrovePokecenter7Patient2Text:
+	text "The trees moved"
+	line "last night. Not"
+	para "with wind. They"
+	line "took a vote."
+	done
+
+GrovePokecenter7TutorScript:
+	faceplayer
+	opentext
+	writetext GrovePokecenter7TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+GrovePokecenter7TutorText:
+	text "Your friend forgot"
+	line "something. The"
+	para "body remembers. I"
+	line "just ask it"
+	para "nicely."
+	done
+
 GrovePokecenter7_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +97,9 @@ GrovePokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_ELDER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_KID_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_HIPPIE_M, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SHAMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, GrovePokecenter7TutorScript, -1
 
 
 GrovePokecenter7Npc0ScriptMid:

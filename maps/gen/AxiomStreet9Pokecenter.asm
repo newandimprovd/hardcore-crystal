@@ -2,6 +2,9 @@
 	object_const_def
 	const AXIOM_STREET9_POKECENTER_NURSE
 	const AXIOM_STREET9_POKECENTER_NPC0
+	const AXIOM_STREET9_POKECENTER_PATIENT1
+	const AXIOM_STREET9_POKECENTER_PATIENT2
+	const AXIOM_STREET9_POKECENTER_TUTOR
 
 AxiomStreet9Pokecenter_MapScripts:
 	def_scene_scripts
@@ -42,6 +45,43 @@ AxiomStreet9PokecenterNpc0Text:
 	line "inconvenient."
 	done
 
+AxiomStreet9PokecenterPatient1Script:
+	jumptextfaceplayer AxiomStreet9PokecenterPatient1Text
+
+AxiomStreet9PokecenterPatient1Text:
+	text "The clinician gave"
+	line "me a pill for"
+	para "longing. It tastes"
+	line "like batteries."
+	done
+
+AxiomStreet9PokecenterPatient2Script:
+	jumptextfaceplayer AxiomStreet9PokecenterPatient2Text
+
+AxiomStreet9PokecenterPatient2Text:
+	text "I voted. The"
+	line "result was printed"
+	para "before I got to"
+	line "the booth."
+	para "Efficient."
+	done
+
+AxiomStreet9PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext AxiomStreet9PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+AxiomStreet9PokecenterTutorText:
+	text "MEMORY RECOVERY"
+	line "UNIT. Your"
+	para "creature has shit"
+	line "storage. Do not"
+	para "take it"
+	line "personally."
+	done
+
 AxiomStreet9Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -56,6 +96,9 @@ AxiomStreet9Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_DOC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SERF, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_SERF_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_BOT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, AxiomStreet9PokecenterTutorScript, -1
 
 
 AxiomStreet9PokecenterNpc0ScriptMid:

@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_POKECENTER5_NURSE
 	const LOTUS_POKECENTER5_NPC0
+	const LOTUS_POKECENTER5_PATIENT1
+	const LOTUS_POKECENTER5_PATIENT2
+	const LOTUS_POKECENTER5_TUTOR
 
 LotusPokecenter5_MapScripts:
 	def_scene_scripts
@@ -45,6 +48,46 @@ LotusPokecenter5Npc0Text:
 	para "here."
 	done
 
+LotusPokecenter5Patient1Script:
+	jumptextfaceplayer LotusPokecenter5Patient1Text
+
+LotusPokecenter5Patient1Text:
+	text "I sold my shop to"
+	line "pay the boss"
+	para "protection money."
+	line "Now I'm protected"
+	para "from having a"
+	line "shop."
+	done
+
+LotusPokecenter5Patient2Script:
+	jumptextfaceplayer LotusPokecenter5Patient2Text
+
+LotusPokecenter5Patient2Text:
+	text "I keep dreaming"
+	line "about a town with"
+	para "one house and a"
+	line "windmill. I've"
+	para "never lived"
+	line "anywhere like"
+	para "that. I want to go"
+	line "home to it."
+	done
+
+LotusPokecenter5TutorScript:
+	faceplayer
+	opentext
+	writetext LotusPokecenter5TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusPokecenter5TutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusPokecenter5_MapEvents:
 	db 0, 0 ; filler
 
@@ -59,6 +102,9 @@ LotusPokecenter5_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_BEACH_BUM, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_SAILOR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter5TutorScript, -1
 
 
 LotusPokecenter5Npc0ScriptMid:

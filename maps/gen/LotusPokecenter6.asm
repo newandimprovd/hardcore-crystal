@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_POKECENTER6_NURSE
 	const LOTUS_POKECENTER6_NPC0
+	const LOTUS_POKECENTER6_PATIENT1
+	const LOTUS_POKECENTER6_PATIENT2
+	const LOTUS_POKECENTER6_TUTOR
 
 LotusPokecenter6_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,43 @@ LotusPokecenter6Npc0Text:
 	line "old toothache."
 	done
 
+LotusPokecenter6Patient1Script:
+	jumptextfaceplayer LotusPokecenter6Patient1Text
+
+LotusPokecenter6Patient1Text:
+	text "I was a trainer."
+	line "Then I heard"
+	para "what's walking"
+	line "around. I'm a"
+	para "towel attendant"
+	line "now. Love towels."
+	done
+
+LotusPokecenter6Patient2Script:
+	jumptextfaceplayer LotusPokecenter6Patient2Text
+
+LotusPokecenter6Patient2Text:
+	text "The sunset's been"
+	line "stuck for an hour."
+	para "Don't point it"
+	line "out. Staff get"
+	para "upset."
+	done
+
+LotusPokecenter6TutorScript:
+	faceplayer
+	opentext
+	writetext LotusPokecenter6TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusPokecenter6TutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusPokecenter6_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +98,9 @@ LotusPokecenter6_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter6NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter6Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SAILOR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter6Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter6Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter6TutorScript, -1
 
 
 LotusPokecenter6Npc0ScriptMid:

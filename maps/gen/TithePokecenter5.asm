@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_POKECENTER5_NURSE
 	const TITHE_POKECENTER5_NPC0
+	const TITHE_POKECENTER5_PATIENT1
+	const TITHE_POKECENTER5_PATIENT2
+	const TITHE_POKECENTER5_TUTOR
 
 TithePokecenter5_MapScripts:
 	def_scene_scripts
@@ -41,6 +44,43 @@ TithePokecenter5Npc0Text:
 	para "illegal."
 	done
 
+TithePokecenter5Patient1Script:
+	jumptextfaceplayer TithePokecenter5Patient1Text
+
+TithePokecenter5Patient1Text:
+	text "The choir won't"
+	line "sing for free"
+	para "anymore. They"
+	line "unionised. Bless"
+	para "those assholes."
+	done
+
+TithePokecenter5Patient2Script:
+	jumptextfaceplayer TithePokecenter5Patient2Text
+
+TithePokecenter5Patient2Text:
+	text "That kid <RIVAL>"
+	line "borrowed ¥50 off"
+	para "me and said he'd"
+	line "own this town. He"
+	para "talks big for a"
+	line "guy with no socks."
+	done
+
+TithePokecenter5TutorScript:
+	faceplayer
+	opentext
+	writetext TithePokecenter5TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TithePokecenter5TutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TithePokecenter5_MapEvents:
 	db 0, 0 ; filler
 
@@ -54,7 +94,10 @@ TithePokecenter5_MapEvents:
 
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter5NurseScript, -1
-	object_event  2,  3, SPRITE_HC_BEGGAR2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter5Npc0Script, -1
+	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter5Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter5Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_HOODIE, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, TithePokecenter5Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter5TutorScript, -1
 
 
 TithePokecenter5Npc0ScriptMid:

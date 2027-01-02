@@ -2,6 +2,9 @@
 	object_const_def
 	const DIS_STREET1_POKECENTER_NURSE
 	const DIS_STREET1_POKECENTER_NPC0
+	const DIS_STREET1_POKECENTER_PATIENT1
+	const DIS_STREET1_POKECENTER_PATIENT2
+	const DIS_STREET1_POKECENTER_TUTOR
 
 DisStreet1Pokecenter_MapScripts:
 	def_scene_scripts
@@ -36,6 +39,42 @@ DisStreet1PokecenterNpc0Text:
 	para "also on fire."
 	done
 
+DisStreet1PokecenterPatient1Script:
+	jumptextfaceplayer DisStreet1PokecenterPatient1Text
+
+DisStreet1PokecenterPatient1Text:
+	text "The judge says"
+	line "next case. There's"
+	para "only ever one"
+	line "case. It's me."
+	para "Again."
+	done
+
+DisStreet1PokecenterPatient2Script:
+	jumptextfaceplayer DisStreet1PokecenterPatient2Text
+
+DisStreet1PokecenterPatient2Text:
+	text "Down here they"
+	line "know your number."
+	para "Don't act shy. We"
+	line "can all count."
+	done
+
+DisStreet1PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext DisStreet1PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+DisStreet1PokecenterTutorText:
+	text "Down here nobody"
+	line "forgets a damn"
+	para "thing. That's the"
+	line "punishment. I can"
+	para "share some."
+	done
+
 DisStreet1Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -50,6 +89,9 @@ DisStreet1Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_WITCH, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet1PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet1PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_SHADE, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, DisStreet1PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_DAMNED2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, DisStreet1PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_FORGOTTEN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, DisStreet1PokecenterTutorScript, -1
 
 
 DisStreet1PokecenterNpc0ScriptLate:

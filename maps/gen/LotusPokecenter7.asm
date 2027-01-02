@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_POKECENTER7_NURSE
 	const LOTUS_POKECENTER7_NPC0
+	const LOTUS_POKECENTER7_PATIENT1
+	const LOTUS_POKECENTER7_PATIENT2
+	const LOTUS_POKECENTER7_TUTOR
 
 LotusPokecenter7_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,44 @@ LotusPokecenter7Npc0Text:
 	line "I've had."
 	done
 
+LotusPokecenter7Patient1Script:
+	jumptextfaceplayer LotusPokecenter7Patient1Text
+
+LotusPokecenter7Patient1Text:
+	text "They set off"
+	line "fireworks every"
+	para "night at nine."
+	line "Loud ones. So"
+	para "nobody hears the"
+	line "other shit."
+	done
+
+LotusPokecenter7Patient2Script:
+	jumptextfaceplayer LotusPokecenter7Patient2Text
+
+LotusPokecenter7Patient2Text:
+	text "Checkout's at"
+	line "noon. Which noon,"
+	para "the desk won't"
+	line "say. I've sat"
+	para "through three"
+	line "today."
+	done
+
+LotusPokecenter7TutorScript:
+	faceplayer
+	opentext
+	writetext LotusPokecenter7TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusPokecenter7TutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusPokecenter7_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +99,9 @@ LotusPokecenter7_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter7NurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusPokecenter7Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusPokecenter7Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_RESORT_BOSS, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter7Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusPokecenter7TutorScript, -1
 
 
 LotusPokecenter7Npc0ScriptMid:

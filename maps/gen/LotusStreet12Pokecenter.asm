@@ -2,6 +2,9 @@
 	object_const_def
 	const LOTUS_STREET12_POKECENTER_NURSE
 	const LOTUS_STREET12_POKECENTER_NPC0
+	const LOTUS_STREET12_POKECENTER_PATIENT1
+	const LOTUS_STREET12_POKECENTER_PATIENT2
+	const LOTUS_STREET12_POKECENTER_TUTOR
 
 LotusStreet12Pokecenter_MapScripts:
 	def_scene_scripts
@@ -44,6 +47,42 @@ LotusStreet12PokecenterNpc0Text:
 	line "not slept since."
 	done
 
+LotusStreet12PokecenterPatient1Script:
+	jumptextfaceplayer LotusStreet12PokecenterPatient1Text
+
+LotusStreet12PokecenterPatient1Text:
+	text "That beach guy"
+	line "swears he saw"
+	para "Judecca from a"
+	line "boat. Ice and"
+	para "walls. Then he"
+	line "ordered nachos."
+	done
+
+LotusStreet12PokecenterPatient2Script:
+	jumptextfaceplayer LotusStreet12PokecenterPatient2Text
+
+LotusStreet12PokecenterPatient2Text:
+	text "Smile for the"
+	line "postcard. No,"
+	para "really. There's a"
+	line "guy who checks."
+	done
+
+LotusStreet12PokecenterTutorScript:
+	faceplayer
+	opentext
+	writetext LotusStreet12PokecenterTutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+LotusStreet12PokecenterTutorText:
+	text "I bill by the"
+	line "hour. Lucky you."
+	para "The boss says kids"
+	line "ride free."
+	done
+
 LotusStreet12Pokecenter_MapEvents:
 	db 0, 0 ; filler
 
@@ -58,6 +97,9 @@ LotusStreet12Pokecenter_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_CLINICIAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, LotusStreet12PokecenterNurseScript, -1
 	object_event  2,  3, SPRITE_HC_LIFEGUARD2, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, LotusStreet12PokecenterNpc0Script, -1
+	object_event  8,  6, SPRITE_HC_TOURIST_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_PINK, OBJECTTYPE_SCRIPT, 0, LotusStreet12PokecenterPatient1Script, -1
+	object_event  1,  6, SPRITE_HC_TOURIST_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, LotusStreet12PokecenterPatient2Script, -1
+	object_event  7,  2, SPRITE_HC_SUIT_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, LotusStreet12PokecenterTutorScript, -1
 
 
 LotusStreet12PokecenterNpc0ScriptMid:

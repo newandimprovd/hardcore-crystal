@@ -2,6 +2,9 @@
 	object_const_def
 	const TITHE_POKECENTER2_NURSE
 	const TITHE_POKECENTER2_NPC0
+	const TITHE_POKECENTER2_PATIENT1
+	const TITHE_POKECENTER2_PATIENT2
+	const TITHE_POKECENTER2_TUTOR
 
 TithePokecenter2_MapScripts:
 	def_scene_scripts
@@ -43,6 +46,44 @@ TithePokecenter2Npc0Text:
 	para "they said."
 	done
 
+TithePokecenter2Patient1Script:
+	jumptextfaceplayer TithePokecenter2Patient1Text
+
+TithePokecenter2Patient1Text:
+	text "Don't tell me it's"
+	line "God's plan. My"
+	para "rent went up. God"
+	line "can go over the"
+	para "numbers with me."
+	done
+
+TithePokecenter2Patient2Script:
+	jumptextfaceplayer TithePokecenter2Patient2Text
+
+TithePokecenter2Patient2Text:
+	text "I came in for a"
+	line "cough. The nurse"
+	para "asked if I'd seen"
+	line "a kid about your"
+	para "height carrying"
+	line "six balls. I said"
+	para "nope."
+	done
+
+TithePokecenter2TutorScript:
+	faceplayer
+	opentext
+	writetext TithePokecenter2TutorText
+	waitbutton
+	jumpstd MoveReminderScript
+
+TithePokecenter2TutorText:
+	text "I taught Sunday"
+	line "school for thirty"
+	para "years. Now I teach"
+	line "whatever pays."
+	done
+
 TithePokecenter2_MapEvents:
 	db 0, 0 ; filler
 
@@ -57,6 +98,9 @@ TithePokecenter2_MapEvents:
 	def_object_events
 	object_event  3,  1, SPRITE_HC_NUN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, TithePokecenter2NurseScript, -1
 	object_event  2,  3, SPRITE_HC_BEGGAR, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter2Npc0Script, -1
+	object_event  8,  6, SPRITE_HC_SUIT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, TithePokecenter2Patient1Script, -1
+	object_event  1,  6, SPRITE_HC_CHOIR2, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter2Patient2Script, -1
+	object_event  7,  2, SPRITE_HC_ELDER_F2, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, TithePokecenter2TutorScript, -1
 
 
 TithePokecenter2Npc0ScriptMid:
